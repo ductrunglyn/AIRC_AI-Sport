@@ -1,0 +1,270 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://local/bball_bench/ground_truth.schema.json",
+  "title": "Sports scoring-attempt ground-truth annotation",
+  "description": "One file per video. A 'shot' is any scoring attempt: a basketball shot at the hoop or a soccer shot at the goal. Timestamps are seconds from the start of the video (frame_index / fps). null means unavailable/not observed; never substitute 0. Schema 1.1.0 adds the video-level `sport`.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "video_id",
+    "source_filename",
+    "source_sha256",
+    "duration_seconds",
+    "fps",
+    "width",
+    "height",
+    "total_frames",
+    "sport",
+    "environment",
+    "context",
+    "annotation_status",
+    "annotator",
+    "verified_by",
+    "verified_at",
+    "notes",
+    "shots"
+  ],
+  "$defs": {
+    "ts": {
+      "description": "Seconds from video start, or null when not observed.",
+      "type": [
+        "number",
+        "null"
+      ],
+      "minimum": 0
+    },
+    "shot": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "shot_id",
+        "shooter_id",
+        "shooter_label",
+        "attempt_start_seconds",
+        "release_seconds",
+        "rim_contact_seconds",
+        "backboard_contact_seconds",
+        "other_contacts",
+        "made_missed",
+        "outcome_evidence",
+        "first_ground_contact_seconds",
+        "release_to_ground_seconds",
+        "ground_contact_status",
+        "shooting_zone",
+        "body_movement_notes",
+        "evidence_timestamps_seconds",
+        "confidence",
+        "notes"
+      ],
+      "properties": {
+        "shot_id": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_.-]+$"
+        },
+        "shooter_id": {
+          "description": "Anonymous video-local identity (e.g. 'P1'), or null if the shooter cannot be established reliably.",
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "shooter_label": {
+          "description": "Visible identifier: jersey number, clothing description, or 'unknown'.",
+          "type": "string"
+        },
+        "attempt_start_seconds": {
+          "$ref": "#/$defs/ts"
+        },
+        "release_seconds": {
+          "$ref": "#/$defs/ts",
+          "description": "Moment the ball leaves the shooter's hand (basketball) or foot/head (soccer)."
+        },
+        "rim_contact_seconds": {
+          "$ref": "#/$defs/ts"
+        },
+        "backboard_contact_seconds": {
+          "$ref": "#/$defs/ts"
+        },
+        "other_contacts": {
+          "description": "Schema extension: ball contacts with objects other than rim/backboard/floor (net-only excluded) before first ground contact, e.g. a player, wall, second ball.",
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "seconds",
+              "object"
+            ],
+            "properties": {
+              "seconds": {
+                "type": "number",
+                "minimum": 0
+              },
+              "object": {
+                "type": "string",
+                "minLength": 1
+              }
+            }
+          }
+        },
+        "made_missed": {
+          "enum": [
+            "made",
+            "missed",
+            "uncertain"
+          ],
+          "description": "made = ball passes through the hoop / crosses the goal line into the goal; missed = clearly fails (rim out, saved, wide, over, blocked); otherwise uncertain."
+        },
+        "outcome_evidence": {
+          "type": "string"
+        },
+        "first_ground_contact_seconds": {
+          "$ref": "#/$defs/ts"
+        },
+        "release_to_ground_seconds": {
+          "description": "first_ground_contact_seconds - release_seconds; only when both are observed. Otherwise null.",
+          "type": [
+            "number",
+            "null"
+          ],
+          "exclusiveMinimum": 0
+        },
+        "ground_contact_status": {
+          "enum": [
+            "observed",
+            "not_in_clip",
+            "occluded",
+            "uncertain"
+          ]
+        },
+        "shooting_zone": {
+          "enum": [
+            "free_throw",
+            "top_of_key",
+            "three_point",
+            "logo_range",
+            "other",
+            "unknown"
+          ]
+        },
+        "body_movement_notes": {
+          "type": "string"
+        },
+        "evidence_timestamps_seconds": {
+          "type": "array",
+          "items": {
+            "type": "number",
+            "minimum": 0
+          }
+        },
+        "confidence": {
+          "enum": [
+            "low",
+            "medium",
+            "high"
+          ]
+        },
+        "notes": {
+          "type": "string"
+        }
+      }
+    }
+  },
+  "properties": {
+    "schema_version": {
+      "const": "1.1.0"
+    },
+    "video_id": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9_.-]+$"
+    },
+    "source_filename": {
+      "type": "string"
+    },
+    "source_sha256": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "duration_seconds": {
+      "type": "number",
+      "exclusiveMinimum": 0
+    },
+    "fps": {
+      "type": "number",
+      "exclusiveMinimum": 0
+    },
+    "width": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "height": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "total_frames": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 1
+    },
+    "environment": {
+      "enum": [
+        "indoor",
+        "outdoor",
+        "unknown"
+      ]
+    },
+    "context": {
+      "enum": [
+        "match",
+        "practice",
+        "shooting_challenge",
+        "skill_challenge",
+        "unknown"
+      ],
+      "description": "skill_challenge = juggling / trick / ball-control challenges without scoring attempts by design"
+    },
+    "annotation_status": {
+      "enum": [
+        "draft",
+        "in_review",
+        "verified"
+      ]
+    },
+    "annotator": {
+      "type": "string"
+    },
+    "verified_by": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "verified_at": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "notes": {
+      "type": "string"
+    },
+    "shots": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/shot"
+      }
+    },
+    "sport": {
+      "description": "Sport shown in the video. Basketball-only shot fields (rim, backboard, zones) are null/unknown for other sports.",
+      "enum": [
+        "basketball",
+        "soccer",
+        "other",
+        "unknown"
+      ]
+    }
+  }
+}

@@ -1,0 +1,34 @@
+# secrets
+.env
+.env.*
+!.env.example
+*.key
+*credentials*.json
+
+# environments / caches
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+build/
+dist/
+
+# data and artifacts hosted on Google Drive (see README.md)
+local_data/
+frames/
+analysis_results/
+benchmark_results/
+ground_truth/annotations/
+ground_truth/manifest.json
+videos/
+*.zip
+*.docx
+*.MP4
+*.mp4
+*.mov
+*.mkv
+*.avi
+*.webm
+

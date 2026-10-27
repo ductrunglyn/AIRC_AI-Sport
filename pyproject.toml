@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bball-bench"
+version = "0.1.0"
+description = "Human-verified basketball shot ground truth and multimodal LLM benchmark with cost accounting"
+requires-python = ">=3.10"
+dependencies = [
+    "opencv-python-headless>=4.9",
+    "numpy>=1.26",
+    "pyyaml>=6.0",
+    "jsonschema>=4.21",
+    "python-dotenv>=1.0",
+    "httpx>=0.27",
+]
+
+[project.optional-dependencies]
+gemini = ["google-genai>=1.30"]
+anthropic = ["anthropic>=0.70"]
+openai = ["openai>=1.100"]
+ui = ["streamlit>=1.40"]
+report = ["reportlab>=4.0", "python-docx>=1.1"]
+dev = ["pytest>=8"]
+all = ["bball-bench[gemini,anthropic,openai,ui,report,dev]"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src", "tests"]
+addopts = "-q"

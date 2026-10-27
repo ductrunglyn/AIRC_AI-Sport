@@ -1,0 +1,7 @@
+# Fixed before any tuning on the full 13-video ground truth (2026-10-20).
+# All configuration decisions use `tuning` only; `holdout` is scored once, for the final configuration.
+holdout:
+  - v0f044gc0000co9tos7og65hojegei6g   # basketball, outdoor 1v1 match, 7 attempts
+  - v09044g40000cq65denog65jhcgk22sg   # basketball, indoor practice, 2 attempts
+  - v0f044gc0000cidhbcbc77u2orus7psg   # soccer, shooting challenge with goalkeeper, 10 attempts
+  - v26044gc0000d9urcu7og65oufpig7h0   # soccer, juggling only, 0 attempts
