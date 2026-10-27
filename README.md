@@ -1,401 +1,110 @@
-# AI_Sport: LLM-based analysis of sports challenge videos
+# JD26 AI-Sport
 
-## Overview
+Evaluation of multimodal LLMs (OpenAI, Gemini) for analyzing short sports challenge videos: detecting shot attempts,
+made/missed outcome, release time and shooter, with accuracy measured against human-verified ground truth and cost
+tracked per request. No model is trained; hosted models are called through their APIs.
 
-A small, reproducible pipeline with two strictly separated stages:
+## Highlights
 
-- **Stage A, ground truth.** Humans annotate shot attempts in the local basketball videos. Each annotation is validated and explicitly marked `verified`. No LLM output is ever written into the ground truth.
-- **Stage B, LLM benchmark.** A multimodal LLM analyzes the same videos. Its predictions are matched against **verified** annotations only. Every request records token, frame, latency, and cost usage.
+- **Two strictly separated stages:** human-verified ground truth (Stage A) and LLM benchmark (Stage B). No model output
+  is ever written into the ground truth; predictions are scored against `verified` annotations only.
+- **Final pipeline** (`gpt-6-luna`, prompt v1.3): segmented detection, dense verification, shooter linking.
+- **Dataset:** 13 videos (727 s): 7 basketball, 2 soccer shooting, 4 soccer juggling/skill; 86 annotated attempts.
+  Fixed split: 9 tuning / 4 holdout videos.
 
-## Current status (2026-10-20)
+| Metric (13 videos, mean of 3 runs) | Final pipeline | 1-stage baseline |
+|---|---|---|
+| Detection F1 | 0.96 | 0.93 |
+| Made/missed accuracy | 89 % | 62 % |
+| Release-time MAE | 0.06 s | n/a |
+| Cost per video | about $0.018 | about $0.007 |
 
-| Item | State |
-|---|---|
-| Videos | 13 MP4s, 727.3 s total, 576x1024 portrait, ~30 fps. **Not in this repository** (on Drive) – see *Data and environment* below |
-| Ground truth | All 13 videos human-verified (schema 1.1.0): 7 basketball (72 attempts), 2 soccer shooting videos (14 attempts), 4 soccer juggling/skill videos (0 attempts). Fixed split in `config/split.yaml`: 9 tuning / 4 holdout videos |
-| Final pipeline | `gpt-6-luna`, prompt v1.3: stage 1 `segmented_frames` at 2 fps → stage 2 dense verification (`scripts/run_verification.py`, 0.15 s/frame) → stage 3 shooter linking (`--link`) |
-| Results (13 videos, mean of 3 runs) | F1 0.96, made/missed 89%, release MAE 0.06 s, shooter 90%, sport 100%, ~$0.018 per video (1-stage baseline: F1 0.93, made/missed 62%, ~$0.007). Holdout: made/missed 62% → 82% |
-| Mentor report | `benchmark_results/bao_cao_mentor.pdf` / `.docx` (Vietnamese), built by `scripts/build_mentor_report.py` |
+Pilot results on a small, partly hand-picked sample; differences are indicative only.
 
-These are pilot results on a small, partly hand-picked sample; see the limitations section of the report.
+## Repository structure
 
-## Install
+```text
+JD26_AI-Sport/
+├── src/bball_bench/     video, annotation, llm (providers, runner, cache, pricing), evaluation, reporting
+├── scripts/             command-line entry points
+├── tests/               unit tests (external APIs mocked)
+├── config/              pricing.yaml, split.yaml
+├── ground_truth/schemas/
+├── pyproject.toml  requirements.lock.txt  .env.example
+│
+│   Not in the repository (download from Google Drive, see below):
+├── videos/              13 MP4 + SHA256SUMS.txt
+├── ground_truth/        annotations/ (labels) and manifest.json
+└── benchmark_results/   reports, metrics, predictions, cache/
+```
+
+## Installation
 
 ```bash
-git clone https://github.com/ductrunglyn/JD26_AI-Sport.git AI_Sport && cd AI_Sport
+git clone https://github.com/ductrunglyn/JD26_AI-Sport.git && cd JD26_AI-Sport
 conda create -n sport python=3.11 -y && conda activate sport      # Python >= 3.10
 pip install -e ".[all]"
 ```
 
-- FFmpeg and a GPU are **not** required. OpenCV (`opencv-python-headless`) reads the metadata and decodes frames.
-- Extras: `gemini`, `anthropic`, `openai`, `ui`, `dev`.
-- The exact versions of the original experiments are in `requirements.lock.txt` (needs Python 3.12):
-  `pip install -r requirements.lock.txt && pip install -e . --no-deps`.
+FFmpeg and a GPU are not required. The original experiments' exact versions are in `requirements.lock.txt`
+(Python 3.12): `pip install -r requirements.lock.txt && pip install -e . --no-deps`.
 
-## Data and environment
+## Data
 
-This repository contains **code only**. The videos, ground-truth labels (annotations), benchmark results/reports,
-API-response cache and mentor report are hosted on Google Drive:
-
-**Drive folder: <https://drive.google.com/drive/folders/1gJgbjkjKQF-UM6atrqJQzI0MP8EA_PiE?usp=drive_link>**
-
-The Drive folder mirrors the repository layout. Download it and place each item at the same path in the project root:
-
-```text
-AI_Sport/                                   <- repository root
-├── videos/*.MP4  (13 files)                <- from Drive: videos/  (keep unchanged; includes SHA256SUMS.txt)
-├── ground_truth/
-│   ├── annotations/*.json  (13 files)      <- from Drive: ground_truth/annotations/   (labels, human-verified)
-│   ├── manifest.json                       <- from Drive: ground_truth/manifest.json
-│   └── schemas/                            (in the repository)
-├── benchmark_results/                      <- from Drive: benchmark_results/   (reports, metrics, predictions, usage)
-│   └── cache/*.json  (86 files)            <- from Drive: benchmark_results/cache/  (optional, avoids paid API calls)
-├── .env                                    <- you create it: cp .env.example .env, then add your API key
-├── frames/                                 <- generated by the scripts
-├── analysis_results/                       <- generated by the scripts
-├── src/  scripts/  tests/  config/  (in the repository)
-└── ...
-```
-
-`bao_cao_mentor.docx` (mentor report, Vietnamese) is also on Drive and can be kept anywhere.
-
-Annotations reference the videos by SHA-256, so never re-encode them. The videos are short social-media clips for
-research use only. Without the videos and `ground_truth/` from Drive, most tests and all evaluation scripts will fail.
-Quick start (after *Install*):
+Videos, labels and results are hosted on Google Drive:
+**[Drive folder](https://drive.google.com/drive/folders/1gJgbjkjKQF-UM6atrqJQzI0MP8EA_PiE?usp=drive_link)**.
+Copy each item to the same path in the project root (`D` is the downloaded folder):
 
 ```bash
-# D = the downloaded Drive folder (adjust the path)
-D=~/Downloads/AI_Sport_drive
 cp -r $D/videos .
-(cd videos && sha256sum -c SHA256SUMS.txt)                              # all 13 must be OK
+(cd videos && sha256sum -c SHA256SUMS.txt)          # all 13 must be OK
 cp -r $D/ground_truth/annotations ground_truth/ && cp $D/ground_truth/manifest.json ground_truth/
-cp -r $D/benchmark_results .
-cp .env.example .env                                                  # then fill in OPENAI_API_KEY
+cp -r $D/benchmark_results .                        # optional: includes the API response cache
+cp .env.example .env                                # then set OPENAI_API_KEY (and GEMINI_API_KEY if used)
+```
 
-python -m pytest                                                      # offline, no API cost
-python scripts/validate_annotations.py                                # 13/13 verified
+Annotations reference the videos by SHA-256, so do not re-encode them. The videos are social-media clips for research
+use only. Never commit `.env`.
+
+## Usage
+
+```bash
+python -m pytest                                    # offline, no API cost
+python scripts/validate_annotations.py              # 13/13 verified
 python scripts/generate_report.py --models openai:gpt-5-mini gemini:gemini-3.5-flash-lite openai:gpt-6-luna
-python scripts/eval_analyze.py --dry-run                              # frames + cost estimate, no API call
-python scripts/eval_analyze.py --yes --videos <video_id>              # paid: try ONE video first
-python scripts/eval_analyze.py --yes                                  # paid: all 13 videos (about US$0.25-0.30)
+
+# Final pipeline on the 13 videos (paid API calls, about $0.25-0.30)
+python scripts/eval_analyze.py --dry-run            # plan and cost estimate, no API call
+python scripts/eval_analyze.py --yes --videos <video_id>   # try one video first
+python scripts/eval_analyze.py --yes
+
+# Any new video
+python scripts/analyze_video.py path/to/video.mp4 --dry-run
+python scripts/analyze_video.py path/to/video.mp4 --yes
 ```
 
-## Workflow
+`analyze_video.py` prints every attempt (time, person, made/missed), a per-person scoreboard and the cost, and writes
+`analysis_results/<video>/result.json`. Output is model prediction, not ground truth. The same pipeline is exposed to
+other code as `bball_bench.analyze.analyze_video`, which validates its result against a versioned schema.
 
-```bash
-# 1. Index videos -> ground_truth/manifest.json + empty templates (never overwrites existing files)
-python scripts/scan_videos.py
+Other scripts: `run_benchmark.py` and `run_comparison.py` (benchmark and model comparison), `annotate_app.py`
+(Streamlit annotation UI), `verify_annotation.py`, `scan_videos.py`, `extract_frames.py`.
 
-# 2. Review frames + contact sheets for annotators (local only)
-python scripts/extract_frames.py              # default every 0.5 s -> frames/review/<video_id>/<cfg>/
+## Configuration
 
-# 3. Annotate (local Streamlit UI; nothing leaves the machine)
-streamlit run scripts/annotate_app.py
+Set `LLM_PROVIDER`, `LLM_MODEL` and the matching key in `.env`.
 
-# 4. Validate (schema + logical consistency; exit code 1 on errors)
-python scripts/validate_annotations.py
+| Provider | Key | Modes |
+|---|---|---|
+| `openai` | `OPENAI_API_KEY` | sampled / segmented frames |
+| `gemini` | `GEMINI_API_KEY` | sampled / segmented frames, native video |
+| `anthropic` | `ANTHROPIC_API_KEY` | sampled / segmented frames (optional) |
 
-# 5. After YOU have reviewed every shot of a video, mark it verified
-python scripts/verify_annotation.py <video_id> --by "Your Name"
+Keys are read from `.env` or the environment only and are redacted from logs. Responses are cached in
+`benchmark_results/cache/` by video hash, model, prompt version and sampling settings, so re-runs are not billed again.
+Costs are estimates from provider-reported tokens and `config/pricing.yaml`, not invoices.
 
-# 6. Plan a run (makes no API calls; writes benchmark_results/dry_run_plan_<mode>.json)
-python scripts/run_benchmark.py --mode sampled_frames --dry-run
+## Limitations
 
-# 7. Real run (paid; asks for confirmation; add --verified-only to analyze only verified videos)
-python scripts/run_benchmark.py --mode sampled_frames
-python scripts/run_benchmark.py --mode native_video          # Gemini only
-python scripts/run_benchmark.py --mode event_focused         # EXPERIMENTAL
-
-# 8. Evaluate + report
-python scripts/generate_report.py --tolerance 1.0
-```
-
-## Analyzing a new video
-
-```bash
-python scripts/analyze_video.py path/to/video.mp4 --dry-run     # frame count + cost estimate, no API call
-python scripts/analyze_video.py path/to/video.mp4               # asks before sending frames
-python scripts/analyze_video.py path/to/video.mp4 --yes --no-verify --no-link   # detection only, cheapest
-```
-
-Runs the final pipeline (gpt-6-luna, prompt v1.3: segmented detection -> dense verification -> shooter linking) on
-any file – no ground truth or manifest needed – and prints every attempt (time, person, made/missed, evidence), a
-per-person scoreboard, the winner when at least two people have two or more attempts, and tokens/cost
-(~$0.02 per minute of video). Results go to `analysis_results/<video>/result.json` (git-ignored) with request and
-usage logs; re-running the same file reuses cached answers. Output is model prediction, not ground truth.
-
-Add `--json` to print the result (or the error) as JSON, `--max-duration <s>` to change the length limit.
-
-### Backend contract (`bball_bench.analyze`)
-
-This is the interface a future server/API calls; it does not depend on the CLI.
-
-- `analyze_video(path, settings, out_dir, *, limits=None, progress=None, keep_frames=True, ...)` returns a dict that
-  follows `RESULT_SCHEMA` (`schema_version` = `RESULT_VERSION`, currently `1.0.0`). It is validated before it is
-  returned and written to `out_dir/result.json`.
-- **Input checks** (`check_input`, before any frame is extracted or sent): file exists, extension in
-  `.mp4 .mov .mkv .avi .webm`, size ≤ `ANALYZE_MAX_FILE_MB` (default 1000), OpenCV can decode it, and
-  1 s ≤ duration ≤ `ANALYZE_MAX_DURATION_SECONDS` (default 600).
-- **Errors** raise `AnalysisError` with a stable `code`; `category` tells an API which HTTP class to use:
-
-  | code | category | meaning |
-  |---|---|---|
-  | `video_not_found`, `unsupported_format`, `file_too_large`, `video_unreadable`, `video_too_short`, `video_too_long` | input (4xx) | bad upload |
-  | `config_error` | config (5xx) | provider/model/key missing |
-  | `provider_error`, `invalid_model_output` | upstream (502) | stage-1 request failed / answer off-schema |
-  | `invalid_result` | internal (500) | result failed the schema (a bug) |
-
-  The CLI exits 2 for input/config errors and 3 for upstream/internal errors.
-- **Partial failures** do not fail the analysis: if stage 2 or 3 fails, the affected values fall back to stage 1 and
-  `warnings` lists `verify_partial`, `verify_failed` or `link_failed`.
-- **Progress:** `progress(stage, info)` is called for `input`, `detect`, `verify`, `link` (`status` = started/finished)
-  and `done`.
-- **Cleanup:** `keep_frames=False` deletes the extracted JPEG frames of that video afterwards.
-- **Run time:** roughly 3–4× the video length (a 90 s clip takes ~6 min), almost all of it waiting for the API, so a
-  server should run analyses as background jobs. Do not run two analyses of the same file into the same `out_dir`
-  at the same time (they append to the same logs).
-
-### Regression test of the backend
-
-```bash
-python scripts/eval_analyze.py --dry-run     # plan + heuristic cost
-python scripts/eval_analyze.py --yes         # analyze_video on every verified video, scored vs GT
-```
-
-Videos are looked up in the project root and in `Video/`. Results are cached in `analysis_results/`, so re-runs are
-free; the summary goes to `analysis_results/eval_summary_<split>.json`. Run of 2026-10-27 (13 videos): TP/FP/FN
-83/5/3, F1 0.95, made/missed 90%, release MAE 0.06 s, shooter 96%, sport 100%, $0.28 total.
-
-## Comparing models
-
-```bash
-# plan (no API calls): same videos, byte-identical frames for every model
-python scripts/run_comparison.py --models openai:gpt-5-mini gemini:gemini-2.5-flash-lite --dry-run
-# smoke test on one short video, then the full set
-python scripts/run_comparison.py --models openai:gpt-5-mini gemini:gemini-2.5-flash-lite --videos v24044gl0000ctcr7kfog65sa9b0c0n0
-python scripts/run_comparison.py --models openai:gpt-5-mini gemini:gemini-2.5-flash-lite
-```
-
-How it works:
-
-- Every provider's key is checked before anything is sent, and there is one confirmation for the whole run.
-- The report then gets a **Model / mode comparison** section:
-  - predicted shots and the made/missed/uncertain split
-  - estimated cost, tokens and latency
-  - predicted shots per video
-  - **pairwise agreement** between models: shot overlap, outcome agreement, release-time difference
-- Agreement is not accuracy. Accuracy columns stay `blocked` until annotations are verified.
-
-## Multi-sport scope (schema 1.1.0, prompt v1.3)
-
-- A **shot** is any scoring attempt: a basketball shot at the hoop or a soccer shot (kick/header) at the goal.
-  Juggling, passing, dribbling and tricks are not attempts; a video containing none is verified with 0 shots
-  (it then measures false positives).
-- Video-level `sport`: `basketball` | `soccer` | `other` | `unknown`; it must be set before a file can be verified.
-- `made` = ball through the hoop / across the goal line into the goal; `missed` = clearly failed (rim out, saved,
-  wide, over, blocked); otherwise `uncertain`. `release_seconds` = ball leaves the hand (basketball) or foot/head (soccer).
-- Basketball-only fields (`rim_contact_seconds`, `backboard_contact_seconds`, basketball `shooting_zone` values) stay
-  null/`unknown` for soccer; record post, crossbar or goalkeeper contacts in `other_contacts`.
-- Prompt v1.3 asks the model for the `sport` and for scoring attempts of any sport; reports add per-sport metrics and
-  sport-identification accuracy.
-- `python scripts/migrate_annotations.py` upgrades 1.0.0 files (verified ones get `sport=basketball`).
-
-## Annotating and verifying ground truth
-
-### In the UI (`scripts/annotate_app.py`)
-
-1. Pick a video and enter your annotator name.
-2. Scrub the **frame slider** or use the ±1/10/30-frame buttons. The shown time is `frame_index / fps`.
-3. **Add shot at current time** creates `S01`, `S02`, and so on.
-4. For each timestamp field, scrub to the event and click **= now**. Click **null** if the event is not observed.
-5. `release_to_ground_seconds` is computed automatically and is only set when ground contact is `observed`.
-6. Fill in the outcome and its evidence, the shooter id (anonymous, e.g. `P1`), label, zone, confidence, and evidence timestamps.
-7. Click **Save**. Validation errors and warnings are shown live.
-
-Saving an edit to a `verified` file automatically sends it back to `in_review`. **Mark verified** requires all of the following:
-
-- no unsaved changes
-- zero validation errors
-- a reviewer name
-- the confirmation checkbox
-
-A verified file with zero shots asserts that the video contains no shot attempts.
-
-### Editing JSON directly
-
-You can also edit `ground_truth/annotations/<video_id>.json` by hand. Use the schema in `ground_truth/schemas/ground_truth.schema.json`, then run `validate_annotations.py`.
-
-### Annotation rules (enforced where checkable)
-
-- **Made:** only with visual evidence that the ball passes through the hoop. **Missed:** only when a failed attempt is clearly visible. Otherwise **uncertain**. Never guess.
-- `null` means unavailable. Never write `0` as a placeholder.
-- The validator rejects:
-  - negative timestamps
-  - timestamps beyond the video duration
-  - contacts before release
-  - release before attempt start
-  - a `release_to_ground_seconds` that doesn't equal `ground − release`
-  - `observed` ground contact without a timestamp
-  - `not_in_clip` or `occluded` with a timestamp
-  - made/missed without `outcome_evidence`
-  - duplicate shot ids
-  - `verified` without `verified_by` and `verified_at`
-  - a `source_sha256` that doesn't match the manifest
-- Shooter ids are video-local and anonymous. Use `null` when the ball-to-shooter association is ambiguous.
-- Don't count bounces, rebounds, passes, or dribbles as new shots.
-- Don't infer match/venue/identity from ambiguous visuals (`context` defaults to `unknown`).
-
-### Schema changes vs. the original spec (v1.0.0)
-
-- **Added `other_contacts`** (`[{seconds, object}]`), for contacts with anything other than the rim, backboard, or floor.
-- **Added `verified_by` and `verified_at`**, required for `verified` status.
-- **Changed the `context` enum value** to `shooting_challenge` (underscore).
-
-## Configuring the LLM API
-
-```bash
-cp .env.example .env     # then set LLM_PROVIDER, LLM_MODEL and that provider's key
-```
-
-| Provider | Modes | Structured output | Notes |
-|---|---|---|---|
-| `gemini` (default) | sampled_frames, event_focused, **native_video** | `response_json_schema` | Native video uploads the file to the Gemini Files API. The file is deleted after the call, and Google expires it after ~48 h regardless. The provider samples at `BENCHMARK_NATIVE_VIDEO_FPS` (default 1 fps), so it does **not** see every frame. |
-| `anthropic` | sampled_frames, event_focused | `output_config.format` json_schema | No video input. Max 100 images/request. Refusal fallbacks are deliberately **off** so answers are never silently produced by a different model. |
-| `openai` | sampled_frames, event_focused | `response_format` json_schema (strict) | No pricing entry yet: add one to `config/pricing.yaml` first, or costs show as unavailable. |
-
-Keys and where to create them: `OPENAI_API_KEY` (<https://platform.openai.com/api-keys>; gpt-6-luna, GPT-5-mini),
-`GEMINI_API_KEY` (<https://aistudio.google.com/apikey>; Gemini 3.5 Flash-Lite), `ANTHROPIC_API_KEY`
-(<https://console.anthropic.com/>; optional, not used in the reported experiments).
-
-- Google AI Studio returned `403 PERMISSION_DENIED` for some accounts/projects; a key from a personal Google account with an active project worked.
-- `gemini-2.5-flash-lite` is no longer available to new users; the benchmark used `gemini-3.5-flash-lite`.
-- Never commit `.env` or paste keys into source files or shared documents. If a key is exposed, revoke it and create a new one.
-
-How the configuration is handled:
-
-- **Keys** are read from `.env` or the environment only. They are never logged, and logs and errors pass through a redaction filter.
-- **Validation:** a missing provider, model, or key fails with a clear message before any request.
-- **Retries:** 429/5xx and connection failures are retried, up to `BENCHMARK_MAX_RETRIES`, with exponential backoff.
-  - Timeouts after a request was sent are **not** retried by default, because the provider may already have processed and billed it.
-  - `--retry-on-timeout` overrides this. Such records are flagged `possible_duplicate_charge`.
-- **Cache:** results are cached in `benchmark_results/cache/`, keyed by video SHA-256, provider, model, prompt version, mode, sampling config, and inference settings. Re-runs don't re-bill; `--no-cache` forces a new call.
-
-## Analysis modes
-
-- **sampled_frames (Mode A).** Deterministic uniform sampling at `BENCHMARK_FRAME_INTERVAL_SECONDS` (default 1.0 s).
-  - Near-duplicate frames are dropped (32x32 grayscale mean-abs-diff < 2.0).
-  - If more frames remain than `BENCHMARK_MAX_FRAMES` (default 64), an evenly spaced subset is kept.
-  - Frames are resized to a longest side of `BENCHMARK_FRAME_MAX_SIDE` (default 768), preserving aspect ratio.
-  - Each frame is preceded by its exact timestamp in the prompt.
-  - Tracked per video: original, candidate, unique, and submitted frame counts.
-- **native_video (Mode B).** Gemini only. Other providers error out, or fall back with `--fallback-to-frames`; the fallback is recorded.
-- **segmented_frames.** Uniform sampling, but the video is split into 15 s windows (`BENCHMARK_SEGMENT_SECONDS`) with
-  2 s of context on each side (`BENCHMARK_SEGMENT_OVERLAP_SECONDS`); one request per window, results merged and
-  de-duplicated at window boundaries. This fixed under-reporting of repetitive shots (e.g. 1/24 → 22–24/24 shots found).
-  Shooter ids are not linked across windows.
-- **event_focused (Mode C, EXPERIMENTAL).** A coarse uniform baseline plus dense frames around motion-energy peaks, within the same frame budget.
-  - Peaks are a heuristic, never ground truth.
-  - It can miss shots and bias results.
-
-## Outputs
-
-| File | Contents |
-|---|---|
-| `ground_truth/manifest.json` | Inventory: path, SHA-256, size, duration, fps, resolution, frame count, duplicates |
-| `ground_truth/annotations/<id>.json` | Drafts and human-verified labels |
-| `benchmark_results/predictions.jsonl` | Raw structured predictions with run id, video, provider, model, mode, prompt version, sampling, cache key |
-| `benchmark_results/usage.jsonl` | Per request: tokens (input, cached, cache-write, output, reasoning, per-modality), frame counts, duration, latency, attempts/retries, request ids, cost estimate and its status |
-| `benchmark_results/metrics.json` | Overall, per-video, per-zone, and per-shooter metrics plus cost blocks |
-| `benchmark_results/report.md` | Human-readable report |
-| `benchmark_results/cost_comparison.csv` | One row per provider/model/mode/prompt/sampling group |
-| `benchmark_results/dry_run_plan_<mode>.json` | Pre-run plan with **heuristic** token/cost estimates |
-
-## Evaluation
-
-**Matching.** Each shot's anchor is `release_seconds`, falling back to `attempt_start_seconds`.
-
-- Predictions are matched to ground truth greedily, nearest first, one-to-one, within `--tolerance` (default 1.0 s).
-- Shooter ids are never used for matching, because GT and predicted ids are arbitrary labels.
-- `--require-shooter-label-match` forbids pairs whose known `shooter_label` values differ.
-
-**Metrics.** Each one is reported with its sample count `n`, or `null` when there are no samples.
-
-- **Detection:** precision, recall, F1.
-- **Made/missed:** accuracy, accuracy on answered shots, macro F1, per-class precision/recall, abstention rate.
-  - An `uncertain` prediction on a made/missed GT shot counts as wrong.
-  - GT-`uncertain` shots are excluded and reported separately.
-- **Shooter accuracy:** uses a per-video best one-to-one mapping of predicted to GT ids. With one shooter per video this is trivially high.
-- **Timing:** release, first-ground-contact, and release-to-ground MAE. Only pairs where both sides have a value count; GT ground contact must be `observed`.
-- **Zone accuracy:** GT `unknown` is excluded.
-- **Abstention rates.**
-- **Counts:** unmatched GT, unmatched predictions, and excluded events with reasons.
-
-Only `verified` and valid annotations are scored. Drafts, in-review, and invalid files are listed as excluded. If there are none, the report states **evaluation blocked** and lists next steps.
-
-**Cost** is calculated per group:
-
-- total
-- per video
-- per verified GT shot
-- per submitted frame
-- per correctly classified shot
-- input/output tokens per video
-- input tokens per submitted frame (frame modes only; includes the text prompt)
-- average latency
-
-## Cost accounting limitations
-
-- Costs are **estimates**: provider-reported tokens × `config/pricing.yaml`. They are not invoices.
-  - Not modelled: taxes, free tiers, batch/priority tiers, context-cache storage fees, Files API storage.
-  - If any request in a group lacks usage or pricing, the group total is `null` and the partial sum is shown separately.
-- **Pricing provenance:**
-  - Gemini prices were verified on 2026-10-17 from the official pricing page (last updated 2026-10-16).
-  - Anthropic prices come from a secondary source (`secondary_source_needs_manual_check`).
-  - OpenAI has no entry.
-- Token reporting differs by provider:
-  - Gemini reports per-modality prompt tokens and thinking tokens (thinking is billed as output).
-  - Anthropic reports cache read/write but not image tokens separately.
-  - OpenAI reports cached and reasoning tokens.
-  - Missing fields are recorded as missing, never as 0.
-- Dry-run token counts are rough per-provider heuristics. They are labelled `pre_run_heuristic_estimate` and are never mixed with reported usage.
-
-## Data handling and cleanup
-
-- Source videos are only ever read.
-- Nothing is uploaded until you run `run_benchmark.py` without `--dry-run` **and** confirm. The confirmation prompt names what gets uploaded: frames, or whole files for native video.
-- The video filename is not sent to the model.
-- To remove generated data:
-  - review and benchmark frames: `rm -rf frames/`
-  - cached API responses: `rm -rf benchmark_results/cache/`
-  - to restart the benchmark logs, delete `benchmark_results/*.jsonl`
-- `.env` is git-ignored.
-
-## Tests
-
-```bash
-python -m pytest           # 82 tests; all external APIs mocked, no network
-```
-
-## Layout
-
-```text
-scripts/                     CLI entry points (+ annotate_app.py Streamlit UI)
-src/bball_bench/
-  video/       discovery.py (manifest), frames.py (deterministic sampling, dedup, event-focused)
-  annotation/  core.py (templates, validation, verification gate)
-  llm/         prompt.py, providers/{gemini,anthropic_provider,openai_provider,mock}.py,
-               runner.py, retry.py, cache.py, pricing.py, types.py
-  evaluation/  matching.py, metrics.py
-  reporting/   report.py
-config/pricing.yaml
-ground_truth/{manifest.json, annotations/, schemas/}
-benchmark_results/
-tests/
-```
-
-## Known limitations
-
-- **Timestamps:** assume a constant frame rate (`frame_index / fps`), which is valid for these files (CFR 30 / 29.97 fps). Variable-frame-rate sources would need PTS-based timing.
-- **Frame resolution:** 1 fps sampling bounds timestamp precision (release MAE can't be much below ~0.3–0.5 s) and can skip the moment the ball passes the hoop. Try `--interval 0.5` or event-focused mode, and compare cost.
-- **Live API testing:** the provider adapters have been unit-tested against mocked SDK responses, not live APIs, because no API key is configured. The first real run should be a single video (`--videos <id>`) to confirm SDK/model compatibility.
-- **Sample size:** with 13 short clips there is no statistical significance; differences between modes are indicative only.
+- Timestamps assume a constant frame rate; 1 fps sampling bounds timing precision to roughly 0.3-0.5 s.
+- 13 short clips, partly hand-picked, give no statistical significance.
