@@ -29,13 +29,15 @@ from bball_bench.llm.providers import validate_config
 from bball_bench.llm.runner import replace_settings
 from bball_bench.logging_setup import setup_logging
 
-VIDEO_DIRS = (PROJECT_ROOT, PROJECT_ROOT / "Video")
+VIDEO_DIRS = (PROJECT_ROOT, PROJECT_ROOT / "videos")
 OUT_ROOT = PROJECT_ROOT / "analysis_results"
 
 
 def find_video(v: dict) -> Path | None:
     for d in VIDEO_DIRS:
         p = d / v["relative_path"]
+        if not p.exists():
+            p = d / v["source_filename"]
         if p.exists():
             return p
     return None
