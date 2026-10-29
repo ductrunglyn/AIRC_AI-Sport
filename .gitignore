@@ -32,3 +32,6 @@ videos/
 *.avi
 *.webm
 
+
+# brand-recognition probe outputs (scripts/brand_probe.py)
+brand_results/
