@@ -1,0 +1,208 @@
+{
+  "prediction_record": {
+    "status": "ok",
+    "prediction": {
+      "video_summary": "[0-15s] Two basketball players take shots in an indoor arena. [15-28s] A basketball player takes a seated shot inside an arena, which misses the basket.",
+      "sport": "basketball",
+      "attempt_count": 3,
+      "shots": [
+        {
+          "event_id": "seg0_00_shot_1",
+          "shooter_id": "P1",
+          "shooter_label": "Player in green long sleeve shirt",
+          "attempt_start_seconds": 4.0,
+          "release_seconds": 4.5,
+          "release_basis": "nearest_frame_estimate",
+          "last_frame_in_hand_seconds": 4.0,
+          "first_frame_ball_free_seconds": 5.0,
+          "rim_contact_seconds": null,
+          "backboard_contact_seconds": null,
+          "made_missed": "made",
+          "outcome_evidence": "The ball passes directly through the net as seen in subsequent frames.",
+          "first_ground_contact_seconds": null,
+          "ground_contact_status": "not_in_clip",
+          "shooting_zone": "other",
+          "evidence_timestamps_seconds": [
+            4.0,
+            4.5,
+            5.0,
+            5.5,
+            6.0
+          ],
+          "confidence": "high",
+          "reasoning": "The player in green shoots a basketball, and it is seen traveling towards and through the hoop.",
+          "release_seconds_model": 4.5,
+          "release_to_ground_seconds": null,
+          "segment_index": 0
+        },
+        {
+          "event_id": "seg0_01_shot_2",
+          "shooter_id": "P2",
+          "shooter_label": "Player in white t-shirt",
+          "attempt_start_seconds": 11.5,
+          "release_seconds": 12.0,
+          "release_basis": "nearest_frame_estimate",
+          "last_frame_in_hand_seconds": 11.5,
+          "first_frame_ball_free_seconds": 12.5,
+          "rim_contact_seconds": null,
+          "backboard_contact_seconds": null,
+          "made_missed": "missed",
+          "outcome_evidence": "The ball misses the basket completely and bounces on the floor.",
+          "first_ground_contact_seconds": 14.0,
+          "ground_contact_status": "observed",
+          "shooting_zone": "other",
+          "evidence_timestamps_seconds": [
+            11.5,
+            12.0,
+            12.5,
+            13.0,
+            13.5,
+            14.0
+          ],
+          "confidence": "high",
+          "reasoning": "The player in white shoots the basketball, it misses the rim and backboard, and lands on the floor.",
+          "release_seconds_model": 12.0,
+          "release_to_ground_seconds": 2.0,
+          "segment_index": 0
+        },
+        {
+          "event_id": "seg1_00_shot_1",
+          "shooter_id": "P1",
+          "shooter_label": "Player in green long-sleeve shirt",
+          "attempt_start_seconds": 19.0,
+          "release_seconds": 20.0,
+          "release_basis": "nearest_frame_estimate",
+          "last_frame_in_hand_seconds": 19.5,
+          "first_frame_ball_free_seconds": 20.5,
+          "rim_contact_seconds": 21.5,
+          "backboard_contact_seconds": null,
+          "made_missed": "missed",
+          "outcome_evidence": "The ball hits the rim at 21.500s and bounces away without going through the hoop.",
+          "first_ground_contact_seconds": null,
+          "ground_contact_status": "not_in_clip",
+          "shooting_zone": "other",
+          "evidence_timestamps_seconds": [
+            19.0,
+            19.5,
+            20.0,
+            20.5,
+            21.0,
+            21.5,
+            22.0
+          ],
+          "confidence": "high",
+          "reasoning": "The player is seated on the bench and shoots the basketball towards the hoop around 20.0s. The ball travels toward the basket, hits the rim at 21.500s, and misses.",
+          "release_seconds_model": 20.0,
+          "release_to_ground_seconds": null,
+          "segment_index": 1
+        }
+      ]
+    },
+    "schema_errors": [],
+    "raw_text": null,
+    "request_id": null,
+    "request_ids": [
+      "fiMNa_yMMPWz1e8P5Mil8Ag",
+      "hCMNa_S5BML81e8P5aPEuQI"
+    ],
+    "merge": {
+      "dropped_outside_core": 0,
+      "dropped_duplicates": 0
+    },
+    "model_version": "gemini-3.5-flash-lite",
+    "finish_reason": "STOP"
+  },
+  "usage_record": {
+    "status": "ok",
+    "model_version": "gemini-3.5-flash-lite",
+    "requests": 2,
+    "requests_completed": 2,
+    "request_ids": [
+      "fiMNa_yMMPWz1e8P5Mil8Ag",
+      "hCMNa_S5BML81e8P5aPEuQI"
+    ],
+    "request_id": null,
+    "latency_seconds": 9.87,
+    "attempts": 2,
+    "retry_count": 0,
+    "attempt_errors": [],
+    "possible_duplicate_charge": false,
+    "usage": {
+      "input_tokens_total": 69767,
+      "cached_input_tokens": null,
+      "cache_write_tokens": null,
+      "output_tokens_total": 1058,
+      "reasoning_tokens": null,
+      "modality_input_tokens": {
+        "IMAGE": 67100,
+        "TEXT": 2667
+      },
+      "raw": {
+        "per_request": [
+          {
+            "candidates_token_count": 647,
+            "prompt_token_count": 39872,
+            "prompt_tokens_details": [
+              {
+                "modality": "IMAGE",
+                "token_count": 38500
+              },
+              {
+                "modality": "TEXT",
+                "token_count": 1372
+              }
+            ],
+            "total_token_count": 40519
+          },
+          {
+            "candidates_token_count": 411,
+            "prompt_token_count": 29895,
+            "prompt_tokens_details": [
+              {
+                "modality": "TEXT",
+                "token_count": 1295
+              },
+              {
+                "modality": "IMAGE",
+                "token_count": 28600
+              }
+            ],
+            "total_token_count": 30306
+          }
+        ]
+      }
+    },
+    "usage_source": "provider_reported",
+    "cost": {
+      "status": "estimated_from_provider_usage",
+      "input_cost_usd": 0.0209301,
+      "output_cost_usd": 0.002645,
+      "total_cost_usd": 0.0235751,
+      "pricing_entry_id": "gemini-3.5-flash-lite@2026-10",
+      "notes": [
+        "sum of 2 per-request estimates; not an invoice"
+      ]
+    },
+    "segments": [
+      {
+        "index": 0,
+        "core_start": 0.0,
+        "core_end": 15.0,
+        "context_start": 0.0,
+        "context_end": 17.0,
+        "n_frames": 35,
+        "request_id": "fiMNa_yMMPWz1e8P5Mil8Ag"
+      },
+      {
+        "index": 1,
+        "core_start": 15.0,
+        "core_end": 28.4,
+        "context_start": 13.0,
+        "context_end": 28.4,
+        "n_frames": 26,
+        "request_id": "hCMNa_S5BML81e8P5aPEuQI"
+      }
+    ],
+    "missing_usage_fields": []
+  }
+}

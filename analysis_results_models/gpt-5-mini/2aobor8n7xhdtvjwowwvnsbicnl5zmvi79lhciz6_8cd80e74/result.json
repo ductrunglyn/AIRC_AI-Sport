@@ -1,0 +1,139 @@
+{
+  "schema_version": "1.0.0",
+  "status": "ok",
+  "analyzed_at": "2026-11-30T04:37:34+00:00",
+  "video": {
+    "video_id": "2aobor8n7xhdtvjwowwvnsbicnl5zmvi79lhciz6_8cd80e74",
+    "source_filename": "2aobor8n7xhdtvjwowwvnsbicnl5zmvi79lhciz6.mp4",
+    "source_sha256": "8cd80e74c68d1028b8929da3c1c137883463a36cce23153b755e395e3982c2e5",
+    "duration_seconds": 25.8667,
+    "fps": 30.0,
+    "width": 576,
+    "height": 1024,
+    "total_frames": 776,
+    "path": "/home/hoangtrung/hdtrungoi/JD26_AI-Sport/videos/Data/2aobor8n7xhdtvjwowwvnsbicnl5zmvi79lhciz6.mp4"
+  },
+  "pipeline": {
+    "provider": "openai",
+    "model": "gpt-5-mini",
+    "prompt": "v1.3+verify-v1+link-v1",
+    "stages": [
+      "detect",
+      "verify",
+      "link"
+    ],
+    "frame_interval_seconds": 0.5,
+    "verify": {
+      "pre_seconds": 0.8,
+      "post_seconds": 3.0,
+      "interval_seconds": 0.15,
+      "max_side": 768
+    }
+  },
+  "sport": "basketball",
+  "summary": "[0-15s] Two players on an indoor court take several jump shots toward a single hoop; the provided frames show multiple distinct shot motions and ball trajectories near the rim. [15-26s] Indoor basketball practice with two players taking multiple jump shots. The provided frames show two distinct shot releases after 15.00s by the player in green shoes (P1) and the player in purple shoes (P2).",
+  "attempts": [
+    {
+      "n": 1,
+      "release_seconds": 1.133,
+      "shooter_id": "Lperson_1",
+      "shooter_label": "Tall/muscular male in a dark teal/blue fitted shirt and black shorts, neon green shoes, short dark hair (jumping shooter",
+      "outcome": "uncertain",
+      "evidence": "Ball released at 1.5 (frame shows ball leaving hands) and is visible near the hoop at 2.0–2.5 but no frame clearly shows it passing through or definitively bouncing out.",
+      "confidence": "medium",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 2,
+      "release_seconds": 3.617,
+      "shooter_id": "Lperson_2",
+      "shooter_label": "Shorter/slimmer male in a loose grey T‑shirt with text on back and black shorts, purple sneakers and white socks (shooti",
+      "outcome": "missed",
+      "evidence": "Frames after release show the ball travelling over the rim area (around 4.467–4.600s) then continuing to the right of the hoop; by 4.900s the ball is clearly past the rim and not seen passing through the basket.",
+      "confidence": "medium",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 3,
+      "release_seconds": 11.25,
+      "shooter_id": "Lperson_1",
+      "shooter_label": "Tall/muscular male in a dark teal/blue fitted shirt and black shorts, neon green shoes, short dark hair (jumping shooter",
+      "outcome": "made",
+      "evidence": "Shot released at 12.0; frames 12.5–13.0 show the ball over the hoop and at 13.0 the ball is visible at/through the rim before leaving the rim area by 13.5.",
+      "confidence": "high",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 4,
+      "release_seconds": 14.284,
+      "shooter_id": "Lperson_2",
+      "shooter_label": "Shorter/slimmer male in a loose grey T‑shirt with text on back and black shorts, purple sneakers and white socks (shooti",
+      "outcome": "made",
+      "evidence": "Player releases at 14.5 (frame shows ball in flight) and subsequent frames (15.0–16.0) show the ball over the hoop and visible at the rim at 16.0 consistent with the ball entering the basket.",
+      "confidence": "medium",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 5,
+      "release_seconds": 17.017,
+      "shooter_id": "Lperson_1",
+      "shooter_label": "Tall/muscular male in a dark teal/blue fitted shirt and black shorts, neon green shoes, short dark hair (jumping shooter",
+      "outcome": "made",
+      "evidence": "At t=18.900 the ball is visible below the rim and within the net area, consistent with the ball having passed through the hoop.",
+      "confidence": "medium",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 6,
+      "release_seconds": 19.966,
+      "shooter_id": "Lperson_2",
+      "shooter_label": "Shorter/slimmer male in a loose grey T‑shirt with text on back and black shorts, purple sneakers and white socks (shooti",
+      "outcome": "made",
+      "evidence": "Frames at t=21.233–21.533 show the ball descending directly through the hoop area; at t=21.400 the ball is visible at rim/inside the hoop and by t=21.533 it has passed below the rim — consistent with a made shot.",
+      "confidence": "medium",
+      "first_ground_contact_seconds": null
+    }
+  ],
+  "outcome_counts": {
+    "uncertain": 1,
+    "missed": 1,
+    "made": 4
+  },
+  "scoreboard": {
+    "Lperson_1": {
+      "label": "Tall/muscular male in a dark teal/blue fitted shirt and black shorts, neon green shoes, short dark hair (jumping shooter",
+      "attempts": 3,
+      "made": 2,
+      "missed": 0,
+      "uncertain": 1
+    },
+    "Lperson_2": {
+      "label": "Shorter/slimmer male in a loose grey T‑shirt with text on back and black shorts, purple sneakers and white socks (shooti",
+      "attempts": 3,
+      "made": 2,
+      "missed": 1,
+      "uncertain": 0
+    }
+  },
+  "winner": {
+    "people": [
+      "Lperson_1",
+      "Lperson_2"
+    ],
+    "made": 2
+  },
+  "usage": {
+    "requests": 9,
+    "input_tokens": 95099,
+    "output_tokens": 17968,
+    "estimated_cost_usd": 0.05971075,
+    "latency_seconds": 90.208,
+    "note": "cost = provider-reported tokens x config/pricing.yaml (estimate, not an invoice)"
+  },
+  "warnings": [],
+  "logs": {
+    "predictions": "analysis_results_models/gpt-5-mini/2aobor8n7xhdtvjwowwvnsbicnl5zmvi79lhciz6_8cd80e74/predictions.jsonl",
+    "usage": "analysis_results_models/gpt-5-mini/2aobor8n7xhdtvjwowwvnsbicnl5zmvi79lhciz6_8cd80e74/usage.jsonl"
+  },
+  "caveats": "Model output, not ground truth. Benchmark accuracy of this pipeline (13 videos): attempt F1 ~0.96, made/missed ~89%, shooter identity ~90%; per-person winner detection is unreliable."
+}

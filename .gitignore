@@ -35,3 +35,17 @@ videos/
 
 # brand-recognition probe outputs (scripts/brand_probe.py)
 brand_results/
+
+# client originals kept locally only (large PDF, docx); text copies live in docs/agonup/spec/
+docs/agonup/local/
+
+# juggling counter (scripts/juggle_count.py): detector weights, outputs, human labels (hosted with the other data)
+weights/
+*.pt
+juggle_results/
+ground_truth/juggling/
+
+# AgonUp AI service: results, API response cache, real-time chunk cache, demo uploads, module labels
+agonup_results/
+demo_uploads/
+ground_truth/agonup_modules/

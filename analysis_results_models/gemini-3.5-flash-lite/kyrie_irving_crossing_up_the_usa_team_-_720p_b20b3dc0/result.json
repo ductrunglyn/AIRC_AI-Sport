@@ -1,0 +1,92 @@
+{
+  "schema_version": "1.0.0",
+  "status": "ok",
+  "analyzed_at": "2026-11-30T07:31:42+00:00",
+  "video": {
+    "video_id": "kyrie_irving_crossing_up_the_usa_team_-_720p_b20b3dc0",
+    "source_filename": "kyrie_irving_crossing_up_the_usa_team_-_720p.mp4",
+    "source_sha256": "b20b3dc091fdbc3521ab8189cbffabf2640a7005610b627dbb6ba8c9dd878d3f",
+    "duration_seconds": 17.4508,
+    "fps": 29.97,
+    "width": 720,
+    "height": 1280,
+    "total_frames": 523,
+    "path": "/home/hoangtrung/hdtrungoi/JD26_AI-Sport/videos/Data/kyrie_irving_crossing_up_the_usa_team_-_720p.mp4"
+  },
+  "pipeline": {
+    "provider": "gemini",
+    "model": "gemini-3.5-flash-lite",
+    "prompt": "v1.3+verify-v1+link-v1",
+    "stages": [
+      "detect",
+      "verify",
+      "link"
+    ],
+    "frame_interval_seconds": 0.5,
+    "verify": {
+      "pre_seconds": 0.8,
+      "post_seconds": 3.0,
+      "interval_seconds": 0.15,
+      "max_side": 768
+    }
+  },
+  "sport": "basketball",
+  "summary": "[0-17s] A basketball player in a blue jersey with number 23 dribbles, drives against defenders, and shoots a successful basket, landing on the floor after the shot.",
+  "attempts": [
+    {
+      "n": 1,
+      "release_seconds": 8.125,
+      "shooter_id": "Lperson_1",
+      "shooter_label": "A basketball player wearing a dark blue jersey with the number 23 on the back, performing a slam dunk.",
+      "outcome": "made",
+      "evidence": "The ball passes down cleanly through the net after Player 23's dunk.",
+      "confidence": "medium",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 2,
+      "release_seconds": 12.128,
+      "shooter_id": "Lperson_2",
+      "shooter_label": "A basketball player wearing a white jersey with the number 66 on the back, jumping up to shoot or contest near the rim.",
+      "outcome": "missed",
+      "evidence": "The ball hits the rim and bounces out without going through the net.",
+      "confidence": "high",
+      "first_ground_contact_seconds": 14.014
+    }
+  ],
+  "outcome_counts": {
+    "made": 1,
+    "missed": 1
+  },
+  "scoreboard": {
+    "Lperson_1": {
+      "label": "A basketball player wearing a dark blue jersey with the number 23 on the back, performing a slam dunk.",
+      "attempts": 1,
+      "made": 1,
+      "missed": 0,
+      "uncertain": 0
+    },
+    "Lperson_2": {
+      "label": "A basketball player wearing a white jersey with the number 66 on the back, jumping up to shoot or contest near the rim.",
+      "attempts": 1,
+      "made": 0,
+      "missed": 1,
+      "uncertain": 0
+    }
+  },
+  "winner": null,
+  "usage": {
+    "requests": 4,
+    "input_tokens": 100804,
+    "output_tokens": 1320,
+    "estimated_cost_usd": 0.0335412,
+    "latency_seconds": 5.38,
+    "note": "cost = provider-reported tokens x config/pricing.yaml (estimate, not an invoice)"
+  },
+  "warnings": [],
+  "logs": {
+    "predictions": "/home/hoangtrung/hdtrungoi/JD26_AI-Sport/analysis_results_models/gemini-3.5-flash-lite/kyrie_irving_crossing_up_the_usa_team_-_720p_b20b3dc0/predictions.jsonl",
+    "usage": "/home/hoangtrung/hdtrungoi/JD26_AI-Sport/analysis_results_models/gemini-3.5-flash-lite/kyrie_irving_crossing_up_the_usa_team_-_720p_b20b3dc0/usage.jsonl"
+  },
+  "caveats": "Model output, not ground truth. Benchmark accuracy of this pipeline (13 videos): attempt F1 ~0.96, made/missed ~89%, shooter identity ~90%; per-person winner detection is unreliable."
+}

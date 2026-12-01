@@ -1,0 +1,39 @@
+{
+  "answer": {
+    "is_scoring_attempt": "yes",
+    "last_frame_in_hand_seconds": null,
+    "first_frame_ball_free_seconds": 20.2,
+    "made_missed": "made",
+    "outcome_seconds": 21.833,
+    "outcome_evidence": "Frames at 21.533–21.833 show the ball descending through the rim/net area; at 21.833 the ball is visibly below the rim inside the net path indicating it went through.",
+    "rim_contact_seconds": null,
+    "backboard_contact_seconds": null,
+    "first_ground_contact_seconds": 22.433,
+    "ground_contact_status": "observed",
+    "confidence": "high",
+    "reasoning": "The ball is already airborne in the earliest frame (20.200), so release is not shown. The sequence from ~21.1–21.8 shows the ball arrive at the hoop and by 21.833 it is clearly below the rim in the net path, consistent with a made basket. No clear frame shows the ball contacting the rim or backboard. The ball first appears on the floor at 22.433."
+  },
+  "usage": {
+    "input_tokens_total": 11270,
+    "cached_input_tokens": 0,
+    "cache_write_tokens": null,
+    "output_tokens_total": 1536,
+    "reasoning_tokens": 1280,
+    "modality_input_tokens": null,
+    "raw": {
+      "completion_tokens": 1536,
+      "prompt_tokens": 11270,
+      "total_tokens": 12806,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 1280,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cached_tokens": 0
+      }
+    }
+  }
+}

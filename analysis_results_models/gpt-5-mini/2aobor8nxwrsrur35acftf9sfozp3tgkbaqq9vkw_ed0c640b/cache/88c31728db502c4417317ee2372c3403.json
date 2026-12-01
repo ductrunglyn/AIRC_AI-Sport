@@ -1,0 +1,39 @@
+{
+  "answer": {
+    "is_scoring_attempt": "yes",
+    "last_frame_in_hand_seconds": 3.267,
+    "first_frame_ball_free_seconds": 3.4,
+    "made_missed": "uncertain",
+    "outcome_seconds": null,
+    "outcome_evidence": "Frames do not show the yellow player's shot trajectory reaching the rim or entering the hoop. The only clearly visible subsequent ball in the clip (around 5.067s+) belongs to a different shooter (red jersey) and is a separate attempt.",
+    "rim_contact_seconds": null,
+    "backboard_contact_seconds": null,
+    "first_ground_contact_seconds": null,
+    "ground_contact_status": "not_in_clip",
+    "confidence": "medium",
+    "reasoning": "A player in yellow is clearly driving and in possession of the ball in frames at 2.933–3.267s. By 3.400s the ball is no longer visible in the player's hands, indicating the shot/release occurred between 3.267s and 3.400s (this release is the attempt closest to the candidate time 3.75s). The hoop area in subsequent frames does not show the ball contacting rim/backboard or passing through the net, and the later visible ball belongs to a different (red-jersey) shooter around 4.9–5.2s. Therefore this is a scoring attempt but the outcome (made/missed) is not observable in the provided frames."
+  },
+  "usage": {
+    "input_tokens_total": 11269,
+    "cached_input_tokens": 0,
+    "cache_write_tokens": null,
+    "output_tokens_total": 1796,
+    "reasoning_tokens": 1472,
+    "modality_input_tokens": null,
+    "raw": {
+      "completion_tokens": 1796,
+      "prompt_tokens": 11269,
+      "total_tokens": 13065,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 1472,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cached_tokens": 0
+      }
+    }
+  }
+}

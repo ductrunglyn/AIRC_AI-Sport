@@ -1,0 +1,39 @@
+{
+  "answer": {
+    "is_scoring_attempt": "yes",
+    "last_frame_in_hand_seconds": 16.933,
+    "first_frame_ball_free_seconds": 17.1,
+    "made_missed": "made",
+    "outcome_seconds": 18.9,
+    "outcome_evidence": "At t=18.900 the ball is visible below the rim and within the net area, consistent with the ball having passed through the hoop.",
+    "rim_contact_seconds": null,
+    "backboard_contact_seconds": null,
+    "first_ground_contact_seconds": null,
+    "ground_contact_status": "not_in_clip",
+    "confidence": "high",
+    "reasoning": "Player with green shoes releases the ball between 16.933 and 17.100 s (ball in hand at 16.933, clearly free at 17.100). The ball follows an arc toward the basket and by 18.900 s is below the rim/net area, indicating it passed through the hoop. No clear frame shows rim or backboard contact, and the ball does not hit the floor within the provided frames."
+  },
+  "usage": {
+    "input_tokens_total": 11267,
+    "cached_input_tokens": 0,
+    "cache_write_tokens": null,
+    "output_tokens_total": 1334,
+    "reasoning_tokens": 1088,
+    "modality_input_tokens": null,
+    "raw": {
+      "completion_tokens": 1334,
+      "prompt_tokens": 11267,
+      "total_tokens": 12601,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 1088,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cached_tokens": 0
+      }
+    }
+  }
+}

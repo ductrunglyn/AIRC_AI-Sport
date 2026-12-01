@@ -1,0 +1,85 @@
+{
+  "schema_version": "1.0.0",
+  "status": "ok",
+  "analyzed_at": "2026-11-30T07:31:54+00:00",
+  "video": {
+    "video_id": "2aobor8n7xhdtvjwowwvnsbicnl5zmvi79lhciz6_8cd80e74",
+    "source_filename": "2aobor8n7xhdtvjwowwvnsbicnl5zmvi79lhciz6.mp4",
+    "source_sha256": "8cd80e74c68d1028b8929da3c1c137883463a36cce23153b755e395e3982c2e5",
+    "duration_seconds": 25.8667,
+    "fps": 30.0,
+    "width": 576,
+    "height": 1024,
+    "total_frames": 776,
+    "path": "/home/hoangtrung/hdtrungoi/JD26_AI-Sport/videos/Data/2aobor8n7xhdtvjwowwvnsbicnl5zmvi79lhciz6.mp4"
+  },
+  "pipeline": {
+    "provider": "gemini",
+    "model": "gemini-3.5-flash-lite",
+    "prompt": "v1.3+verify-v1+link-v1",
+    "stages": [
+      "detect",
+      "verify",
+      "link"
+    ],
+    "frame_interval_seconds": 0.5,
+    "verify": {
+      "pre_seconds": 0.8,
+      "post_seconds": 3.0,
+      "interval_seconds": 0.15,
+      "max_side": 768
+    }
+  },
+  "sport": "basketball",
+  "summary": "[0-15s] Two basketball players are on an indoor court practicing shooting form and discussing technique. [15-26s] A person practices shooting jump shots in an indoor basketball court while another person observes.",
+  "attempts": [
+    {
+      "n": 1,
+      "release_seconds": 17.316,
+      "shooter_id": "Lshooter_1",
+      "shooter_label": "Person wearing dark grey t-shirt, dark shorts, white socks, and neon green basketball shoes shooting the basketball.",
+      "outcome": "made",
+      "evidence": "The ball passes down through the hoop net at 18.733 seconds.",
+      "confidence": "high",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 2,
+      "release_seconds": 19.867,
+      "shooter_id": "Lshooter_1",
+      "shooter_label": "Same person wearing dark grey t-shirt, dark shorts, white socks, and neon green basketball shoes shooting the basketball",
+      "outcome": "uncertain",
+      "evidence": "The ball is airborne towards the hoop at 20.5s-21.5s, but the clip transitions to TikTok branding before scoring outcome is clear.",
+      "confidence": "high",
+      "first_ground_contact_seconds": null
+    }
+  ],
+  "outcome_counts": {
+    "made": 1,
+    "uncertain": 1
+  },
+  "scoreboard": {
+    "Lshooter_1": {
+      "label": "Person wearing dark grey t-shirt, dark shorts, white socks, and neon green basketball shoes shooting the basketball.",
+      "attempts": 2,
+      "made": 1,
+      "missed": 0,
+      "uncertain": 1
+    }
+  },
+  "winner": null,
+  "usage": {
+    "requests": 5,
+    "input_tokens": 122950,
+    "output_tokens": 1363,
+    "estimated_cost_usd": 0.0402925,
+    "latency_seconds": 9.318,
+    "note": "cost = provider-reported tokens x config/pricing.yaml (estimate, not an invoice)"
+  },
+  "warnings": [],
+  "logs": {
+    "predictions": "analysis_results_models/gemini-3.5-flash-lite/2aobor8n7xhdtvjwowwvnsbicnl5zmvi79lhciz6_8cd80e74/predictions.jsonl",
+    "usage": "analysis_results_models/gemini-3.5-flash-lite/2aobor8n7xhdtvjwowwvnsbicnl5zmvi79lhciz6_8cd80e74/usage.jsonl"
+  },
+  "caveats": "Model output, not ground truth. Benchmark accuracy of this pipeline (13 videos): attempt F1 ~0.96, made/missed ~89%, shooter identity ~90%; per-person winner detection is unreliable."
+}

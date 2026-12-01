@@ -1,0 +1,42 @@
+{
+  "answer": {
+    "is_scoring_attempt": "yes",
+    "last_frame_in_hand_seconds": 0.6,
+    "first_frame_ball_free_seconds": 0.733,
+    "made_missed": "missed",
+    "outcome_seconds": 1.933,
+    "outcome_evidence": "The ball misses the basket completely and falls down past the rim without going in.",
+    "rim_contact_seconds": null,
+    "backboard_contact_seconds": null,
+    "first_ground_contact_seconds": null,
+    "ground_contact_status": "not_in_clip",
+    "confidence": "high",
+    "reasoning": "The player in the white shirt and red cap takes a shot at the basket around 0.6-0.733 seconds. The ball travels upward, misses the rim and backboard completely, and falls down, resulting in a missed shot."
+  },
+  "usage": {
+    "input_tokens_total": 29279,
+    "cached_input_tokens": null,
+    "cache_write_tokens": null,
+    "output_tokens_total": 221,
+    "reasoning_tokens": null,
+    "modality_input_tokens": {
+      "TEXT": 679,
+      "IMAGE": 28600
+    },
+    "raw": {
+      "candidates_token_count": 221,
+      "prompt_token_count": 29279,
+      "prompt_tokens_details": [
+        {
+          "modality": "TEXT",
+          "token_count": 679
+        },
+        {
+          "modality": "IMAGE",
+          "token_count": 28600
+        }
+      ],
+      "total_token_count": 29500
+    }
+  }
+}

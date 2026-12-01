@@ -1,0 +1,39 @@
+{
+  "answer": {
+    "is_scoring_attempt": "yes",
+    "last_frame_in_hand_seconds": 6.088,
+    "first_frame_ball_free_seconds": 6.237,
+    "made_missed": "made",
+    "outcome_seconds": 7.884,
+    "outcome_evidence": "By t=7.884 the ball is clearly below the rim and moving downward through/just under the net; earlier frames (7.435–7.734) show it approaching the hoop and by 7.884 it has passed the plane of the rim.",
+    "rim_contact_seconds": null,
+    "backboard_contact_seconds": null,
+    "first_ground_contact_seconds": null,
+    "ground_contact_status": "not_in_clip",
+    "confidence": "high",
+    "reasoning": "Player in black with pink shoes releases the ball between 6.088 (last seen in hand) and 6.237 (first clearly free). The ball travels toward the basket and by 7.884 is below the rim inside the net area, indicating the shot went in. No clear frame shows rim or backboard contact, and no ground contact from this attempt appears in the provided frames."
+  },
+  "usage": {
+    "input_tokens_total": 11273,
+    "cached_input_tokens": 0,
+    "cache_write_tokens": null,
+    "output_tokens_total": 1223,
+    "reasoning_tokens": 960,
+    "modality_input_tokens": null,
+    "raw": {
+      "completion_tokens": 1223,
+      "prompt_tokens": 11273,
+      "total_tokens": 12496,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 960,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cached_tokens": 0
+      }
+    }
+  }
+}

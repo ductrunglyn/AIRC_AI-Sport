@@ -1,0 +1,47 @@
+{
+  "answer": {
+    "assignments": [
+      {
+        "attempt": 1,
+        "person_id": "person_0",
+        "description": "Person wearing a grey hoodie and blue shorts with white socks and shoes, shooting a basketball in an indoor arena."
+      },
+      {
+        "attempt": 2,
+        "person_id": "person_0",
+        "description": "Person wearing a grey hoodie and dark shorts with white socks and shoes, shooting a basketball on an outdoor court."
+      },
+      {
+        "attempt": 3,
+        "person_id": "person_1",
+        "description": "Person wearing a dark t-shirt and patterned shorts with blue shoes, shooting a basketball in an indoor arena."
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens_total": 3466,
+    "cached_input_tokens": null,
+    "cache_write_tokens": null,
+    "output_tokens_total": 174,
+    "reasoning_tokens": null,
+    "modality_input_tokens": {
+      "IMAGE": 3300,
+      "TEXT": 166
+    },
+    "raw": {
+      "candidates_token_count": 174,
+      "prompt_token_count": 3466,
+      "prompt_tokens_details": [
+        {
+          "modality": "IMAGE",
+          "token_count": 3300
+        },
+        {
+          "modality": "TEXT",
+          "token_count": 166
+        }
+      ],
+      "total_token_count": 3640
+    }
+  }
+}

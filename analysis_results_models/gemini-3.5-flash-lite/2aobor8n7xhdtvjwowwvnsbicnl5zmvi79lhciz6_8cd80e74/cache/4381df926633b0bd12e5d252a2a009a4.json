@@ -1,0 +1,42 @@
+{
+  "answer": {
+    "assignments": [
+      {
+        "attempt": 1,
+        "person_id": "shooter_1",
+        "description": "Person wearing dark grey t-shirt, dark shorts, white socks, and neon green basketball shoes shooting the basketball."
+      },
+      {
+        "attempt": 2,
+        "person_id": "shooter_1",
+        "description": "Same person wearing dark grey t-shirt, dark shorts, white socks, and neon green basketball shoes shooting the basketball."
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens_total": 2343,
+    "cached_input_tokens": null,
+    "cache_write_tokens": null,
+    "output_tokens_total": 123,
+    "reasoning_tokens": null,
+    "modality_input_tokens": {
+      "TEXT": 143,
+      "IMAGE": 2200
+    },
+    "raw": {
+      "candidates_token_count": 123,
+      "prompt_token_count": 2343,
+      "prompt_tokens_details": [
+        {
+          "modality": "TEXT",
+          "token_count": 143
+        },
+        {
+          "modality": "IMAGE",
+          "token_count": 2200
+        }
+      ],
+      "total_token_count": 2466
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "answer": {
+    "is_scoring_attempt": "yes",
+    "last_frame_in_hand_seconds": 13.2,
+    "first_frame_ball_free_seconds": 13.367,
+    "made_missed": "uncertain",
+    "outcome_seconds": null,
+    "outcome_evidence": "The clip cuts to black before the ball reaches the hoop or its final outcome is shown.",
+    "rim_contact_seconds": null,
+    "backboard_contact_seconds": null,
+    "first_ground_contact_seconds": null,
+    "ground_contact_status": "not_in_clip",
+    "confidence": "high",
+    "reasoning": "The shooter in the black hoodie and pink shorts releases a basketball shot at around 13.20s to 13.37s, but the clip cuts to black shortly after the release before the shot's outcome can be observed."
+  },
+  "usage": {
+    "input_tokens_total": 29308,
+    "cached_input_tokens": null,
+    "cache_write_tokens": null,
+    "output_tokens_total": 219,
+    "reasoning_tokens": null,
+    "modality_input_tokens": {
+      "TEXT": 708,
+      "IMAGE": 28600
+    },
+    "raw": {
+      "candidates_token_count": 219,
+      "prompt_token_count": 29308,
+      "prompt_tokens_details": [
+        {
+          "modality": "TEXT",
+          "token_count": 708
+        },
+        {
+          "modality": "IMAGE",
+          "token_count": 28600
+        }
+      ],
+      "total_token_count": 29527
+    }
+  }
+}

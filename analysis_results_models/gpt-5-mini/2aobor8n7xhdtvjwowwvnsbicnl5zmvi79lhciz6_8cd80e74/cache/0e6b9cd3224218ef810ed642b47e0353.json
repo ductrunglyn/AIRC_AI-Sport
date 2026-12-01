@@ -1,0 +1,291 @@
+{
+  "prediction_record": {
+    "status": "ok",
+    "prediction": {
+      "video_summary": "[0-15s] Two players on an indoor court take several jump shots toward a single hoop; the provided frames show multiple distinct shot motions and ball trajectories near the rim. [15-26s] Indoor basketball practice with two players taking multiple jump shots. The provided frames show two distinct shot releases after 15.00s by the player in green shoes (P1) and the player in purple shoes (P2).",
+      "sport": "basketball",
+      "attempt_count": 6,
+      "shots": [
+        {
+          "event_id": "seg0_00_shot_1",
+          "shooter_id": "P1",
+          "shooter_label": "P1 (teal/dark shirt, green shoes)",
+          "attempt_start_seconds": 1.0,
+          "release_seconds": 1.25,
+          "release_basis": "seen_in_frame",
+          "last_frame_in_hand_seconds": 1.0,
+          "first_frame_ball_free_seconds": 1.5,
+          "rim_contact_seconds": null,
+          "backboard_contact_seconds": null,
+          "made_missed": "uncertain",
+          "outcome_evidence": "Ball released at 1.5 (frame shows ball leaving hands) and is visible near the hoop at 2.0–2.5 but no frame clearly shows it passing through or definitively bouncing out.",
+          "first_ground_contact_seconds": null,
+          "ground_contact_status": "not_in_clip",
+          "shooting_zone": "top_of_key",
+          "evidence_timestamps_seconds": [
+            1.0,
+            1.5,
+            2.0,
+            2.5
+          ],
+          "confidence": "medium",
+          "reasoning": "Clear shot motion and release at 1.5; subsequent frames show the ball approaching the rim but there is no clear visual of the ball going through the hoop or striking the rim and bouncing out.",
+          "release_seconds_model": 1.5,
+          "release_to_ground_seconds": null,
+          "segment_index": 0
+        },
+        {
+          "event_id": "seg0_01_shot_2",
+          "shooter_id": "P2",
+          "shooter_label": "P2 (gray shirt, purple shoes)",
+          "attempt_start_seconds": 3.5,
+          "release_seconds": 3.75,
+          "release_basis": "seen_in_frame",
+          "last_frame_in_hand_seconds": 3.5,
+          "first_frame_ball_free_seconds": 4.0,
+          "rim_contact_seconds": null,
+          "backboard_contact_seconds": null,
+          "made_missed": "uncertain",
+          "outcome_evidence": "Player executes jump/shot at 3.5–4.0; the ball is visible near the rim from 4.5–5.5 but no frame clearly shows it passing cleanly through the hoop or definitively bouncing out.",
+          "first_ground_contact_seconds": null,
+          "ground_contact_status": "not_in_clip",
+          "shooting_zone": "top_of_key",
+          "evidence_timestamps_seconds": [
+            3.5,
+            4.0,
+            4.5,
+            5.0,
+            5.5
+          ],
+          "confidence": "medium",
+          "reasoning": "Release and trajectory are visible, but frames do not show a definitive made/missed outcome (no clear through-net or clear rim-out in the sampled frames).",
+          "release_seconds_model": 4.0,
+          "release_to_ground_seconds": null,
+          "segment_index": 0
+        },
+        {
+          "event_id": "seg0_02_shot_3",
+          "shooter_id": "P1",
+          "shooter_label": "P1 (teal/dark shirt, green shoes)",
+          "attempt_start_seconds": 11.5,
+          "release_seconds": 11.75,
+          "release_basis": "seen_in_frame",
+          "last_frame_in_hand_seconds": 11.5,
+          "first_frame_ball_free_seconds": 12.0,
+          "rim_contact_seconds": 13.0,
+          "backboard_contact_seconds": null,
+          "made_missed": "made",
+          "outcome_evidence": "Shot released at 12.0; frames 12.5–13.0 show the ball over the hoop and at 13.0 the ball is visible at/through the rim before leaving the rim area by 13.5.",
+          "first_ground_contact_seconds": null,
+          "ground_contact_status": "not_in_clip",
+          "shooting_zone": "top_of_key",
+          "evidence_timestamps_seconds": [
+            11.5,
+            12.0,
+            12.5,
+            13.0,
+            13.5
+          ],
+          "confidence": "high",
+          "reasoning": "Trajectory and frame at 13.0 show the ball passing through/at the rim indicating a made basket.",
+          "release_seconds_model": 12.0,
+          "release_to_ground_seconds": null,
+          "segment_index": 0
+        },
+        {
+          "event_id": "seg0_03_shot_4",
+          "shooter_id": "P2",
+          "shooter_label": "P2 (gray shirt, purple shoes)",
+          "attempt_start_seconds": 14.0,
+          "release_seconds": 14.25,
+          "release_basis": "seen_in_frame",
+          "last_frame_in_hand_seconds": 14.0,
+          "first_frame_ball_free_seconds": 14.5,
+          "rim_contact_seconds": 16.0,
+          "backboard_contact_seconds": null,
+          "made_missed": "made",
+          "outcome_evidence": "Player releases at 14.5 (frame shows ball in flight) and subsequent frames (15.0–16.0) show the ball over the hoop and visible at the rim at 16.0 consistent with the ball entering the basket.",
+          "first_ground_contact_seconds": null,
+          "ground_contact_status": "not_in_clip",
+          "shooting_zone": "top_of_key",
+          "evidence_timestamps_seconds": [
+            14.0,
+            14.5,
+            15.0,
+            15.5,
+            16.0
+          ],
+          "confidence": "medium",
+          "reasoning": "Release and trajectory are visible before 15.0; later frames show the ball at the rim consistent with a made shot, though the exact rim contact frame is after the 15s window of required releases.",
+          "release_seconds_model": 14.5,
+          "release_to_ground_seconds": null,
+          "segment_index": 0
+        },
+        {
+          "event_id": "seg1_00_s1",
+          "shooter_id": "P1",
+          "shooter_label": "player_with_green_shoes",
+          "attempt_start_seconds": 17.0,
+          "release_seconds": 17.75,
+          "release_basis": "seen_in_frame",
+          "last_frame_in_hand_seconds": 17.5,
+          "first_frame_ball_free_seconds": 18.0,
+          "rim_contact_seconds": null,
+          "backboard_contact_seconds": null,
+          "made_missed": "uncertain",
+          "outcome_evidence": "Ball seen leaving P1's hands between 17.50 and 18.00 (17.50 shows ball in hands, 18.00 shows ball free). Subsequent frames (18.50-19.50) show the ball approaching the rim but no clear frame showing it passing through the hoop or hitting rim.",
+          "first_ground_contact_seconds": null,
+          "ground_contact_status": "not_in_clip",
+          "shooting_zone": "top_of_key",
+          "evidence_timestamps_seconds": [
+            17.0,
+            17.5,
+            18.0,
+            18.5,
+            19.0,
+            19.5
+          ],
+          "confidence": "medium",
+          "reasoning": "P1 (green shoes) begins shooting motion by 17.00, is airborne with ball at 17.50 (ball in hand), and the ball is visibly free by 18.00. The ball remains in view near the rim afterward but no clear made/missed evidence is present.",
+          "release_seconds_model": 18.0,
+          "release_to_ground_seconds": null,
+          "segment_index": 1
+        },
+        {
+          "event_id": "seg1_01_s2",
+          "shooter_id": "P2",
+          "shooter_label": "player_with_purple_shoes",
+          "attempt_start_seconds": 20.0,
+          "release_seconds": 20.25,
+          "release_basis": "seen_in_frame",
+          "last_frame_in_hand_seconds": 20.0,
+          "first_frame_ball_free_seconds": 20.5,
+          "rim_contact_seconds": null,
+          "backboard_contact_seconds": null,
+          "made_missed": "uncertain",
+          "outcome_evidence": "P2 is preparing at 20.00 and the ball is visibly in flight at 20.50. Frames 21.00–22.00 show the ball near/over the rim but do not clearly show the ball passing through the hoop or hitting the rim.",
+          "first_ground_contact_seconds": null,
+          "ground_contact_status": "not_in_clip",
+          "shooting_zone": "three_point",
+          "evidence_timestamps_seconds": [
+            20.0,
+            20.5,
+            21.0,
+            21.5,
+            22.0
+          ],
+          "confidence": "medium",
+          "reasoning": "P2 (purple shoes) performs a jump shot starting around 20.00 and the ball is first seen free at 20.50. The ball trajectory is visible toward the basket afterward but there is no frame that clearly confirms a make or a definitive rim/backboard contact.",
+          "release_seconds_model": 20.5,
+          "release_to_ground_seconds": null,
+          "segment_index": 1
+        }
+      ]
+    },
+    "schema_errors": [],
+    "raw_text": null,
+    "request_id": null,
+    "request_ids": [
+      "req_7e1f442472cf4b2eb54c7ee2ab99f994",
+      "req_f22ca77c6d9c43e3bdf0500adde597e4"
+    ],
+    "merge": {
+      "dropped_outside_core": 0,
+      "dropped_duplicates": 0
+    },
+    "model_version": "gpt-5-mini-2025-08-07",
+    "finish_reason": "stop"
+  },
+  "usage_record": {
+    "status": "ok",
+    "model_version": "gpt-5-mini-2025-08-07",
+    "requests": 2,
+    "requests_completed": 2,
+    "request_ids": [
+      "req_7e1f442472cf4b2eb54c7ee2ab99f994",
+      "req_f22ca77c6d9c43e3bdf0500adde597e4"
+    ],
+    "request_id": null,
+    "latency_seconds": 90.207,
+    "attempts": 2,
+    "retry_count": 0,
+    "attempt_errors": [],
+    "possible_duplicate_charge": false,
+    "usage": {
+      "input_tokens_total": 24772,
+      "cached_input_tokens": 0,
+      "cache_write_tokens": null,
+      "output_tokens_total": 8560,
+      "reasoning_tokens": 6528,
+      "modality_input_tokens": null,
+      "raw": {
+        "per_request": [
+          {
+            "completion_tokens": 5113,
+            "prompt_tokens": 14852,
+            "total_tokens": 19965,
+            "completion_tokens_details": {
+              "accepted_prediction_tokens": 0,
+              "audio_tokens": 0,
+              "reasoning_tokens": 3840,
+              "rejected_prediction_tokens": 0
+            },
+            "prompt_tokens_details": {
+              "audio_tokens": 0,
+              "cached_tokens": 0
+            }
+          },
+          {
+            "completion_tokens": 3447,
+            "prompt_tokens": 9920,
+            "total_tokens": 13367,
+            "completion_tokens_details": {
+              "accepted_prediction_tokens": 0,
+              "audio_tokens": 0,
+              "reasoning_tokens": 2688,
+              "rejected_prediction_tokens": 0
+            },
+            "prompt_tokens_details": {
+              "audio_tokens": 0,
+              "cached_tokens": 0
+            }
+          }
+        ]
+      }
+    },
+    "usage_source": "provider_reported",
+    "cost": {
+      "status": "estimated_from_provider_usage",
+      "input_cost_usd": 0.006193,
+      "output_cost_usd": 0.01712,
+      "total_cost_usd": 0.023313,
+      "pricing_entry_id": "gpt-5-mini@2026-10",
+      "notes": [
+        "sum of 2 per-request estimates; not an invoice"
+      ]
+    },
+    "segments": [
+      {
+        "index": 0,
+        "core_start": 0.0,
+        "core_end": 15.0,
+        "context_start": 0.0,
+        "context_end": 17.0,
+        "n_frames": 33,
+        "request_id": "req_7e1f442472cf4b2eb54c7ee2ab99f994"
+      },
+      {
+        "index": 1,
+        "core_start": 15.0,
+        "core_end": 25.867,
+        "context_start": 13.0,
+        "context_end": 25.867,
+        "n_frames": 21,
+        "request_id": "req_f22ca77c6d9c43e3bdf0500adde597e4"
+      }
+    ],
+    "missing_usage_fields": [
+      "modality_input_tokens"
+    ]
+  }
+}

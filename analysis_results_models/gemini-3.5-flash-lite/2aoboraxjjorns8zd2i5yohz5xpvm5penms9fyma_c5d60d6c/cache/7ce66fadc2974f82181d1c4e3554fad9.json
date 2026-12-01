@@ -1,0 +1,42 @@
+{
+  "answer": {
+    "is_scoring_attempt": "yes",
+    "last_frame_in_hand_seconds": 10.867,
+    "first_frame_ball_free_seconds": 11.0,
+    "made_missed": "made",
+    "outcome_seconds": 12.5,
+    "outcome_evidence": "The ball passes through the hoop net from above.",
+    "rim_contact_seconds": 12.367,
+    "backboard_contact_seconds": null,
+    "first_ground_contact_seconds": 12.967,
+    "ground_contact_status": "observed",
+    "confidence": "high",
+    "reasoning": "The shooter in black hoodie and pink shorts shoots the basketball at t=10.867s, releasing it by t=11.0s. The ball travels toward the basket, makes contact with the rim around t=12.367s, passes through the net (made) at t=12.5s, and hits the ground at t=12.967s."
+  },
+  "usage": {
+    "input_tokens_total": 29306,
+    "cached_input_tokens": null,
+    "cache_write_tokens": null,
+    "output_tokens_total": 259,
+    "reasoning_tokens": null,
+    "modality_input_tokens": {
+      "TEXT": 706,
+      "IMAGE": 28600
+    },
+    "raw": {
+      "candidates_token_count": 259,
+      "prompt_token_count": 29306,
+      "prompt_tokens_details": [
+        {
+          "modality": "TEXT",
+          "token_count": 706
+        },
+        {
+          "modality": "IMAGE",
+          "token_count": 28600
+        }
+      ],
+      "total_token_count": 29565
+    }
+  }
+}

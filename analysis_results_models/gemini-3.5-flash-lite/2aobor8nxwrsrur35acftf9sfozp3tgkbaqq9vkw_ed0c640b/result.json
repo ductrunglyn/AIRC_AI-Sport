@@ -1,0 +1,109 @@
+{
+  "schema_version": "1.0.0",
+  "status": "ok",
+  "analyzed_at": "2026-11-30T07:31:54+00:00",
+  "video": {
+    "video_id": "2aobor8nxwrsrur35acftf9sfozp3tgkbaqq9vkw_ed0c640b",
+    "source_filename": "2aobor8nxwrsrur35acftf9sfozp3tgkbaqq9vkw.mp4",
+    "source_sha256": "ed0c640be991516ed85bfd68307317cb08f88f911605d433e7349eae3a1cfbea",
+    "duration_seconds": 21.9333,
+    "fps": 30.0,
+    "width": 576,
+    "height": 1024,
+    "total_frames": 658,
+    "path": "/home/hoangtrung/hdtrungoi/JD26_AI-Sport/videos/Data/2aobor8nxwrsrur35acftf9sfozp3tgkbaqq9vkw.mp4"
+  },
+  "pipeline": {
+    "provider": "gemini",
+    "model": "gemini-3.5-flash-lite",
+    "prompt": "v1.3+verify-v1+link-v1",
+    "stages": [
+      "detect",
+      "verify",
+      "link"
+    ],
+    "frame_interval_seconds": 0.5,
+    "verify": {
+      "pre_seconds": 0.8,
+      "post_seconds": 3.0,
+      "interval_seconds": 0.15,
+      "max_side": 768
+    }
+  },
+  "sport": "basketball",
+  "summary": "[0-15s] A compilation of basketball shooting drills where different players take jump shots on an outdoor court at night. [15-22s] Players play pickup basketball on an outdoor court at night.",
+  "attempts": [
+    {
+      "n": 1,
+      "release_seconds": 0.0,
+      "shooter_id": "Lp1",
+      "shooter_label": "Person wearing a dark basketball jersey with number 85 and black shorts, shooting the ball.",
+      "outcome": "uncertain",
+      "evidence": "The video starts with the ball already in flight or just released; the final outcome is cut off before landing.",
+      "confidence": "medium",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 2,
+      "release_seconds": 5.083,
+      "shooter_id": "Lp2",
+      "shooter_label": "Person wearing a red and black basketball jersey with black shorts, performing a jump shot.",
+      "outcome": "missed",
+      "evidence": "The ball hits the front rim and bounces away from the basket, clearly missing the shot.",
+      "confidence": "high",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 3,
+      "release_seconds": 15.434,
+      "shooter_id": "Lp3",
+      "shooter_label": "Person wearing a black t-shirt and white shorts, shooting a basketball from mid-court.",
+      "outcome": "missed",
+      "evidence": "The ball misses the basket and bounces off the rim/backboard area at t=16.500s and 17.000s.",
+      "confidence": "high",
+      "first_ground_contact_seconds": null
+    }
+  ],
+  "outcome_counts": {
+    "uncertain": 1,
+    "missed": 2
+  },
+  "scoreboard": {
+    "Lp1": {
+      "label": "Person wearing a dark basketball jersey with number 85 and black shorts, shooting the ball.",
+      "attempts": 1,
+      "made": 0,
+      "missed": 0,
+      "uncertain": 1
+    },
+    "Lp2": {
+      "label": "Person wearing a red and black basketball jersey with black shorts, performing a jump shot.",
+      "attempts": 1,
+      "made": 0,
+      "missed": 1,
+      "uncertain": 0
+    },
+    "Lp3": {
+      "label": "Person wearing a black t-shirt and white shorts, shooting a basketball from mid-court.",
+      "attempts": 1,
+      "made": 0,
+      "missed": 1,
+      "uncertain": 0
+    }
+  },
+  "winner": null,
+  "usage": {
+    "requests": 6,
+    "input_tokens": 141107,
+    "output_tokens": 1905,
+    "estimated_cost_usd": 0.0470946,
+    "latency_seconds": 11.296,
+    "note": "cost = provider-reported tokens x config/pricing.yaml (estimate, not an invoice)"
+  },
+  "warnings": [],
+  "logs": {
+    "predictions": "analysis_results_models/gemini-3.5-flash-lite/2aobor8nxwrsrur35acftf9sfozp3tgkbaqq9vkw_ed0c640b/predictions.jsonl",
+    "usage": "analysis_results_models/gemini-3.5-flash-lite/2aobor8nxwrsrur35acftf9sfozp3tgkbaqq9vkw_ed0c640b/usage.jsonl"
+  },
+  "caveats": "Model output, not ground truth. Benchmark accuracy of this pipeline (13 videos): attempt F1 ~0.96, made/missed ~89%, shooter identity ~90%; per-person winner detection is unreliable."
+}

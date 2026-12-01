@@ -1,0 +1,295 @@
+{
+  "prediction_record": {
+    "status": "ok",
+    "prediction": {
+      "video_summary": "[0-15s] Indoor basketball gym. Multiple players perform shooting actions; two distinct jump/shoot attempts are visible with the ball travelling toward the basket. [15-30s] Indoor basketball practice/drill with multiple players taking jump shots toward the hoop; the frames show at least two distinct shot attempts between 15s and 30s. [30-38s] A young player in a red jersey takes a single jump/standing shot after 30s; the ball travels over the rim, contacts the rim, then falls to the floor visible in the frames.",
+      "sport": "basketball",
+      "attempt_count": 5,
+      "shots": [
+        {
+          "event_id": "seg0_00_shot_1",
+          "shooter_id": "P1",
+          "shooter_label": "red jersey (first shooter)",
+          "attempt_start_seconds": 7.5,
+          "release_seconds": 8.25,
+          "release_basis": "nearest_frame_estimate",
+          "last_frame_in_hand_seconds": 8.0,
+          "first_frame_ball_free_seconds": 8.5,
+          "rim_contact_seconds": 9.5,
+          "backboard_contact_seconds": null,
+          "made_missed": "uncertain",
+          "outcome_evidence": "Ball seen leaving player's hands between 8.000 and 8.500 (frames at 8.000 and 8.500); ball is visible approaching/at the rim at 9.500 but no frame clearly shows the ball passing through the hoop.",
+          "first_ground_contact_seconds": null,
+          "ground_contact_status": "not_in_clip",
+          "shooting_zone": "top_of_key",
+          "evidence_timestamps_seconds": [
+            7.5,
+            8.0,
+            8.5,
+            9.0,
+            9.5
+          ],
+          "confidence": "medium",
+          "reasoning": "Player in red raises and releases the ball (last seen in hand at 8.000, ball airborne at 8.500). The ball is later visible at rim height (9.500). There is no frame showing the ball going through the net or landing on the floor in the provided frames.",
+          "release_seconds_model": 8.0,
+          "release_to_ground_seconds": null,
+          "segment_index": 0
+        },
+        {
+          "event_id": "seg0_01_shot_2",
+          "shooter_id": "P2",
+          "shooter_label": "white #2 (second shooter)",
+          "attempt_start_seconds": 13.0,
+          "release_seconds": 13.75,
+          "release_basis": "nearest_frame_estimate",
+          "last_frame_in_hand_seconds": 13.5,
+          "first_frame_ball_free_seconds": 14.0,
+          "rim_contact_seconds": 15.0,
+          "backboard_contact_seconds": null,
+          "made_missed": "uncertain",
+          "outcome_evidence": "Shooting motion visible at 13.000–13.500 with ball in hands at 13.500 and ball airborne at 14.000; ball is visible near/at the rim at 15.000 but no frame clearly shows it passing through the hoop or result.",
+          "first_ground_contact_seconds": null,
+          "ground_contact_status": "not_in_clip",
+          "shooting_zone": "top_of_key",
+          "evidence_timestamps_seconds": [
+            13.0,
+            13.5,
+            14.0,
+            14.5,
+            15.0
+          ],
+          "confidence": "medium",
+          "reasoning": "Player #2 prepares and releases between 13.500 and 14.000 (last in hand at 13.500, ball airborne at 14.000). The ball reaches rim height by 15.000 frame. The final result (made or missed) is not shown in the provided frames.",
+          "release_seconds_model": 13.5,
+          "release_to_ground_seconds": null,
+          "segment_index": 0
+        },
+        {
+          "event_id": "seg1_00_shot_1",
+          "shooter_id": "P1",
+          "shooter_label": "P1 (black jersey, #6)",
+          "attempt_start_seconds": 18.5,
+          "release_seconds": 19.25,
+          "release_basis": "nearest_frame_estimate",
+          "last_frame_in_hand_seconds": 19.0,
+          "first_frame_ball_free_seconds": 19.5,
+          "rim_contact_seconds": null,
+          "backboard_contact_seconds": null,
+          "made_missed": "uncertain",
+          "outcome_evidence": "Ball visible in flight at 19.500–20.500 but no frame clearly shows it passing through or hitting the rim/backboard",
+          "first_ground_contact_seconds": null,
+          "ground_contact_status": "not_in_clip",
+          "shooting_zone": "top_of_key",
+          "evidence_timestamps_seconds": [
+            18.5,
+            19.0,
+            19.5,
+            20.0,
+            20.5
+          ],
+          "confidence": "medium",
+          "reasoning": "Player P1 is shown preparing (18.5) and still holding the ball at 19.0; ball is clearly free in frame at 19.5 and remains in flight through 20.5. There is no clear frame showing rim/backboard contact or the ball going through the hoop, so result is uncertain. Ground contact is not observed in the provided frames.",
+          "release_seconds_model": 19.5,
+          "release_to_ground_seconds": null,
+          "segment_index": 1
+        },
+        {
+          "event_id": "seg1_01_shot_2",
+          "shooter_id": "P2",
+          "shooter_label": "P2 (black tank, #20 / arm sleeve)",
+          "attempt_start_seconds": 24.5,
+          "release_seconds": 25.25,
+          "release_basis": "nearest_frame_estimate",
+          "last_frame_in_hand_seconds": 25.0,
+          "first_frame_ball_free_seconds": 25.5,
+          "rim_contact_seconds": null,
+          "backboard_contact_seconds": null,
+          "made_missed": "made",
+          "outcome_evidence": "Ball seen in flight at 25.5–26.5 and later clearly observed passing into/through the hoop by 32.000 (frames at 31.5–32.0 show the ball over and then inside the rim).",
+          "first_ground_contact_seconds": null,
+          "ground_contact_status": "not_in_clip",
+          "shooting_zone": "free_throw",
+          "evidence_timestamps_seconds": [
+            24.5,
+            25.0,
+            25.5,
+            26.0,
+            26.5,
+            31.5,
+            32.0
+          ],
+          "confidence": "high",
+          "reasoning": "Shooter P2 begins the motion by 24.5, last holds ball at 25.0, and ball is first clearly free at 25.5. Subsequent frames show that same ball approaching the rim and later frames (31.5–32.0) show the ball entering the basket, providing direct evidence of a made shot. No ground contact is shown in the clip.",
+          "release_seconds_model": 25.5,
+          "release_to_ground_seconds": null,
+          "segment_index": 1
+        },
+        {
+          "event_id": "seg2_00_shot_1",
+          "shooter_id": "P1",
+          "shooter_label": "P1",
+          "attempt_start_seconds": 29.5,
+          "release_seconds": 30.5,
+          "release_basis": "nearest_frame_estimate",
+          "last_frame_in_hand_seconds": 30.0,
+          "first_frame_ball_free_seconds": 31.0,
+          "rim_contact_seconds": 32.0,
+          "backboard_contact_seconds": null,
+          "made_missed": "missed",
+          "outcome_evidence": "Ball is seen on/above the rim at 32.000–33.000s then below the rim at 33.500s and resting/hitting the floor at 34.000s, indicating it did not go through the hoop.",
+          "first_ground_contact_seconds": 34.0,
+          "ground_contact_status": "observed",
+          "shooting_zone": "other",
+          "evidence_timestamps_seconds": [
+            29.5,
+            30.0,
+            30.5,
+            31.0,
+            31.5,
+            32.0,
+            32.5,
+            33.0,
+            33.5,
+            34.0
+          ],
+          "confidence": "high",
+          "reasoning": "Frames show the shooter preparing (29.5–30.0s), the ball high near the release (30.5s estimate) and clearly in flight by 31.0s; the ball is visibly contacting/over the rim (32.0–33.0s) and then out and on the floor (33.5–34.0s), so this is one missed basketball shot.",
+          "release_seconds_model": 30.5,
+          "release_to_ground_seconds": 3.5,
+          "segment_index": 2
+        }
+      ]
+    },
+    "schema_errors": [],
+    "raw_text": null,
+    "request_id": null,
+    "request_ids": [
+      "req_c84d4a0d4757486fba892a3c6c4799b9",
+      "req_167b5602fa0547df983439f7edb81df5",
+      "req_f5f6682b68be4ce19c5c3d1dd29baeab"
+    ],
+    "merge": {
+      "dropped_outside_core": 0,
+      "dropped_duplicates": 0
+    },
+    "model_version": "gpt-5-mini-2025-08-07",
+    "finish_reason": "stop"
+  },
+  "usage_record": {
+    "status": "ok",
+    "model_version": "gpt-5-mini-2025-08-07",
+    "requests": 3,
+    "requests_completed": 3,
+    "request_ids": [
+      "req_c84d4a0d4757486fba892a3c6c4799b9",
+      "req_167b5602fa0547df983439f7edb81df5",
+      "req_f5f6682b68be4ce19c5c3d1dd29baeab"
+    ],
+    "request_id": null,
+    "latency_seconds": 84.618,
+    "attempts": 3,
+    "retry_count": 0,
+    "attempt_errors": [],
+    "possible_duplicate_charge": false,
+    "usage": {
+      "input_tokens_total": 38802,
+      "cached_input_tokens": 0,
+      "cache_write_tokens": null,
+      "output_tokens_total": 7594,
+      "reasoning_tokens": 5632,
+      "modality_input_tokens": null,
+      "raw": {
+        "per_request": [
+          {
+            "completion_tokens": 2340,
+            "prompt_tokens": 14030,
+            "total_tokens": 16370,
+            "completion_tokens_details": {
+              "accepted_prediction_tokens": 0,
+              "audio_tokens": 0,
+              "reasoning_tokens": 1600,
+              "rejected_prediction_tokens": 0
+            },
+            "prompt_tokens_details": {
+              "audio_tokens": 0,
+              "cached_tokens": 0
+            }
+          },
+          {
+            "completion_tokens": 3256,
+            "prompt_tokens": 17318,
+            "total_tokens": 20574,
+            "completion_tokens_details": {
+              "accepted_prediction_tokens": 0,
+              "audio_tokens": 0,
+              "reasoning_tokens": 2496,
+              "rejected_prediction_tokens": 0
+            },
+            "prompt_tokens_details": {
+              "audio_tokens": 0,
+              "cached_tokens": 0
+            }
+          },
+          {
+            "completion_tokens": 1998,
+            "prompt_tokens": 7454,
+            "total_tokens": 9452,
+            "completion_tokens_details": {
+              "accepted_prediction_tokens": 0,
+              "audio_tokens": 0,
+              "reasoning_tokens": 1536,
+              "rejected_prediction_tokens": 0
+            },
+            "prompt_tokens_details": {
+              "audio_tokens": 0,
+              "cached_tokens": 0
+            }
+          }
+        ]
+      }
+    },
+    "usage_source": "provider_reported",
+    "cost": {
+      "status": "estimated_from_provider_usage",
+      "input_cost_usd": 0.0097005,
+      "output_cost_usd": 0.015188,
+      "total_cost_usd": 0.0248885,
+      "pricing_entry_id": "gpt-5-mini@2026-10",
+      "notes": [
+        "sum of 3 per-request estimates; not an invoice"
+      ]
+    },
+    "segments": [
+      {
+        "index": 0,
+        "core_start": 0.0,
+        "core_end": 15.0,
+        "context_start": 0.0,
+        "context_end": 17.0,
+        "n_frames": 31,
+        "request_id": "req_c84d4a0d4757486fba892a3c6c4799b9"
+      },
+      {
+        "index": 1,
+        "core_start": 15.0,
+        "core_end": 30.0,
+        "context_start": 13.0,
+        "context_end": 32.0,
+        "n_frames": 39,
+        "request_id": "req_167b5602fa0547df983439f7edb81df5"
+      },
+      {
+        "index": 2,
+        "core_start": 30.0,
+        "core_end": 38.067,
+        "context_start": 28.0,
+        "context_end": 38.067,
+        "n_frames": 15,
+        "request_id": "req_f5f6682b68be4ce19c5c3d1dd29baeab"
+      }
+    ],
+    "missing_usage_fields": [
+      "modality_input_tokens"
+    ]
+  }
+}

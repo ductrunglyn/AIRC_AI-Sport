@@ -1,0 +1,102 @@
+{
+  "schema_version": "1.0.0",
+  "status": "ok",
+  "analyzed_at": "2026-11-30T07:31:42+00:00",
+  "video": {
+    "video_id": "2aoboraxtu7mcehlabti8rhnjirhcrkt0qskedx2_31e948b2",
+    "source_filename": "2aoboraxtu7mcehlabti8rhnjirhcrkt0qskedx2.mp4",
+    "source_sha256": "31e948b2fce30033a9414feeaaae9a31178082e8f86c1203d39d953e47c40178",
+    "duration_seconds": 22.9,
+    "fps": 30.0,
+    "width": 480,
+    "height": 854,
+    "total_frames": 687,
+    "path": "/home/hoangtrung/hdtrungoi/JD26_AI-Sport/videos/Data/2aoboraxtu7mcehlabti8rhnjirhcrkt0qskedx2.mp4"
+  },
+  "pipeline": {
+    "provider": "gemini",
+    "model": "gemini-3.5-flash-lite",
+    "prompt": "v1.3+verify-v1+link-v1",
+    "stages": [
+      "detect",
+      "verify",
+      "link"
+    ],
+    "frame_interval_seconds": 0.5,
+    "verify": {
+      "pre_seconds": 0.8,
+      "post_seconds": 3.0,
+      "interval_seconds": 0.15,
+      "max_side": 768
+    }
+  },
+  "sport": "basketball",
+  "summary": "[0-15s] A basketball player shoots a series of jump shots across different gym and outdoor court locations. [15-23s] A basketball player takes a shot inside an indoor arena, shown in the first frame before the video transitions to TikTok branding.",
+  "attempts": [
+    {
+      "n": 1,
+      "release_seconds": 0.666,
+      "shooter_id": "Lperson_0",
+      "shooter_label": "Person wearing a grey hoodie and blue shorts with white socks and shoes, shooting a basketball in an indoor arena.",
+      "outcome": "made",
+      "evidence": "The ball passes directly through the net into the hoop.",
+      "confidence": "high",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 2,
+      "release_seconds": 5.883,
+      "shooter_id": "Lperson_0",
+      "shooter_label": "Person wearing a grey hoodie and dark shorts with white socks and shoes, shooting a basketball on an outdoor court.",
+      "outcome": "uncertain",
+      "evidence": "The video cuts before the outcome of the outdoor shot can be seen.",
+      "confidence": "medium",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 3,
+      "release_seconds": 17.017,
+      "shooter_id": "Lperson_1",
+      "shooter_label": "Person wearing a dark t-shirt and patterned shorts with blue shoes, shooting a basketball in an indoor arena.",
+      "outcome": "uncertain",
+      "evidence": "The video cuts to a TikTok screen before the ball reaches the basket.",
+      "confidence": "medium",
+      "first_ground_contact_seconds": null
+    }
+  ],
+  "outcome_counts": {
+    "made": 1,
+    "uncertain": 2
+  },
+  "scoreboard": {
+    "Lperson_0": {
+      "label": "Person wearing a grey hoodie and blue shorts with white socks and shoes, shooting a basketball in an indoor arena.",
+      "attempts": 2,
+      "made": 1,
+      "missed": 0,
+      "uncertain": 1
+    },
+    "Lperson_1": {
+      "label": "Person wearing a dark t-shirt and patterned shorts with blue shoes, shooting a basketball in an indoor arena.",
+      "attempts": 1,
+      "made": 0,
+      "missed": 0,
+      "uncertain": 1
+    }
+  },
+  "winner": null,
+  "usage": {
+    "requests": 6,
+    "input_tokens": 116656,
+    "output_tokens": 2144,
+    "estimated_cost_usd": 0.0403568,
+    "latency_seconds": 14.351,
+    "note": "cost = provider-reported tokens x config/pricing.yaml (estimate, not an invoice)"
+  },
+  "warnings": [],
+  "logs": {
+    "predictions": "/home/hoangtrung/hdtrungoi/JD26_AI-Sport/analysis_results_models/gemini-3.5-flash-lite/2aoboraxtu7mcehlabti8rhnjirhcrkt0qskedx2_31e948b2/predictions.jsonl",
+    "usage": "/home/hoangtrung/hdtrungoi/JD26_AI-Sport/analysis_results_models/gemini-3.5-flash-lite/2aoboraxtu7mcehlabti8rhnjirhcrkt0qskedx2_31e948b2/usage.jsonl"
+  },
+  "caveats": "Model output, not ground truth. Benchmark accuracy of this pipeline (13 videos): attempt F1 ~0.96, made/missed ~89%, shooter identity ~90%; per-person winner detection is unreliable."
+}

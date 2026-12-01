@@ -1,0 +1,39 @@
+{
+  "answer": {
+    "is_scoring_attempt": "yes",
+    "last_frame_in_hand_seconds": 14.2,
+    "first_frame_ball_free_seconds": 14.367,
+    "made_missed": "uncertain",
+    "outcome_seconds": null,
+    "outcome_evidence": "Ball trajectory is visible heading toward the hoop (frames 14.367–15.267 onward) and passes near the rim area around 15.567–15.867, but no frame clearly shows the ball passing through the hoop or definitively bouncing off the rim/backboard.",
+    "rim_contact_seconds": null,
+    "backboard_contact_seconds": null,
+    "first_ground_contact_seconds": null,
+    "ground_contact_status": "not_in_clip",
+    "confidence": "medium",
+    "reasoning": "The player in gray shirt and purple shoes performs a jump shot. The ball is last clearly in his hands at t=14.200 and is clearly free by t=14.367. The ball travels toward the basket and is visible near the rim between t≈15.567–15.867, but there is no clear visual of it passing through the net or making rim/backboard contact, and the clip ends before any ground contact — outcome cannot be confirmed."
+  },
+  "usage": {
+    "input_tokens_total": 11271,
+    "cached_input_tokens": 0,
+    "cache_write_tokens": null,
+    "output_tokens_total": 1238,
+    "reasoning_tokens": 960,
+    "modality_input_tokens": null,
+    "raw": {
+      "completion_tokens": 1238,
+      "prompt_tokens": 11271,
+      "total_tokens": 12509,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 960,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cached_tokens": 0
+      }
+    }
+  }
+}

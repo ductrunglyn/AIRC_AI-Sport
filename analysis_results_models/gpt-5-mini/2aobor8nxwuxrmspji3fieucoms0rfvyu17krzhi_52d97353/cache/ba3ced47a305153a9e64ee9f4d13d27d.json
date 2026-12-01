@@ -1,0 +1,39 @@
+{
+  "answer": {
+    "is_scoring_attempt": "yes",
+    "last_frame_in_hand_seconds": 6.767,
+    "first_frame_ball_free_seconds": 6.9,
+    "made_missed": "made",
+    "outcome_seconds": 8.4,
+    "outcome_evidence": "At 8.400s the ball is visibly inside/through the rim/net area and by 8.567s–8.700s it is below the rim and exiting — consistent with a made basket.",
+    "rim_contact_seconds": 8.267,
+    "backboard_contact_seconds": null,
+    "first_ground_contact_seconds": 9.467,
+    "ground_contact_status": "observed",
+    "confidence": "medium",
+    "reasoning": "Visual sequence shows a clear shot release between 6.767s (last frame with ball in hand) and 6.900s (first frame ball is free). The ball reaches the hoop area around 7.967–8.100s; first visible rim contact is at 8.267s and the ball is shown inside/through the net by 8.400s, indicating a made shot. No backboard impact is visible. The ball is later seen at floor level by 9.467s (observed ground contact)."
+  },
+  "usage": {
+    "input_tokens_total": 11264,
+    "cached_input_tokens": 0,
+    "cache_write_tokens": null,
+    "output_tokens_total": 1633,
+    "reasoning_tokens": 1344,
+    "modality_input_tokens": null,
+    "raw": {
+      "completion_tokens": 1633,
+      "prompt_tokens": 11264,
+      "total_tokens": 12897,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 1344,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cached_tokens": 0
+      }
+    }
+  }
+}

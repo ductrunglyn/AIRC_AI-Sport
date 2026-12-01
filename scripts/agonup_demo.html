@@ -1,0 +1,593 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>AgonUp · Real-time challenge scoring</title>
+<style>
+  /* AgonUp backoffice design language (docs/agonup/spec/DESIGN_SYSTEM.md): dark only, warm near-black, one gold accent. */
+  :root {
+    color-scheme: dark;
+    --bg: #090a09; --panel: #12130f; --soft: #1a1b15; --input: #0d0f0c; --line: #303027; --track: #292b22;
+    --text: #f7f5ed; --muted: #abae9d; --gold: #e8bc43; --gold-light: #edd17c; --gold-border: #5d5030;
+    --gold-surface: #252115; --green: #b9d7a1; --green-surface: #18210f; --green-border: #3f5530;
+    --red: #ffbcb5; --red-surface: #2a1614; --red-border: #6b2f2a; --neutral: #d9d6c4; --neutral-surface: #202119;
+    --baseline: #797d6c; --glass: rgba(44, 46, 40, .64);
+    --font: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, Arial, sans-serif;
+  }
+  @media (prefers-contrast: more) { :root { --muted: #d3d6ca; --line: #777b6a; } }
+  * { box-sizing: border-box; }
+  [hidden] { display: none !important; }
+  html, body { margin: 0; background: var(--bg); color: var(--text); }
+  body { font: 15px/1.5 var(--font); -webkit-font-smoothing: antialiased; }
+  button, input, select { font: inherit; color: inherit; }
+  :focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }
+
+  /* top bar */
+  .topbar { position: sticky; top: 0; z-index: 5; display: flex; align-items: center; justify-content: space-between;
+    gap: 16px; padding: 14px 32px; background: rgba(17, 19, 14, .85); backdrop-filter: blur(14px);
+    border-bottom: 1px solid var(--line); }
+  .brand { display: flex; align-items: baseline; gap: 14px; }
+  .wordmark { font-size: 26px; font-weight: 800; letter-spacing: -1.4px; }
+  .wordmark span { color: var(--gold); }
+  .brand .brand-sub { color: var(--muted); font-size: 13px; }
+  .pill { display: inline-flex; align-items: center; gap: 8px; padding: 6px 14px; border-radius: 999px;
+    background: var(--glass); border: 1px solid var(--line); font-size: 13px; white-space: nowrap; }
+  .pill .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--baseline); }
+  .pill[data-state="busy"] .dot { background: var(--gold); animation: pulse 1.2s infinite; }
+  .pill[data-state="live"] .dot { background: var(--green); }
+  .pill[data-state="error"] .dot { background: var(--red); }
+  @keyframes pulse { 50% { opacity: .3; } }
+
+  /* page */
+  .content { max-width: 1480px; margin: 0 auto; padding: 28px 32px 40px; }
+  .eyebrow { color: var(--gold); font-size: 12px; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; }
+  h1 { font-size: 32px; letter-spacing: -1px; line-height: 1.15; margin: 6px 0 8px; }
+  h2 { font-size: 17px; margin: 0; }
+  .subtitle { color: var(--muted); margin: 0; max-width: 820px; }
+  .panel { background: var(--panel); border: 1px solid var(--line); border-radius: 13px; padding: 20px; }
+  .panel-head { display: flex; align-items: baseline; justify-content: space-between; gap: 10px; margin-bottom: 14px; }
+  .note { color: var(--muted); font-size: 12px; text-align: right; }
+  .muted { color: var(--muted); }
+  .small { font-size: 12.5px; }
+
+  /* setup */
+  .setup { margin-top: 22px; }
+  .setup-grid { display: grid; grid-template-columns: minmax(220px, 1.3fr) minmax(220px, 1.2fr) minmax(190px, 1fr) 130px auto;
+    gap: 14px; align-items: end; }
+  .field { display: grid; gap: 6px; min-width: 0; }
+  .field > .label { color: var(--muted); font-size: 12.5px; }
+  select, input[type=number] { background: var(--input); border: 1px solid var(--line); border-radius: 13px;
+    min-height: 44px; padding: 0 12px; width: 100%; }
+  select { appearance: none; padding-right: 34px; cursor: pointer;
+    background-image: linear-gradient(45deg, transparent 50%, var(--muted) 50%), linear-gradient(135deg, var(--muted) 50%, transparent 50%);
+    background-position: calc(100% - 18px) 19px, calc(100% - 13px) 19px; background-size: 5px 5px; background-repeat: no-repeat; }
+  .dropzone { position: relative; display: flex; align-items: center; gap: 10px; min-height: 44px; padding: 0 14px;
+    border: 1px dashed var(--gold-border); border-radius: 13px; background: var(--input); color: var(--muted);
+    cursor: pointer; overflow: hidden; }
+  .dropzone:hover { border-color: var(--gold); color: var(--text); }
+  .dropzone input { position: absolute; inset: 0; opacity: 0; cursor: pointer; }
+  .dropzone .ico { flex: none; width: 18px; height: 18px; color: var(--gold); }
+  .dropzone span { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .btn { min-height: 44px; padding: 0 26px; border-radius: 999px; border: 1px solid var(--line); background: var(--glass);
+    cursor: pointer; font-weight: 600; white-space: nowrap; }
+  .btn.primary { color: #f9e7ae; border-color: #e9cf7966;
+    background: linear-gradient(180deg, rgba(232, 188, 67, .28), rgba(232, 188, 67, .12)); }
+  .btn.primary:hover:not(:disabled) { background: #51442b; }
+  .btn:disabled { opacity: .45; cursor: default; }
+  .rules-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 14px; margin: 20px 0 10px; }
+  .rules-head .hint { color: var(--muted); font-size: 12.5px; }
+  .rules { display: flex; flex-wrap: wrap; gap: 8px; }
+  .rule { display: inline-flex; align-items: center; gap: 9px; min-height: 40px; padding: 4px 14px 4px 10px;
+    border: 1px solid var(--line); border-radius: 999px; background: var(--input); cursor: pointer; user-select: none; }
+  .rule:has(input[data-rule]:checked) { border-color: var(--gold-border); background: var(--gold-surface); }
+  .rule input[type=checkbox] { appearance: none; width: 18px; height: 18px; margin: 0; border-radius: 5px;
+    border: 1.5px solid var(--baseline); display: grid; place-items: center; cursor: pointer; flex: none; }
+  .rule input[type=checkbox]:checked { background: var(--gold); border-color: var(--gold); }
+  .rule input[type=checkbox]:checked::after { content: ""; width: 9px; height: 5px; margin-top: -2px;
+    border: 2px solid #14120b; border-top: 0; border-right: 0; transform: rotate(-45deg); }
+  .rule input[type=number] { width: 58px; min-height: 30px; padding: 0 8px; border-radius: 8px; text-align: center; }
+  .rule .phase { color: var(--muted); font-size: 12px; }
+  .status-line { margin: 14px 0 0; min-height: 1.5em; color: var(--muted); font-size: 13px; }
+  .status-line.error { color: var(--red); }
+  .status-line:empty { margin: 0; min-height: 0; }
+
+  /* main layout */
+  .layout { display: grid; grid-template-columns: minmax(0, 1fr) 420px; gap: 18px; margin-top: 18px; align-items: start; }
+  .side { display: grid; gap: 18px; }
+  @media (max-width: 1100px) { .layout { grid-template-columns: 1fr; } .setup-grid { grid-template-columns: 1fr 1fr; }
+    .setup-grid .btn { grid-column: 1 / -1; } }
+  @media (max-width: 650px) { .content { padding: 18px 16px 32px; } .topbar { padding: 12px 16px; }
+    .brand .brand-sub { display: none; } h1 { font-size: 25px; } .setup-grid { grid-template-columns: 1fr; } }
+
+  /* stage */
+  .stage { position: relative; border-radius: 12px; overflow: hidden; background: #000; }
+  video { display: block; width: 100%; max-height: 68vh; background: #000; }
+  .empty-stage { position: absolute; inset: 0; display: grid; place-items: center; color: var(--muted); text-align: center;
+    padding: 24px; pointer-events: none; }
+  .cover { position: absolute; inset: 0; display: grid; place-items: center; text-align: center; padding: 24px;
+    background: rgba(9, 10, 9, .82); backdrop-filter: blur(3px); }
+  .spinner { width: 42px; height: 42px; margin: 0 auto 16px; border-radius: 50%; border: 3px solid var(--track);
+    border-top-color: var(--gold); animation: spin 1s linear infinite; }
+  @keyframes spin { to { transform: rotate(360deg); } }
+  .cover .big { font-size: 20px; font-weight: 700; }
+  .cover .bar { height: 6px; width: min(360px, 70vw); margin: 14px auto 8px; border-radius: 99px; background: var(--track); overflow: hidden; }
+  .cover .bar > i { display: block; height: 100%; width: 0; background: var(--gold); transition: width .3s; }
+  .cover .small { color: var(--muted); }
+
+  /* event track under the video */
+  .track { position: relative; height: 30px; margin: 16px 0 6px; cursor: pointer; }
+  .track .rail { position: absolute; left: 0; right: 0; top: 12px; height: 6px; border-radius: 99px; background: var(--track); }
+  .track .processed { position: absolute; left: 0; top: 12px; height: 6px; width: 0; border-radius: 99px;
+    background: rgba(232, 188, 67, .35); transition: width .3s; }
+  .track .played { position: absolute; left: 0; top: 12px; height: 6px; width: 0; border-radius: 99px; background: var(--gold); }
+  .track .mk { position: absolute; top: 8px; width: 14px; height: 14px; margin-left: -7px; border-radius: 50%;
+    border: 2px solid var(--panel); }
+  .mk.made, .mk.touch { background: var(--gold); }
+  .mk.touch { width: 8px; height: 8px; top: 11px; margin-left: -4px; border-width: 1px; }
+  .mk.missed { background: var(--red); }
+  .mk.uncertain { background: var(--panel); border: 2px solid var(--baseline); }
+  .legend { display: flex; flex-wrap: wrap; gap: 4px 16px; color: var(--muted); font-size: 12px; }
+  .legend i { display: inline-block; width: 9px; height: 9px; border-radius: 50%; margin-right: 6px; vertical-align: -1px; }
+
+  .metrics { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; margin-top: 16px; }
+  @media (max-width: 650px) { .metrics { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  .metric { background: var(--soft); border: 1px solid var(--line); border-radius: 12px; padding: 12px 14px; min-width: 0; }
+  .metric .label { color: var(--muted); font-size: 12px; }
+  .metric .value { display: block; font-size: 26px; font-weight: 700; letter-spacing: -.8px; font-variant-numeric: tabular-nums;
+    line-height: 1.2; margin-top: 2px; }
+  .metric .ctx { display: block; color: var(--muted); font-size: 12px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .timing { color: var(--muted); font-size: 13px; margin: 14px 0 0; }
+
+  /* scoreboard */
+  .people { display: grid; gap: 10px; }
+  .person { background: var(--soft); border: 1px solid var(--line); border-radius: 12px; padding: 12px 14px;
+    display: grid; grid-template-columns: 1fr auto; gap: 2px 12px; align-items: center; }
+  .person .name { font-weight: 700; }
+  .person .sub { color: var(--muted); font-size: 12.5px; font-variant-numeric: tabular-nums; }
+  .person .points { grid-row: span 2; text-align: right; }
+  .person .points b { display: block; font-size: 36px; line-height: 1; letter-spacing: -1.2px; color: var(--gold);
+    font-variant-numeric: tabular-nums; }
+  .person .points small { color: var(--muted); font-size: 11px; text-transform: uppercase; letter-spacing: 1px; }
+  .person .scorebar { grid-column: 1 / -1; height: 4px; border-radius: 99px; background: var(--track); margin-top: 8px; overflow: hidden; }
+  .person .scorebar i { display: block; height: 100%; background: var(--gold); border-radius: 99px; transition: width .4s; }
+  .person .scorebar.provisional i { background: var(--baseline); }
+  .bump { animation: bump .6s ease-out; }
+  @keyframes bump { 0% { transform: scale(1.4); text-shadow: 0 0 18px rgba(232, 188, 67, .9); } 100% { transform: scale(1); } }
+  .empty { border: 1px dashed var(--line); border-radius: 12px; padding: 18px; color: var(--muted); text-align: center; font-size: 13px; }
+
+  /* feed */
+  .feed { max-height: 260px; overflow: auto; margin: -4px -6px; }
+  .feed .ev { display: grid; grid-template-columns: 58px 1fr auto; gap: 10px; align-items: center; padding: 7px 6px;
+    border-bottom: 1px solid var(--line); cursor: pointer; border-radius: 6px; }
+  .feed .ev:hover { background: var(--soft); }
+  .feed .ev:last-child { border-bottom: 0; }
+  .feed .t { color: var(--muted); font-variant-numeric: tabular-nums; font-size: 13px; }
+
+  /* badges */
+  .badge { display: inline-flex; align-items: center; gap: 5px; padding: 2px 10px; border-radius: 99px; font-size: 12px;
+    font-weight: 600; border: 1px solid; white-space: nowrap; }
+  .b-made, .b-pass, .b-touch { color: var(--green); background: var(--green-surface); border-color: var(--green-border); }
+  .b-missed, .b-fail { color: var(--red); background: var(--red-surface); border-color: var(--red-border); }
+  .b-uncertain, .b-unknown { color: var(--neutral); background: var(--neutral-surface); border-color: #4a4b3e; }
+
+  /* rules */
+  .rule-res { display: grid; grid-template-columns: auto 1fr; gap: 3px 10px; padding: 10px 0; border-bottom: 1px solid var(--line); }
+  .rule-res:last-child { border-bottom: 0; padding-bottom: 0; }
+  .rule-res .badge { grid-row: span 2; align-self: start; min-width: 74px; justify-content: center; }
+  .rule-res b { font-weight: 600; }
+  .rule-res .why { color: var(--muted); font-size: 12.5px; }
+  .rule-res .why a { color: var(--gold-light); text-decoration: none; cursor: pointer; }
+
+  /* modules */
+  .kv { width: 100%; border-collapse: collapse; }
+  .kv td { padding: 8px 0; border-bottom: 1px solid var(--line); vertical-align: top; }
+  .kv tr:last-child td { border-bottom: 0; }
+  .kv td:first-child { color: var(--muted); font-size: 12px; text-transform: uppercase; letter-spacing: .8px; width: 112px; padding-top: 10px; }
+  .tag { display: inline-block; padding: 2px 10px; margin: 2px 4px 2px 0; border-radius: 99px; border: 1px solid var(--gold-border);
+    color: var(--gold-light); font-size: 12.5px; }
+  .conf { color: var(--muted); font-size: 12px; }
+
+  .foot { color: var(--muted); font-size: 12.5px; margin: 22px 0 0; max-width: 900px; }
+  @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }
+</style>
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">
+    <div class="wordmark">Agon<span>Up</span></div>
+    <div class="brand-sub">AI video analysis · live demo</div>
+  </div>
+  <div class="pill" id="pill" data-state="idle"><span class="dot"></span><span id="pillText">Ready</span></div>
+</header>
+
+<main class="content">
+  <div class="eyebrow">Challenge intelligence</div>
+  <h1>Real-time challenge scoring</h1>
+  <p class="subtitle">Pick a video, choose the challenge type and its rules, then press Analyze. Playback starts as soon as
+    the analysis is far enough ahead, and the scoreboard follows the video.</p>
+
+  <section class="panel setup" aria-label="Setup">
+    <div class="setup-grid">
+      <label class="field"><span class="label">Video</span><select id="video" aria-label="Video"></select></label>
+      <label class="field"><span class="label">Or upload your own</span>
+        <span class="dropzone"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 16V4M6 10l6-6 6 6M4 20h16"/></svg><span id="uploadText">Choose a video file (mp4, mov, webm)</span>
+          <input id="upload" type="file" accept="video/*" aria-label="Upload a video"></span></label>
+      <label class="field"><span class="label">Challenge type</span>
+        <select id="kind">
+          <option value="basketball_shooting">Basketball · shooting</option>
+          <option value="football_shooting">Football · shooting</option>
+          <option value="football_juggling">Football · juggling</option>
+          <option value="other">Other (not scored)</option>
+        </select></label>
+      <label class="field"><span class="label">Parallel chunks</span>
+        <input id="parallel" type="number" min="1" max="12" value="6"></label>
+      <button class="btn primary" id="go">Analyze</button>
+    </div>
+    <div class="rules-head">
+      <span class="eyebrow">Challenge rules</span>
+      <span class="hint">Set by the brand, checked by the AI. Counts allow a ±1 margin; close calls come back as Unknown.</span>
+    </div>
+    <div class="rules">
+      <label class="rule"><input type="checkbox" data-rule="activity" checked><span>Right sport and activity</span></label>
+      <label class="rule"><input type="checkbox" data-rule="solo"><span>Solo performer</span></label>
+      <label class="rule"><input type="checkbox" data-rule="attempts"><span>At least <input type="number" data-p="min" value="5" min="1"> attempts</span></label>
+      <label class="rule"><input type="checkbox" data-rule="min_made" checked><span>At least <input type="number" data-p="min" value="3" min="1"> made</span></label>
+      <label class="rule"><input type="checkbox" data-rule="time_limit"><span>Within <input type="number" data-p="seconds" value="60" min="1"> seconds</span></label>
+      <label class="rule"><input type="checkbox" data-rule="result_visible" checked><span>Each result visible</span></label>
+      <label class="rule"><input type="checkbox" data-rule="shot_position"><span>From the three-point line <span class="phase">(phase 2)</span></span></label>
+      <label class="rule"><input type="checkbox" data-rule="min_juggles"><span>At least <input type="number" data-p="min" value="20" min="1"> juggles without a drop</span></label>
+    </div>
+    <p class="status-line" id="status" role="status"></p>
+  </section>
+
+  <div class="layout">
+    <section class="panel" aria-label="Video">
+      <div class="stage">
+        <video id="player" playsinline controls></video>
+        <div class="empty-stage" id="emptyStage">Choose a video and press Analyze.</div>
+        <div class="cover" id="cover" hidden>
+          <div>
+            <div class="spinner"></div>
+            <div class="big" id="coverTitle">Uploading video…</div>
+            <div class="bar"><i id="coverBar"></i></div>
+            <div class="small" id="coverText"></div>
+          </div>
+        </div>
+      </div>
+      <div class="track" id="track" title="Click to jump">
+        <div class="rail"></div><div class="processed" id="processed"></div><div class="played" id="played"></div>
+        <div id="markers"></div>
+      </div>
+      <div class="legend">
+        <span><i style="background:var(--gold)"></i><span id="lgMade">Made</span></span>
+        <span id="lgMissed"><i style="background:var(--red)"></i>Missed</span>
+        <span id="lgUnclear"><i style="border:2px solid var(--baseline)"></i>Unclear</span>
+        <span><i style="background:rgba(232,188,67,.35)"></i>Analysed ahead of playback</span>
+      </div>
+      <div class="metrics">
+        <div class="metric"><span class="label">Analysed</span><span class="value" id="mAhead">–</span><span class="ctx" id="mAheadCtx">of the video</span></div>
+        <div class="metric"><span class="label">Start delay</span><span class="value" id="mDelay">–</span><span class="ctx" id="mDelayCtx">before playback</span></div>
+        <div class="metric"><span class="label" id="mAttLabel">Attempts so far</span><span class="value" id="mAtt">–</span><span class="ctx" id="mAttCtx">&nbsp;</span></div>
+        <div class="metric"><span class="label" id="mMadeLabel">Made so far</span><span class="value" id="mMade">–</span><span class="ctx" id="mMadeCtx">&nbsp;</span></div>
+      </div>
+      <p class="timing" id="timing"></p>
+    </section>
+
+    <aside class="side">
+      <section class="panel" aria-label="Scoreboard">
+        <div class="panel-head"><h2>Scoreboard</h2><span class="note" id="perfNote"></span></div>
+        <div class="people" id="people"><div class="empty">No results yet.</div></div>
+      </section>
+      <section class="panel" aria-label="Live feed">
+        <div class="panel-head"><h2>Live feed</h2><span class="note">click to replay</span></div>
+        <div class="feed" id="feed"><div class="empty">Events appear here as the video plays.</div></div>
+      </section>
+      <section class="panel" aria-label="Rule checks">
+        <div class="panel-head"><h2>Rule checks</h2><span id="overall"></span></div>
+        <div id="rules"><div class="empty">Ready when the analysis finishes.</div></div>
+      </section>
+      <section class="panel" aria-label="AI modules">
+        <div class="panel-head"><h2>AI modules</h2><span class="note">backoffice format</span></div>
+        <div id="modules"><div class="empty">Waiting for a video.</div></div>
+      </section>
+    </aside>
+  </div>
+
+  <p class="foot">AI scores are for reference only and never change rankings, which come from community votes.
+    Players are numbered by first appearance (Player 1, Player 2…); nobody is identified.</p>
+</main>
+
+<script>
+(() => {
+  const $ = (id) => document.getElementById(id);
+  const player = $("player");
+  const ACT = { basketball_shooting: ["basketball shooting", "basketball dunk"], football_shooting: ["football shooting"],
+                football_juggling: ["football juggling"], other: [] };
+  const VERDICT = { pass: "Pass", fail: "Fail", unknown: "Unknown" };
+  const OUT = { made: "Made", missed: "Missed", uncertain: "Unclear", touch: "Touch" };
+  const DEFAULT_RULES = {
+    basketball_shooting: ["activity", "min_made", "result_visible"], football_shooting: ["activity", "min_made", "result_visible"],
+    football_juggling: ["activity", "min_juggles"], other: [] };
+  let st = null;
+
+  const fmt = (t) => t == null ? "–" : t.toFixed(1) + " s";
+  const esc = (s) => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+  const badge = (cls, text) => `<span class="badge b-${esc(cls)}">${esc(text)}</span>`;
+
+  function setPill(state, text) { $("pill").dataset.state = state; $("pillText").textContent = text; }
+  function setStatus(text, error) { $("status").textContent = text || ""; $("status").classList.toggle("error", !!error); }
+
+  async function loadVideos(select) {
+    try {
+      const r = await fetch("/api/videos", { cache: "no-store" });
+      const list = (await r.json()).videos || [];
+      $("video").innerHTML = list.map(v => `<option value="${esc(v.id)}">${esc(v.label || v.id)}${v.uploaded ? " (uploaded)" : ""} — ${v.duration_seconds.toFixed(0)} s</option>`).join("");
+      if (select) $("video").value = select;
+      if (!list.length) setStatus("No videos on the server yet: upload one.");
+    } catch (e) { setStatus("Could not load the video list.", true); }
+  }
+
+  $("upload").addEventListener("change", async (ev) => {
+    const f = ev.target.files[0];
+    if (!f) return;
+    $("uploadText").textContent = f.name;
+    setStatus(`Uploading ${f.name}…`); setPill("busy", "Uploading");
+    try {
+      const r = await fetch("/api/upload?name=" + encodeURIComponent(f.name), { method: "POST", headers: { "Content-Type": f.type || "video/mp4" }, body: f });
+      const j = await r.json();
+      if (!r.ok) { setStatus("Upload failed: " + j.error, true); setPill("error", "Upload failed"); return; }
+      await loadVideos(j.id);
+      setStatus("Uploaded and selected. Press Analyze."); setPill("idle", "Ready");
+    } catch (e) { setStatus("Upload failed: the connection was lost.", true); setPill("error", "Upload failed"); }
+  });
+
+  $("kind").addEventListener("change", () => {
+    const on = DEFAULT_RULES[$("kind").value] || [];
+    document.querySelectorAll("input[data-rule]").forEach(c => c.checked = on.includes(c.dataset.rule));
+  });
+
+  function rules() {
+    const kind = $("kind").value;
+    return [...document.querySelectorAll("input[data-rule]")].filter(c => c.checked).map(c => {
+      const label = c.closest("label"), params = {};
+      label.querySelectorAll("input[data-p]").forEach(i => params[i.dataset.p] = Number(i.value));
+      if (c.dataset.rule === "activity") params.any_of = ACT[kind];
+      const textOf = (n) => n.nodeType === 3 ? n.textContent
+        : (n.matches("input") ? String(n.value) : [...n.childNodes].map(textOf).join(""));
+      const text = textOf(label.querySelector("span")).replace(/\s+/g, " ").trim();
+      return { rule: c.dataset.rule, params, text };
+    });
+  }
+
+  $("go").addEventListener("click", async () => {
+    const vid = $("video").value;
+    if (!vid) { setStatus("Choose or upload a video first.", true); return; }
+    const body = { video: vid, challenge_type: $("kind").value, rules: rules(), parallel: Number($("parallel").value) };
+    $("go").disabled = true; setStatus("");
+    let r, j;
+    try {
+      r = await fetch("/api/jobs", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body) });
+      j = await r.json();
+    } catch (e) { r = { ok: false }; j = { error: "the connection was lost" }; }
+    if (!r.ok) { setStatus("Could not start: " + j.error, true); setPill("error", "Not started"); $("go").disabled = false; return; }
+    st = { id: j.id, after: 0, kind: body.challenge_type, frontier: 0, duration: null, perf: null, modules: null, rules: null,
+           done: false, started: false, stalled: false, t0: performance.now(), startWall: null, fts: [], shown: {},
+           required: (body.rules.find(x => x.rule === "attempts") || {}).params?.min ?? null, incomplete: false };
+    const juggling = st.kind === "football_juggling";
+    $("mAttLabel").textContent = juggling ? "Touches so far" : "Attempts so far";
+    $("mMadeLabel").textContent = juggling ? "Longest chain" : "Made so far";
+    $("lgMade").textContent = juggling ? "Touch" : "Made";
+    $("lgMissed").hidden = $("lgUnclear").hidden = juggling;
+    player.pause(); player.muted = false;
+    player.src = "/video/" + encodeURIComponent(body.video);
+    player.currentTime = 0;
+    $("emptyStage").hidden = true;
+    $("people").innerHTML = '<div class="empty">Analysing…</div>';
+    $("feed").innerHTML = '<div class="empty">Events appear here as the video plays.</div>';
+    $("rules").innerHTML = '<div class="empty">Ready when the analysis finishes.</div>'; $("overall").innerHTML = "";
+    $("modules").innerHTML = '<div class="empty">Analysing the scene…</div>';
+    $("timing").textContent = ""; $("perfNote").textContent = "";
+    ["mAhead", "mDelay", "mAtt", "mMade"].forEach(k => $(k).textContent = "–");
+    $("mAheadCtx").textContent = "of the video"; $("mDelayCtx").textContent = "before playback";
+    cover(true, "Uploading video…");
+    setPill("busy", "Analysing");
+    poll(st);
+  });
+
+  async function poll(s) {
+    while (st === s) {
+      let j;
+      try { j = await (await fetch(`/api/jobs/${s.id}/events?after=${s.after}`, { cache: "no-store" })).json(); }
+      catch (e) { await new Promise(r => setTimeout(r, 1500)); continue; }
+      for (const e of j.events || []) { s.after = e.seq + 1; handle(s, e); }
+      if (j.done && !(j.events || []).length) break;
+    }
+  }
+
+  function handle(s, e) {
+    if (e.type === "start") { s.duration = e.video.duration_seconds; }
+    else if (e.type === "frontier") { s.frontier = Math.max(s.frontier, e.seconds); s.fts.push([e.wall, e.seconds]); if (e.incomplete) s.incomplete = true; }
+    else if (e.type === "performance") { s.perf = e.performance; }
+    else if (e.type === "modules") { s.modules = e; renderModules(e); }
+    else if (e.type === "modules_error") { $("modules").innerHTML = `<div class="empty">Module analysis failed: ${esc(e.message)}</div>`; }
+    else if (e.type === "rules") { s.rules = e; }
+    else if (e.type === "chunk_error" || e.type === "error") { setStatus("Error: " + e.message, true); }
+    else if (e.type === "done") {
+      s.done = true; s.doneWall = e.wall;
+      if (!s.incomplete) s.frontier = s.duration;
+      $("go").disabled = false;
+      $("timing").textContent = `Analysis finished in ${e.wall_seconds} s. Measured start delay needed for smooth playback: ${e.required_buffer_seconds} s.`;
+      $("mDelayCtx").textContent = `needed: ${e.required_buffer_seconds} s`;
+      if (s.incomplete) setPill("error", "Finished with errors");
+      else if (s.started && player.ended) setPill("idle", "Done");
+      renderRules();
+    }
+    maybeStart(s);
+    resumeIfReady(s);
+    render();
+  }
+
+  // Start when the frontier will stay ahead of playback (rate measured from the frontier so far).
+  function maybeStart(s) {
+    if (s.started || s.duration == null) return;
+    const d = s.duration;
+    let ready = s.frontier >= d - 0.01;
+    if (!ready && s.fts.length >= 2) {
+      const [w0, f0] = s.fts[0], [w1, f1] = s.fts[s.fts.length - 1];
+      const rate = w1 > w0 ? (f1 - f0) / (w1 - w0) : 0;
+      ready = rate > 0 && s.frontier >= d * Math.max(0, 1 - rate) + 3;
+    }
+    const waited = (performance.now() - s.t0) / 1000;
+    $("coverTitle").textContent = waited < 3 ? "Uploading video…" : "Uploading and analysing ahead…";
+    $("coverBar").style.width = (100 * Math.min(1, s.frontier / d)) + "%";
+    $("coverText").textContent = `Analysed ${s.frontier.toFixed(0)} of ${d.toFixed(0)} s · ${waited.toFixed(0)} s elapsed`;
+    if (ready) {
+      s.started = true; s.startWall = waited;
+      cover(false);
+      $("mDelay").textContent = waited.toFixed(1) + " s";
+      if (!s.incomplete) setPill("live", "Playing");
+      play();
+    }
+  }
+
+  function play() {
+    player.play().catch(() => {
+      player.muted = true;   // browsers allow muted autoplay
+      player.play().then(() => setStatus("Muted so the video could start on its own: unmute in the player."))
+        .catch(() => setStatus("Press ▶ to play (the browser blocked autoplay)."));
+    });
+  }
+
+  function resumeIfReady(s) {
+    if (s.stalled && (s.frontier >= s.duration - 0.01 || s.frontier > player.currentTime + 3)) {
+      s.stalled = false; cover(false); play();
+    }
+  }
+
+  player.addEventListener("timeupdate", () => {
+    const s = st;
+    if (!s || !s.started) return;
+    if (!s.done && s.frontier < s.duration - 0.01 && player.currentTime > s.frontier - 0.3) {
+      player.pause(); s.stalled = true;
+      cover(true, "Analysing…");
+      $("coverText").textContent = `Analysed up to ${s.frontier.toFixed(0)} of ${s.duration.toFixed(0)} s`;
+    }
+    render();
+  });
+  player.addEventListener("seeked", render);
+  player.addEventListener("ended", () => { if (st && st.done && !st.incomplete) setPill("idle", "Done"); });
+
+  function cover(show, title) { $("cover").hidden = !show; if (title) $("coverTitle").textContent = title; }
+
+  $("track").addEventListener("click", (ev) => {
+    const s = st;
+    if (!s || !s.started || !s.duration) return;
+    const box = $("track").getBoundingClientRect();
+    const t = Math.max(0, Math.min(1, (ev.clientX - box.left) / box.width)) * s.duration;
+    player.currentTime = Math.min(t, s.done ? s.duration : Math.max(0, s.frontier - 0.5));
+  });
+
+  function renderTrack(s, seen, now) {
+    const d = s.duration || 0;
+    const pct = (t) => d ? Math.max(0, Math.min(100, 100 * t / d)) : 0;
+    $("processed").style.width = pct(s.frontier) + "%";
+    $("played").style.width = pct(Math.max(0, now)) + "%";
+    $("markers").innerHTML = seen.map(e => `<span class="mk ${esc(e.outcome)}" style="left:${pct(e.t)}%" title="${esc(fmt(e.t))} · ${esc(e.person)} · ${esc(OUT[e.outcome] || e.outcome)}"></span>`).join("");
+  }
+
+  function renderMetrics(s, seen, now) {
+    if (s.duration != null) {
+      $("mAhead").textContent = `${Math.min(s.frontier, s.duration).toFixed(0)}/${s.duration.toFixed(0)} s`;
+      $("mAheadCtx").textContent = s.started && !s.done ? `${Math.max(0, s.frontier - now).toFixed(0)} s ahead of playback` :
+        (s.done ? "complete" : "of the video");
+    }
+    if (!s.perf) return;
+    if (s.kind === "football_juggling") {
+      $("mAtt").textContent = seen.filter(e => e.outcome === "touch").length;
+      $("mMade").textContent = Math.max(0, ...seen.map(e => e.streak || 0));
+      $("mAttCtx").textContent = "all players"; $("mMadeCtx").textContent = "before the ball dropped";
+    } else {
+      const att = seen.length, made = seen.filter(e => e.outcome === "made").length;
+      $("mAtt").textContent = att; $("mMade").textContent = made;
+      $("mAttCtx").textContent = "all players";
+      $("mMadeCtx").textContent = att ? `${Math.round(100 * made / att)}% accuracy` : " ";
+    }
+  }
+
+  function render() {
+    const s = st;
+    if (!s) return;
+    const now = s.started ? player.currentTime : -1;
+    const p = s.perf;
+    const seen = p ? (p.timeline || []).filter(e => e.t <= now + 0.05) : [];
+    renderTrack(s, seen, now);
+    renderMetrics(s, seen, now);
+    if (!p) return;
+    $("perfNote").textContent = p.status === "scored" ? "" : (p.status === "unknown" ? "Unknown: " + (p.reason || "") : (p.reason || "Not applicable"));
+    if (!p.applicable) { $("people").innerHTML = `<div class="empty">${esc(p.reason || "This challenge type is not scored.")}</div>`; return; }
+    const per = {};
+    for (const e of seen) {
+      const x = per[e.person] ||= { attempts: 0, made: 0, touches: 0, streak: 0, best: 0 };
+      if (e.outcome === "touch") { x.touches++; x.best = Math.max(x.best, e.streak || 0); }
+      else { x.attempts++; if (e.outcome === "made") { x.made++; x.streak++; x.best = Math.max(x.best, x.streak); } else x.streak = 0; }
+    }
+    const names = [...new Set(seen.map(e => e.person))]   // only players who have appeared so far
+      .sort((a, b) => (parseInt(a.replace(/\D+/g, "")) || 0) - (parseInt(b.replace(/\D+/g, "")) || 0));
+    const juggling = s.kind === "football_juggling";
+    $("people").innerHTML = names.length ? names.map(n => {
+      const x = per[n] || { attempts: 0, made: 0, touches: 0, best: 0 };
+      const pts = juggling ? x.touches : x.made;
+      const denom = Math.max(x.attempts, s.required || 0);
+      const score = denom ? Math.round(100 * x.made / denom) : 0;
+      const sure = p.status === "scored";
+      const sub = juggling ? `${x.touches} touches`
+        : `${x.made}/${x.attempts} made · best streak ${x.best}`;
+      const sub2 = juggling ? (sure ? "" : "count not validated yet") : `score ${denom ? score : "–"}/100${sure ? "" : " · provisional"}`;
+      const bump = s.shown[n] !== undefined && s.shown[n] !== pts;
+      s.shown[n] = pts;
+      return `<div class="person"><span class="name">${esc(n)}</span>
+        <span class="points"><b class="${bump ? "bump" : ""}">${pts}</b><small>points</small></span>
+        <span class="sub">${esc(sub)}${sub2 ? " · " + esc(sub2) : ""}</span>
+        ${juggling ? "" : `<span class="scorebar${sure ? "" : " provisional"}"><i style="width:${score}%"></i></span>`}</div>`;
+    }).join("")
+      : `<div class="empty">${now < 0 ? "Waiting for playback." : "No points scored yet."}</div>`;
+    $("feed").innerHTML = seen.length ? seen.slice().reverse().map(e =>
+      `<div class="ev" data-t="${e.t}"><span class="t">${esc(fmt(e.t))}</span><span>${esc(e.person)}</span>${badge(e.outcome, OUT[e.outcome] || e.outcome)}</div>`).join("")
+      : '<div class="empty">Events appear here as the video plays.</div>';
+  }
+
+  $("feed").addEventListener("click", (ev) => { const t = ev.target.closest("[data-t]"); if (t) player.currentTime = Math.max(0, Number(t.dataset.t) - 2); });
+  $("rules").addEventListener("click", (ev) => { const t = ev.target.closest("[data-t]"); if (t) { ev.preventDefault(); player.currentTime = Math.max(0, Number(t.dataset.t) - 2); } });
+
+  function renderModules(e) {
+    const m = e.modules, a = (k) => m[k]?.attributes || {}, c = (k) => m[k]?.confidence || {};
+    const tags = (xs) => (xs || []).map(b => `<span class="tag">${esc(b)}</span>`).join("") || '<span class="muted">None seen</span>';
+    const env = a("environment"), ppl = a("people"), act = a("activity"), pb = a("products_brands");
+    const confAct = c("activity").activity;
+    $("modules").innerHTML = `<table class="kv">
+      <tr><td>Environment</td><td>${esc(env.setting)} · ${esc(env.context)}</td></tr>
+      <tr><td>People</td><td>${esc(ppl.participation)}${ppl.count != null ? ` · ${esc(ppl.count)} ${ppl.count === 1 ? "person" : "people"}` : ""}</td></tr>
+      <tr><td>Activity</td><td>${esc(act.activity)}${confAct != null ? ` <span class="conf">confidence ${esc(confAct)}</span>` : ""}</td></tr>
+      <tr><td>Brands</td><td>${tags(pb.brands)}</td></tr>
+      <tr><td>Products</td><td>${tags(pb.products)}</td></tr></table>
+      <p class="muted small" style="margin:10px 0 0">${e.usage.requests} requests · $${e.usage.cost_usd.toFixed(4)}${e.usage.cached_requests ? ` · ${e.usage.cached_requests} from cache` : ""}</p>`;
+  }
+
+  function renderRules() {
+    const r = st && st.rules;
+    if (!r) return;
+    $("overall").innerHTML = r.rules.length ? badge(r.overall, "Overall: " + VERDICT[r.overall]) : "";
+    $("rules").innerHTML = r.rules.length ? r.rules.map(x => {
+      const ev = (x.evidence_seconds || []).map(t => `<a data-t="${t}" href="#">${t.toFixed(1)} s</a>`).join(", ");
+      return `<div class="rule-res">${badge(x.verdict, VERDICT[x.verdict])}<b>${esc(x.text || x.template)}</b>
+        <span class="why">${esc(x.reason)}${ev ? " · at " + ev : ""}</span></div>`;
+    }).join("") : '<div class="empty">No rules selected.</div>';
+  }
+
+  loadVideos();
+})();
+</script>
+</body>
+</html>

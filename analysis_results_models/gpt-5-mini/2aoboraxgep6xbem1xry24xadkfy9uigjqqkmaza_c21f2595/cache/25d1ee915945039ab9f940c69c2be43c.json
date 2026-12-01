@@ -1,0 +1,39 @@
+{
+  "answer": {
+    "is_scoring_attempt": "yes",
+    "last_frame_in_hand_seconds": 13.1,
+    "first_frame_ball_free_seconds": 13.267,
+    "made_missed": "uncertain",
+    "outcome_seconds": null,
+    "outcome_evidence": "Ball is clearly released and travels toward the basket and is visible over the rim area around 14.46–14.60 s, but no frame clearly shows the ball passing through the hoop or a definitive rim/bounce out — outcome not visually confirmed.",
+    "rim_contact_seconds": null,
+    "backboard_contact_seconds": null,
+    "first_ground_contact_seconds": null,
+    "ground_contact_status": "not_in_clip",
+    "confidence": "medium",
+    "reasoning": "Frames show a shooter releasing the ball (last in-hand visible at 13.100 s; ball clearly free by 13.267 s). The ball travels to the hoop and is visible near/above the rim around 14.467–14.600 s, but there is no clear frame showing rim contact, backboard contact, the ball passing through the net, or the ball later on the ground. Therefore this is a scoring attempt but the result is uncertain from the provided frames."
+  },
+  "usage": {
+    "input_tokens_total": 11269,
+    "cached_input_tokens": 0,
+    "cache_write_tokens": null,
+    "output_tokens_total": 1525,
+    "reasoning_tokens": 1280,
+    "modality_input_tokens": null,
+    "raw": {
+      "completion_tokens": 1525,
+      "prompt_tokens": 11269,
+      "total_tokens": 12794,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 1280,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cached_tokens": 0
+      }
+    }
+  }
+}

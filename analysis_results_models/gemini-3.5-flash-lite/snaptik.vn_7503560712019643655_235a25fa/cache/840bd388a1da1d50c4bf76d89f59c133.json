@@ -1,0 +1,52 @@
+{
+  "answer": {
+    "assignments": [
+      {
+        "attempt": 1,
+        "person_id": "person_0",
+        "description": "Person wearing a dark t-shirt, dark shorts over leggings, white socks, and light-colored shoes."
+      },
+      {
+        "attempt": 2,
+        "person_id": "person_0",
+        "description": "Person wearing a dark top, long dark loose trousers, and white and black shoes."
+      },
+      {
+        "attempt": 3,
+        "person_id": "person_0",
+        "description": "Person wearing a dark graphic t-shirt, blue athletic shorts over leggings, white socks, and light-colored sneakers."
+      },
+      {
+        "attempt": 4,
+        "person_id": "person_0",
+        "description": "Person wearing a dark t-shirt, dark shorts, white socks, and white sneakers."
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens_total": 4511,
+    "cached_input_tokens": null,
+    "cache_write_tokens": null,
+    "output_tokens_total": 221,
+    "reasoning_tokens": null,
+    "modality_input_tokens": {
+      "IMAGE": 4320,
+      "TEXT": 191
+    },
+    "raw": {
+      "candidates_token_count": 221,
+      "prompt_token_count": 4511,
+      "prompt_tokens_details": [
+        {
+          "modality": "IMAGE",
+          "token_count": 4320
+        },
+        {
+          "modality": "TEXT",
+          "token_count": 191
+        }
+      ],
+      "total_token_count": 4732
+    }
+  }
+}

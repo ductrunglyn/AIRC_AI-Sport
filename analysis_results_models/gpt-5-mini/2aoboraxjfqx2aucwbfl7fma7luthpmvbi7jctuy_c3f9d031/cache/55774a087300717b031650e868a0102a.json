@@ -1,0 +1,210 @@
+{
+  "prediction_record": {
+    "status": "ok",
+    "prediction": {
+      "video_summary": "[0-15s] Indoor basketball gym. Two distinct jump/shoot attempts are visible: one by the player in green early (~4.5–7.5s) and a second by the player in white later (~12.5–14.5s). [15-28s] Indoor basketball gym. A player in a green Upstate shirt sits near the sideline and takes a short underhand/seat shot; the ball is later visible near the hoop and then outside the rim.",
+      "sport": "basketball",
+      "attempt_count": 3,
+      "shots": [
+        {
+          "event_id": "seg0_00_shot_1",
+          "shooter_id": "P1",
+          "shooter_label": "curly-hair player in green",
+          "attempt_start_seconds": 4.0,
+          "release_seconds": 4.75,
+          "release_basis": "nearest_frame_estimate",
+          "last_frame_in_hand_seconds": 4.5,
+          "first_frame_ball_free_seconds": 5.0,
+          "rim_contact_seconds": null,
+          "backboard_contact_seconds": null,
+          "made_missed": "missed",
+          "outcome_evidence": "Ball seen leaving player's hands between 4.5s and 5.0s, travels toward basket (frames at 6.0–6.5s) then continues past basket and is visible rolling near baseline at 7.5s.",
+          "first_ground_contact_seconds": 7.5,
+          "ground_contact_status": "observed",
+          "shooting_zone": "top_of_key",
+          "evidence_timestamps_seconds": [
+            4.0,
+            4.5,
+            5.0,
+            6.0,
+            6.5,
+            7.0,
+            7.5
+          ],
+          "confidence": "medium",
+          "reasoning": "Player in green is shown in shooting crouch at 4.5s (ball in hands); at 5.0s ball is no longer in his hands and is on an arc toward the basket; by 7.5s the ball is on the floor/rolling — therefore the shot missed the basket and landed out of play.",
+          "release_seconds_model": 5.0,
+          "release_to_ground_seconds": 2.75,
+          "segment_index": 0
+        },
+        {
+          "event_id": "seg0_01_shot_2",
+          "shooter_id": "P2",
+          "shooter_label": "short-haired player in white",
+          "attempt_start_seconds": 12.0,
+          "release_seconds": 12.75,
+          "release_basis": "nearest_frame_estimate",
+          "last_frame_in_hand_seconds": 12.5,
+          "first_frame_ball_free_seconds": 13.0,
+          "rim_contact_seconds": null,
+          "backboard_contact_seconds": null,
+          "made_missed": "made",
+          "outcome_evidence": "Player in white raises and releases (12.5→13.0s); ball seen over the rim at 13.0–13.5s and then below the rim/through hoop at 14.0s; ball later appears on the floor at 14.5s.",
+          "first_ground_contact_seconds": 14.5,
+          "ground_contact_status": "observed",
+          "shooting_zone": "top_of_key",
+          "evidence_timestamps_seconds": [
+            12.0,
+            12.5,
+            13.0,
+            13.5,
+            14.0,
+            14.5
+          ],
+          "confidence": "high",
+          "reasoning": "Release occurs between 12.5s and 13.0s (best estimate 13.0s). The ball trajectory is visible over the rim then below/through the hoop by 14.0s and reaches the floor by 14.5s — supporting a made field goal.",
+          "release_seconds_model": 13.0,
+          "release_to_ground_seconds": 1.75,
+          "segment_index": 0
+        },
+        {
+          "event_id": "seg1_00_shot_1",
+          "shooter_id": "P1",
+          "shooter_label": "P1 (green shirt, seated)",
+          "attempt_start_seconds": 19.5,
+          "release_seconds": 21.0,
+          "release_basis": "nearest_frame_estimate",
+          "last_frame_in_hand_seconds": 20.5,
+          "first_frame_ball_free_seconds": 21.5,
+          "rim_contact_seconds": null,
+          "backboard_contact_seconds": null,
+          "made_missed": "missed",
+          "outcome_evidence": "Ball is visible near/above the hoop at 21.5–22.0s and then clearly outside and below/right of the rim at 22.5s (no frame shows it passing through the hoop).",
+          "first_ground_contact_seconds": null,
+          "ground_contact_status": "not_in_clip",
+          "shooting_zone": "other",
+          "evidence_timestamps_seconds": [
+            19.5,
+            20.0,
+            20.5,
+            21.5,
+            21.5,
+            22.0,
+            22.5,
+            23.0
+          ],
+          "confidence": "medium",
+          "reasoning": "Player P1 is seen preparing while seated (19.5–20.5s). The ball is last seen in his hands at 20.5s and first seen away from him and in the air at 21.5s, so release is estimated at the nearest frame 21.0s. The ball approaches the basket (21.5–22.0s) then appears outside the rim at 22.5s, indicating a miss. The ball is not seen contacting the floor within the provided frames.",
+          "release_seconds_model": 21.0,
+          "release_to_ground_seconds": null,
+          "segment_index": 1
+        }
+      ]
+    },
+    "schema_errors": [],
+    "raw_text": null,
+    "request_id": null,
+    "request_ids": [
+      "req_3835eaae838f4d2699a35a03bd952520",
+      "req_f086046c6d7341f49b9875ae5f78c658"
+    ],
+    "merge": {
+      "dropped_outside_core": 0,
+      "dropped_duplicates": 0
+    },
+    "model_version": "gpt-5-mini-2025-08-07",
+    "finish_reason": "stop"
+  },
+  "usage_record": {
+    "status": "ok",
+    "model_version": "gpt-5-mini-2025-08-07",
+    "requests": 2,
+    "requests_completed": 2,
+    "request_ids": [
+      "req_3835eaae838f4d2699a35a03bd952520",
+      "req_f086046c6d7341f49b9875ae5f78c658"
+    ],
+    "request_id": null,
+    "latency_seconds": 57.071,
+    "attempts": 2,
+    "retry_count": 0,
+    "attempt_errors": [],
+    "possible_duplicate_charge": false,
+    "usage": {
+      "input_tokens_total": 27649,
+      "cached_input_tokens": 0,
+      "cache_write_tokens": null,
+      "output_tokens_total": 4776,
+      "reasoning_tokens": 3520,
+      "modality_input_tokens": null,
+      "raw": {
+        "per_request": [
+          {
+            "completion_tokens": 2770,
+            "prompt_tokens": 15674,
+            "total_tokens": 18444,
+            "completion_tokens_details": {
+              "accepted_prediction_tokens": 0,
+              "audio_tokens": 0,
+              "reasoning_tokens": 1984,
+              "rejected_prediction_tokens": 0
+            },
+            "prompt_tokens_details": {
+              "audio_tokens": 0,
+              "cached_tokens": 0
+            }
+          },
+          {
+            "completion_tokens": 2006,
+            "prompt_tokens": 11975,
+            "total_tokens": 13981,
+            "completion_tokens_details": {
+              "accepted_prediction_tokens": 0,
+              "audio_tokens": 0,
+              "reasoning_tokens": 1536,
+              "rejected_prediction_tokens": 0
+            },
+            "prompt_tokens_details": {
+              "audio_tokens": 0,
+              "cached_tokens": 0
+            }
+          }
+        ]
+      }
+    },
+    "usage_source": "provider_reported",
+    "cost": {
+      "status": "estimated_from_provider_usage",
+      "input_cost_usd": 0.00691225,
+      "output_cost_usd": 0.009552,
+      "total_cost_usd": 0.01646425,
+      "pricing_entry_id": "gpt-5-mini@2026-10",
+      "notes": [
+        "sum of 2 per-request estimates; not an invoice"
+      ]
+    },
+    "segments": [
+      {
+        "index": 0,
+        "core_start": 0.0,
+        "core_end": 15.0,
+        "context_start": 0.0,
+        "context_end": 17.0,
+        "n_frames": 35,
+        "request_id": "req_3835eaae838f4d2699a35a03bd952520"
+      },
+      {
+        "index": 1,
+        "core_start": 15.0,
+        "core_end": 28.4,
+        "context_start": 13.0,
+        "context_end": 28.4,
+        "n_frames": 26,
+        "request_id": "req_f086046c6d7341f49b9875ae5f78c658"
+      }
+    ],
+    "missing_usage_fields": [
+      "modality_input_tokens"
+    ]
+  }
+}

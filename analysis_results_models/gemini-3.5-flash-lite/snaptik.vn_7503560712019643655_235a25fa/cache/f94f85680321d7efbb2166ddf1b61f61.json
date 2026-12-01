@@ -1,0 +1,42 @@
+{
+  "answer": {
+    "is_scoring_attempt": "yes",
+    "last_frame_in_hand_seconds": 11.333,
+    "first_frame_ball_free_seconds": 11.5,
+    "made_missed": "made",
+    "outcome_seconds": 13.167,
+    "outcome_evidence": "The ball passes down cleanly through the hoop and net at 13.167s.",
+    "rim_contact_seconds": 13.0,
+    "backboard_contact_seconds": null,
+    "first_ground_contact_seconds": null,
+    "ground_contact_status": "not_in_clip",
+    "confidence": "high",
+    "reasoning": "Shooter 4 shoots a free throw at approximately 12.00s. The ball leaves the hands between 11.333s and 11.500s, contacts the rim around 13.00s, and goes through the basket net at 13.167s resulting in a made basket."
+  },
+  "usage": {
+    "input_tokens_total": 23330,
+    "cached_input_tokens": null,
+    "cache_write_tokens": null,
+    "output_tokens_total": 255,
+    "reasoning_tokens": null,
+    "modality_input_tokens": {
+      "TEXT": 650,
+      "IMAGE": 22680
+    },
+    "raw": {
+      "candidates_token_count": 255,
+      "prompt_token_count": 23330,
+      "prompt_tokens_details": [
+        {
+          "modality": "TEXT",
+          "token_count": 650
+        },
+        {
+          "modality": "IMAGE",
+          "token_count": 22680
+        }
+      ],
+      "total_token_count": 23585
+    }
+  }
+}

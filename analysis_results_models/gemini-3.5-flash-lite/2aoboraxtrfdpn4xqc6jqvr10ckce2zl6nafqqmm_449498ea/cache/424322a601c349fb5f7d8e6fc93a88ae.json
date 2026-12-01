@@ -1,0 +1,42 @@
+{
+  "answer": {
+    "is_scoring_attempt": "yes",
+    "last_frame_in_hand_seconds": 3.4,
+    "first_frame_ball_free_seconds": 3.533,
+    "made_missed": "missed",
+    "outcome_seconds": 6.267,
+    "outcome_evidence": "The basketball travels towards the basket, misses, and is caught/bounced away without going through the hoop.",
+    "rim_contact_seconds": null,
+    "backboard_contact_seconds": null,
+    "first_ground_contact_seconds": null,
+    "ground_contact_status": "not_in_clip",
+    "confidence": "high",
+    "reasoning": "The player in the gray t-shirt shoots the basketball at around 3.53s. The ball travels toward the basket, completely misses making contact with the rim or backboard, and falls short or wide, resulting in a missed shot."
+  },
+  "usage": {
+    "input_tokens_total": 29278,
+    "cached_input_tokens": null,
+    "cache_write_tokens": null,
+    "output_tokens_total": 226,
+    "reasoning_tokens": null,
+    "modality_input_tokens": {
+      "TEXT": 678,
+      "IMAGE": 28600
+    },
+    "raw": {
+      "candidates_token_count": 226,
+      "prompt_token_count": 29278,
+      "prompt_tokens_details": [
+        {
+          "modality": "TEXT",
+          "token_count": 678
+        },
+        {
+          "modality": "IMAGE",
+          "token_count": 28600
+        }
+      ],
+      "total_token_count": 29504
+    }
+  }
+}

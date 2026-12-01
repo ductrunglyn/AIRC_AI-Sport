@@ -23,6 +23,10 @@ openai = ["openai>=1.100"]
 ui = ["streamlit>=1.40"]
 report = ["reportlab>=4.0", "python-docx>=1.1"]
 dev = ["pytest>=8"]
+# juggling counter: pretrained COCO detector used as is (pulls in torch; not part of `all`)
+juggling = ["ultralytics>=8.3", "matplotlib>=3.8"]
+# AgonUp AI worker: MySQL driver for the backoffice ai_analyses table
+agonup = ["pymysql>=1.1", "openai>=1.100"]
 all = ["bball-bench[gemini,anthropic,openai,ui,report,dev]"]
 
 [tool.setuptools.packages.find]

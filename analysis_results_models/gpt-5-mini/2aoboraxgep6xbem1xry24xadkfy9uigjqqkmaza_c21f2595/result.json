@@ -1,0 +1,130 @@
+{
+  "schema_version": "1.0.0",
+  "status": "ok",
+  "analyzed_at": "2026-11-30T04:39:45+00:00",
+  "video": {
+    "video_id": "2aoboraxgep6xbem1xry24xadkfy9uigjqqkmaza_c21f2595",
+    "source_filename": "2aoboraxgep6xbem1xry24xadkfy9uigjqqkmaza.mp4",
+    "source_sha256": "c21f259529d39691d36d4bbac11a0190cbccc351355173451df5aa67201c0e3c",
+    "duration_seconds": 38.0667,
+    "fps": 30.0,
+    "width": 576,
+    "height": 1024,
+    "total_frames": 1142,
+    "path": "/home/hoangtrung/hdtrungoi/JD26_AI-Sport/videos/Data/2aoboraxgep6xbem1xry24xadkfy9uigjqqkmaza.mp4"
+  },
+  "pipeline": {
+    "provider": "openai",
+    "model": "gpt-5-mini",
+    "prompt": "v1.3+verify-v1+link-v1",
+    "stages": [
+      "detect",
+      "verify",
+      "link"
+    ],
+    "frame_interval_seconds": 0.5,
+    "verify": {
+      "pre_seconds": 0.8,
+      "post_seconds": 3.0,
+      "interval_seconds": 0.15,
+      "max_side": 768
+    }
+  },
+  "sport": "basketball",
+  "summary": "[0-15s] Indoor basketball gym. Multiple players perform shooting actions; two distinct jump/shoot attempts are visible with the ball travelling toward the basket. [15-30s] Indoor basketball practice/drill with multiple players taking jump shots toward the hoop; the frames show at least two distinct shot attempts between 15s and 30s. [30-38s] A young player in a red jersey takes a single jump/standing shot after 30s; the ball travels over the rim, contacts the rim, then falls to the floor visible in the frames.",
+  "attempts": [
+    {
+      "n": 1,
+      "release_seconds": 7.684,
+      "shooter_id": "Lperson_1",
+      "shooter_label": "Red sleeveless top with white logo, black shorts, slim build — shooter in red shirt.",
+      "outcome": "uncertain",
+      "evidence": "Ball seen leaving player's hands between 8.000 and 8.500 (frames at 8.000 and 8.500); ball is visible approaching/at the rim at 9.500 but no frame clearly shows the ball passing through the hoop.",
+      "confidence": "medium",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 2,
+      "release_seconds": 13.183,
+      "shooter_id": "Lperson_2",
+      "shooter_label": "White sleeveless jersey over black undershirt and pink shorts, tall/slim — shooter in white/pink.",
+      "outcome": "uncertain",
+      "evidence": "Shooting motion visible at 13.000–13.500 with ball in hands at 13.500 and ball airborne at 14.000; ball is visible near/at the rim at 15.000 but no frame clearly shows it passing through the hoop or result.",
+      "confidence": "medium",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 3,
+      "release_seconds": 18.816,
+      "shooter_id": "Lperson_3",
+      "shooter_label": "Black tank top with green side stripes and matching black/green shorts, lean build — shooter in black/green.",
+      "outcome": "uncertain",
+      "evidence": "Ball visible in flight at 19.500–20.500 but no frame clearly shows it passing through or hitting the rim/backboard",
+      "confidence": "medium",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 4,
+      "release_seconds": 24.966,
+      "shooter_id": "Lperson_3",
+      "shooter_label": "Same black/green tank and shorts as attempt 3 (visible arm and body) — same shooter as attempt 3.",
+      "outcome": "missed",
+      "evidence": "Ball trajectory visible from 25.033 → 25.800 approaching basket; by 26.233-26.400 the ball is clearly to the right of the rim and does not pass through the hoop, indicating a miss.",
+      "confidence": "high",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 5,
+      "release_seconds": 30.15,
+      "shooter_id": "Lperson_3",
+      "shooter_label": "Partial arm/side visible at left edge matching black/green sleeve/kit — same black/green shooter.",
+      "outcome": "made",
+      "evidence": "Frames from 32.400 to 32.700 show the ball moving through the rim and into the net; at 32.533 the ball is visibly partly through the hoop.",
+      "confidence": "high",
+      "first_ground_contact_seconds": 33.433
+    }
+  ],
+  "outcome_counts": {
+    "uncertain": 3,
+    "missed": 1,
+    "made": 1
+  },
+  "scoreboard": {
+    "Lperson_1": {
+      "label": "Red sleeveless top with white logo, black shorts, slim build — shooter in red shirt.",
+      "attempts": 1,
+      "made": 0,
+      "missed": 0,
+      "uncertain": 1
+    },
+    "Lperson_2": {
+      "label": "White sleeveless jersey over black undershirt and pink shorts, tall/slim — shooter in white/pink.",
+      "attempts": 1,
+      "made": 0,
+      "missed": 0,
+      "uncertain": 1
+    },
+    "Lperson_3": {
+      "label": "Black tank top with green side stripes and matching black/green shorts, lean build — shooter in black/green.",
+      "attempts": 3,
+      "made": 1,
+      "missed": 1,
+      "uncertain": 1
+    }
+  },
+  "winner": null,
+  "usage": {
+    "requests": 9,
+    "input_tokens": 97425,
+    "output_tokens": 16460,
+    "estimated_cost_usd": 0.05727625,
+    "latency_seconds": 117.205,
+    "note": "cost = provider-reported tokens x config/pricing.yaml (estimate, not an invoice)"
+  },
+  "warnings": [],
+  "logs": {
+    "predictions": "analysis_results_models/gpt-5-mini/2aoboraxgep6xbem1xry24xadkfy9uigjqqkmaza_c21f2595/predictions.jsonl",
+    "usage": "analysis_results_models/gpt-5-mini/2aoboraxgep6xbem1xry24xadkfy9uigjqqkmaza_c21f2595/usage.jsonl"
+  },
+  "caveats": "Model output, not ground truth. Benchmark accuracy of this pipeline (13 videos): attempt F1 ~0.96, made/missed ~89%, shooter identity ~90%; per-person winner detection is unreliable."
+}

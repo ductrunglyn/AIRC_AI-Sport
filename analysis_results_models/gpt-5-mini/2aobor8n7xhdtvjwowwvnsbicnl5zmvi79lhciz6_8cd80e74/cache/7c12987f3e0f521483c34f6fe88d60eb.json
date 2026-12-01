@@ -1,0 +1,59 @@
+{
+  "answer": {
+    "assignments": [
+      {
+        "attempt": 1,
+        "person_id": "person_1",
+        "description": "Tall/muscular male in a dark teal/blue fitted shirt and black shorts, neon green shoes, short dark hair (jumping shooter)."
+      },
+      {
+        "attempt": 2,
+        "person_id": "person_2",
+        "description": "Shorter/slimmer male in a loose grey T‑shirt with text on back and black shorts, purple sneakers and white socks (shooting)."
+      },
+      {
+        "attempt": 3,
+        "person_id": "person_1",
+        "description": "Tall/muscular male in a dark teal/blue fitted shirt and black shorts, neon green shoes, short dark hair (jumping shooter)."
+      },
+      {
+        "attempt": 4,
+        "person_id": "person_2",
+        "description": "Shorter/slimmer male in a loose grey T‑shirt with text on back and black shorts, purple sneakers and white socks (shooting)."
+      },
+      {
+        "attempt": 5,
+        "person_id": "person_1",
+        "description": "Tall/muscular male in a dark teal/blue fitted shirt and black shorts, neon green shoes, short dark hair (jumping shooter)."
+      },
+      {
+        "attempt": 6,
+        "person_id": "person_2",
+        "description": "Shorter/slimmer male in a loose grey T‑shirt with text on back and black shorts, purple sneakers and white socks (shooting)."
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens_total": 2702,
+    "cached_input_tokens": 0,
+    "cache_write_tokens": null,
+    "output_tokens_total": 871,
+    "reasoning_tokens": 512,
+    "modality_input_tokens": null,
+    "raw": {
+      "completion_tokens": 871,
+      "prompt_tokens": 2702,
+      "total_tokens": 3573,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 512,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cached_tokens": 0
+      }
+    }
+  }
+}

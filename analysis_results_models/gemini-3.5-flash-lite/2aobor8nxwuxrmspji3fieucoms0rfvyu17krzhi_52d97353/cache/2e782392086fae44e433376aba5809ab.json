@@ -1,0 +1,42 @@
+{
+  "answer": {
+    "is_scoring_attempt": "yes",
+    "last_frame_in_hand_seconds": 13.5,
+    "first_frame_ball_free_seconds": 13.667,
+    "made_missed": "uncertain",
+    "outcome_seconds": null,
+    "outcome_evidence": "The clip ends while the ball is still in flight towards the basket, so the final outcome is not visible.",
+    "rim_contact_seconds": null,
+    "backboard_contact_seconds": null,
+    "first_ground_contact_seconds": null,
+    "ground_contact_status": "not_in_clip",
+    "confidence": "high",
+    "reasoning": "Player 1 performs a jump shot, releasing the basketball around 13.50s-13.67s. The video cuts off while the ball is in mid-air traveling toward the hoop, so neither rim contact nor the final outcome can be observed within the provided frames."
+  },
+  "usage": {
+    "input_tokens_total": 29304,
+    "cached_input_tokens": null,
+    "cache_write_tokens": null,
+    "output_tokens_total": 232,
+    "reasoning_tokens": null,
+    "modality_input_tokens": {
+      "IMAGE": 28600,
+      "TEXT": 704
+    },
+    "raw": {
+      "candidates_token_count": 232,
+      "prompt_token_count": 29304,
+      "prompt_tokens_details": [
+        {
+          "modality": "IMAGE",
+          "token_count": 28600
+        },
+        {
+          "modality": "TEXT",
+          "token_count": 704
+        }
+      ],
+      "total_token_count": 29536
+    }
+  }
+}

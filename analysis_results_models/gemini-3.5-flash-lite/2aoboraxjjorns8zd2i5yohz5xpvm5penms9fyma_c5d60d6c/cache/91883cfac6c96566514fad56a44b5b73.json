@@ -1,0 +1,197 @@
+{
+  "prediction_record": {
+    "status": "ok",
+    "prediction": {
+      "video_summary": "[0-18s] A basketball player takes four consecutive shots in a challenge video, shooting two from closer range and two from the three-point line.",
+      "sport": "basketball",
+      "attempt_count": 4,
+      "shots": [
+        {
+          "event_id": "seg0_00_shot_1",
+          "shooter_id": "P1",
+          "shooter_label": "shooter in black hoodie and pink shorts",
+          "attempt_start_seconds": 0.0,
+          "release_seconds": 0.25,
+          "release_basis": "nearest_frame_estimate",
+          "last_frame_in_hand_seconds": 0.0,
+          "first_frame_ball_free_seconds": 0.5,
+          "rim_contact_seconds": 4.3,
+          "backboard_contact_seconds": null,
+          "made_missed": "made",
+          "outcome_evidence": "The ball passes down through the hoop at t=4.500s.",
+          "first_ground_contact_seconds": null,
+          "ground_contact_status": "not_in_clip",
+          "shooting_zone": "free_throw",
+          "evidence_timestamps_seconds": [
+            0.0,
+            0.5,
+            4.5
+          ],
+          "confidence": "high",
+          "reasoning": "First shot taken from free throw line, ball is released between 0.0s and 0.5s, goes through the hoop at 4.5s.",
+          "release_seconds_model": 0.3,
+          "release_to_ground_seconds": null,
+          "segment_index": 0
+        },
+        {
+          "event_id": "seg0_01_shot_2",
+          "shooter_id": "P1",
+          "shooter_label": "shooter in black hoodie and pink shorts",
+          "attempt_start_seconds": 5.0,
+          "release_seconds": 5.25,
+          "release_basis": "nearest_frame_estimate",
+          "last_frame_in_hand_seconds": 5.0,
+          "first_frame_ball_free_seconds": 5.5,
+          "rim_contact_seconds": null,
+          "backboard_contact_seconds": null,
+          "made_missed": "made",
+          "outcome_evidence": "The ball passes cleanly through the net around t=7.2s.",
+          "first_ground_contact_seconds": null,
+          "ground_contact_status": "not_in_clip",
+          "shooting_zone": "free_throw",
+          "evidence_timestamps_seconds": [
+            5.0,
+            5.5,
+            7.0
+          ],
+          "confidence": "high",
+          "reasoning": "Second shot from free throw line released between 5.0s and 5.5s, made.",
+          "release_seconds_model": 5.3,
+          "release_to_ground_seconds": null,
+          "segment_index": 0
+        },
+        {
+          "event_id": "seg0_02_shot_3",
+          "shooter_id": "P1",
+          "shooter_label": "shooter in black hoodie and pink shorts",
+          "attempt_start_seconds": 10.5,
+          "release_seconds": 10.75,
+          "release_basis": "nearest_frame_estimate",
+          "last_frame_in_hand_seconds": 10.5,
+          "first_frame_ball_free_seconds": 11.0,
+          "rim_contact_seconds": 12.4,
+          "backboard_contact_seconds": null,
+          "made_missed": "made",
+          "outcome_evidence": "Ball passes through the hoop at t=12.500s.",
+          "first_ground_contact_seconds": 13.0,
+          "ground_contact_status": "observed",
+          "shooting_zone": "three_point",
+          "evidence_timestamps_seconds": [
+            10.5,
+            11.0,
+            12.5,
+            13.0
+          ],
+          "confidence": "high",
+          "reasoning": "Third shot taken from behind the three-point arc, released between 10.5s and 11.0s, made.",
+          "release_seconds_model": 10.8,
+          "release_to_ground_seconds": 2.25,
+          "segment_index": 0
+        },
+        {
+          "event_id": "seg0_03_shot_4",
+          "shooter_id": "P1",
+          "shooter_label": "shooter in black hoodie and pink shorts",
+          "attempt_start_seconds": 13.0,
+          "release_seconds": 13.25,
+          "release_basis": "nearest_frame_estimate",
+          "last_frame_in_hand_seconds": 13.0,
+          "first_frame_ball_free_seconds": 13.5,
+          "rim_contact_seconds": null,
+          "backboard_contact_seconds": null,
+          "made_missed": "made",
+          "outcome_evidence": "The ball travels toward the hoop and swishes through.",
+          "first_ground_contact_seconds": null,
+          "ground_contact_status": "not_in_clip",
+          "shooting_zone": "three_point",
+          "evidence_timestamps_seconds": [
+            13.0,
+            13.5,
+            14.0
+          ],
+          "confidence": "high",
+          "reasoning": "Fourth shot from behind the three-point arc, released between 13.0s and 13.5s, made.",
+          "release_seconds_model": 13.2,
+          "release_to_ground_seconds": null,
+          "segment_index": 0
+        }
+      ]
+    },
+    "schema_errors": [],
+    "raw_text": null,
+    "request_id": "UiQNa--NFLbv2roPosLQmAE",
+    "request_ids": [
+      "UiQNa--NFLbv2roPosLQmAE"
+    ],
+    "merge": {
+      "dropped_outside_core": 0,
+      "dropped_duplicates": 0
+    },
+    "model_version": "gemini-3.5-flash-lite",
+    "finish_reason": "STOP"
+  },
+  "usage_record": {
+    "status": "ok",
+    "model_version": "gemini-3.5-flash-lite",
+    "requests": 1,
+    "requests_completed": 1,
+    "request_ids": [
+      "UiQNa--NFLbv2roPosLQmAE"
+    ],
+    "request_id": "UiQNa--NFLbv2roPosLQmAE",
+    "latency_seconds": 7.327,
+    "attempts": 1,
+    "retry_count": 0,
+    "attempt_errors": [],
+    "possible_duplicate_charge": false,
+    "usage": {
+      "input_tokens_total": 37650,
+      "cached_input_tokens": null,
+      "cache_write_tokens": null,
+      "output_tokens_total": 1261,
+      "reasoning_tokens": null,
+      "modality_input_tokens": {
+        "IMAGE": 36300,
+        "TEXT": 1350
+      },
+      "raw": {
+        "candidates_token_count": 1261,
+        "prompt_token_count": 37650,
+        "prompt_tokens_details": [
+          {
+            "modality": "IMAGE",
+            "token_count": 36300
+          },
+          {
+            "modality": "TEXT",
+            "token_count": 1350
+          }
+        ],
+        "total_token_count": 38911
+      }
+    },
+    "usage_source": "provider_reported",
+    "cost": {
+      "status": "estimated_from_provider_usage",
+      "input_cost_usd": 0.011295,
+      "output_cost_usd": 0.0031525,
+      "total_cost_usd": 0.0144475,
+      "pricing_entry_id": "gemini-3.5-flash-lite@2026-10",
+      "notes": [
+        "estimate = provider-reported tokens x configured price; not an invoice"
+      ]
+    },
+    "segments": [
+      {
+        "index": 0,
+        "core_start": 0.0,
+        "core_end": 18.1,
+        "context_start": 0.0,
+        "context_end": 18.1,
+        "n_frames": 33,
+        "request_id": "UiQNa--NFLbv2roPosLQmAE"
+      }
+    ],
+    "missing_usage_fields": []
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "answer": {
+    "is_scoring_attempt": "yes",
+    "last_frame_in_hand_seconds": null,
+    "first_frame_ball_free_seconds": 11.677,
+    "made_missed": "uncertain",
+    "outcome_seconds": null,
+    "outcome_evidence": "Ball is seen in flight past the shooter from 11.677 onward but there is no clear frame showing the ball passing through the hoop or a clear rim bounce/airball. Later a ball appears on the floor (first clearly visible on the floor at 13.174), but the clip does not show the ball definitively going through the net, so the final outcome cannot be confirmed.",
+    "rim_contact_seconds": null,
+    "backboard_contact_seconds": null,
+    "first_ground_contact_seconds": 13.174,
+    "ground_contact_status": "observed",
+    "confidence": "medium",
+    "reasoning": "The player in black with pink shoes performs a shooting motion and a ball is visible in flight near the hoop by 11.677 (closest to the candidate release time 11.73). No frame clearly shows the ball in the shooter's hands, so last_frame_in_hand is not visible. The clip does not show the ball passing through the rim or clear rim/backboard contact; a ball is first clearly on the floor at 13.174, indicating the attempt likely ended before then, but whether it was made is not visually confirmed."
+  },
+  "usage": {
+    "input_tokens_total": 11273,
+    "cached_input_tokens": 0,
+    "cache_write_tokens": null,
+    "output_tokens_total": 2554,
+    "reasoning_tokens": 2240,
+    "modality_input_tokens": null,
+    "raw": {
+      "completion_tokens": 2554,
+      "prompt_tokens": 11273,
+      "total_tokens": 13827,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 2240,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cached_tokens": 0
+      }
+    }
+  }
+}

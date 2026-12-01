@@ -1,0 +1,42 @@
+{
+  "answer": {
+    "assignments": [
+      {
+        "attempt": 1,
+        "person_id": "person_1",
+        "description": "A basketball player wearing a dark blue jersey with the number 23 on the back, performing a slam dunk."
+      },
+      {
+        "attempt": 2,
+        "person_id": "person_2",
+        "description": "A basketball player wearing a white jersey with the number 66 on the back, jumping up to shoot or contest near the rim."
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens_total": 2341,
+    "cached_input_tokens": null,
+    "cache_write_tokens": null,
+    "output_tokens_total": 126,
+    "reasoning_tokens": null,
+    "modality_input_tokens": {
+      "TEXT": 141,
+      "IMAGE": 2200
+    },
+    "raw": {
+      "candidates_token_count": 126,
+      "prompt_token_count": 2341,
+      "prompt_tokens_details": [
+        {
+          "modality": "TEXT",
+          "token_count": 141
+        },
+        {
+          "modality": "IMAGE",
+          "token_count": 2200
+        }
+      ],
+      "total_token_count": 2467
+    }
+  }
+}

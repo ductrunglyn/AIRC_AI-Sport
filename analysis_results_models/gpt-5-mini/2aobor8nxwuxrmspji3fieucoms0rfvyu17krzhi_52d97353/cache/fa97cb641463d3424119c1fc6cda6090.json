@@ -1,0 +1,39 @@
+{
+  "answer": {
+    "is_scoring_attempt": "yes",
+    "last_frame_in_hand_seconds": 1.6,
+    "first_frame_ball_free_seconds": 1.733,
+    "made_missed": "made",
+    "outcome_seconds": 2.333,
+    "outcome_evidence": "At t=2.333s the ball is visible below the rim and clearly entering the net; subsequent frames (2.500s, 2.633s) show the ball descending through the net, indicating it went through the hoop.",
+    "rim_contact_seconds": null,
+    "backboard_contact_seconds": null,
+    "first_ground_contact_seconds": null,
+    "ground_contact_status": "not_in_clip",
+    "confidence": "high",
+    "reasoning": "This is a real scoring attempt: the shooter releases the ball between 1.600s (last frame with ball in hands) and 1.733s (first frame with ball clearly free). The ball is seen passing through the rim/net starting at 2.333s and continues downward in following frames, consistent with a made shot. No clear rim or backboard contact is visible in the available frames, and the ball hitting the ground is not shown."
+  },
+  "usage": {
+    "input_tokens_total": 11264,
+    "cached_input_tokens": 0,
+    "cache_write_tokens": null,
+    "output_tokens_total": 1551,
+    "reasoning_tokens": 1280,
+    "modality_input_tokens": null,
+    "raw": {
+      "completion_tokens": 1551,
+      "prompt_tokens": 11264,
+      "total_tokens": 12815,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 1280,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cached_tokens": 0
+      }
+    }
+  }
+}

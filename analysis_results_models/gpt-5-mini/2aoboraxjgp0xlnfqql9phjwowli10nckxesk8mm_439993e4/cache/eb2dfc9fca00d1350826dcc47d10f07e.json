@@ -1,0 +1,39 @@
+{
+  "answer": {
+    "assignments": [
+      {
+        "attempt": 1,
+        "person_id": "person_1",
+        "description": "Taller male (right), darker skin, short curly hair, wearing turquoise jersey #3, jumping and shooting"
+      },
+      {
+        "attempt": 2,
+        "person_id": "person_1",
+        "description": "Same taller male (right), darker skin, short curly hair, wearing turquoise jersey #3, jumping and shooting"
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens_total": 1002,
+    "cached_input_tokens": 0,
+    "cache_write_tokens": null,
+    "output_tokens_total": 539,
+    "reasoning_tokens": 448,
+    "modality_input_tokens": null,
+    "raw": {
+      "completion_tokens": 539,
+      "prompt_tokens": 1002,
+      "total_tokens": 1541,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 448,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cached_tokens": 0
+      }
+    }
+  }
+}

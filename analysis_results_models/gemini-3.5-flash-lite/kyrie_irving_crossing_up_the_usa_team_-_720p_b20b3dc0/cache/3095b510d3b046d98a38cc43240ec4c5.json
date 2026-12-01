@@ -1,0 +1,145 @@
+{
+  "prediction_record": {
+    "status": "ok",
+    "prediction": {
+      "video_summary": "[0-17s] A basketball player in a blue jersey with number 23 dribbles, drives against defenders, and shoots a successful basket, landing on the floor after the shot.",
+      "sport": "basketball",
+      "attempt_count": 2,
+      "shots": [
+        {
+          "event_id": "seg0_00_shot_1",
+          "shooter_id": "P1",
+          "shooter_label": "Player 23",
+          "attempt_start_seconds": 7.508,
+          "release_seconds": 8.258,
+          "release_basis": "seen_in_frame",
+          "last_frame_in_hand_seconds": 8.008,
+          "first_frame_ball_free_seconds": 8.509,
+          "rim_contact_seconds": null,
+          "backboard_contact_seconds": null,
+          "made_missed": "uncertain",
+          "outcome_evidence": "The ball is shown traveling upwards toward the rim at 8.008s and near the rim at 8.509s, but the clip cuts before the net reaction is fully visible.",
+          "first_ground_contact_seconds": null,
+          "ground_contact_status": "not_in_clip",
+          "shooting_zone": "other",
+          "evidence_timestamps_seconds": [
+            7.508,
+            8.008,
+            8.509
+          ],
+          "confidence": "medium",
+          "reasoning": "Player 23 takes a short jump shot near the basket at around 8.0s.",
+          "release_seconds_model": 8.008,
+          "release_to_ground_seconds": null,
+          "segment_index": 0
+        },
+        {
+          "event_id": "seg0_01_shot_2",
+          "shooter_id": "P1",
+          "shooter_label": "Player 23",
+          "attempt_start_seconds": 11.512,
+          "release_seconds": 12.262,
+          "release_basis": "seen_in_frame",
+          "last_frame_in_hand_seconds": 12.012,
+          "first_frame_ball_free_seconds": 12.513,
+          "rim_contact_seconds": 13.013,
+          "backboard_contact_seconds": null,
+          "made_missed": "made",
+          "outcome_evidence": "The ball travels through the hoop and net at 13.013s to 13.514s.",
+          "first_ground_contact_seconds": 14.014,
+          "ground_contact_status": "observed",
+          "shooting_zone": "other",
+          "evidence_timestamps_seconds": [
+            11.512,
+            12.012,
+            12.513,
+            13.013,
+            13.514,
+            14.014
+          ],
+          "confidence": "high",
+          "reasoning": "Player 23 drives and shoots a jump shot over defenders at 12.012s, which goes cleanly through the net and the player falls to the ground.",
+          "release_seconds_model": 12.012,
+          "release_to_ground_seconds": 1.752,
+          "segment_index": 0
+        }
+      ]
+    },
+    "schema_errors": [],
+    "raw_text": null,
+    "request_id": "xSMNa9_hKbm-vr0PuJyRgQc",
+    "request_ids": [
+      "xSMNa9_hKbm-vr0PuJyRgQc"
+    ],
+    "merge": {
+      "dropped_outside_core": 0,
+      "dropped_duplicates": 0
+    },
+    "model_version": "gemini-3.5-flash-lite",
+    "finish_reason": "STOP"
+  },
+  "usage_record": {
+    "status": "ok",
+    "model_version": "gemini-3.5-flash-lite",
+    "requests": 1,
+    "requests_completed": 1,
+    "request_ids": [
+      "xSMNa9_hKbm-vr0PuJyRgQc"
+    ],
+    "request_id": "xSMNa9_hKbm-vr0PuJyRgQc",
+    "latency_seconds": 5.379,
+    "attempts": 1,
+    "retry_count": 0,
+    "attempt_errors": [],
+    "possible_duplicate_charge": false,
+    "usage": {
+      "input_tokens_total": 39872,
+      "cached_input_tokens": null,
+      "cache_write_tokens": null,
+      "output_tokens_total": 754,
+      "reasoning_tokens": null,
+      "modality_input_tokens": {
+        "TEXT": 1372,
+        "IMAGE": 38500
+      },
+      "raw": {
+        "candidates_token_count": 754,
+        "prompt_token_count": 39872,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 1372
+          },
+          {
+            "modality": "IMAGE",
+            "token_count": 38500
+          }
+        ],
+        "total_token_count": 40626
+      }
+    },
+    "usage_source": "provider_reported",
+    "cost": {
+      "status": "estimated_from_provider_usage",
+      "input_cost_usd": 0.0119616,
+      "output_cost_usd": 0.001885,
+      "total_cost_usd": 0.0138466,
+      "pricing_entry_id": "gemini-3.5-flash-lite@2026-10",
+      "notes": [
+        "estimate = provider-reported tokens x configured price; not an invoice"
+      ]
+    },
+    "segments": [
+      {
+        "index": 0,
+        "core_start": 0.0,
+        "core_end": 17.451,
+        "context_start": 0.0,
+        "context_end": 17.451,
+        "n_frames": 35,
+        "request_id": "xSMNa9_hKbm-vr0PuJyRgQc"
+      }
+    ],
+    "missing_usage_fields": []
+  }
+}

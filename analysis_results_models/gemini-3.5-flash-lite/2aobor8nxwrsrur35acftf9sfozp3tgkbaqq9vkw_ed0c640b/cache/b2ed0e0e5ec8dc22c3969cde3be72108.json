@@ -1,0 +1,47 @@
+{
+  "answer": {
+    "assignments": [
+      {
+        "attempt": 1,
+        "person_id": "p1",
+        "description": "Person wearing a dark basketball jersey with number 85 and black shorts, shooting the ball."
+      },
+      {
+        "attempt": 2,
+        "person_id": "p2",
+        "description": "Person wearing a red and black basketball jersey with black shorts, performing a jump shot."
+      },
+      {
+        "attempt": 3,
+        "person_id": "p3",
+        "description": "Person wearing a black t-shirt and white shorts, shooting a basketball from mid-court."
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens_total": 3466,
+    "cached_input_tokens": null,
+    "cache_write_tokens": null,
+    "output_tokens_total": 160,
+    "reasoning_tokens": null,
+    "modality_input_tokens": {
+      "TEXT": 166,
+      "IMAGE": 3300
+    },
+    "raw": {
+      "candidates_token_count": 160,
+      "prompt_token_count": 3466,
+      "prompt_tokens_details": [
+        {
+          "modality": "TEXT",
+          "token_count": 166
+        },
+        {
+          "modality": "IMAGE",
+          "token_count": 3300
+        }
+      ],
+      "total_token_count": 3626
+    }
+  }
+}

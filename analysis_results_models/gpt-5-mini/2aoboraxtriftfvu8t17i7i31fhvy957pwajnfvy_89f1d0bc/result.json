@@ -1,0 +1,100 @@
+{
+  "schema_version": "1.0.0",
+  "status": "ok",
+  "analyzed_at": "2026-11-30T04:41:44+00:00",
+  "video": {
+    "video_id": "2aoboraxtriftfvu8t17i7i31fhvy957pwajnfvy_89f1d0bc",
+    "source_filename": "2aoboraxtriftfvu8t17i7i31fhvy957pwajnfvy.mp4",
+    "source_sha256": "89f1d0bc5b4e5743c0ff57a27a770257ad7372e630c67f62bac6f54b5250e44a",
+    "duration_seconds": 15.3667,
+    "fps": 30.0,
+    "width": 576,
+    "height": 1024,
+    "total_frames": 461,
+    "path": "/home/hoangtrung/hdtrungoi/JD26_AI-Sport/videos/Data/2aoboraxtriftfvu8t17i7i31fhvy957pwajnfvy.mp4"
+  },
+  "pipeline": {
+    "provider": "openai",
+    "model": "gpt-5-mini",
+    "prompt": "v1.3+verify-v1+link-v1",
+    "stages": [
+      "detect",
+      "verify"
+    ],
+    "frame_interval_seconds": 0.5,
+    "verify": {
+      "pre_seconds": 0.8,
+      "post_seconds": 3.0,
+      "interval_seconds": 0.15,
+      "max_side": 768
+    }
+  },
+  "sport": "basketball",
+  "summary": "[0-15s] Two players on a small outdoor court take consecutive close-range jump/shots toward a single hoop. Two distinct shot attempts are visible: one by the player on the right (~5.5s) that appears to miss/deflect, and one by the player on the left (~7.5s) that goes through the hoop.",
+  "attempts": [
+    {
+      "n": 1,
+      "release_seconds": 5.25,
+      "shooter_id": "P2",
+      "shooter_label": "right player",
+      "outcome": "missed",
+      "evidence": "Ball held in hand at 5.0, seen in the air at 5.5; approaches rim at 6.0-6.5 and then is visible deflected/out to the right by 7.0 — not seen passing through hoop.",
+      "confidence": "medium",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 2,
+      "release_seconds": 7.25,
+      "shooter_id": "P1",
+      "shooter_label": "left player",
+      "outcome": "made",
+      "evidence": "Left player is airborne and the ball is in flight at 7.5; ball is visible above the rim at 8.0-8.5 and clearly seen passing through the hoop/net by 9.0.",
+      "confidence": "high",
+      "first_ground_contact_seconds": null
+    }
+  ],
+  "outcome_counts": {
+    "missed": 1,
+    "made": 1
+  },
+  "scoreboard": {
+    "P2": {
+      "label": "right player",
+      "attempts": 1,
+      "made": 0,
+      "missed": 1,
+      "uncertain": 0
+    },
+    "P1": {
+      "label": "left player",
+      "attempts": 1,
+      "made": 1,
+      "missed": 0,
+      "uncertain": 0
+    }
+  },
+  "winner": null,
+  "usage": {
+    "requests": 3,
+    "input_tokens": null,
+    "output_tokens": null,
+    "estimated_cost_usd": 0.01052175,
+    "latency_seconds": 52.978,
+    "note": "cost = provider-reported tokens x config/pricing.yaml (estimate, not an invoice)"
+  },
+  "warnings": [
+    {
+      "code": "verify_partial",
+      "message": "2/2 attempts could not be verified; their stage-1 values were kept"
+    },
+    {
+      "code": "link_failed",
+      "message": "shooter linking failed; ids are per 15 s segment and may not match across segments (OpenAI API error: Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.)"
+    }
+  ],
+  "logs": {
+    "predictions": "analysis_results_models/gpt-5-mini/2aoboraxtriftfvu8t17i7i31fhvy957pwajnfvy_89f1d0bc/predictions.jsonl",
+    "usage": "analysis_results_models/gpt-5-mini/2aoboraxtriftfvu8t17i7i31fhvy957pwajnfvy_89f1d0bc/usage.jsonl"
+  },
+  "caveats": "Model output, not ground truth. Benchmark accuracy of this pipeline (13 videos): attempt F1 ~0.96, made/missed ~89%, shooter identity ~90%; per-person winner detection is unreliable."
+}

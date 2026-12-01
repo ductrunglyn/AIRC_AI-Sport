@@ -1,0 +1,42 @@
+{
+  "answer": {
+    "is_scoring_attempt": "yes",
+    "last_frame_in_hand_seconds": 6.7,
+    "first_frame_ball_free_seconds": 6.867,
+    "made_missed": "made",
+    "outcome_seconds": 8.067,
+    "outcome_evidence": "The ball passes cleanly through the net and hoop at t=8.067s.",
+    "rim_contact_seconds": null,
+    "backboard_contact_seconds": null,
+    "first_ground_contact_seconds": null,
+    "ground_contact_status": "not_in_clip",
+    "confidence": "high",
+    "reasoning": "The player in the black hoodie and pink shorts gathers and shoots a basketball towards the hoop. The ball leaves the hands between t=6.7s and t=6.867s, travels towards the basket, and goes cleanly through the hoop by t=8.067s."
+  },
+  "usage": {
+    "input_tokens_total": 29279,
+    "cached_input_tokens": null,
+    "cache_write_tokens": null,
+    "output_tokens_total": 233,
+    "reasoning_tokens": null,
+    "modality_input_tokens": {
+      "IMAGE": 28600,
+      "TEXT": 679
+    },
+    "raw": {
+      "candidates_token_count": 233,
+      "prompt_token_count": 29279,
+      "prompt_tokens_details": [
+        {
+          "modality": "IMAGE",
+          "token_count": 28600
+        },
+        {
+          "modality": "TEXT",
+          "token_count": 679
+        }
+      ],
+      "total_token_count": 29512
+    }
+  }
+}

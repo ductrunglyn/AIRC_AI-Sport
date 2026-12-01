@@ -1,0 +1,42 @@
+{
+  "answer": {
+    "is_scoring_attempt": "yes",
+    "last_frame_in_hand_seconds": 2.833,
+    "first_frame_ball_free_seconds": 3.0,
+    "made_missed": "made",
+    "outcome_seconds": 5.1,
+    "outcome_evidence": "The ball passes directly through the hoop and net as the shooter turns around celebrating.",
+    "rim_contact_seconds": null,
+    "backboard_contact_seconds": null,
+    "first_ground_contact_seconds": null,
+    "ground_contact_status": "not_in_clip",
+    "confidence": "high",
+    "reasoning": "The player shoots a basketball towards the hoop at around 2.83-3.00 seconds. The ball travels upwards, drops straight down through the net without touching the rim or backboard, and the player celebrates immediately after."
+  },
+  "usage": {
+    "input_tokens_total": 29277,
+    "cached_input_tokens": null,
+    "cache_write_tokens": null,
+    "output_tokens_total": 215,
+    "reasoning_tokens": null,
+    "modality_input_tokens": {
+      "IMAGE": 28600,
+      "TEXT": 677
+    },
+    "raw": {
+      "candidates_token_count": 215,
+      "prompt_token_count": 29277,
+      "prompt_tokens_details": [
+        {
+          "modality": "IMAGE",
+          "token_count": 28600
+        },
+        {
+          "modality": "TEXT",
+          "token_count": 677
+        }
+      ],
+      "total_token_count": 29492
+    }
+  }
+}

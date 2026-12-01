@@ -1,0 +1,130 @@
+{
+  "schema_version": "1.0.0",
+  "status": "ok",
+  "analyzed_at": "2026-11-30T04:41:15+00:00",
+  "video": {
+    "video_id": "2aoboraxjjorns8zd2i5yohz5xpvm5penms9fyma_c5d60d6c",
+    "source_filename": "2aoboraxjjorns8zd2i5yohz5xpvm5penms9fyma.mp4",
+    "source_sha256": "c5d60d6cca30fe77f9a9b1d680146b853e614c6ed69cde52af08e4e7582f6aeb",
+    "duration_seconds": 18.1,
+    "fps": 30.0,
+    "width": 576,
+    "height": 1024,
+    "total_frames": 543,
+    "path": "/home/hoangtrung/hdtrungoi/JD26_AI-Sport/videos/Data/2aoboraxjjorns8zd2i5yohz5xpvm5penms9fyma.mp4"
+  },
+  "pipeline": {
+    "provider": "openai",
+    "model": "gpt-5-mini",
+    "prompt": "v1.3+verify-v1+link-v1",
+    "stages": [
+      "detect",
+      "verify"
+    ],
+    "frame_interval_seconds": 0.5,
+    "verify": {
+      "pre_seconds": 0.8,
+      "post_seconds": 3.0,
+      "interval_seconds": 0.15,
+      "max_side": 768
+    }
+  },
+  "sport": "basketball",
+  "summary": "[0-18s] Outdoor pickup court. Two players (P1 in camo jacket/pink shorts, P2 in grey top/patterned pants) take multiple shots: several close-range/free-throw style attempts by P1 early, P1 takes a longer jumper/3, P2 takes a close shot/layup, then P1 shoots and celebrates.",
+  "attempts": [
+    {
+      "n": 1,
+      "release_seconds": 0.25,
+      "shooter_id": "P1",
+      "shooter_label": "P1 (camo jacket, pink shorts)",
+      "outcome": "uncertain",
+      "evidence": "Ball is seen above the hoop at 0.5–1.5s but no clear view of ball passing through net or hitting rim; subsequent frames show other ball positions making outcome unclear.",
+      "confidence": "medium",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 2,
+      "release_seconds": 3.25,
+      "shooter_id": "P1",
+      "shooter_label": "P1 (camo jacket, pink shorts)",
+      "outcome": "missed",
+      "evidence": "Ball is visible contacting the rim at 4.5s (frame shows ball at rim) and then retrieved/redirected (seen moving toward the other player), indicating a miss/rebound rather than a clear swish.",
+      "confidence": "medium",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 3,
+      "release_seconds": 6.75,
+      "shooter_id": "P1",
+      "shooter_label": "P1 (camo jacket, pink shorts)",
+      "outcome": "uncertain",
+      "evidence": "P1 releases a longer-distance shot (ball seen high over hoop at 7.0–7.5s) but no clear contact with rim or visible result is shown in later frames.",
+      "confidence": "medium",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 4,
+      "release_seconds": 10.75,
+      "shooter_id": "P2",
+      "shooter_label": "P2 (grey top, patterned pants)",
+      "outcome": "missed",
+      "evidence": "P2's shot is visible in flight at 11.0–12.5s then observed contacting/near the rim around 13.0s and the ball is later seen on the ground at 13.5s, indicating a miss and the ball landing.",
+      "confidence": "high",
+      "first_ground_contact_seconds": 13.5
+    },
+    {
+      "n": 5,
+      "release_seconds": 14.0,
+      "shooter_id": "P1",
+      "shooter_label": "P1 (camo jacket, pink shorts)",
+      "outcome": "uncertain",
+      "evidence": "P1 is seen in shooting/follow-through posture at 13.5–14.0s and the ball is seen in flight near the hoop at 14.5s; P1 then celebrates at 15.0s but there is no clear frame showing the ball passing through the hoop.",
+      "confidence": "medium",
+      "first_ground_contact_seconds": null
+    }
+  ],
+  "outcome_counts": {
+    "uncertain": 3,
+    "missed": 2
+  },
+  "scoreboard": {
+    "P1": {
+      "label": "P1 (camo jacket, pink shorts)",
+      "attempts": 4,
+      "made": 0,
+      "missed": 1,
+      "uncertain": 3
+    },
+    "P2": {
+      "label": "P2 (grey top, patterned pants)",
+      "attempts": 1,
+      "made": 0,
+      "missed": 1,
+      "uncertain": 0
+    }
+  },
+  "winner": null,
+  "usage": {
+    "requests": 6,
+    "input_tokens": null,
+    "output_tokens": null,
+    "estimated_cost_usd": 0.013793,
+    "latency_seconds": 76.528,
+    "note": "cost = provider-reported tokens x config/pricing.yaml (estimate, not an invoice)"
+  },
+  "warnings": [
+    {
+      "code": "verify_partial",
+      "message": "5/5 attempts could not be verified; their stage-1 values were kept"
+    },
+    {
+      "code": "link_failed",
+      "message": "shooter linking failed; ids are per 15 s segment and may not match across segments (OpenAI API error: Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.)"
+    }
+  ],
+  "logs": {
+    "predictions": "analysis_results_models/gpt-5-mini/2aoboraxjjorns8zd2i5yohz5xpvm5penms9fyma_c5d60d6c/predictions.jsonl",
+    "usage": "analysis_results_models/gpt-5-mini/2aoboraxjjorns8zd2i5yohz5xpvm5penms9fyma_c5d60d6c/usage.jsonl"
+  },
+  "caveats": "Model output, not ground truth. Benchmark accuracy of this pipeline (13 videos): attempt F1 ~0.96, made/missed ~89%, shooter identity ~90%; per-person winner detection is unreliable."
+}

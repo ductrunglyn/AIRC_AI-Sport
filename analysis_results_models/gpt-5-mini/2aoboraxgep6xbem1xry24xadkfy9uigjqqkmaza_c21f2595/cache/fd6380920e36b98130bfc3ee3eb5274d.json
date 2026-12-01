@@ -1,0 +1,39 @@
+{
+  "answer": {
+    "is_scoring_attempt": "yes",
+    "last_frame_in_hand_seconds": 18.733,
+    "first_frame_ball_free_seconds": 18.9,
+    "made_missed": "uncertain",
+    "outcome_seconds": null,
+    "outcome_evidence": "Ball follows a clear shot arc from release (18.900 onward) and approaches the rim area between 20.233–20.533 s, but no frame clearly shows the ball passing through the hoop or definitively bouncing out. Therefore the result cannot be confirmed from the provided frames.",
+    "rim_contact_seconds": null,
+    "backboard_contact_seconds": null,
+    "first_ground_contact_seconds": null,
+    "ground_contact_status": "not_in_clip",
+    "confidence": "medium",
+    "reasoning": "Player P1 (#6, black) performs an obvious shooting motion; ball leaves the hand between 18.733 and 18.900 s. The ball is visible above and then near the rim from ~20.100–20.533 s, but there is no frame that clearly shows the ball going through the hoop or definitively hitting the rim/backboard or the floor, so outcome and contact events are uncertain."
+  },
+  "usage": {
+    "input_tokens_total": 11271,
+    "cached_input_tokens": 0,
+    "cache_write_tokens": null,
+    "output_tokens_total": 1486,
+    "reasoning_tokens": 1216,
+    "modality_input_tokens": null,
+    "raw": {
+      "completion_tokens": 1486,
+      "prompt_tokens": 11271,
+      "total_tokens": 12757,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 1216,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cached_tokens": 0
+      }
+    }
+  }
+}

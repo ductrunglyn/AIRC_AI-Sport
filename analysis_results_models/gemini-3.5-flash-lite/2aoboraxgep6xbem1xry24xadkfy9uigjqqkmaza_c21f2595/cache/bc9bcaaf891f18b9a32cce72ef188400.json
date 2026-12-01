@@ -1,0 +1,52 @@
+{
+  "answer": {
+    "assignments": [
+      {
+        "attempt": 1,
+        "person_id": "person_0",
+        "description": "A person wearing a red sleeveless jersey and dark shorts."
+      },
+      {
+        "attempt": 2,
+        "person_id": "person_1",
+        "description": "A person wearing a grey long sleeve top and dark pants, holding a basketball."
+      },
+      {
+        "attempt": 3,
+        "person_id": "person_2",
+        "description": "A person wearing a dark sleeveless top with neon green trim and dark shorts."
+      },
+      {
+        "attempt": 4,
+        "person_id": "person_3",
+        "description": "A person partially visible in the bottom left corner shooting a basketball."
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens_total": 4595,
+    "cached_input_tokens": null,
+    "cache_write_tokens": null,
+    "output_tokens_total": 196,
+    "reasoning_tokens": null,
+    "modality_input_tokens": {
+      "TEXT": 195,
+      "IMAGE": 4400
+    },
+    "raw": {
+      "candidates_token_count": 196,
+      "prompt_token_count": 4595,
+      "prompt_tokens_details": [
+        {
+          "modality": "TEXT",
+          "token_count": 195
+        },
+        {
+          "modality": "IMAGE",
+          "token_count": 4400
+        }
+      ],
+      "total_token_count": 4791
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "answer": {
+    "is_scoring_attempt": "yes",
+    "last_frame_in_hand_seconds": 6.188,
+    "first_frame_ball_free_seconds": 6.337,
+    "made_missed": "made",
+    "outcome_seconds": 7.385,
+    "outcome_evidence": "The ball passes completely through the hoop net downwards.",
+    "rim_contact_seconds": 7.385,
+    "backboard_contact_seconds": null,
+    "first_ground_contact_seconds": null,
+    "ground_contact_status": "not_in_clip",
+    "confidence": "high",
+    "reasoning": "The player in the black shirt takes a clear jump shot at 6.18-6.34s, and the ball goes cleanly through the hoop at 7.38s."
+  },
+  "usage": {
+    "input_tokens_total": 29276,
+    "cached_input_tokens": null,
+    "cache_write_tokens": null,
+    "output_tokens_total": 210,
+    "reasoning_tokens": null,
+    "modality_input_tokens": {
+      "TEXT": 676,
+      "IMAGE": 28600
+    },
+    "raw": {
+      "candidates_token_count": 210,
+      "prompt_token_count": 29276,
+      "prompt_tokens_details": [
+        {
+          "modality": "TEXT",
+          "token_count": 676
+        },
+        {
+          "modality": "IMAGE",
+          "token_count": 28600
+        }
+      ],
+      "total_token_count": 29486
+    }
+  }
+}

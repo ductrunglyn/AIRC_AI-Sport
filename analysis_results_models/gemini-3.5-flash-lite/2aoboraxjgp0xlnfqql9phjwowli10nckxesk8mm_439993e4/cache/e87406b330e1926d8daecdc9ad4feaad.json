@@ -1,0 +1,87 @@
+{
+  "prediction_record": {
+    "status": "ok",
+    "prediction": {
+      "video_summary": "[0-8s] Two players in light blue jerseys are practicing basketball shots in an indoor gym.",
+      "sport": "basketball",
+      "attempt_count": 0,
+      "shots": []
+    },
+    "schema_errors": [],
+    "raw_text": null,
+    "request_id": "PyQNa9TYO57p1e8Pr7eikQo",
+    "request_ids": [
+      "PyQNa9TYO57p1e8Pr7eikQo"
+    ],
+    "merge": {
+      "dropped_outside_core": 0,
+      "dropped_duplicates": 0
+    },
+    "model_version": "gemini-3.5-flash-lite",
+    "finish_reason": "STOP"
+  },
+  "usage_record": {
+    "status": "ok",
+    "model_version": "gemini-3.5-flash-lite",
+    "requests": 1,
+    "requests_completed": 1,
+    "request_ids": [
+      "PyQNa9TYO57p1e8Pr7eikQo"
+    ],
+    "request_id": "PyQNa9TYO57p1e8Pr7eikQo",
+    "latency_seconds": 4.076,
+    "attempts": 1,
+    "retry_count": 0,
+    "attempt_errors": [],
+    "possible_duplicate_charge": false,
+    "usage": {
+      "input_tokens_total": 18764,
+      "cached_input_tokens": null,
+      "cache_write_tokens": null,
+      "output_tokens_total": 50,
+      "reasoning_tokens": null,
+      "modality_input_tokens": {
+        "TEXT": 1164,
+        "IMAGE": 17600
+      },
+      "raw": {
+        "candidates_token_count": 50,
+        "prompt_token_count": 18764,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 1164
+          },
+          {
+            "modality": "IMAGE",
+            "token_count": 17600
+          }
+        ],
+        "total_token_count": 18814
+      }
+    },
+    "usage_source": "provider_reported",
+    "cost": {
+      "status": "estimated_from_provider_usage",
+      "input_cost_usd": 0.0056292,
+      "output_cost_usd": 0.000125,
+      "total_cost_usd": 0.0057542,
+      "pricing_entry_id": "gemini-3.5-flash-lite@2026-10",
+      "notes": [
+        "estimate = provider-reported tokens x configured price; not an invoice"
+      ]
+    },
+    "segments": [
+      {
+        "index": 0,
+        "core_start": 0.0,
+        "core_end": 7.608,
+        "context_start": 0.0,
+        "context_end": 7.608,
+        "n_frames": 16,
+        "request_id": "PyQNa9TYO57p1e8Pr7eikQo"
+      }
+    ],
+    "missing_usage_fields": []
+  }
+}

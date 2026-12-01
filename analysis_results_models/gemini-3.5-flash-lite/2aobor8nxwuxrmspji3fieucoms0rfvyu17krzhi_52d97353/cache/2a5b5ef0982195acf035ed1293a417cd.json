@@ -1,0 +1,42 @@
+{
+  "answer": {
+    "is_scoring_attempt": "yes",
+    "last_frame_in_hand_seconds": 6.8,
+    "first_frame_ball_free_seconds": 6.967,
+    "made_missed": "missed",
+    "outcome_seconds": 8.0,
+    "outcome_evidence": "The ball misses the rim and net entirely, flying past the basket into the background.",
+    "rim_contact_seconds": null,
+    "backboard_contact_seconds": null,
+    "first_ground_contact_seconds": null,
+    "ground_contact_status": "not_in_clip",
+    "confidence": "high",
+    "reasoning": "Player 1 shoots a three-point jump shot at around 6.25 seconds. The ball leaves his hands by 6.967 seconds and travels towards the basket, completely missing the hoop and net at around 8.0 seconds."
+  },
+  "usage": {
+    "input_tokens_total": 29275,
+    "cached_input_tokens": null,
+    "cache_write_tokens": null,
+    "output_tokens_total": 221,
+    "reasoning_tokens": null,
+    "modality_input_tokens": {
+      "IMAGE": 28600,
+      "TEXT": 675
+    },
+    "raw": {
+      "candidates_token_count": 221,
+      "prompt_token_count": 29275,
+      "prompt_tokens_details": [
+        {
+          "modality": "IMAGE",
+          "token_count": 28600
+        },
+        {
+          "modality": "TEXT",
+          "token_count": 675
+        }
+      ],
+      "total_token_count": 29496
+    }
+  }
+}

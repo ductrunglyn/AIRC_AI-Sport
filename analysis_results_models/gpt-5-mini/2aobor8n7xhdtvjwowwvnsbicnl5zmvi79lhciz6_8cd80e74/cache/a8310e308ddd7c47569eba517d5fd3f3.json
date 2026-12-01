@@ -1,0 +1,39 @@
+{
+  "answer": {
+    "is_scoring_attempt": "yes",
+    "last_frame_in_hand_seconds": 19.9,
+    "first_frame_ball_free_seconds": 20.033,
+    "made_missed": "made",
+    "outcome_seconds": 21.4,
+    "outcome_evidence": "Frames at t=21.233–21.533 show the ball descending directly through the hoop area; at t=21.400 the ball is visible at rim/inside the hoop and by t=21.533 it has passed below the rim — consistent with a made shot.",
+    "rim_contact_seconds": null,
+    "backboard_contact_seconds": null,
+    "first_ground_contact_seconds": null,
+    "ground_contact_status": "not_in_clip",
+    "confidence": "high",
+    "reasoning": "Visual sequence shows player (purple shoes) releasing the ball between 19.900 and 20.033 s. The ball travels toward the basket and is seen in the rim region at ~21.233 s, inside/through the hoop by ~21.400–21.533 s with no visible rim or backboard bounce and no subsequent ground contact in the provided frames."
+  },
+  "usage": {
+    "input_tokens_total": 11268,
+    "cached_input_tokens": 0,
+    "cache_write_tokens": null,
+    "output_tokens_total": 1030,
+    "reasoning_tokens": 768,
+    "modality_input_tokens": null,
+    "raw": {
+      "completion_tokens": 1030,
+      "prompt_tokens": 11268,
+      "total_tokens": 12298,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 768,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cached_tokens": 0
+      }
+    }
+  }
+}

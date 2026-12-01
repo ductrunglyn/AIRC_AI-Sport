@@ -1,0 +1,57 @@
+{
+  "answer": {
+    "assignments": [
+      {
+        "attempt": 1,
+        "person_id": "person_0",
+        "description": "A man wearing a blue and yellow basketball jersey with number 30, grey shorts, and white leg compression sleeves."
+      },
+      {
+        "attempt": 2,
+        "person_id": "person_0",
+        "description": "The same person wearing a dark green basketball jersey with number 34, grey shorts, and white leg compression sleeves."
+      },
+      {
+        "attempt": 3,
+        "person_id": "person_0",
+        "description": "The same person wearing a white basketball jersey with number 15, grey shorts, and white leg compression sleeves."
+      },
+      {
+        "attempt": 4,
+        "person_id": "person_0",
+        "description": "The same person wearing a white basketball jersey with number 2, grey shorts, and white leg compression sleeves."
+      },
+      {
+        "attempt": 5,
+        "person_id": "person_0",
+        "description": "The same person wearing a blue and yellow basketball jersey with number 30, grey shorts, and white leg compression sleeves."
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens_total": 5720,
+    "cached_input_tokens": null,
+    "cache_write_tokens": null,
+    "output_tokens_total": 290,
+    "reasoning_tokens": null,
+    "modality_input_tokens": {
+      "TEXT": 220,
+      "IMAGE": 5500
+    },
+    "raw": {
+      "candidates_token_count": 290,
+      "prompt_token_count": 5720,
+      "prompt_tokens_details": [
+        {
+          "modality": "TEXT",
+          "token_count": 220
+        },
+        {
+          "modality": "IMAGE",
+          "token_count": 5500
+        }
+      ],
+      "total_token_count": 6010
+    }
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "schema_version": "1.0.0",
+  "status": "ok",
+  "analyzed_at": "2026-11-30T04:39:09+00:00",
+  "video": {
+    "video_id": "2aoboraxjfqx2aucwbfl7fma7luthpmvbi7jctuy_c3f9d031",
+    "source_filename": "2aoboraxjfqx2aucwbfl7fma7luthpmvbi7jctuy.mp4",
+    "source_sha256": "c3f9d031b52fbde14a64d27401d6d92be924e94ba934d794ae4fa13839c3a6ea",
+    "duration_seconds": 28.4,
+    "fps": 30.0,
+    "width": 576,
+    "height": 1024,
+    "total_frames": 852,
+    "path": "/home/hoangtrung/hdtrungoi/JD26_AI-Sport/videos/Data/2aoboraxjfqx2aucwbfl7fma7luthpmvbi7jctuy.mp4"
+  },
+  "pipeline": {
+    "provider": "openai",
+    "model": "gpt-5-mini",
+    "prompt": "v1.3+verify-v1+link-v1",
+    "stages": [
+      "detect",
+      "verify",
+      "link"
+    ],
+    "frame_interval_seconds": 0.5,
+    "verify": {
+      "pre_seconds": 0.8,
+      "post_seconds": 3.0,
+      "interval_seconds": 0.15,
+      "max_side": 768
+    }
+  },
+  "sport": "basketball",
+  "summary": "[0-15s] Indoor basketball gym. Two distinct jump/shoot attempts are visible: one by the player in green early (~4.5–7.5s) and a second by the player in white later (~12.5–14.5s). [15-28s] Indoor basketball gym. A player in a green Upstate shirt sits near the sideline and takes a short underhand/seat shot; the ball is later visible near the hoop and then outside the rim.",
+  "attempts": [
+    {
+      "n": 1,
+      "release_seconds": 4.633,
+      "shooter_id": "Lperson_1",
+      "shooter_label": "Partially visible right arm/hand at top-right with ball in flight; light-skinned shooter only partially in frame (arm vi",
+      "outcome": "missed",
+      "evidence": "Ball deflects to the right of the rim and travels away from the hoop; subsequent frames (7.10s) show the ball on the floor, confirming the shot did not go in.",
+      "confidence": "medium",
+      "first_ground_contact_seconds": 7.1
+    },
+    {
+      "n": 2,
+      "release_seconds": 12.1,
+      "shooter_id": "Lperson_1",
+      "shooter_label": "Male, short brown hair, white T-shirt, medium build, shooting with both hands (clear rear/side view).",
+      "outcome": "made",
+      "evidence": "Ball is seen entering/inside the rim at t=13.467 and then below the rim at t=13.600–13.900, indicating it passed through the hoop.",
+      "confidence": "high",
+      "first_ground_contact_seconds": 14.067
+    },
+    {
+      "n": 3,
+      "release_seconds": 20.2,
+      "shooter_id": "Lperson_1",
+      "shooter_label": "Lower body partially visible at left (gray shorts, white sneakers) and ball in flight — likely the same shooter as in at",
+      "outcome": "made",
+      "evidence": "Frames at 21.533–21.833 show the ball descending through the rim/net area; at 21.833 the ball is visibly below the rim inside the net path indicating it went through.",
+      "confidence": "medium",
+      "first_ground_contact_seconds": 22.433
+    }
+  ],
+  "outcome_counts": {
+    "missed": 1,
+    "made": 2
+  },
+  "scoreboard": {
+    "Lperson_1": {
+      "label": "Partially visible right arm/hand at top-right with ball in flight; light-skinned shooter only partially in frame (arm vi",
+      "attempts": 3,
+      "made": 2,
+      "missed": 1,
+      "uncertain": 0
+    }
+  },
+  "winner": null,
+  "usage": {
+    "requests": 6,
+    "input_tokens": 62882,
+    "output_tokens": 10458,
+    "estimated_cost_usd": 0.0366365,
+    "latency_seconds": 77.848,
+    "note": "cost = provider-reported tokens x config/pricing.yaml (estimate, not an invoice)"
+  },
+  "warnings": [],
+  "logs": {
+    "predictions": "analysis_results_models/gpt-5-mini/2aoboraxjfqx2aucwbfl7fma7luthpmvbi7jctuy_c3f9d031/predictions.jsonl",
+    "usage": "analysis_results_models/gpt-5-mini/2aoboraxjfqx2aucwbfl7fma7luthpmvbi7jctuy_c3f9d031/usage.jsonl"
+  },
+  "caveats": "Model output, not ground truth. Benchmark accuracy of this pipeline (13 videos): attempt F1 ~0.96, made/missed ~89%, shooter identity ~90%; per-person winner detection is unreliable."
+}

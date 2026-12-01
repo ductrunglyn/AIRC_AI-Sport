@@ -1,0 +1,39 @@
+{
+  "answer": {
+    "is_scoring_attempt": "yes",
+    "last_frame_in_hand_seconds": 15.9,
+    "first_frame_ball_free_seconds": 16.067,
+    "made_missed": "missed",
+    "outcome_seconds": 18.3,
+    "outcome_evidence": "The ball is seen to contact the rim area then travel out to the shooter's right and below the hoop; at 18.300s the ball is clearly below/outside the rim and continuing away from the basket (not passing through).",
+    "rim_contact_seconds": 17.833,
+    "backboard_contact_seconds": null,
+    "first_ground_contact_seconds": null,
+    "ground_contact_status": "not_in_clip",
+    "confidence": "high",
+    "reasoning": "This is a clear shot attempt (jump shot). The ball leaves the hand between 15.900s and 16.067s (first visibly free at 16.067s). It approaches the basket, makes visible contact with the rim around 17.833s, does not appear to hit the backboard, and is seen below/outside the rim by 18.300s so the attempt misses. The clip ends before any ground contact is observed."
+  },
+  "usage": {
+    "input_tokens_total": 11264,
+    "cached_input_tokens": 0,
+    "cache_write_tokens": null,
+    "output_tokens_total": 1522,
+    "reasoning_tokens": 1280,
+    "modality_input_tokens": null,
+    "raw": {
+      "completion_tokens": 1522,
+      "prompt_tokens": 11264,
+      "total_tokens": 12786,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 1280,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cached_tokens": 0
+      }
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "answer": {
+    "is_scoring_attempt": "yes",
+    "last_frame_in_hand_seconds": 1.5,
+    "first_frame_ball_free_seconds": 1.633,
+    "made_missed": "uncertain",
+    "outcome_seconds": null,
+    "outcome_evidence": "The video ends before the ball reaches the hoop or its final landing spot.",
+    "rim_contact_seconds": null,
+    "backboard_contact_seconds": null,
+    "first_ground_contact_seconds": null,
+    "ground_contact_status": "not_in_clip",
+    "confidence": "high",
+    "reasoning": "Player 1 performs a jump shot attempt at the basket, releasing the ball around 1.50s to 1.63s. However, the clip ends while the ball is still in mid-air traveling toward the rim, so the outcome cannot be determined."
+  },
+  "usage": {
+    "input_tokens_total": 29275,
+    "cached_input_tokens": null,
+    "cache_write_tokens": null,
+    "output_tokens_total": 219,
+    "reasoning_tokens": null,
+    "modality_input_tokens": {
+      "IMAGE": 28600,
+      "TEXT": 675
+    },
+    "raw": {
+      "candidates_token_count": 219,
+      "prompt_token_count": 29275,
+      "prompt_tokens_details": [
+        {
+          "modality": "IMAGE",
+          "token_count": 28600
+        },
+        {
+          "modality": "TEXT",
+          "token_count": 675
+        }
+      ],
+      "total_token_count": 29494
+    }
+  }
+}

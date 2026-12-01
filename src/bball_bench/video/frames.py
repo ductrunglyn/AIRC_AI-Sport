@@ -139,6 +139,51 @@ def _read_frames(path: Path, wanted: list[int]) -> dict[int, np.ndarray]:
     return out
 
 
+def can_decode(path: Path) -> bool:
+    """True when OpenCV decodes the first frame (some OpenCV builds cannot decode AV1, for example)."""
+    import cv2
+
+    cap = cv2.VideoCapture(str(path))
+    try:
+        return bool(cap.isOpened() and cap.read()[0])
+    finally:
+        cap.release()
+
+
+def decodable_copy(path: Path, out_dir: Path, name: str, timeout_s: float = 900.0) -> Path:
+    """The video itself when OpenCV can decode it, otherwise an H.264 copy made once with ffmpeg.
+
+    Every frame is kept (`-fps_mode passthrough`), so frame indices and timestamps stay those of the original.
+    The copy is out_dir/<name>.mp4 and is reused. Without ffmpeg, or when ffmpeg fails, the original is returned
+    and the caller reports that no frames could be extracted.
+    """
+    import shutil
+    import subprocess
+
+    path = Path(path)
+    if can_decode(path):
+        return path
+    out = Path(out_dir) / f"{name}.mp4"
+    if out.exists() and can_decode(out):
+        return out
+    if not shutil.which("ffmpeg"):
+        log(logger, logging.WARNING, "OpenCV cannot decode the video and ffmpeg is not installed", video=path.name)
+        return path
+    out.parent.mkdir(parents=True, exist_ok=True)
+    tmp = out.with_suffix(".part.mp4")
+    cmd = ["ffmpeg", "-v", "error", "-y", "-i", str(path), "-map", "0:v:0", "-c:v", "libx264", "-preset", "veryfast",
+           "-crf", "18", "-pix_fmt", "yuv420p", "-fps_mode", "passthrough", "-an", str(tmp)]
+    try:
+        subprocess.run(cmd, check=True, capture_output=True, timeout=timeout_s)
+    except (subprocess.SubprocessError, OSError) as e:
+        tmp.unlink(missing_ok=True)
+        log(logger, logging.WARNING, "ffmpeg could not convert the video", video=path.name, error=type(e).__name__)
+        return path
+    tmp.replace(out)
+    log(logger, logging.INFO, "video converted to H.264 for decoding", video=path.name, copy=out.name)
+    return out
+
+
 def motion_energy(path: Path, fps: float, total_frames: int, scan_interval: float) -> list[tuple[int, float]]:
     """Mean abs difference between consecutive scan frames (32x32 gray). Used only by the experimental mode."""
     idx = uniform_indices(total_frames, fps, scan_interval)

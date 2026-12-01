@@ -1,0 +1,42 @@
+{
+  "answer": {
+    "is_scoring_attempt": "no",
+    "last_frame_in_hand_seconds": null,
+    "first_frame_ball_free_seconds": null,
+    "made_missed": "uncertain",
+    "outcome_seconds": null,
+    "outcome_evidence": "",
+    "rim_contact_seconds": null,
+    "backboard_contact_seconds": null,
+    "first_ground_contact_seconds": null,
+    "ground_contact_status": "not_in_clip",
+    "confidence": "high",
+    "reasoning": "The player in the gray t-shirt is running and dribbling/practicing footwork drills, while another player in a red shirt shoots the basketball at t=13.20s-13.37s. The candidate player (gray t-shirt) is not making a scoring attempt."
+  },
+  "usage": {
+    "input_tokens_total": 29307,
+    "cached_input_tokens": null,
+    "cache_write_tokens": null,
+    "output_tokens_total": 203,
+    "reasoning_tokens": null,
+    "modality_input_tokens": {
+      "IMAGE": 28600,
+      "TEXT": 707
+    },
+    "raw": {
+      "candidates_token_count": 203,
+      "prompt_token_count": 29307,
+      "prompt_tokens_details": [
+        {
+          "modality": "IMAGE",
+          "token_count": 28600
+        },
+        {
+          "modality": "TEXT",
+          "token_count": 707
+        }
+      ],
+      "total_token_count": 29510
+    }
+  }
+}

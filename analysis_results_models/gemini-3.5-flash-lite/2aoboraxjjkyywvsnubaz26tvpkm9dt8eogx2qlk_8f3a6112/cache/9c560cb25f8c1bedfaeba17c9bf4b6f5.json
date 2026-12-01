@@ -1,0 +1,42 @@
+{
+  "answer": {
+    "is_scoring_attempt": "yes",
+    "last_frame_in_hand_seconds": 9.182,
+    "first_frame_ball_free_seconds": 9.331,
+    "made_missed": "made",
+    "outcome_seconds": 10.529,
+    "outcome_evidence": "The ball passes cleanly through the hoop and net at 10.529s.",
+    "rim_contact_seconds": null,
+    "backboard_contact_seconds": null,
+    "first_ground_contact_seconds": null,
+    "ground_contact_status": "not_in_clip",
+    "confidence": "high",
+    "reasoning": "The player in the grey shirt performs a jump shot, releasing the ball around 9.23s. The ball travels toward the basket and clearly goes through the net at 10.529s without touching the rim or backboard."
+  },
+  "usage": {
+    "input_tokens_total": 29292,
+    "cached_input_tokens": null,
+    "cache_write_tokens": null,
+    "output_tokens_total": 226,
+    "reasoning_tokens": null,
+    "modality_input_tokens": {
+      "IMAGE": 28600,
+      "TEXT": 692
+    },
+    "raw": {
+      "candidates_token_count": 226,
+      "prompt_token_count": 29292,
+      "prompt_tokens_details": [
+        {
+          "modality": "IMAGE",
+          "token_count": 28600
+        },
+        {
+          "modality": "TEXT",
+          "token_count": 692
+        }
+      ],
+      "total_token_count": 29518
+    }
+  }
+}

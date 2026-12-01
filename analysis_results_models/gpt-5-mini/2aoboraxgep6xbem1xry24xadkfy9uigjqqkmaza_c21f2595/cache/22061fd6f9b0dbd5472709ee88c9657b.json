@@ -1,0 +1,39 @@
+{
+  "answer": {
+    "is_scoring_attempt": "yes",
+    "last_frame_in_hand_seconds": 7.6,
+    "first_frame_ball_free_seconds": 7.767,
+    "made_missed": "uncertain",
+    "outcome_seconds": null,
+    "outcome_evidence": "Ball follows a clear shot arc from the red-jersey shooter (ball last seen in hand at 7.600s, clearly airborne by 7.767s). The sequence shows the ball approaching the basket and a visible interaction with the rim area around 9.100s, but there is no frame that conclusively shows the ball passing through the hoop or definitively bouncing out.",
+    "rim_contact_seconds": 9.1,
+    "backboard_contact_seconds": null,
+    "first_ground_contact_seconds": null,
+    "ground_contact_status": "not_in_clip",
+    "confidence": "medium",
+    "reasoning": "Frames show a clear shooting motion by the red-jersey shooter with the ball leaving the hand between 7.600s and 7.767s. The ball travels toward the hoop and is visible near/at the rim by 8.967–9.100s, with the first visible rim interaction at 9.100s. The clip does not contain a frame that clearly shows the ball passing through the net or ending on the floor, so the final outcome (made vs missed) cannot be confirmed."
+  },
+  "usage": {
+    "input_tokens_total": 11268,
+    "cached_input_tokens": 0,
+    "cache_write_tokens": null,
+    "output_tokens_total": 1338,
+    "reasoning_tokens": 1024,
+    "modality_input_tokens": null,
+    "raw": {
+      "completion_tokens": 1338,
+      "prompt_tokens": 11268,
+      "total_tokens": 12606,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 1024,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cached_tokens": 0
+      }
+    }
+  }
+}

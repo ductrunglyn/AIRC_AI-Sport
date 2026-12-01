@@ -1,0 +1,42 @@
+{
+  "answer": {
+    "is_scoring_attempt": "yes",
+    "last_frame_in_hand_seconds": 6.5,
+    "first_frame_ball_free_seconds": 6.667,
+    "made_missed": "missed",
+    "outcome_seconds": 8.6,
+    "outcome_evidence": "The ball misses the hoop and falls to the ground behind/beside the backboard support pole as the shooter celebrates.",
+    "rim_contact_seconds": null,
+    "backboard_contact_seconds": null,
+    "first_ground_contact_seconds": null,
+    "ground_contact_status": "not_in_clip",
+    "confidence": "high",
+    "reasoning": "The player in the white shirt and red cap shoots the basketball at t=6.50s - 6.67s. The ball travels upward, peaks, and descends past the hoop, missing it completely, landing on the ground out of sight while the player celebrates."
+  },
+  "usage": {
+    "input_tokens_total": 28169,
+    "cached_input_tokens": null,
+    "cache_write_tokens": null,
+    "output_tokens_total": 233,
+    "reasoning_tokens": null,
+    "modality_input_tokens": {
+      "TEXT": 669,
+      "IMAGE": 27500
+    },
+    "raw": {
+      "candidates_token_count": 233,
+      "prompt_token_count": 28169,
+      "prompt_tokens_details": [
+        {
+          "modality": "TEXT",
+          "token_count": 669
+        },
+        {
+          "modality": "IMAGE",
+          "token_count": 27500
+        }
+      ],
+      "total_token_count": 28402
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "answer": {
+    "is_scoring_attempt": "yes",
+    "last_frame_in_hand_seconds": 13.2,
+    "first_frame_ball_free_seconds": 13.367,
+    "made_missed": "missed",
+    "outcome_seconds": 14.567,
+    "outcome_evidence": "The ball hits the backboard and rim at 14.400s-14.567s and bounces away, failing to go through the hoop.",
+    "rim_contact_seconds": 14.567,
+    "backboard_contact_seconds": 14.4,
+    "first_ground_contact_seconds": null,
+    "ground_contact_status": "not_in_clip",
+    "confidence": "high",
+    "reasoning": "The player in the white jersey shoots the basketball at t=13.200s, releasing it by t=13.367s. The ball travels toward the basket, hits the backboard then rim around 14.400s-14.567s, and misses the shot."
+  },
+  "usage": {
+    "input_tokens_total": 29305,
+    "cached_input_tokens": null,
+    "cache_write_tokens": null,
+    "output_tokens_total": 276,
+    "reasoning_tokens": null,
+    "modality_input_tokens": {
+      "IMAGE": 28600,
+      "TEXT": 705
+    },
+    "raw": {
+      "candidates_token_count": 276,
+      "prompt_token_count": 29305,
+      "prompt_tokens_details": [
+        {
+          "modality": "IMAGE",
+          "token_count": 28600
+        },
+        {
+          "modality": "TEXT",
+          "token_count": 705
+        }
+      ],
+      "total_token_count": 29581
+    }
+  }
+}

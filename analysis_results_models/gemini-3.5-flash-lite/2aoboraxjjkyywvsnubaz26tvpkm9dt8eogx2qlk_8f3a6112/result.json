@@ -1,0 +1,102 @@
+{
+  "schema_version": "1.0.0",
+  "status": "ok",
+  "analyzed_at": "2026-11-30T07:31:55+00:00",
+  "video": {
+    "video_id": "2aoboraxjjkyywvsnubaz26tvpkm9dt8eogx2qlk_8f3a6112",
+    "source_filename": "2aoboraxjjkyywvsnubaz26tvpkm9dt8eogx2qlk.mp4",
+    "source_sha256": "8f3a61125f04d1e85fc1fd529c3f75abcd09c2b3abbe90f36c80855c3caecc13",
+    "duration_seconds": 16.5667,
+    "fps": 20.0402,
+    "width": 480,
+    "height": 854,
+    "total_frames": 332,
+    "path": "/home/hoangtrung/hdtrungoi/JD26_AI-Sport/videos/Data/2aoboraxjjkyywvsnubaz26tvpkm9dt8eogx2qlk.mp4"
+  },
+  "pipeline": {
+    "provider": "gemini",
+    "model": "gemini-3.5-flash-lite",
+    "prompt": "v1.3+verify-v1+link-v1",
+    "stages": [
+      "detect",
+      "verify",
+      "link"
+    ],
+    "frame_interval_seconds": 0.5,
+    "verify": {
+      "pre_seconds": 0.8,
+      "post_seconds": 3.0,
+      "interval_seconds": 0.15,
+      "max_side": 768
+    }
+  },
+  "sport": "basketball",
+  "summary": "[0-17s] Basketball players taking practice jump shots in an indoor gym.",
+  "attempts": [
+    {
+      "n": 1,
+      "release_seconds": 6.262,
+      "shooter_id": "Lperson_1",
+      "shooter_label": "Person wearing a black t-shirt, white shorts with black trim, and pink shoes, shooting a basketball.",
+      "outcome": "made",
+      "evidence": "The ball passes completely through the hoop net downwards.",
+      "confidence": "high",
+      "first_ground_contact_seconds": 8.483
+    },
+    {
+      "n": 2,
+      "release_seconds": 9.256,
+      "shooter_id": "Lperson_2",
+      "shooter_label": "Person wearing a grey t-shirt, black shorts, and orange sneakers, shooting a basketball.",
+      "outcome": "made",
+      "evidence": "The ball passes cleanly through the hoop and net at 10.529s.",
+      "confidence": "high",
+      "first_ground_contact_seconds": 10.978
+    },
+    {
+      "n": 3,
+      "release_seconds": 12.3,
+      "shooter_id": "Lperson_1",
+      "shooter_label": "Person wearing a black t-shirt, white shorts with black trim, and pink shoes, celebrating after a shot.",
+      "outcome": "uncertain",
+      "evidence": "The ball is in flight towards the hoop before camera angle cuts away.",
+      "confidence": "medium",
+      "first_ground_contact_seconds": null
+    }
+  ],
+  "outcome_counts": {
+    "made": 2,
+    "uncertain": 1
+  },
+  "scoreboard": {
+    "Lperson_1": {
+      "label": "Person wearing a black t-shirt, white shorts with black trim, and pink shoes, shooting a basketball.",
+      "attempts": 2,
+      "made": 1,
+      "missed": 0,
+      "uncertain": 1
+    },
+    "Lperson_2": {
+      "label": "Person wearing a grey t-shirt, black shorts, and orange sneakers, shooting a basketball.",
+      "attempts": 1,
+      "made": 1,
+      "missed": 0,
+      "uncertain": 0
+    }
+  },
+  "winner": null,
+  "usage": {
+    "requests": 5,
+    "input_tokens": 125654,
+    "output_tokens": 1819,
+    "estimated_cost_usd": 0.0422437,
+    "latency_seconds": 6.189,
+    "note": "cost = provider-reported tokens x config/pricing.yaml (estimate, not an invoice)"
+  },
+  "warnings": [],
+  "logs": {
+    "predictions": "analysis_results_models/gemini-3.5-flash-lite/2aoboraxjjkyywvsnubaz26tvpkm9dt8eogx2qlk_8f3a6112/predictions.jsonl",
+    "usage": "analysis_results_models/gemini-3.5-flash-lite/2aoboraxjjkyywvsnubaz26tvpkm9dt8eogx2qlk_8f3a6112/usage.jsonl"
+  },
+  "caveats": "Model output, not ground truth. Benchmark accuracy of this pipeline (13 videos): attempt F1 ~0.96, made/missed ~89%, shooter identity ~90%; per-person winner detection is unreliable."
+}

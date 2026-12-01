@@ -1,0 +1,39 @@
+{
+  "answer": {
+    "is_scoring_attempt": "yes",
+    "last_frame_in_hand_seconds": 11.1,
+    "first_frame_ball_free_seconds": 11.4,
+    "made_missed": "uncertain",
+    "outcome_seconds": null,
+    "outcome_evidence": "Ball flight is visible traveling toward the basket (frames 11.400–12.467) and then no ball is visible in subsequent hoop frames (12.600–12.900). The ball is not explicitly seen passing through the rim or clearly bouncing off the rim/backboard in the provided frames.",
+    "rim_contact_seconds": null,
+    "backboard_contact_seconds": null,
+    "first_ground_contact_seconds": null,
+    "ground_contact_status": "not_in_clip",
+    "confidence": "medium",
+    "reasoning": "Player P1 (dark/teal shirt, green shoes) performs a jump shot starting before 11.100s. The ball is clearly in his hands at 11.100s and is clearly free by 11.400s (frames 11.267–11.400 show the release and early flight). The ball travels toward the hoop and is visible near the rim by 12.300–12.467s, but the frames do not show the ball passing through the rim or contacting the rim/backboard. No frame shows the ball on the ground after the attempt. Therefore this is a scoring attempt, but the result (made/missed) and any rim/backboard contact cannot be determined from the clip."
+  },
+  "usage": {
+    "input_tokens_total": 11274,
+    "cached_input_tokens": 0,
+    "cache_write_tokens": null,
+    "output_tokens_total": 1551,
+    "reasoning_tokens": 1216,
+    "modality_input_tokens": null,
+    "raw": {
+      "completion_tokens": 1551,
+      "prompt_tokens": 11274,
+      "total_tokens": 12825,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 1216,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cached_tokens": 0
+      }
+    }
+  }
+}

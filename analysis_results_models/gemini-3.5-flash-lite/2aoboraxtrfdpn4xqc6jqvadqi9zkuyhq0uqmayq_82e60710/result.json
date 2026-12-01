@@ -1,0 +1,115 @@
+{
+  "schema_version": "1.0.0",
+  "status": "ok",
+  "analyzed_at": "2026-11-30T07:31:41+00:00",
+  "video": {
+    "video_id": "2aoboraxtrfdpn4xqc6jqvadqi9zkuyhq0uqmayq_82e60710",
+    "source_filename": "2aoboraxtrfdpn4xqc6jqvadqi9zkuyhq0uqmayq.mp4",
+    "source_sha256": "82e607100ae078b8318b0caa21bf3a23cbba21ff89fb5cf9ba2475accdd7374c",
+    "duration_seconds": 28.8,
+    "fps": 30.0,
+    "width": 576,
+    "height": 1024,
+    "total_frames": 864,
+    "path": "/home/hoangtrung/hdtrungoi/JD26_AI-Sport/videos/Data/2aoboraxtrfdpn4xqc6jqvadqi9zkuyhq0uqmayq.mp4"
+  },
+  "pipeline": {
+    "provider": "gemini",
+    "model": "gemini-3.5-flash-lite",
+    "prompt": "v1.3+verify-v1+link-v1",
+    "stages": [
+      "detect",
+      "verify",
+      "link"
+    ],
+    "frame_interval_seconds": 0.5,
+    "verify": {
+      "pre_seconds": 0.8,
+      "post_seconds": 3.0,
+      "interval_seconds": 0.15,
+      "max_side": 768
+    }
+  },
+  "sport": "basketball",
+  "summary": "[0-15s] A person demonstrates shooting forms impersonating different NBA players (Luka Doncic, Giannis Antetokounmpo, Nikola Jokic) on an indoor basketball court. [15-29s] A man in different basketball jerseys (Jokic, Kawhi, Steph Curry) performs impressions of their shooting forms in a gym.",
+  "attempts": [
+    {
+      "n": 1,
+      "release_seconds": 2.917,
+      "shooter_id": "Lperson_0",
+      "shooter_label": "A man wearing a blue and yellow basketball jersey with number 30, grey shorts, and white leg compression sleeves.",
+      "outcome": "made",
+      "evidence": "The ball passes directly through the hoop and net as the shooter turns around celebrating.",
+      "confidence": "high",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 2,
+      "release_seconds": 8.284,
+      "shooter_id": "Lperson_0",
+      "shooter_label": "The same person wearing a dark green basketball jersey with number 34, grey shorts, and white leg compression sleeves.",
+      "outcome": "missed",
+      "evidence": "The ball falls down out of the rim/net area without going through it after missing the dunk attempt.",
+      "confidence": "high",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 3,
+      "release_seconds": 13.616,
+      "shooter_id": "Lperson_0",
+      "shooter_label": "The same person wearing a white basketball jersey with number 15, grey shorts, and white leg compression sleeves.",
+      "outcome": "made",
+      "evidence": "The ball passes directly down through the net and hoop.",
+      "confidence": "high",
+      "first_ground_contact_seconds": 15.5
+    },
+    {
+      "n": 4,
+      "release_seconds": 19.416,
+      "shooter_id": "Lperson_0",
+      "shooter_label": "The same person wearing a white basketball jersey with number 2, grey shorts, and white leg compression sleeves.",
+      "outcome": "made",
+      "evidence": "The ball passes through the net and hoop smoothly without touching the rim.",
+      "confidence": "high",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 5,
+      "release_seconds": 23.566,
+      "shooter_id": "Lperson_0",
+      "shooter_label": "The same person wearing a blue and yellow basketball jersey with number 30, grey shorts, and white leg compression sleev",
+      "outcome": "made",
+      "evidence": "The ball passes down through the net at 25.300s.",
+      "confidence": "high",
+      "first_ground_contact_seconds": null
+    }
+  ],
+  "outcome_counts": {
+    "made": 4,
+    "missed": 1
+  },
+  "scoreboard": {
+    "Lperson_0": {
+      "label": "A man wearing a blue and yellow basketball jersey with number 30, grey shorts, and white leg compression sleeves.",
+      "attempts": 5,
+      "made": 4,
+      "missed": 1,
+      "uncertain": 0
+    }
+  },
+  "winner": null,
+  "usage": {
+    "requests": 8,
+    "input_tokens": 228638,
+    "output_tokens": 3393,
+    "estimated_cost_usd": 0.0770739,
+    "latency_seconds": 12.878,
+    "note": "cost = provider-reported tokens x config/pricing.yaml (estimate, not an invoice)"
+  },
+  "warnings": [],
+  "logs": {
+    "predictions": "/home/hoangtrung/hdtrungoi/JD26_AI-Sport/analysis_results_models/gemini-3.5-flash-lite/2aoboraxtrfdpn4xqc6jqvadqi9zkuyhq0uqmayq_82e60710/predictions.jsonl",
+    "usage": "/home/hoangtrung/hdtrungoi/JD26_AI-Sport/analysis_results_models/gemini-3.5-flash-lite/2aoboraxtrfdpn4xqc6jqvadqi9zkuyhq0uqmayq_82e60710/usage.jsonl"
+  },
+  "caveats": "Model output, not ground truth. Benchmark accuracy of this pipeline (13 videos): attempt F1 ~0.96, made/missed ~89%, shooter identity ~90%; per-person winner detection is unreliable."
+}

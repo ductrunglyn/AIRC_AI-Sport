@@ -1,0 +1,39 @@
+{
+  "answer": {
+    "is_scoring_attempt": "yes",
+    "last_frame_in_hand_seconds": 30.0,
+    "first_frame_ball_free_seconds": 30.3,
+    "made_missed": "made",
+    "outcome_seconds": 32.533,
+    "outcome_evidence": "Frames from 32.400 to 32.700 show the ball moving through the rim and into the net; at 32.533 the ball is visibly partly through the hoop.",
+    "rim_contact_seconds": null,
+    "backboard_contact_seconds": null,
+    "first_ground_contact_seconds": 33.433,
+    "ground_contact_status": "observed",
+    "confidence": "high",
+    "reasoning": "Shooter (P1) holds the ball through 30.000s and the ball is clearly in flight by 30.300s. The ball travels toward the basket and is seen passing through the rim/net between 32.400–32.700s (first clear partial-through at 32.533s). The ball subsequently falls and is observed contacting the floor around 33.433s. No clear rim or backboard impact is visible."
+  },
+  "usage": {
+    "input_tokens_total": 11264,
+    "cached_input_tokens": 0,
+    "cache_write_tokens": null,
+    "output_tokens_total": 1540,
+    "reasoning_tokens": 1280,
+    "modality_input_tokens": null,
+    "raw": {
+      "completion_tokens": 1540,
+      "prompt_tokens": 11264,
+      "total_tokens": 12804,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 1280,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cached_tokens": 0
+      }
+    }
+  }
+}

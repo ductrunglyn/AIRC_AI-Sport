@@ -1,0 +1,172 @@
+{
+  "prediction_record": {
+    "status": "ok",
+    "prediction": {
+      "video_summary": "[0-17s] Basketball players taking practice jump shots in an indoor gym.",
+      "sport": "basketball",
+      "attempt_count": 3,
+      "shots": [
+        {
+          "event_id": "seg0_00_shot_1",
+          "shooter_id": "P1",
+          "shooter_label": "player in black shirt",
+          "attempt_start_seconds": 5.489,
+          "release_seconds": 6.238,
+          "release_basis": "seen_in_frame",
+          "last_frame_in_hand_seconds": 5.988,
+          "first_frame_ball_free_seconds": 6.487,
+          "rim_contact_seconds": 7.485,
+          "backboard_contact_seconds": null,
+          "made_missed": "made",
+          "outcome_evidence": "The ball passes directly through the hoop net at 7.485s and 7.984s.",
+          "first_ground_contact_seconds": 8.483,
+          "ground_contact_status": "observed",
+          "shooting_zone": "other",
+          "evidence_timestamps_seconds": [
+            5.988,
+            6.487,
+            7.485,
+            7.984,
+            8.483
+          ],
+          "confidence": "high",
+          "reasoning": "Player P1 shoots from mid-range, makes the basket cleanly, and the ball hits the floor afterwards.",
+          "release_seconds_model": 5.988,
+          "release_to_ground_seconds": 2.245,
+          "segment_index": 0
+        },
+        {
+          "event_id": "seg0_01_shot_2",
+          "shooter_id": "P2",
+          "shooter_label": "player in grey shirt",
+          "attempt_start_seconds": 8.483,
+          "release_seconds": 9.232,
+          "release_basis": "seen_in_frame",
+          "last_frame_in_hand_seconds": 8.982,
+          "first_frame_ball_free_seconds": 9.481,
+          "rim_contact_seconds": 10.479,
+          "backboard_contact_seconds": null,
+          "made_missed": "made",
+          "outcome_evidence": "The ball passes through the net at 10.479s.",
+          "first_ground_contact_seconds": 10.978,
+          "ground_contact_status": "observed",
+          "shooting_zone": "three_point",
+          "evidence_timestamps_seconds": [
+            8.982,
+            9.481,
+            10.479,
+            10.978
+          ],
+          "confidence": "high",
+          "reasoning": "Player P2 takes a jump shot from behind the three-point line, scoring cleanly through the net.",
+          "release_seconds_model": 8.982,
+          "release_to_ground_seconds": 1.746,
+          "segment_index": 0
+        },
+        {
+          "event_id": "seg0_02_shot_3",
+          "shooter_id": "P1",
+          "shooter_label": "player in black shirt",
+          "attempt_start_seconds": 11.477,
+          "release_seconds": 12.251,
+          "release_basis": "seen_in_frame",
+          "last_frame_in_hand_seconds": 11.976,
+          "first_frame_ball_free_seconds": 12.525,
+          "rim_contact_seconds": null,
+          "backboard_contact_seconds": null,
+          "made_missed": "uncertain",
+          "outcome_evidence": "The ball is in flight towards the hoop before camera angle cuts away.",
+          "first_ground_contact_seconds": null,
+          "ground_contact_status": "not_in_clip",
+          "shooting_zone": "three_point",
+          "evidence_timestamps_seconds": [
+            11.477,
+            11.976,
+            12.525
+          ],
+          "confidence": "medium",
+          "reasoning": "Player P1 shoots another shot from the three-point line, but the video cuts before the outcome can be verified.",
+          "release_seconds_model": 11.976,
+          "release_to_ground_seconds": null,
+          "segment_index": 0
+        }
+      ]
+    },
+    "schema_errors": [],
+    "raw_text": null,
+    "request_id": "RCQNa_PhAsO91e8PoMiasQ8",
+    "request_ids": [
+      "RCQNa_PhAsO91e8PoMiasQ8"
+    ],
+    "merge": {
+      "dropped_outside_core": 0,
+      "dropped_duplicates": 0
+    },
+    "model_version": "gemini-3.5-flash-lite",
+    "finish_reason": "STOP"
+  },
+  "usage_record": {
+    "status": "ok",
+    "model_version": "gemini-3.5-flash-lite",
+    "requests": 1,
+    "requests_completed": 1,
+    "request_ids": [
+      "RCQNa_PhAsO91e8PoMiasQ8"
+    ],
+    "request_id": "RCQNa_PhAsO91e8PoMiasQ8",
+    "latency_seconds": 6.188,
+    "attempts": 1,
+    "retry_count": 0,
+    "attempt_errors": [],
+    "possible_duplicate_charge": false,
+    "usage": {
+      "input_tokens_total": 34315,
+      "cached_input_tokens": null,
+      "cache_write_tokens": null,
+      "output_tokens_total": 975,
+      "reasoning_tokens": null,
+      "modality_input_tokens": {
+        "IMAGE": 33000,
+        "TEXT": 1315
+      },
+      "raw": {
+        "candidates_token_count": 975,
+        "prompt_token_count": 34315,
+        "prompt_tokens_details": [
+          {
+            "modality": "IMAGE",
+            "token_count": 33000
+          },
+          {
+            "modality": "TEXT",
+            "token_count": 1315
+          }
+        ],
+        "total_token_count": 35290
+      }
+    },
+    "usage_source": "provider_reported",
+    "cost": {
+      "status": "estimated_from_provider_usage",
+      "input_cost_usd": 0.0102945,
+      "output_cost_usd": 0.0024375,
+      "total_cost_usd": 0.012732,
+      "pricing_entry_id": "gemini-3.5-flash-lite@2026-10",
+      "notes": [
+        "estimate = provider-reported tokens x configured price; not an invoice"
+      ]
+    },
+    "segments": [
+      {
+        "index": 0,
+        "core_start": 0.0,
+        "core_end": 16.567,
+        "context_start": 0.0,
+        "context_end": 16.567,
+        "n_frames": 30,
+        "request_id": "RCQNa_PhAsO91e8PoMiasQ8"
+      }
+    ],
+    "missing_usage_fields": []
+  }
+}

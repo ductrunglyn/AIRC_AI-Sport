@@ -1,0 +1,39 @@
+{
+  "answer": {
+    "is_scoring_attempt": "yes",
+    "last_frame_in_hand_seconds": 4.567,
+    "first_frame_ball_free_seconds": 4.7,
+    "made_missed": "missed",
+    "outcome_seconds": 6.5,
+    "outcome_evidence": "Ball deflects to the right of the rim and travels away from the hoop; subsequent frames (7.10s) show the ball on the floor, confirming the shot did not go in.",
+    "rim_contact_seconds": null,
+    "backboard_contact_seconds": null,
+    "first_ground_contact_seconds": 7.1,
+    "ground_contact_status": "observed",
+    "confidence": "high",
+    "reasoning": "The curly-hair player in green clearly performs a shot: last clear frame with the ball in hand is 4.567s and the ball is first clearly free at 4.700s. The ball approaches the basket (5.467–6.200s) but is seen traveling to the right of the rim and away from the hoop rather than passing through it; it is visible on the court at 7.10s. The exact instant of rim vs. backboard contact is not unambiguously visible in the frames, so contact times are left null."
+  },
+  "usage": {
+    "input_tokens_total": 11269,
+    "cached_input_tokens": 0,
+    "cache_write_tokens": null,
+    "output_tokens_total": 1696,
+    "reasoning_tokens": 1408,
+    "modality_input_tokens": null,
+    "raw": {
+      "completion_tokens": 1696,
+      "prompt_tokens": 11269,
+      "total_tokens": 12965,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 1408,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cached_tokens": 0
+      }
+    }
+  }
+}

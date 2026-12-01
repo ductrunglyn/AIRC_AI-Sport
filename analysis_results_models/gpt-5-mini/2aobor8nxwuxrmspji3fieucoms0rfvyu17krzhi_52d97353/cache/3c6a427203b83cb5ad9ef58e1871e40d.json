@@ -1,0 +1,54 @@
+{
+  "answer": {
+    "assignments": [
+      {
+        "attempt": 1,
+        "person_id": "person_1",
+        "description": "Same individual seen from behind: gray sleeveless top, bright blue shorts with white text on left, white socks and black shoes, jumping and releasing shot."
+      },
+      {
+        "attempt": 2,
+        "person_id": "person_1",
+        "description": "Same person (back view): gray sleeveless shirt, blue shorts, mid-air with arms extended in shooting follow-through."
+      },
+      {
+        "attempt": 3,
+        "person_id": "person_1",
+        "description": "Same person: gray top and blue shorts, captured slightly earlier in shot arc with arms raised, back-facing camera."
+      },
+      {
+        "attempt": 4,
+        "person_id": "person_1",
+        "description": "Same individual: gray sleeveless top and blue shorts, in mid-jump with ball above head, consistent footwear and socks."
+      },
+      {
+        "attempt": 5,
+        "person_id": "person_1",
+        "description": "Same person: back view wearing gray top and blue shorts, elevated on toes in shooting motion; identical clothing and build."
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens_total": 2277,
+    "cached_input_tokens": 0,
+    "cache_write_tokens": null,
+    "output_tokens_total": 536,
+    "reasoning_tokens": 256,
+    "modality_input_tokens": null,
+    "raw": {
+      "completion_tokens": 536,
+      "prompt_tokens": 2277,
+      "total_tokens": 2813,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 256,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cached_tokens": 0
+      }
+    }
+  }
+}

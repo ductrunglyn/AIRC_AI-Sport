@@ -1,0 +1,147 @@
+{
+  "prediction_record": {
+    "status": "ok",
+    "prediction": {
+      "video_summary": "[0-8s] Two players on a gym court perform simultaneous jump shots; two basketballs travel toward the hoop and later are on the floor between/behind the players.",
+      "sport": "basketball",
+      "attempt_count": 2,
+      "shots": [
+        {
+          "event_id": "seg0_00_e1",
+          "shooter_id": "P1",
+          "shooter_label": "left player (wearing 3, left side of frame)",
+          "attempt_start_seconds": 2.503,
+          "release_seconds": 3.253,
+          "release_basis": "nearest_frame_estimate",
+          "last_frame_in_hand_seconds": 3.003,
+          "first_frame_ball_free_seconds": 3.504,
+          "rim_contact_seconds": null,
+          "backboard_contact_seconds": null,
+          "made_missed": "missed",
+          "outcome_evidence": "Ball is seen mid-air (3.504–4.505) and later visible near the floor between players (5.506), no frame shows the ball passing through the hoop.",
+          "first_ground_contact_seconds": 5.506,
+          "ground_contact_status": "observed",
+          "shooting_zone": "top_of_key",
+          "evidence_timestamps_seconds": [
+            2.503,
+            3.003,
+            3.504,
+            4.004,
+            4.505,
+            5.506
+          ],
+          "confidence": "medium",
+          "reasoning": "Player on left raises and shoots between 3.003 and 3.504 (ball first seen free at 3.504). The ball remains in view and is later seen near/at the floor by 5.506; no evidence of a made basket (no ball through rim/net).",
+          "release_seconds_model": 3.504,
+          "release_to_ground_seconds": 2.253,
+          "segment_index": 0
+        },
+        {
+          "event_id": "seg0_01_e2",
+          "shooter_id": "P2",
+          "shooter_label": "right player (wearing 3, right side of frame)",
+          "attempt_start_seconds": 2.503,
+          "release_seconds": 3.253,
+          "release_basis": "nearest_frame_estimate",
+          "last_frame_in_hand_seconds": 3.003,
+          "first_frame_ball_free_seconds": 3.504,
+          "rim_contact_seconds": null,
+          "backboard_contact_seconds": null,
+          "made_missed": "missed",
+          "outcome_evidence": "Ball is seen mid-air after 3.504 and later visible near the floor between players (5.506); no frame shows it scoring.",
+          "first_ground_contact_seconds": 5.506,
+          "ground_contact_status": "observed",
+          "shooting_zone": "top_of_key",
+          "evidence_timestamps_seconds": [
+            2.503,
+            3.003,
+            3.504,
+            4.004,
+            4.505,
+            5.506
+          ],
+          "confidence": "medium",
+          "reasoning": "Right player performs a jump shot between 3.003 and 3.504 (ball first seen free at 3.504). The ball is later on/near the court by 5.506. No visual evidence of the ball passing through the hoop.",
+          "release_seconds_model": 3.504,
+          "release_to_ground_seconds": 2.253,
+          "segment_index": 0
+        }
+      ]
+    },
+    "schema_errors": [],
+    "raw_text": null,
+    "request_id": "req_c17cf93e1c40447f97deeb379c52519f",
+    "request_ids": [
+      "req_c17cf93e1c40447f97deeb379c52519f"
+    ],
+    "merge": {
+      "dropped_outside_core": 0,
+      "dropped_duplicates": 0
+    },
+    "model_version": "gpt-5-mini-2025-08-07",
+    "finish_reason": "stop"
+  },
+  "usage_record": {
+    "status": "ok",
+    "model_version": "gpt-5-mini-2025-08-07",
+    "requests": 1,
+    "requests_completed": 1,
+    "request_ids": [
+      "req_c17cf93e1c40447f97deeb379c52519f"
+    ],
+    "request_id": "req_c17cf93e1c40447f97deeb379c52519f",
+    "latency_seconds": 31.925,
+    "attempts": 1,
+    "retry_count": 0,
+    "attempt_errors": [],
+    "possible_duplicate_charge": false,
+    "usage": {
+      "input_tokens_total": 7865,
+      "cached_input_tokens": 0,
+      "cache_write_tokens": null,
+      "output_tokens_total": 3336,
+      "reasoning_tokens": 2624,
+      "modality_input_tokens": null,
+      "raw": {
+        "completion_tokens": 3336,
+        "prompt_tokens": 7865,
+        "total_tokens": 11201,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 2624,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cached_tokens": 0
+        }
+      }
+    },
+    "usage_source": "provider_reported",
+    "cost": {
+      "status": "estimated_from_provider_usage",
+      "input_cost_usd": 0.00196625,
+      "output_cost_usd": 0.006672,
+      "total_cost_usd": 0.00863825,
+      "pricing_entry_id": "gpt-5-mini@2026-10",
+      "notes": [
+        "estimate = provider-reported tokens x configured price; not an invoice"
+      ]
+    },
+    "segments": [
+      {
+        "index": 0,
+        "core_start": 0.0,
+        "core_end": 7.608,
+        "context_start": 0.0,
+        "context_end": 7.608,
+        "n_frames": 16,
+        "request_id": "req_c17cf93e1c40447f97deeb379c52519f"
+      }
+    ],
+    "missing_usage_fields": [
+      "modality_input_tokens"
+    ]
+  }
+}

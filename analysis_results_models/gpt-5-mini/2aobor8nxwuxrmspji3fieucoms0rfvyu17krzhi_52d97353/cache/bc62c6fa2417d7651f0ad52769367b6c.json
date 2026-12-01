@@ -1,0 +1,39 @@
+{
+  "answer": {
+    "is_scoring_attempt": "yes",
+    "last_frame_in_hand_seconds": 10.4,
+    "first_frame_ball_free_seconds": 10.533,
+    "made_missed": "made",
+    "outcome_seconds": 11.6,
+    "outcome_evidence": "At t=11.600 the ball is visible at rim level and already entering the net; subsequent frames (t=11.767, t=11.900) show the ball/ net interaction consistent with the ball passing through the hoop.",
+    "rim_contact_seconds": null,
+    "backboard_contact_seconds": null,
+    "first_ground_contact_seconds": null,
+    "ground_contact_status": "not_in_clip",
+    "confidence": "high",
+    "reasoning": "Player jumps and releases the ball between t=10.400 and t=10.533 (ball clearly separated from hands by 10.533). The ball travels toward the basket and is seen entering the rim/net area at t=11.600 with follow-up frames showing the ball passing through the net — clear evidence of a made shot. No visible backboard contact or ground contact in the provided frames."
+  },
+  "usage": {
+    "input_tokens_total": 11264,
+    "cached_input_tokens": 0,
+    "cache_write_tokens": null,
+    "output_tokens_total": 1348,
+    "reasoning_tokens": 1088,
+    "modality_input_tokens": null,
+    "raw": {
+      "completion_tokens": 1348,
+      "prompt_tokens": 11264,
+      "total_tokens": 12612,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 1088,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cached_tokens": 0
+      }
+    }
+  }
+}

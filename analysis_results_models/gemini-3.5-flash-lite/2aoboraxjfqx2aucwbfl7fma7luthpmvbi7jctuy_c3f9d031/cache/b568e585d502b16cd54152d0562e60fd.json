@@ -1,0 +1,42 @@
+{
+  "answer": {
+    "is_scoring_attempt": "yes",
+    "last_frame_in_hand_seconds": 4.467,
+    "first_frame_ball_free_seconds": 4.6,
+    "made_missed": "made",
+    "outcome_seconds": 5.967,
+    "outcome_evidence": "The ball passes cleanly through the net and hoop at t=5.967 s.",
+    "rim_contact_seconds": null,
+    "backboard_contact_seconds": null,
+    "first_ground_contact_seconds": null,
+    "ground_contact_status": "not_in_clip",
+    "confidence": "high",
+    "reasoning": "The player in the green long sleeve shirt takes a jump shot at around 4.50 seconds. The ball leaves his hands between 4.467s and 4.600s, travels towards the basket, and goes directly through the hoop at 5.967s without touching the rim or backboard."
+  },
+  "usage": {
+    "input_tokens_total": 29278,
+    "cached_input_tokens": null,
+    "cache_write_tokens": null,
+    "output_tokens_total": 242,
+    "reasoning_tokens": null,
+    "modality_input_tokens": {
+      "IMAGE": 28600,
+      "TEXT": 678
+    },
+    "raw": {
+      "candidates_token_count": 242,
+      "prompt_token_count": 29278,
+      "prompt_tokens_details": [
+        {
+          "modality": "IMAGE",
+          "token_count": 28600
+        },
+        {
+          "modality": "TEXT",
+          "token_count": 678
+        }
+      ],
+      "total_token_count": 29520
+    }
+  }
+}

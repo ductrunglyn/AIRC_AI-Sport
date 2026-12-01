@@ -1,0 +1,39 @@
+{
+  "answer": {
+    "is_scoring_attempt": "yes",
+    "last_frame_in_hand_seconds": 4.933,
+    "first_frame_ball_free_seconds": 5.1,
+    "made_missed": "uncertain",
+    "outcome_seconds": null,
+    "outcome_evidence": "Ball trajectory toward the basket is visible from 5.100 onward and the ball is seen approaching the hoop between ~5.567–6.167, but no frame clearly shows the ball passing through the net or definitively bouncing off the rim/backboard. The clip does not show a clear made or missed outcome.",
+    "rim_contact_seconds": null,
+    "backboard_contact_seconds": null,
+    "first_ground_contact_seconds": null,
+    "ground_contact_status": "not_in_clip",
+    "confidence": "medium",
+    "reasoning": "Player in red/navy (right wing) jumps and releases the ball between 4.933 and 5.100 (4.933 shows ball in hand; 5.100 shows ball clearly in flight). The ball travels toward the hoop and is visible near the rim area from about 5.567 to 6.167, but none of the provided frames clearly show the ball going through the basket or definitively contacting rim/backboard. No frame shows the ball on the ground after the attempt."
+  },
+  "usage": {
+    "input_tokens_total": 11273,
+    "cached_input_tokens": 0,
+    "cache_write_tokens": null,
+    "output_tokens_total": 1477,
+    "reasoning_tokens": 1216,
+    "modality_input_tokens": null,
+    "raw": {
+      "completion_tokens": 1477,
+      "prompt_tokens": 11273,
+      "total_tokens": 12750,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 1216,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cached_tokens": 0
+      }
+    }
+  }
+}

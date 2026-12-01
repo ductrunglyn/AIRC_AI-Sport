@@ -69,6 +69,8 @@ def main() -> int:
     ap.add_argument("--videos", nargs="*", help="only these video_ids")
     ap.add_argument("--tolerance", type=float, default=1.0)
     ap.add_argument("--jobs", type=int, default=3, help="videos analyzed in parallel")
+    ap.add_argument("--out-root", type=Path, default=OUT_ROOT,
+                    help="where per-video results and the summary go (use a separate folder per model)")
     ap.add_argument("--dry-run", action="store_true")
     ap.add_argument("--yes", action="store_true", help="do not ask for confirmation")
     args = ap.parse_args()
@@ -97,7 +99,7 @@ def main() -> int:
             print("Configuration error: " + "; ".join(problems))
             return 2
 
-    out_dirs = {vid: OUT_ROOT / video_entry(p)["video_id"] for vid, p in paths.items()}
+    out_dirs = {vid: args.out_root / video_entry(p)["video_id"] for vid, p in paths.items()}
     plans = {vid: analyze_video(paths[vid], settings, out_dirs[vid], interval=args.interval, dry_run=True)["plan"]
              for vid in paths}
     est = sum(p["heuristic_total_cost_usd"] or 0 for p in plans.values())
@@ -165,8 +167,8 @@ def main() -> int:
                "tolerance": args.tolerance, "videos_ok": sorted(results), "errors": errors, "wall_seconds": wall,
                "total_cost_usd": total_cost, "overall": o, "per_video": d["per_video"],
                "sport_identification": d["sport_identification"], "per_person_summary": d["per_person_summary"]}
-    write_json_atomic(OUT_ROOT / f"eval_summary_{args.split}.json", summary)
-    print(f"saved: {OUT_ROOT / f'eval_summary_{args.split}.json'}")
+    write_json_atomic(args.out_root / f"eval_summary_{args.split}.json", summary)
+    print(f"saved: {args.out_root / f'eval_summary_{args.split}.json'}")
     return 1 if errors else 0
 
 

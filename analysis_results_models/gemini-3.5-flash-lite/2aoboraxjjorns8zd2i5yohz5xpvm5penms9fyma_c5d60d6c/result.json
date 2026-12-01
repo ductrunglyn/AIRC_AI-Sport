@@ -1,0 +1,104 @@
+{
+  "schema_version": "1.0.0",
+  "status": "ok",
+  "analyzed_at": "2026-11-30T07:31:55+00:00",
+  "video": {
+    "video_id": "2aoboraxjjorns8zd2i5yohz5xpvm5penms9fyma_c5d60d6c",
+    "source_filename": "2aoboraxjjorns8zd2i5yohz5xpvm5penms9fyma.mp4",
+    "source_sha256": "c5d60d6cca30fe77f9a9b1d680146b853e614c6ed69cde52af08e4e7582f6aeb",
+    "duration_seconds": 18.1,
+    "fps": 30.0,
+    "width": 576,
+    "height": 1024,
+    "total_frames": 543,
+    "path": "/home/hoangtrung/hdtrungoi/JD26_AI-Sport/videos/Data/2aoboraxjjorns8zd2i5yohz5xpvm5penms9fyma.mp4"
+  },
+  "pipeline": {
+    "provider": "gemini",
+    "model": "gemini-3.5-flash-lite",
+    "prompt": "v1.3+verify-v1+link-v1",
+    "stages": [
+      "detect",
+      "verify",
+      "link"
+    ],
+    "frame_interval_seconds": 0.5,
+    "verify": {
+      "pre_seconds": 0.8,
+      "post_seconds": 3.0,
+      "interval_seconds": 0.15,
+      "max_side": 768
+    }
+  },
+  "sport": "basketball",
+  "summary": "[0-18s] A basketball player takes four consecutive shots in a challenge video, shooting two from closer range and two from the three-point line.",
+  "attempts": [
+    {
+      "n": 1,
+      "release_seconds": 0.216,
+      "shooter_id": "Lp1",
+      "shooter_label": "Person wearing a black and camouflage hoodie, bright pink shorts, and a black baseball cap shooting a basketball.",
+      "outcome": "made",
+      "evidence": "The ball leaves the hands and immediately passes directly through the hoop into the net.",
+      "confidence": "high",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 2,
+      "release_seconds": 5.25,
+      "shooter_id": "Lp1",
+      "shooter_label": "Person wearing a black and camouflage hoodie, bright pink shorts, and a black baseball cap shooting a basketball.",
+      "outcome": "made",
+      "evidence": "The ball passes cleanly through the net and hoop at t=8.067s.",
+      "confidence": "high",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 3,
+      "release_seconds": 10.934,
+      "shooter_id": "Lp1",
+      "shooter_label": "Person wearing a black and camouflage hoodie, bright pink shorts, and a black baseball cap shooting a basketball.",
+      "outcome": "made",
+      "evidence": "The ball passes through the hoop net from above.",
+      "confidence": "high",
+      "first_ground_contact_seconds": 12.967
+    },
+    {
+      "n": 4,
+      "release_seconds": 13.284,
+      "shooter_id": "Lp1",
+      "shooter_label": "Person wearing a black and camouflage hoodie, bright pink shorts, and a black baseball cap shooting a basketball.",
+      "outcome": "made",
+      "evidence": "The ball travels toward the hoop and swishes through.",
+      "confidence": "high",
+      "first_ground_contact_seconds": null
+    }
+  ],
+  "outcome_counts": {
+    "made": 4
+  },
+  "scoreboard": {
+    "Lp1": {
+      "label": "Person wearing a black and camouflage hoodie, bright pink shorts, and a black baseball cap shooting a basketball.",
+      "attempts": 4,
+      "made": 4,
+      "missed": 0,
+      "uncertain": 0
+    }
+  },
+  "winner": null,
+  "usage": {
+    "requests": 6,
+    "input_tokens": 154975,
+    "output_tokens": 2399,
+    "estimated_cost_usd": 0.05249,
+    "latency_seconds": 7.328,
+    "note": "cost = provider-reported tokens x config/pricing.yaml (estimate, not an invoice)"
+  },
+  "warnings": [],
+  "logs": {
+    "predictions": "analysis_results_models/gemini-3.5-flash-lite/2aoboraxjjorns8zd2i5yohz5xpvm5penms9fyma_c5d60d6c/predictions.jsonl",
+    "usage": "analysis_results_models/gemini-3.5-flash-lite/2aoboraxjjorns8zd2i5yohz5xpvm5penms9fyma_c5d60d6c/usage.jsonl"
+  },
+  "caveats": "Model output, not ground truth. Benchmark accuracy of this pipeline (13 videos): attempt F1 ~0.96, made/missed ~89%, shooter identity ~90%; per-person winner detection is unreliable."
+}

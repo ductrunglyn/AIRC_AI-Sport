@@ -1,0 +1,199 @@
+{
+  "prediction_record": {
+    "status": "ok",
+    "prediction": {
+      "video_summary": "[0-15s] A compilation of basketball shooting drills where different players take jump shots on an outdoor court at night. [15-22s] Players play pickup basketball on an outdoor court at night.",
+      "sport": "basketball",
+      "attempt_count": 3,
+      "shots": [
+        {
+          "event_id": "seg0_02_shot_3",
+          "shooter_id": "P3",
+          "shooter_label": "Player in black jersey",
+          "attempt_start_seconds": null,
+          "release_seconds": 0.0,
+          "release_basis": "nearest_frame_estimate",
+          "last_frame_in_hand_seconds": null,
+          "first_frame_ball_free_seconds": 0.0,
+          "rim_contact_seconds": null,
+          "backboard_contact_seconds": null,
+          "made_missed": "uncertain",
+          "outcome_evidence": "The video starts with the ball already in flight or just released; the final outcome is cut off before landing.",
+          "first_ground_contact_seconds": null,
+          "ground_contact_status": "not_in_clip",
+          "shooting_zone": "three_point",
+          "evidence_timestamps_seconds": [
+            0.0,
+            0.5
+          ],
+          "confidence": "medium",
+          "reasoning": "A shot is already in progress at the very beginning of the video at t=0.0s.",
+          "release_to_ground_seconds": null,
+          "segment_index": 0
+        },
+        {
+          "event_id": "seg0_00_shot_1",
+          "shooter_id": "P1",
+          "shooter_label": "Player in red/black jersey (#85)",
+          "attempt_start_seconds": 4.5,
+          "release_seconds": 4.75,
+          "release_basis": "seen_in_frame",
+          "last_frame_in_hand_seconds": 4.5,
+          "first_frame_ball_free_seconds": 5.0,
+          "rim_contact_seconds": 6.0,
+          "backboard_contact_seconds": null,
+          "made_missed": "missed",
+          "outcome_evidence": "The ball hits the front/side of the rim and misses at t=6.000s.",
+          "first_ground_contact_seconds": null,
+          "ground_contact_status": "not_in_clip",
+          "shooting_zone": "three_point",
+          "evidence_timestamps_seconds": [
+            4.5,
+            5.0,
+            5.5,
+            6.0
+          ],
+          "confidence": "high",
+          "reasoning": "Player takes a three-point jump shot starting around t=4.5s, releases at t=5.0s, and misses the rim at t=6.0s.",
+          "release_seconds_model": 5.0,
+          "release_to_ground_seconds": null,
+          "segment_index": 0
+        },
+        {
+          "event_id": "seg0_01_shot_2",
+          "shooter_id": "P2",
+          "shooter_label": "Player in white jersey (#72)",
+          "attempt_start_seconds": 15.0,
+          "release_seconds": 15.25,
+          "release_basis": "seen_in_frame",
+          "last_frame_in_hand_seconds": 15.0,
+          "first_frame_ball_free_seconds": 15.5,
+          "rim_contact_seconds": 16.5,
+          "backboard_contact_seconds": null,
+          "made_missed": "missed",
+          "outcome_evidence": "The ball misses the basket and bounces off the rim/backboard area at t=16.500s and 17.000s.",
+          "first_ground_contact_seconds": null,
+          "ground_contact_status": "not_in_clip",
+          "shooting_zone": "top_of_key",
+          "evidence_timestamps_seconds": [
+            15.0,
+            15.5,
+            16.5,
+            17.0
+          ],
+          "confidence": "high",
+          "reasoning": "Player in white jersey gathers at t=15.0s, shoots at t=15.5s, and misses the shot by t=16.5s.",
+          "release_seconds_model": 15.5,
+          "release_to_ground_seconds": null,
+          "segment_index": 0
+        }
+      ]
+    },
+    "schema_errors": [],
+    "raw_text": null,
+    "request_id": null,
+    "request_ids": [
+      "fyMNa7jEH8C02roPiZ3rmQQ",
+      "hSMNa6ePIpG31e8P9pSewQk"
+    ],
+    "merge": {
+      "dropped_outside_core": 0,
+      "dropped_duplicates": 0
+    },
+    "model_version": "gemini-3.5-flash-lite",
+    "finish_reason": "STOP"
+  },
+  "usage_record": {
+    "status": "ok",
+    "model_version": "gemini-3.5-flash-lite",
+    "requests": 2,
+    "requests_completed": 2,
+    "request_ids": [
+      "fyMNa7jEH8C02roPiZ3rmQQ",
+      "hSMNa6ePIpG31e8P9pSewQk"
+    ],
+    "request_id": null,
+    "latency_seconds": 11.295,
+    "attempts": 2,
+    "retry_count": 0,
+    "attempt_errors": [],
+    "possible_duplicate_charge": false,
+    "usage": {
+      "input_tokens_total": 55324,
+      "cached_input_tokens": null,
+      "cache_write_tokens": null,
+      "output_tokens_total": 1043,
+      "reasoning_tokens": null,
+      "modality_input_tokens": {
+        "IMAGE": 52800,
+        "TEXT": 2524
+      },
+      "raw": {
+        "per_request": [
+          {
+            "candidates_token_count": 997,
+            "prompt_token_count": 39872,
+            "prompt_tokens_details": [
+              {
+                "modality": "IMAGE",
+                "token_count": 38500
+              },
+              {
+                "modality": "TEXT",
+                "token_count": 1372
+              }
+            ],
+            "total_token_count": 40869
+          },
+          {
+            "candidates_token_count": 46,
+            "prompt_token_count": 15452,
+            "prompt_tokens_details": [
+              {
+                "modality": "IMAGE",
+                "token_count": 14300
+              },
+              {
+                "modality": "TEXT",
+                "token_count": 1152
+              }
+            ],
+            "total_token_count": 15498
+          }
+        ]
+      }
+    },
+    "usage_source": "provider_reported",
+    "cost": {
+      "status": "estimated_from_provider_usage",
+      "input_cost_usd": 0.0165972,
+      "output_cost_usd": 0.0026075,
+      "total_cost_usd": 0.0192047,
+      "pricing_entry_id": "gemini-3.5-flash-lite@2026-10",
+      "notes": [
+        "sum of 2 per-request estimates; not an invoice"
+      ]
+    },
+    "segments": [
+      {
+        "index": 0,
+        "core_start": 0.0,
+        "core_end": 15.0,
+        "context_start": 0.0,
+        "context_end": 17.0,
+        "n_frames": 35,
+        "request_id": "fyMNa7jEH8C02roPiZ3rmQQ"
+      },
+      {
+        "index": 1,
+        "core_start": 15.0,
+        "core_end": 21.933,
+        "context_start": 13.0,
+        "context_end": 21.933,
+        "n_frames": 13,
+        "request_id": "hSMNa6ePIpG31e8P9pSewQk"
+      }
+    ],
+    "missing_usage_fields": []
+  }
+}

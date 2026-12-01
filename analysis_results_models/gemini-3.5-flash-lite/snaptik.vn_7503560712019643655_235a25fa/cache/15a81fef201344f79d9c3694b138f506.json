@@ -1,0 +1,42 @@
+{
+  "answer": {
+    "is_scoring_attempt": "yes",
+    "last_frame_in_hand_seconds": 9.1,
+    "first_frame_ball_free_seconds": 9.267,
+    "made_missed": "missed",
+    "outcome_seconds": 12.7,
+    "outcome_evidence": "The ball hits the rim/backboard area and bounces away without going through the basket.",
+    "rim_contact_seconds": 12.567,
+    "backboard_contact_seconds": null,
+    "first_ground_contact_seconds": null,
+    "ground_contact_status": "not_in_clip",
+    "confidence": "high",
+    "reasoning": "Shooter 3 performs a free throw attempt starting around t=9.10s, releases the ball by 9.267s, and the ball travels toward the hoop, hitting the rim at 12.567s and missing the shot."
+  },
+  "usage": {
+    "input_tokens_total": 28776,
+    "cached_input_tokens": null,
+    "cache_write_tokens": null,
+    "output_tokens_total": 233,
+    "reasoning_tokens": null,
+    "modality_input_tokens": {
+      "TEXT": 696,
+      "IMAGE": 28080
+    },
+    "raw": {
+      "candidates_token_count": 233,
+      "prompt_token_count": 28776,
+      "prompt_tokens_details": [
+        {
+          "modality": "TEXT",
+          "token_count": 696
+        },
+        {
+          "modality": "IMAGE",
+          "token_count": 28080
+        }
+      ],
+      "total_token_count": 29009
+    }
+  }
+}

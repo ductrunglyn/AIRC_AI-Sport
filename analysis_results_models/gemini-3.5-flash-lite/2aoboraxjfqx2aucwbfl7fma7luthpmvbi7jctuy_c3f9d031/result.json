@@ -1,0 +1,101 @@
+{
+  "schema_version": "1.0.0",
+  "status": "ok",
+  "analyzed_at": "2026-11-30T07:31:55+00:00",
+  "video": {
+    "video_id": "2aoboraxjfqx2aucwbfl7fma7luthpmvbi7jctuy_c3f9d031",
+    "source_filename": "2aoboraxjfqx2aucwbfl7fma7luthpmvbi7jctuy.mp4",
+    "source_sha256": "c3f9d031b52fbde14a64d27401d6d92be924e94ba934d794ae4fa13839c3a6ea",
+    "duration_seconds": 28.4,
+    "fps": 30.0,
+    "width": 576,
+    "height": 1024,
+    "total_frames": 852,
+    "path": "/home/hoangtrung/hdtrungoi/JD26_AI-Sport/videos/Data/2aoboraxjfqx2aucwbfl7fma7luthpmvbi7jctuy.mp4"
+  },
+  "pipeline": {
+    "provider": "gemini",
+    "model": "gemini-3.5-flash-lite",
+    "prompt": "v1.3+verify-v1+link-v1",
+    "stages": [
+      "detect",
+      "verify",
+      "link"
+    ],
+    "frame_interval_seconds": 0.5,
+    "verify": {
+      "pre_seconds": 0.8,
+      "post_seconds": 3.0,
+      "interval_seconds": 0.15,
+      "max_side": 768
+    }
+  },
+  "sport": "basketball",
+  "summary": "[0-15s] Two basketball players take shots in an indoor arena. [15-28s] A basketball player takes a seated shot inside an arena, which misses the basket.",
+  "attempts": [
+    {
+      "n": 1,
+      "release_seconds": 4.534,
+      "shooter_id": "Lperson_0",
+      "shooter_label": "Person wearing a green long sleeve shirt.",
+      "outcome": "made",
+      "evidence": "The ball passes cleanly through the net and hoop at t=5.967 s.",
+      "confidence": "high",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 2,
+      "release_seconds": 12.034,
+      "shooter_id": "Lperson_1",
+      "shooter_label": "Person wearing a white t-shirt and short hair.",
+      "outcome": "made",
+      "evidence": "The ball passes down through the net and basket.",
+      "confidence": "high",
+      "first_ground_contact_seconds": 14.067
+    },
+    {
+      "n": 3,
+      "release_seconds": 20.017,
+      "shooter_id": "Lperson_0",
+      "shooter_label": "Person wearing a green long sleeve shirt and light grey shorts.",
+      "outcome": "made",
+      "evidence": "The ball is seen dropping cleanly through the net and hoop between 21.600s and 21.733s.",
+      "confidence": "high",
+      "first_ground_contact_seconds": null
+    }
+  ],
+  "outcome_counts": {
+    "made": 3
+  },
+  "scoreboard": {
+    "Lperson_0": {
+      "label": "Person wearing a green long sleeve shirt.",
+      "attempts": 2,
+      "made": 2,
+      "missed": 0,
+      "uncertain": 0
+    },
+    "Lperson_1": {
+      "label": "Person wearing a white t-shirt and short hair.",
+      "attempts": 1,
+      "made": 1,
+      "missed": 0,
+      "uncertain": 0
+    }
+  },
+  "winner": null,
+  "usage": {
+    "requests": 6,
+    "input_tokens": 161129,
+    "output_tokens": 1934,
+    "estimated_cost_usd": 0.0531737,
+    "latency_seconds": 9.871,
+    "note": "cost = provider-reported tokens x config/pricing.yaml (estimate, not an invoice)"
+  },
+  "warnings": [],
+  "logs": {
+    "predictions": "analysis_results_models/gemini-3.5-flash-lite/2aoboraxjfqx2aucwbfl7fma7luthpmvbi7jctuy_c3f9d031/predictions.jsonl",
+    "usage": "analysis_results_models/gemini-3.5-flash-lite/2aoboraxjfqx2aucwbfl7fma7luthpmvbi7jctuy_c3f9d031/usage.jsonl"
+  },
+  "caveats": "Model output, not ground truth. Benchmark accuracy of this pipeline (13 videos): attempt F1 ~0.96, made/missed ~89%, shooter identity ~90%; per-person winner detection is unreliable."
+}

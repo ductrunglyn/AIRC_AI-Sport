@@ -1,0 +1,74 @@
+{
+  "schema_version": "1.0.0",
+  "status": "ok",
+  "analyzed_at": "2026-11-30T07:31:55+00:00",
+  "video": {
+    "video_id": "2aoboraxtriftfvu8t17i7i31fhvy957pwajnfvy_89f1d0bc",
+    "source_filename": "2aoboraxtriftfvu8t17i7i31fhvy957pwajnfvy.mp4",
+    "source_sha256": "89f1d0bc5b4e5743c0ff57a27a770257ad7372e630c67f62bac6f54b5250e44a",
+    "duration_seconds": 15.3667,
+    "fps": 30.0,
+    "width": 576,
+    "height": 1024,
+    "total_frames": 461,
+    "path": "/home/hoangtrung/hdtrungoi/JD26_AI-Sport/videos/Data/2aoboraxtriftfvu8t17i7i31fhvy957pwajnfvy.mp4"
+  },
+  "pipeline": {
+    "provider": "gemini",
+    "model": "gemini-3.5-flash-lite",
+    "prompt": "v1.3+verify-v1+link-v1",
+    "stages": [
+      "detect",
+      "verify",
+      "link"
+    ],
+    "frame_interval_seconds": 0.5,
+    "verify": {
+      "pre_seconds": 0.8,
+      "post_seconds": 3.0,
+      "interval_seconds": 0.15,
+      "max_side": 768
+    }
+  },
+  "sport": "basketball",
+  "summary": "[0-15s] A basketball shooting drill at an outdoor court where two players practice shooting hoops.",
+  "attempts": [
+    {
+      "n": 1,
+      "release_seconds": 4.784,
+      "shooter_id": "P1",
+      "shooter_label": "Player in black t-shirt and black shorts on the right",
+      "outcome": "made",
+      "evidence": "The ball passes through the net and hoop at t=6.000s.",
+      "confidence": "high",
+      "first_ground_contact_seconds": null
+    }
+  ],
+  "outcome_counts": {
+    "made": 1
+  },
+  "scoreboard": {
+    "P1": {
+      "label": "Player in black t-shirt and black shorts on the right",
+      "attempts": 1,
+      "made": 1,
+      "missed": 0,
+      "uncertain": 0
+    }
+  },
+  "winner": null,
+  "usage": {
+    "requests": 2,
+    "input_tokens": 59157,
+    "output_tokens": 601,
+    "estimated_cost_usd": 0.0192496,
+    "latency_seconds": 16.605,
+    "note": "cost = provider-reported tokens x config/pricing.yaml (estimate, not an invoice)"
+  },
+  "warnings": [],
+  "logs": {
+    "predictions": "analysis_results_models/gemini-3.5-flash-lite/2aoboraxtriftfvu8t17i7i31fhvy957pwajnfvy_89f1d0bc/predictions.jsonl",
+    "usage": "analysis_results_models/gemini-3.5-flash-lite/2aoboraxtriftfvu8t17i7i31fhvy957pwajnfvy_89f1d0bc/usage.jsonl"
+  },
+  "caveats": "Model output, not ground truth. Benchmark accuracy of this pipeline (13 videos): attempt F1 ~0.96, made/missed ~89%, shooter identity ~90%; per-person winner detection is unreliable."
+}

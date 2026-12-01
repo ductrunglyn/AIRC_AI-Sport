@@ -1,0 +1,42 @@
+{
+  "answer": {
+    "is_scoring_attempt": "yes",
+    "last_frame_in_hand_seconds": 3.067,
+    "first_frame_ball_free_seconds": 3.2,
+    "made_missed": "missed",
+    "outcome_seconds": 4.4,
+    "outcome_evidence": "The ball hits the backboard and bounces away from the rim without entering.",
+    "rim_contact_seconds": null,
+    "backboard_contact_seconds": 4.4,
+    "first_ground_contact_seconds": null,
+    "ground_contact_status": "not_in_clip",
+    "confidence": "high",
+    "reasoning": "Shooter 1 shoots a basketball at t=3.20s. The ball hits the backboard at t=4.40s and clearly misses the hoop, resulting in a missed shot."
+  },
+  "usage": {
+    "input_tokens_total": 28756,
+    "cached_input_tokens": null,
+    "cache_write_tokens": null,
+    "output_tokens_total": 213,
+    "reasoning_tokens": null,
+    "modality_input_tokens": {
+      "TEXT": 676,
+      "IMAGE": 28080
+    },
+    "raw": {
+      "candidates_token_count": 213,
+      "prompt_token_count": 28756,
+      "prompt_tokens_details": [
+        {
+          "modality": "TEXT",
+          "token_count": 676
+        },
+        {
+          "modality": "IMAGE",
+          "token_count": 28080
+        }
+      ],
+      "total_token_count": 28969
+    }
+  }
+}

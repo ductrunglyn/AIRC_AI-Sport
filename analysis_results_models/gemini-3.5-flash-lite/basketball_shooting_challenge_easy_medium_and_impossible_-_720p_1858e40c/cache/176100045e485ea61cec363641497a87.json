@@ -1,0 +1,47 @@
+{
+  "answer": {
+    "assignments": [
+      {
+        "attempt": 1,
+        "person_id": "p1",
+        "description": "Person wearing a white t-shirt, grey shorts, and a red baseball cap with BSU text, shooting a basketball from close range."
+      },
+      {
+        "attempt": 2,
+        "person_id": "p1",
+        "description": "Person wearing a white t-shirt, grey shorts, and a red baseball cap with BSU text, shooting a basketball from medium range."
+      },
+      {
+        "attempt": 3,
+        "person_id": "p1",
+        "description": "Person wearing a white t-shirt, grey shorts, and a red baseball cap with BSU text, shooting a basketball from long distance."
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens_total": 3464,
+    "cached_input_tokens": null,
+    "cache_write_tokens": null,
+    "output_tokens_total": 189,
+    "reasoning_tokens": null,
+    "modality_input_tokens": {
+      "IMAGE": 3300,
+      "TEXT": 164
+    },
+    "raw": {
+      "candidates_token_count": 189,
+      "prompt_token_count": 3464,
+      "prompt_tokens_details": [
+        {
+          "modality": "IMAGE",
+          "token_count": 3300
+        },
+        {
+          "modality": "TEXT",
+          "token_count": 164
+        }
+      ],
+      "total_token_count": 3653
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "answer": {
+    "is_scoring_attempt": "yes",
+    "last_frame_in_hand_seconds": 0.133,
+    "first_frame_ball_free_seconds": 0.3,
+    "made_missed": "made",
+    "outcome_seconds": 0.3,
+    "outcome_evidence": "The ball leaves the hands and immediately passes directly through the hoop into the net.",
+    "rim_contact_seconds": null,
+    "backboard_contact_seconds": null,
+    "first_ground_contact_seconds": null,
+    "ground_contact_status": "not_in_clip",
+    "confidence": "high",
+    "reasoning": "The shooter in the black hoodie and pink shorts takes a direct shot at the basket around t=0.13-0.30s, and the ball goes straight through the net immediately."
+  },
+  "usage": {
+    "input_tokens_total": 24839,
+    "cached_input_tokens": null,
+    "cache_write_tokens": null,
+    "output_tokens_total": 207,
+    "reasoning_tokens": null,
+    "modality_input_tokens": {
+      "TEXT": 639,
+      "IMAGE": 24200
+    },
+    "raw": {
+      "candidates_token_count": 207,
+      "prompt_token_count": 24839,
+      "prompt_tokens_details": [
+        {
+          "modality": "TEXT",
+          "token_count": 639
+        },
+        {
+          "modality": "IMAGE",
+          "token_count": 24200
+        }
+      ],
+      "total_token_count": 25046
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "answer": {
+    "is_scoring_attempt": "yes",
+    "last_frame_in_hand_seconds": 10.533,
+    "first_frame_ball_free_seconds": 10.7,
+    "made_missed": "missed",
+    "outcome_seconds": 12.067,
+    "outcome_evidence": "The ball hits the backboard and misses going into the basket.",
+    "rim_contact_seconds": null,
+    "backboard_contact_seconds": 12.067,
+    "first_ground_contact_seconds": null,
+    "ground_contact_status": "not_in_clip",
+    "confidence": "high",
+    "reasoning": "The player in the gray t-shirt shoots the basketball at approximately 10.70 seconds. The ball travels toward the hoop and hits the backboard around 12.067 seconds, resulting in a missed shot."
+  },
+  "usage": {
+    "input_tokens_total": 29305,
+    "cached_input_tokens": null,
+    "cache_write_tokens": null,
+    "output_tokens_total": 226,
+    "reasoning_tokens": null,
+    "modality_input_tokens": {
+      "TEXT": 705,
+      "IMAGE": 28600
+    },
+    "raw": {
+      "candidates_token_count": 226,
+      "prompt_token_count": 29305,
+      "prompt_tokens_details": [
+        {
+          "modality": "TEXT",
+          "token_count": 705
+        },
+        {
+          "modality": "IMAGE",
+          "token_count": 28600
+        }
+      ],
+      "total_token_count": 29531
+    }
+  }
+}

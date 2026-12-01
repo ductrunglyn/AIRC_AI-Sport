@@ -1,0 +1,102 @@
+{
+  "schema_version": "1.0.0",
+  "status": "ok",
+  "analyzed_at": "2026-11-30T04:39:11+00:00",
+  "video": {
+    "video_id": "2aobor8nxwrsrur35acftf9sfozp3tgkbaqq9vkw_ed0c640b",
+    "source_filename": "2aobor8nxwrsrur35acftf9sfozp3tgkbaqq9vkw.mp4",
+    "source_sha256": "ed0c640be991516ed85bfd68307317cb08f88f911605d433e7349eae3a1cfbea",
+    "duration_seconds": 21.9333,
+    "fps": 30.0,
+    "width": 576,
+    "height": 1024,
+    "total_frames": 658,
+    "path": "/home/hoangtrung/hdtrungoi/JD26_AI-Sport/videos/Data/2aobor8nxwrsrur35acftf9sfozp3tgkbaqq9vkw.mp4"
+  },
+  "pipeline": {
+    "provider": "openai",
+    "model": "gpt-5-mini",
+    "prompt": "v1.3+verify-v1+link-v1",
+    "stages": [
+      "detect",
+      "verify",
+      "link"
+    ],
+    "frame_interval_seconds": 0.5,
+    "verify": {
+      "pre_seconds": 0.8,
+      "post_seconds": 3.0,
+      "interval_seconds": 0.15,
+      "max_side": 768
+    }
+  },
+  "sport": "basketball",
+  "summary": "[0-15s] Outdoor 5v5 basketball pick-up game. Multiple possessions are shown; I see two clear shooting attempts in the sampled frames: a near-rim finish around 3–4s and a jump shot from the right wing around 5–6s. [15-22s] Outdoor pickup basketball sequence showing a player on the left wing catch/hold the ball around 15.0–15.5 s, rise and shoot around 16.0 s; ball flight is visible through 17–18 s but final result and ground contact are not clearly seen before the clip switches to an overlay.",
+  "attempts": [
+    {
+      "n": 1,
+      "release_seconds": 3.333,
+      "shooter_id": "LP1",
+      "shooter_label": "Player in a dark/navy sleeveless top with white pants, driving and leaping toward the basket (close to the hoop).",
+      "outcome": "uncertain",
+      "evidence": "Frame 3.5s shows the white player in the act of finishing near the rim; frame 4.0s shows the ball in flight toward the basket. No frame clearly shows rim contact or the ball passing through the hoop.",
+      "confidence": "medium",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 2,
+      "release_seconds": 5.016,
+      "shooter_id": "LP2",
+      "shooter_label": "Tall player in a maroon/red singlet and black shorts, jumping on the perimeter and releasing a straight jump shot.",
+      "outcome": "uncertain",
+      "evidence": "Frame 5.0s shows the shooter preparing; 5.5s shows him airborne; 6.0s shows the ball clearly in flight toward the hoop. No frame shows rim contact or the ball going through the net.",
+      "confidence": "medium",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 3,
+      "release_seconds": 15.784,
+      "shooter_id": "LP2",
+      "shooter_label": "Same maroon/red singlet player (P2) — jumping on the left wing taking a jump shot (red top, black shorts).",
+      "outcome": "missed",
+      "evidence": "At t=17.500 a player under the basket is holding the ball (rebound) and no frame shows the ball passing cleanly through the hoop.",
+      "confidence": "medium",
+      "first_ground_contact_seconds": null
+    }
+  ],
+  "outcome_counts": {
+    "uncertain": 2,
+    "missed": 1
+  },
+  "scoreboard": {
+    "LP1": {
+      "label": "Player in a dark/navy sleeveless top with white pants, driving and leaping toward the basket (close to the hoop).",
+      "attempts": 1,
+      "made": 0,
+      "missed": 0,
+      "uncertain": 1
+    },
+    "LP2": {
+      "label": "Tall player in a maroon/red singlet and black shorts, jumping on the perimeter and releasing a straight jump shot.",
+      "attempts": 2,
+      "made": 0,
+      "missed": 1,
+      "uncertain": 1
+    }
+  },
+  "winner": null,
+  "usage": {
+    "requests": 6,
+    "input_tokens": 57539,
+    "output_tokens": 11551,
+    "estimated_cost_usd": 0.03748675,
+    "latency_seconds": 78.862,
+    "note": "cost = provider-reported tokens x config/pricing.yaml (estimate, not an invoice)"
+  },
+  "warnings": [],
+  "logs": {
+    "predictions": "analysis_results_models/gpt-5-mini/2aobor8nxwrsrur35acftf9sfozp3tgkbaqq9vkw_ed0c640b/predictions.jsonl",
+    "usage": "analysis_results_models/gpt-5-mini/2aobor8nxwrsrur35acftf9sfozp3tgkbaqq9vkw_ed0c640b/usage.jsonl"
+  },
+  "caveats": "Model output, not ground truth. Benchmark accuracy of this pipeline (13 videos): attempt F1 ~0.96, made/missed ~89%, shooter identity ~90%; per-person winner detection is unreliable."
+}

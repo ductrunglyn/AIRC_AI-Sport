@@ -1,0 +1,39 @@
+{
+  "answer": {
+    "is_scoring_attempt": "yes",
+    "last_frame_in_hand_seconds": 11.933,
+    "first_frame_ball_free_seconds": 12.267,
+    "made_missed": "made",
+    "outcome_seconds": 13.467,
+    "outcome_evidence": "Ball is seen entering/inside the rim at t=13.467 and then below the rim at t=13.600–13.900, indicating it passed through the hoop.",
+    "rim_contact_seconds": null,
+    "backboard_contact_seconds": null,
+    "first_ground_contact_seconds": 14.067,
+    "ground_contact_status": "observed",
+    "confidence": "high",
+    "reasoning": "Frames show the shooter holding the ball at t=11.933 and the ball clearly free of the hands by t=12.267 (release around 12.1–12.4). The ball travels toward the basket and is visible entering/inside the rim at t=13.467, then below the rim and falling to the floor by t=14.067. No clear rim or backboard contact is visible in the frames."
+  },
+  "usage": {
+    "input_tokens_total": 11267,
+    "cached_input_tokens": 0,
+    "cache_write_tokens": null,
+    "output_tokens_total": 1153,
+    "reasoning_tokens": 896,
+    "modality_input_tokens": null,
+    "raw": {
+      "completion_tokens": 1153,
+      "prompt_tokens": 11267,
+      "total_tokens": 12420,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 896,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cached_tokens": 0
+      }
+    }
+  }
+}

@@ -1,0 +1,126 @@
+{
+  "schema_version": "1.0.0",
+  "status": "ok",
+  "analyzed_at": "2026-11-30T07:31:55+00:00",
+  "video": {
+    "video_id": "2aoboraxgep6xbem1xry24xadkfy9uigjqqkmaza_c21f2595",
+    "source_filename": "2aoboraxgep6xbem1xry24xadkfy9uigjqqkmaza.mp4",
+    "source_sha256": "c21f259529d39691d36d4bbac11a0190cbccc351355173451df5aa67201c0e3c",
+    "duration_seconds": 38.0667,
+    "fps": 30.0,
+    "width": 576,
+    "height": 1024,
+    "total_frames": 1142,
+    "path": "/home/hoangtrung/hdtrungoi/JD26_AI-Sport/videos/Data/2aoboraxgep6xbem1xry24xadkfy9uigjqqkmaza.mp4"
+  },
+  "pipeline": {
+    "provider": "gemini",
+    "model": "gemini-3.5-flash-lite",
+    "prompt": "v1.3+verify-v1+link-v1",
+    "stages": [
+      "detect",
+      "verify",
+      "link"
+    ],
+    "frame_interval_seconds": 0.5,
+    "verify": {
+      "pre_seconds": 0.8,
+      "post_seconds": 3.0,
+      "interval_seconds": 0.15,
+      "max_side": 768
+    }
+  },
+  "sport": "basketball",
+  "summary": "[0-15s] Basketball players participating in a spin and shoot challenge inside an indoor gym. [15-30s] Basketball shooting drills are performed in an indoor gym with various players shooting towards the hoop. [30-38s] A basketball player in a red jersey shoots a basketball toward the hoop inside a gym.",
+  "attempts": [
+    {
+      "n": 1,
+      "release_seconds": 7.633,
+      "shooter_id": "Lperson_0",
+      "shooter_label": "A person wearing a red sleeveless jersey and dark shorts.",
+      "outcome": "made",
+      "evidence": "The ball passes completely through the hoop and net.",
+      "confidence": "high",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 2,
+      "release_seconds": 13.284,
+      "shooter_id": "Lperson_1",
+      "shooter_label": "A person wearing a grey long sleeve top and dark pants, holding a basketball.",
+      "outcome": "missed",
+      "evidence": "The ball hits the backboard and rim at 14.400s-14.567s and bounces away, failing to go through the hoop.",
+      "confidence": "high",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 3,
+      "release_seconds": 18.916,
+      "shooter_id": "Lperson_2",
+      "shooter_label": "A person wearing a dark sleeveless top with neon green trim and dark shorts.",
+      "outcome": "made",
+      "evidence": "The ball passes through the net and hoop cleanly at t=20.333s.",
+      "confidence": "high",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 4,
+      "release_seconds": 30.017,
+      "shooter_id": "Lperson_3",
+      "shooter_label": "A person partially visible in the bottom left corner shooting a basketball.",
+      "outcome": "made",
+      "evidence": "The ball passes completely through the hoop and net downward at t=32.800s.",
+      "confidence": "high",
+      "first_ground_contact_seconds": 33.5
+    }
+  ],
+  "outcome_counts": {
+    "made": 3,
+    "missed": 1
+  },
+  "scoreboard": {
+    "Lperson_0": {
+      "label": "A person wearing a red sleeveless jersey and dark shorts.",
+      "attempts": 1,
+      "made": 1,
+      "missed": 0,
+      "uncertain": 0
+    },
+    "Lperson_1": {
+      "label": "A person wearing a grey long sleeve top and dark pants, holding a basketball.",
+      "attempts": 1,
+      "made": 0,
+      "missed": 1,
+      "uncertain": 0
+    },
+    "Lperson_2": {
+      "label": "A person wearing a dark sleeveless top with neon green trim and dark shorts.",
+      "attempts": 1,
+      "made": 1,
+      "missed": 0,
+      "uncertain": 0
+    },
+    "Lperson_3": {
+      "label": "A person partially visible in the bottom left corner shooting a basketball.",
+      "attempts": 1,
+      "made": 1,
+      "missed": 0,
+      "uncertain": 0
+    }
+  },
+  "winner": null,
+  "usage": {
+    "requests": 8,
+    "input_tokens": 219236,
+    "output_tokens": 2980,
+    "estimated_cost_usd": 0.0732208,
+    "latency_seconds": 12.648,
+    "note": "cost = provider-reported tokens x config/pricing.yaml (estimate, not an invoice)"
+  },
+  "warnings": [],
+  "logs": {
+    "predictions": "analysis_results_models/gemini-3.5-flash-lite/2aoboraxgep6xbem1xry24xadkfy9uigjqqkmaza_c21f2595/predictions.jsonl",
+    "usage": "analysis_results_models/gemini-3.5-flash-lite/2aoboraxgep6xbem1xry24xadkfy9uigjqqkmaza_c21f2595/usage.jsonl"
+  },
+  "caveats": "Model output, not ground truth. Benchmark accuracy of this pipeline (13 videos): attempt F1 ~0.96, made/missed ~89%, shooter identity ~90%; per-person winner detection is unreliable."
+}

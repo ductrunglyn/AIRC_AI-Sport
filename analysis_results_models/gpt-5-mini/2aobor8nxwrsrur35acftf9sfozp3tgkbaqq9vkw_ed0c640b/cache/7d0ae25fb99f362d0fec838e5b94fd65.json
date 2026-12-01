@@ -1,0 +1,39 @@
+{
+  "answer": {
+    "is_scoring_attempt": "yes",
+    "last_frame_in_hand_seconds": 15.7,
+    "first_frame_ball_free_seconds": 15.867,
+    "made_missed": "missed",
+    "outcome_seconds": 17.5,
+    "outcome_evidence": "At t=17.500 a player under the basket is holding the ball (rebound) and no frame shows the ball passing cleanly through the hoop.",
+    "rim_contact_seconds": null,
+    "backboard_contact_seconds": null,
+    "first_ground_contact_seconds": null,
+    "ground_contact_status": "not_in_clip",
+    "confidence": "medium",
+    "reasoning": "Player (P1) jumps and releases a shot around 15.7s (last seen in hand at 15.700s, clearly free by 15.867s). The ball travels toward the hoop; subsequent frames (around 17.500s) show a player grabbing the ball under the basket (rebound). There is no clear frame showing the ball passing through the rim or contacting the rim/backboard, so the visible evidence indicates a missed attempt with a rebound."
+  },
+  "usage": {
+    "input_tokens_total": 11264,
+    "cached_input_tokens": 0,
+    "cache_write_tokens": null,
+    "output_tokens_total": 1860,
+    "reasoning_tokens": 1600,
+    "modality_input_tokens": null,
+    "raw": {
+      "completion_tokens": 1860,
+      "prompt_tokens": 11264,
+      "total_tokens": 13124,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 1600,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cached_tokens": 0
+      }
+    }
+  }
+}

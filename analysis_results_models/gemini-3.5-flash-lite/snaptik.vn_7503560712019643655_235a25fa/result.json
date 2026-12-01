@@ -1,0 +1,105 @@
+{
+  "schema_version": "1.0.0",
+  "status": "ok",
+  "analyzed_at": "2026-11-30T07:31:42+00:00",
+  "video": {
+    "video_id": "snaptik.vn_7503560712019643655_235a25fa",
+    "source_filename": "snaptik.vn_7503560712019643655.mp4",
+    "source_sha256": "235a25fa55dc58ff67633493600b235a3c25db939ddea927b4dd044d34bc6d84",
+    "duration_seconds": 14.2667,
+    "fps": 30.0,
+    "width": 576,
+    "height": 1048,
+    "total_frames": 428,
+    "path": "/home/hoangtrung/hdtrungoi/JD26_AI-Sport/videos/Data/snaptik.vn_7503560712019643655.mp4"
+  },
+  "pipeline": {
+    "provider": "gemini",
+    "model": "gemini-3.5-flash-lite",
+    "prompt": "v1.3+verify-v1+link-v1",
+    "stages": [
+      "detect",
+      "verify",
+      "link"
+    ],
+    "frame_interval_seconds": 0.5,
+    "verify": {
+      "pre_seconds": 0.8,
+      "post_seconds": 3.0,
+      "interval_seconds": 0.15,
+      "max_side": 768
+    }
+  },
+  "sport": "basketball",
+  "summary": "[0-14s] Four different shooters attempt free throw shots in a challenge video, with the fourth shooter making the shot successfully.",
+  "attempts": [
+    {
+      "n": 1,
+      "release_seconds": 3.134,
+      "shooter_id": "Lperson_0",
+      "shooter_label": "Person wearing a black t-shirt, dark pants, and white socks with sneakers.",
+      "outcome": "missed",
+      "evidence": "The ball hits the backboard and bounces away from the rim without entering.",
+      "confidence": "high",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 2,
+      "release_seconds": 7.184,
+      "shooter_id": "Lperson_0",
+      "shooter_label": "Person wearing a black t-shirt, dark pants, and white socks with sneakers.",
+      "outcome": "missed",
+      "evidence": "The ball hits the rim and bounces away from the basket.",
+      "confidence": "high",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 3,
+      "release_seconds": 9.183,
+      "shooter_id": "Lperson_0",
+      "shooter_label": "Person wearing a black t-shirt, dark pants, and white socks with sneakers.",
+      "outcome": "missed",
+      "evidence": "The ball hits the rim/backboard area and bounces away without going through the basket.",
+      "confidence": "high",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 4,
+      "release_seconds": 11.416,
+      "shooter_id": "Lperson_0",
+      "shooter_label": "Person wearing a black t-shirt, dark pants, and white socks with sneakers.",
+      "outcome": "made",
+      "evidence": "The ball passes down cleanly through the hoop and net at 13.167s.",
+      "confidence": "high",
+      "first_ground_contact_seconds": null
+    }
+  ],
+  "outcome_counts": {
+    "missed": 3,
+    "made": 1
+  },
+  "scoreboard": {
+    "Lperson_0": {
+      "label": "Person wearing a black t-shirt, dark pants, and white socks with sneakers.",
+      "attempts": 4,
+      "made": 1,
+      "missed": 3,
+      "uncertain": 0
+    }
+  },
+  "winner": null,
+  "usage": {
+    "requests": 6,
+    "input_tokens": 141309,
+    "output_tokens": 2455,
+    "estimated_cost_usd": 0.0485302,
+    "latency_seconds": 5.715,
+    "note": "cost = provider-reported tokens x config/pricing.yaml (estimate, not an invoice)"
+  },
+  "warnings": [],
+  "logs": {
+    "predictions": "/home/hoangtrung/hdtrungoi/JD26_AI-Sport/analysis_results_models/gemini-3.5-flash-lite/snaptik.vn_7503560712019643655_235a25fa/predictions.jsonl",
+    "usage": "/home/hoangtrung/hdtrungoi/JD26_AI-Sport/analysis_results_models/gemini-3.5-flash-lite/snaptik.vn_7503560712019643655_235a25fa/usage.jsonl"
+  },
+  "caveats": "Model output, not ground truth. Benchmark accuracy of this pipeline (13 videos): attempt F1 ~0.96, made/missed ~89%, shooter identity ~90%; per-person winner detection is unreliable."
+}

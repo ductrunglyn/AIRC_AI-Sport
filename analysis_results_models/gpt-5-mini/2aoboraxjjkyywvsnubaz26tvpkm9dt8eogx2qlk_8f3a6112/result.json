@@ -1,0 +1,106 @@
+{
+  "schema_version": "1.0.0",
+  "status": "ok",
+  "analyzed_at": "2026-11-30T04:40:40+00:00",
+  "video": {
+    "video_id": "2aoboraxjjkyywvsnubaz26tvpkm9dt8eogx2qlk_8f3a6112",
+    "source_filename": "2aoboraxjjkyywvsnubaz26tvpkm9dt8eogx2qlk.mp4",
+    "source_sha256": "8f3a61125f04d1e85fc1fd529c3f75abcd09c2b3abbe90f36c80855c3caecc13",
+    "duration_seconds": 16.5667,
+    "fps": 20.0402,
+    "width": 480,
+    "height": 854,
+    "total_frames": 332,
+    "path": "/home/hoangtrung/hdtrungoi/JD26_AI-Sport/videos/Data/2aoboraxjjkyywvsnubaz26tvpkm9dt8eogx2qlk.mp4"
+  },
+  "pipeline": {
+    "provider": "openai",
+    "model": "gpt-5-mini",
+    "prompt": "v1.3+verify-v1+link-v1",
+    "stages": [
+      "detect",
+      "verify"
+    ],
+    "frame_interval_seconds": 0.5,
+    "verify": {
+      "pre_seconds": 0.8,
+      "post_seconds": 3.0,
+      "interval_seconds": 0.15,
+      "max_side": 768
+    }
+  },
+  "sport": "basketball",
+  "summary": "[0-17s] Indoor gym basketball practice with two players taking multiple casual shots; several balls appear on court and near the basket across the clip.",
+  "attempts": [
+    {
+      "n": 1,
+      "release_seconds": 6.162,
+      "shooter_id": "P1",
+      "shooter_label": "player in black shirt, pink shoes (right side)",
+      "outcome": "made",
+      "evidence": "By t=7.884 the ball is clearly below the rim and moving downward through/just under the net; earlier frames (7.435–7.734) show it approaching the hoop and by 7.884 it has passed the plane of the rim.",
+      "confidence": "medium",
+      "first_ground_contact_seconds": 8.982
+    },
+    {
+      "n": 2,
+      "release_seconds": 8.957,
+      "shooter_id": "P2",
+      "shooter_label": "player in dark shirt, orange shoes (left)",
+      "outcome": "made",
+      "evidence": "Ball is clearly below the rim and exiting the net area (visible through/under the hoop) at 10.529s, indicating it passed through the basket.",
+      "confidence": "medium",
+      "first_ground_contact_seconds": 10.978
+    },
+    {
+      "n": 3,
+      "release_seconds": 11.677,
+      "shooter_id": "P1",
+      "shooter_label": "player in black shirt, pink shoes (right side)",
+      "outcome": "uncertain",
+      "evidence": "A ball is visible near the basket in flight around 11.477→11.976 and P1 is seen in a follow-through/celebratory posture at 12.525→13.024; a ball is visible on the floor at 13.024. The clip does not show the ball clearly passing through the net, and multiple balls are on court, so result is unclear.",
+      "confidence": "medium",
+      "first_ground_contact_seconds": 13.174
+    }
+  ],
+  "outcome_counts": {
+    "made": 2,
+    "uncertain": 1
+  },
+  "scoreboard": {
+    "P1": {
+      "label": "player in black shirt, pink shoes (right side)",
+      "attempts": 2,
+      "made": 1,
+      "missed": 0,
+      "uncertain": 1
+    },
+    "P2": {
+      "label": "player in dark shirt, orange shoes (left)",
+      "attempts": 1,
+      "made": 1,
+      "missed": 0,
+      "uncertain": 0
+    }
+  },
+  "winner": null,
+  "usage": {
+    "requests": 4,
+    "input_tokens": 47436,
+    "output_tokens": 9447,
+    "estimated_cost_usd": 0.030753,
+    "latency_seconds": 75.093,
+    "note": "cost = provider-reported tokens x config/pricing.yaml (estimate, not an invoice)"
+  },
+  "warnings": [
+    {
+      "code": "link_failed",
+      "message": "shooter linking failed; ids are per 15 s segment and may not match across segments (OpenAI API error: Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.)"
+    }
+  ],
+  "logs": {
+    "predictions": "analysis_results_models/gpt-5-mini/2aoboraxjjkyywvsnubaz26tvpkm9dt8eogx2qlk_8f3a6112/predictions.jsonl",
+    "usage": "analysis_results_models/gpt-5-mini/2aoboraxjjkyywvsnubaz26tvpkm9dt8eogx2qlk_8f3a6112/usage.jsonl"
+  },
+  "caveats": "Model output, not ground truth. Benchmark accuracy of this pipeline (13 videos): attempt F1 ~0.96, made/missed ~89%, shooter identity ~90%; per-person winner detection is unreliable."
+}

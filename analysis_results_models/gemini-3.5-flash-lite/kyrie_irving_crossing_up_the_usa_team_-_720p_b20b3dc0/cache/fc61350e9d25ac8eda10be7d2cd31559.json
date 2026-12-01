@@ -1,0 +1,42 @@
+{
+  "answer": {
+    "is_scoring_attempt": "yes",
+    "last_frame_in_hand_seconds": 12.045,
+    "first_frame_ball_free_seconds": 12.212,
+    "made_missed": "missed",
+    "outcome_seconds": 13.413,
+    "outcome_evidence": "The ball hits the rim and bounces out without going through the net.",
+    "rim_contact_seconds": 13.113,
+    "backboard_contact_seconds": null,
+    "first_ground_contact_seconds": null,
+    "ground_contact_status": "not_in_clip",
+    "confidence": "high",
+    "reasoning": "Player 23 shoots a jump shot at around t=12.21s, the ball travels towards the hoop, hits the rim around t=13.11s, and misses the basket."
+  },
+  "usage": {
+    "input_tokens_total": 29305,
+    "cached_input_tokens": null,
+    "cache_write_tokens": null,
+    "output_tokens_total": 223,
+    "reasoning_tokens": null,
+    "modality_input_tokens": {
+      "IMAGE": 28600,
+      "TEXT": 705
+    },
+    "raw": {
+      "candidates_token_count": 223,
+      "prompt_token_count": 29305,
+      "prompt_tokens_details": [
+        {
+          "modality": "IMAGE",
+          "token_count": 28600
+        },
+        {
+          "modality": "TEXT",
+          "token_count": 705
+        }
+      ],
+      "total_token_count": 29528
+    }
+  }
+}

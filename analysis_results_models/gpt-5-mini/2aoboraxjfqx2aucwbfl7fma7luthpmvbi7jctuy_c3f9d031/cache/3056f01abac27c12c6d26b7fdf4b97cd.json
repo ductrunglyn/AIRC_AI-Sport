@@ -1,0 +1,44 @@
+{
+  "answer": {
+    "assignments": [
+      {
+        "attempt": 1,
+        "person_id": "person_1",
+        "description": "Partially visible right arm/hand at top-right with ball in flight; light-skinned shooter only partially in frame (arm visible)."
+      },
+      {
+        "attempt": 2,
+        "person_id": "person_1",
+        "description": "Male, short brown hair, white T-shirt, medium build, shooting with both hands (clear rear/side view)."
+      },
+      {
+        "attempt": 3,
+        "person_id": "person_1",
+        "description": "Lower body partially visible at left (gray shorts, white sneakers) and ball in flight — likely the same shooter as in attempt 2, mostly out of frame."
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens_total": 1427,
+    "cached_input_tokens": 0,
+    "cache_write_tokens": null,
+    "output_tokens_total": 1297,
+    "reasoning_tokens": 1152,
+    "modality_input_tokens": null,
+    "raw": {
+      "completion_tokens": 1297,
+      "prompt_tokens": 1427,
+      "total_tokens": 2724,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 1152,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cached_tokens": 0
+      }
+    }
+  }
+}

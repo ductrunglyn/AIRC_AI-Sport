@@ -1,0 +1,44 @@
+{
+  "answer": {
+    "assignments": [
+      {
+        "attempt": 1,
+        "person_id": "P1",
+        "description": "Player in a dark/navy sleeveless top with white pants, driving and leaping toward the basket (close to the hoop)."
+      },
+      {
+        "attempt": 2,
+        "person_id": "P2",
+        "description": "Tall player in a maroon/red singlet and black shorts, jumping on the perimeter and releasing a straight jump shot."
+      },
+      {
+        "attempt": 3,
+        "person_id": "P2",
+        "description": "Same maroon/red singlet player (P2) — jumping on the left wing taking a jump shot (red top, black shorts)."
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens_total": 1427,
+    "cached_input_tokens": 0,
+    "cache_write_tokens": null,
+    "output_tokens_total": 1288,
+    "reasoning_tokens": 1152,
+    "modality_input_tokens": null,
+    "raw": {
+      "completion_tokens": 1288,
+      "prompt_tokens": 1427,
+      "total_tokens": 2715,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 1152,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cached_tokens": 0
+      }
+    }
+  }
+}

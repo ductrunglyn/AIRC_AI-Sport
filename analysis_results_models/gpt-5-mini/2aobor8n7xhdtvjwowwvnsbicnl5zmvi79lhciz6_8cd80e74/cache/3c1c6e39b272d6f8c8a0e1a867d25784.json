@@ -1,0 +1,39 @@
+{
+  "answer": {
+    "is_scoring_attempt": "yes",
+    "last_frame_in_hand_seconds": 3.533,
+    "first_frame_ball_free_seconds": 3.7,
+    "made_missed": "missed",
+    "outcome_seconds": 4.9,
+    "outcome_evidence": "Frames after release show the ball travelling over the rim area (around 4.467–4.600s) then continuing to the right of the hoop; by 4.900s the ball is clearly past the rim and not seen passing through the basket.",
+    "rim_contact_seconds": 4.6,
+    "backboard_contact_seconds": null,
+    "first_ground_contact_seconds": null,
+    "ground_contact_status": "not_in_clip",
+    "confidence": "medium",
+    "reasoning": "Player P2 performs a jump shot (release between 3.533s and 3.700s). The ball follows an arc toward the basket and appears to interact with the rim area around 4.600s, then continues to the right of the hoop; there is no frame showing the ball passing through the net or hitting the backboard, and the ball does not land on the ground within the provided frames."
+  },
+  "usage": {
+    "input_tokens_total": 11271,
+    "cached_input_tokens": 0,
+    "cache_write_tokens": null,
+    "output_tokens_total": 1069,
+    "reasoning_tokens": 832,
+    "modality_input_tokens": null,
+    "raw": {
+      "completion_tokens": 1069,
+      "prompt_tokens": 11271,
+      "total_tokens": 12340,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 832,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cached_tokens": 0
+      }
+    }
+  }
+}

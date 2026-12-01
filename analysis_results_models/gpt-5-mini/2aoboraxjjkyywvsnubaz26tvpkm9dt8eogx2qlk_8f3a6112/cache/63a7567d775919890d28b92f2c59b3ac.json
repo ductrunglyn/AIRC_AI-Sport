@@ -1,0 +1,39 @@
+{
+  "answer": {
+    "is_scoring_attempt": "yes",
+    "last_frame_in_hand_seconds": 8.882,
+    "first_frame_ball_free_seconds": 9.032,
+    "made_missed": "made",
+    "outcome_seconds": 10.529,
+    "outcome_evidence": "Ball is clearly below the rim and exiting the net area (visible through/under the hoop) at 10.529s, indicating it passed through the basket.",
+    "rim_contact_seconds": 10.229,
+    "backboard_contact_seconds": null,
+    "first_ground_contact_seconds": 10.978,
+    "ground_contact_status": "observed",
+    "confidence": "high",
+    "reasoning": "The player in a dark shirt with orange shoes releases the ball between 8.882s (last frame with the ball in/near hands) and 9.032s (first frame showing the ball clearly separated). The ball travels toward the hoop and is first seen contacting/at the plane of the rim at 10.229s. Subsequent frames (10.379s–10.529s) show the ball moving through/under the hoop and exiting the net area, indicating a made shot. The ball is later visible on the floor by 10.978s. No clear backboard contact is visible in the frames provided."
+  },
+  "usage": {
+    "input_tokens_total": 11272,
+    "cached_input_tokens": 0,
+    "cache_write_tokens": null,
+    "output_tokens_total": 1833,
+    "reasoning_tokens": 1536,
+    "modality_input_tokens": null,
+    "raw": {
+      "completion_tokens": 1833,
+      "prompt_tokens": 11272,
+      "total_tokens": 13105,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 1536,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cached_tokens": 0
+      }
+    }
+  }
+}

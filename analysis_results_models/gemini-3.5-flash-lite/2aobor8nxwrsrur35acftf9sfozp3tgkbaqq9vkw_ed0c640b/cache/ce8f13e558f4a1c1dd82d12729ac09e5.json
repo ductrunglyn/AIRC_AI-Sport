@@ -1,0 +1,42 @@
+{
+  "answer": {
+    "is_scoring_attempt": "yes",
+    "last_frame_in_hand_seconds": 2.833,
+    "first_frame_ball_free_seconds": 3.0,
+    "made_missed": "uncertain",
+    "outcome_seconds": null,
+    "outcome_evidence": "The clip ends right as the ball is released toward the hoop, so the final outcome is not visible.",
+    "rim_contact_seconds": null,
+    "backboard_contact_seconds": null,
+    "first_ground_contact_seconds": null,
+    "ground_contact_status": "not_in_clip",
+    "confidence": "high",
+    "reasoning": "The player in the black jersey performs a jump shot towards the basket, releasing the ball around t=2.833-3.00s. Since the video clip cuts off immediately after release, the outcome cannot be determined."
+  },
+  "usage": {
+    "input_tokens_total": 23726,
+    "cached_input_tokens": null,
+    "cache_write_tokens": null,
+    "output_tokens_total": 217,
+    "reasoning_tokens": null,
+    "modality_input_tokens": {
+      "IMAGE": 23100,
+      "TEXT": 626
+    },
+    "raw": {
+      "candidates_token_count": 217,
+      "prompt_token_count": 23726,
+      "prompt_tokens_details": [
+        {
+          "modality": "IMAGE",
+          "token_count": 23100
+        },
+        {
+          "modality": "TEXT",
+          "token_count": 626
+        }
+      ],
+      "total_token_count": 23943
+    }
+  }
+}

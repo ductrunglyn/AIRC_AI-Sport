@@ -1,0 +1,115 @@
+{
+  "schema_version": "1.0.0",
+  "status": "ok",
+  "analyzed_at": "2026-11-30T04:39:48+00:00",
+  "video": {
+    "video_id": "2aobor8nxwuxrmspji3fieucoms0rfvyu17krzhi_52d97353",
+    "source_filename": "2aobor8nxwuxrmspji3fieucoms0rfvyu17krzhi.mp4",
+    "source_sha256": "52d9735385309b65b7effd47c744ff9cfaede34e641941b81262eb8687358ffd",
+    "duration_seconds": 24.6,
+    "fps": 30.0,
+    "width": 576,
+    "height": 1024,
+    "total_frames": 738,
+    "path": "/home/hoangtrung/hdtrungoi/JD26_AI-Sport/videos/Data/2aobor8nxwuxrmspji3fieucoms0rfvyu17krzhi.mp4"
+  },
+  "pipeline": {
+    "provider": "openai",
+    "model": "gpt-5-mini",
+    "prompt": "v1.3+verify-v1+link-v1",
+    "stages": [
+      "detect",
+      "verify",
+      "link"
+    ],
+    "frame_interval_seconds": 0.5,
+    "verify": {
+      "pre_seconds": 0.8,
+      "post_seconds": 3.0,
+      "interval_seconds": 0.15,
+      "max_side": 768
+    }
+  },
+  "sport": "basketball",
+  "summary": "[0-15s] A single player (P1) takes a sequence of jump shots from the paint/three-point area; multiple shot attempts are shown between 0.00s and 15.00s with the ball's flight visible in the frames. [15-25s] A single player (P1) takes one jump shot visible in the clip starting around 13.5s; the ball is released in the 16s range and travels to the right of the rim, never seen going through the hoop in the provided frames.",
+  "attempts": [
+    {
+      "n": 1,
+      "release_seconds": 1.667,
+      "shooter_id": "Lperson_1",
+      "shooter_label": "Same individual seen from behind: gray sleeveless top, bright blue shorts with white text on left, white socks and black",
+      "outcome": "made",
+      "evidence": "At t=2.333s the ball is visible below the rim and clearly entering the net; subsequent frames (2.500s, 2.633s) show the ball descending through the net, indicating it went through the hoop.",
+      "confidence": "medium",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 2,
+      "release_seconds": 3.984,
+      "shooter_id": "Lperson_1",
+      "shooter_label": "Same person (back view): gray sleeveless shirt, blue shorts, mid-air with arms extended in shooting follow-through.",
+      "outcome": "made",
+      "evidence": "At t=5.100s the ball is visible below the rim and clearly passing through the net (under the hoop), indicating the shot went in.",
+      "confidence": "medium",
+      "first_ground_contact_seconds": 5.7
+    },
+    {
+      "n": 3,
+      "release_seconds": 6.834,
+      "shooter_id": "Lperson_1",
+      "shooter_label": "Same person: gray top and blue shorts, captured slightly earlier in shot arc with arms raised, back-facing camera.",
+      "outcome": "made",
+      "evidence": "At 8.400s the ball is visibly inside/through the rim/net area and by 8.567s–8.700s it is below the rim and exiting — consistent with a made basket.",
+      "confidence": "medium",
+      "first_ground_contact_seconds": 9.467
+    },
+    {
+      "n": 4,
+      "release_seconds": 10.466,
+      "shooter_id": "Lperson_1",
+      "shooter_label": "Same individual: gray sleeveless top and blue shorts, in mid-jump with ball above head, consistent footwear and socks.",
+      "outcome": "made",
+      "evidence": "At t=11.600 the ball is visible at rim level and already entering the net; subsequent frames (t=11.767, t=11.900) show the ball/ net interaction consistent with the ball passing through the hoop.",
+      "confidence": "high",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 5,
+      "release_seconds": 15.983,
+      "shooter_id": "Lperson_1",
+      "shooter_label": "Same person: back view wearing gray top and blue shorts, elevated on toes in shooting motion; identical clothing and bui",
+      "outcome": "missed",
+      "evidence": "The ball is seen to contact the rim area then travel out to the shooter's right and below the hoop; at 18.300s the ball is clearly below/outside the rim and continuing away from the basket (not passing through).",
+      "confidence": "medium",
+      "first_ground_contact_seconds": null
+    }
+  ],
+  "outcome_counts": {
+    "made": 4,
+    "missed": 1
+  },
+  "scoreboard": {
+    "Lperson_1": {
+      "label": "Same individual seen from behind: gray sleeveless top, bright blue shorts with white text on left, white socks and black",
+      "attempts": 5,
+      "made": 4,
+      "missed": 1,
+      "uncertain": 0
+    }
+  },
+  "winner": null,
+  "usage": {
+    "requests": 8,
+    "input_tokens": 80903,
+    "output_tokens": 15711,
+    "estimated_cost_usd": 0.05164775,
+    "latency_seconds": 127.684,
+    "note": "cost = provider-reported tokens x config/pricing.yaml (estimate, not an invoice)"
+  },
+  "warnings": [],
+  "logs": {
+    "predictions": "analysis_results_models/gpt-5-mini/2aobor8nxwuxrmspji3fieucoms0rfvyu17krzhi_52d97353/predictions.jsonl",
+    "usage": "analysis_results_models/gpt-5-mini/2aobor8nxwuxrmspji3fieucoms0rfvyu17krzhi_52d97353/usage.jsonl"
+  },
+  "caveats": "Model output, not ground truth. Benchmark accuracy of this pipeline (13 videos): attempt F1 ~0.96, made/missed ~89%, shooter identity ~90%; per-person winner detection is unreliable."
+}

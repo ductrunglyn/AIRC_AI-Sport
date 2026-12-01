@@ -1,0 +1,42 @@
+{
+  "answer": {
+    "is_scoring_attempt": "yes",
+    "last_frame_in_hand_seconds": 7.1,
+    "first_frame_ball_free_seconds": 7.267,
+    "made_missed": "missed",
+    "outcome_seconds": 8.3,
+    "outcome_evidence": "The ball hits the rim and bounces away from the basket.",
+    "rim_contact_seconds": 8.167,
+    "backboard_contact_seconds": null,
+    "first_ground_contact_seconds": null,
+    "ground_contact_status": "not_in_clip",
+    "confidence": "high",
+    "reasoning": "Shooter 2 releases the ball at approximately 7.1-7.2 seconds towards the hoop. The ball hits the rim at 8.167 seconds and misses the shot, resulting in a failed attempt."
+  },
+  "usage": {
+    "input_tokens_total": 28762,
+    "cached_input_tokens": null,
+    "cache_write_tokens": null,
+    "output_tokens_total": 215,
+    "reasoning_tokens": null,
+    "modality_input_tokens": {
+      "TEXT": 682,
+      "IMAGE": 28080
+    },
+    "raw": {
+      "candidates_token_count": 215,
+      "prompt_token_count": 28762,
+      "prompt_tokens_details": [
+        {
+          "modality": "TEXT",
+          "token_count": 682
+        },
+        {
+          "modality": "IMAGE",
+          "token_count": 28080
+        }
+      ],
+      "total_token_count": 28977
+    }
+  }
+}

@@ -1,0 +1,125 @@
+{
+  "schema_version": "1.0.0",
+  "status": "ok",
+  "analyzed_at": "2026-11-30T07:31:55+00:00",
+  "video": {
+    "video_id": "2aobor8nxwuxrmspji3fieucoms0rfvyu17krzhi_52d97353",
+    "source_filename": "2aobor8nxwuxrmspji3fieucoms0rfvyu17krzhi.mp4",
+    "source_sha256": "52d9735385309b65b7effd47c744ff9cfaede34e641941b81262eb8687358ffd",
+    "duration_seconds": 24.6,
+    "fps": 30.0,
+    "width": 576,
+    "height": 1024,
+    "total_frames": 738,
+    "path": "/home/hoangtrung/hdtrungoi/JD26_AI-Sport/videos/Data/2aobor8nxwuxrmspji3fieucoms0rfvyu17krzhi.mp4"
+  },
+  "pipeline": {
+    "provider": "gemini",
+    "model": "gemini-3.5-flash-lite",
+    "prompt": "v1.3+verify-v1+link-v1",
+    "stages": [
+      "detect",
+      "verify",
+      "link"
+    ],
+    "frame_interval_seconds": 0.5,
+    "verify": {
+      "pre_seconds": 0.8,
+      "post_seconds": 3.0,
+      "interval_seconds": 0.15,
+      "max_side": 768
+    }
+  },
+  "sport": "basketball",
+  "summary": "[0-15s] A basketball player takes multiple jump shots from various distances on an indoor court. [15-25s] A basketball player shoots a long-range jump shot inside a gymnasium.",
+  "attempts": [
+    {
+      "n": 1,
+      "release_seconds": 1.567,
+      "shooter_id": "Lplayer_1",
+      "shooter_label": "Male basketball player wearing a grey sleeveless tank top, bright blue shorts with text, white socks, and dark sneakers.",
+      "outcome": "made",
+      "evidence": "The ball goes through the hoop cleanly at t=2.00s.",
+      "confidence": "high",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 2,
+      "release_seconds": 3.917,
+      "shooter_id": "Lplayer_1",
+      "shooter_label": "Male basketball player wearing a grey sleeveless tank top, bright blue shorts with text, white socks, and dark sneakers.",
+      "outcome": "made",
+      "evidence": "The ball passes clean through the hoop net downwards at t=5.967s.",
+      "confidence": "high",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 3,
+      "release_seconds": 6.883,
+      "shooter_id": "Lplayer_1",
+      "shooter_label": "Male basketball player wearing a grey sleeveless tank top, bright blue shorts with text, white socks, and dark sneakers.",
+      "outcome": "missed",
+      "evidence": "The ball misses the rim and net entirely, flying past the basket into the background.",
+      "confidence": "high",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 4,
+      "release_seconds": 10.434,
+      "shooter_id": "Lplayer_1",
+      "shooter_label": "Male basketball player wearing a grey sleeveless tank top, bright blue shorts with text, white socks, and dark sneakers.",
+      "outcome": "made",
+      "evidence": "The ball passes cleanly through the hoop at t=11.867s.",
+      "confidence": "high",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 5,
+      "release_seconds": 13.584,
+      "shooter_id": "Lplayer_1",
+      "shooter_label": "Male basketball player wearing a grey sleeveless tank top, bright blue shorts with text, white socks, and dark sneakers.",
+      "outcome": "made",
+      "evidence": "The ball travels into the hoop at t=16.50s.",
+      "confidence": "high",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 6,
+      "release_seconds": 16.133,
+      "shooter_id": "Lplayer_1",
+      "shooter_label": "Male basketball player wearing a grey sleeveless tank top, bright blue shorts with text, white socks, and dark sneakers.",
+      "outcome": "made",
+      "evidence": "The ball passes completely through the hoop net at 18.000s.",
+      "confidence": "high",
+      "first_ground_contact_seconds": null
+    }
+  ],
+  "outcome_counts": {
+    "made": 5,
+    "missed": 1
+  },
+  "scoreboard": {
+    "Lplayer_1": {
+      "label": "Male basketball player wearing a grey sleeveless tank top, bright blue shorts with text, white socks, and dark sneakers.",
+      "attempts": 6,
+      "made": 5,
+      "missed": 1,
+      "uncertain": 0
+    }
+  },
+  "winner": null,
+  "usage": {
+    "requests": 9,
+    "input_tokens": 237900,
+    "output_tokens": 3628,
+    "estimated_cost_usd": 0.08044,
+    "latency_seconds": 11.679,
+    "note": "cost = provider-reported tokens x config/pricing.yaml (estimate, not an invoice)"
+  },
+  "warnings": [],
+  "logs": {
+    "predictions": "analysis_results_models/gemini-3.5-flash-lite/2aobor8nxwuxrmspji3fieucoms0rfvyu17krzhi_52d97353/predictions.jsonl",
+    "usage": "analysis_results_models/gemini-3.5-flash-lite/2aobor8nxwuxrmspji3fieucoms0rfvyu17krzhi_52d97353/usage.jsonl"
+  },
+  "caveats": "Model output, not ground truth. Benchmark accuracy of this pipeline (13 videos): attempt F1 ~0.96, made/missed ~89%, shooter identity ~90%; per-person winner detection is unreliable."
+}

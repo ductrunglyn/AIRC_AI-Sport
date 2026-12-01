@@ -1,0 +1,42 @@
+{
+  "answer": {
+    "is_scoring_attempt": "yes",
+    "last_frame_in_hand_seconds": 15.367,
+    "first_frame_ball_free_seconds": 15.5,
+    "made_missed": "uncertain",
+    "outcome_seconds": null,
+    "outcome_evidence": "The ball travels toward the basket, but the clip cuts to a black screen before the final outcome or net/ground contact can be observed.",
+    "rim_contact_seconds": null,
+    "backboard_contact_seconds": null,
+    "first_ground_contact_seconds": null,
+    "ground_contact_status": "not_in_clip",
+    "confidence": "medium",
+    "reasoning": "Player in white jersey #72 (visible wearing white shirt/shorts further downcourt, shooter is wearing black/white) shoots the basketball at around 15.25 seconds. The ball leaves the hand around 15.367s - 15.500s. However, the clip ends abruptly with a TikTok screen before the ball reaches the basket or hits the ground."
+  },
+  "usage": {
+    "input_tokens_total": 29309,
+    "cached_input_tokens": null,
+    "cache_write_tokens": null,
+    "output_tokens_total": 261,
+    "reasoning_tokens": null,
+    "modality_input_tokens": {
+      "TEXT": 709,
+      "IMAGE": 28600
+    },
+    "raw": {
+      "candidates_token_count": 261,
+      "prompt_token_count": 29309,
+      "prompt_tokens_details": [
+        {
+          "modality": "TEXT",
+          "token_count": 709
+        },
+        {
+          "modality": "IMAGE",
+          "token_count": 28600
+        }
+      ],
+      "total_token_count": 29570
+    }
+  }
+}

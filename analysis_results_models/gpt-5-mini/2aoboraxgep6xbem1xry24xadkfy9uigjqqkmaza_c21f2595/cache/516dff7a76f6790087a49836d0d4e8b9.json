@@ -1,0 +1,39 @@
+{
+  "answer": {
+    "is_scoring_attempt": "yes",
+    "last_frame_in_hand_seconds": 24.9,
+    "first_frame_ball_free_seconds": 25.033,
+    "made_missed": "missed",
+    "outcome_seconds": 26.4,
+    "outcome_evidence": "Ball trajectory visible from 25.033 → 25.800 approaching basket; by 26.233-26.400 the ball is clearly to the right of the rim and does not pass through the hoop, indicating a miss.",
+    "rim_contact_seconds": null,
+    "backboard_contact_seconds": null,
+    "first_ground_contact_seconds": null,
+    "ground_contact_status": "not_in_clip",
+    "confidence": "medium",
+    "reasoning": "Player in black (#20) releases the ball between 24.900 (last frame showing the ball in hand) and 25.033 (first frame with the ball free). The ball approaches the hoop (25.800–26.233) but is seen to the right of the rim at 26.400 and never observed passing through the basket. There is no clear frame showing visible rim or backboard contact or the shot ball hitting the floor within the provided frames, so those contacts are left null."
+  },
+  "usage": {
+    "input_tokens_total": 11274,
+    "cached_input_tokens": 0,
+    "cache_write_tokens": null,
+    "output_tokens_total": 1624,
+    "reasoning_tokens": 1344,
+    "modality_input_tokens": null,
+    "raw": {
+      "completion_tokens": 1624,
+      "prompt_tokens": 11274,
+      "total_tokens": 12898,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 1344,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cached_tokens": 0
+      }
+    }
+  }
+}

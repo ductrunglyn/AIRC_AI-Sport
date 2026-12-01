@@ -1,0 +1,42 @@
+{
+  "answer": {
+    "is_scoring_attempt": "yes",
+    "last_frame_in_hand_seconds": 8.2,
+    "first_frame_ball_free_seconds": 8.367,
+    "made_missed": "missed",
+    "outcome_seconds": 10.0,
+    "outcome_evidence": "The ball falls down out of the rim/net area without going through it after missing the dunk attempt.",
+    "rim_contact_seconds": 9.567,
+    "backboard_contact_seconds": null,
+    "first_ground_contact_seconds": null,
+    "ground_contact_status": "not_in_clip",
+    "confidence": "high",
+    "reasoning": "The player attempts a dunk (impressing Giannis), holding the ball up to the rim around t=8.20s to 8.367s, makes contact with the rim/net area around t=9.567s, and the ball bounces away unmade at t=10.00s."
+  },
+  "usage": {
+    "input_tokens_total": 29290,
+    "cached_input_tokens": null,
+    "cache_write_tokens": null,
+    "output_tokens_total": 249,
+    "reasoning_tokens": null,
+    "modality_input_tokens": {
+      "TEXT": 690,
+      "IMAGE": 28600
+    },
+    "raw": {
+      "candidates_token_count": 249,
+      "prompt_token_count": 29290,
+      "prompt_tokens_details": [
+        {
+          "modality": "TEXT",
+          "token_count": 690
+        },
+        {
+          "modality": "IMAGE",
+          "token_count": 28600
+        }
+      ],
+      "total_token_count": 29539
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "answer": {
+    "is_scoring_attempt": "yes",
+    "last_frame_in_hand_seconds": 17.233,
+    "first_frame_ball_free_seconds": 17.4,
+    "made_missed": "made",
+    "outcome_seconds": 18.733,
+    "outcome_evidence": "The ball passes down through the hoop net at 18.733 seconds.",
+    "rim_contact_seconds": 18.6,
+    "backboard_contact_seconds": null,
+    "first_ground_contact_seconds": null,
+    "ground_contact_status": "not_in_clip",
+    "confidence": "high",
+    "reasoning": "The shooter in the grey t-shirt performs a jump shot starting around 16.80s and releases the ball between 17.23s and 17.40s. The ball travels toward the basket, makes contact with the rim around 18.60s, and goes through the net, resulting in a made shot."
+  },
+  "usage": {
+    "input_tokens_total": 29308,
+    "cached_input_tokens": null,
+    "cache_write_tokens": null,
+    "output_tokens_total": 253,
+    "reasoning_tokens": null,
+    "modality_input_tokens": {
+      "TEXT": 708,
+      "IMAGE": 28600
+    },
+    "raw": {
+      "candidates_token_count": 253,
+      "prompt_token_count": 29308,
+      "prompt_tokens_details": [
+        {
+          "modality": "TEXT",
+          "token_count": 708
+        },
+        {
+          "modality": "IMAGE",
+          "token_count": 28600
+        }
+      ],
+      "total_token_count": 29561
+    }
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "answer": {
+    "is_scoring_attempt": "yes",
+    "last_frame_in_hand_seconds": 2.903,
+    "first_frame_ball_free_seconds": 3.036,
+    "made_missed": "made",
+    "outcome_seconds": 4.404,
+    "outcome_evidence": "At 4.404s a ball is clearly seen passing through the hoop/net; subsequent frames (4.538s, 4.705s) show the ball descending through/under the net.",
+    "rim_contact_seconds": null,
+    "backboard_contact_seconds": null,
+    "first_ground_contact_seconds": 5.005,
+    "ground_contact_status": "observed",
+    "confidence": "medium",
+    "reasoning": "Two players shoot; per instructions I analyzed the attempt whose release is closest to the candidate time (≈3.25s) — that is the right-player shot released around 3.036s. The ball is visibly in that player's hand at 2.903s and clearly free by 3.036s. The same ball is later seen going through the hoop (first clearly in the net at 4.404s), so the attempt is a made basket. No clear rim or backboard contact is visible in the frames. The ball appears on the court after the shot (first clearly on/near the floor in the frame at 5.005s)."
+  },
+  "usage": {
+    "input_tokens_total": 11275,
+    "cached_input_tokens": 0,
+    "cache_write_tokens": null,
+    "output_tokens_total": 3060,
+    "reasoning_tokens": 2752,
+    "modality_input_tokens": null,
+    "raw": {
+      "completion_tokens": 3060,
+      "prompt_tokens": 11275,
+      "total_tokens": 14335,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 2752,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cached_tokens": 0
+      }
+    }
+  }
+}

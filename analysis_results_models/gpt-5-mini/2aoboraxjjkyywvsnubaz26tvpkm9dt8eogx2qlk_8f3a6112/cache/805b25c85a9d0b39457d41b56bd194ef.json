@@ -1,0 +1,175 @@
+{
+  "prediction_record": {
+    "status": "ok",
+    "prediction": {
+      "video_summary": "[0-17s] Indoor gym basketball practice with two players taking multiple casual shots; several balls appear on court and near the basket across the clip.",
+      "sport": "basketball",
+      "attempt_count": 3,
+      "shots": [
+        {
+          "event_id": "seg0_00_shot_1",
+          "shooter_id": "P1",
+          "shooter_label": "player in black shirt, pink shoes (right side)",
+          "attempt_start_seconds": 5.988,
+          "release_seconds": 6.736,
+          "release_basis": "nearest_frame_estimate",
+          "last_frame_in_hand_seconds": 6.487,
+          "first_frame_ball_free_seconds": 6.986,
+          "rim_contact_seconds": null,
+          "backboard_contact_seconds": null,
+          "made_missed": "uncertain",
+          "outcome_evidence": "Ball observed in shooting motion (6.487→6.986) and then in flight over the rim (6.986–7.485). A ball is visible on the court under/near the basket a few frames later (8.982) but there are multiple balls on court so whether this shot went through the hoop is not clearly shown.",
+          "first_ground_contact_seconds": 8.982,
+          "ground_contact_status": "observed",
+          "shooting_zone": "other",
+          "evidence_timestamps_seconds": [
+            5.988,
+            6.487,
+            6.986,
+            7.485,
+            7.984,
+            8.483,
+            8.982
+          ],
+          "confidence": "medium",
+          "reasoning": "Clear shoot motion by P1 between 5.988 and 6.986 with the ball in hand at 6.487 and in flight by 6.986. A ball is later seen on the floor near the hoop (8.982) but no frame clearly shows the ball passing through the rim, so result is uncertain.",
+          "release_seconds_model": 6.986,
+          "release_to_ground_seconds": 2.246,
+          "segment_index": 0
+        },
+        {
+          "event_id": "seg0_01_shot_2",
+          "shooter_id": "P2",
+          "shooter_label": "player in dark shirt, orange shoes (left)",
+          "attempt_start_seconds": 8.982,
+          "release_seconds": 9.232,
+          "release_basis": "nearest_frame_estimate",
+          "last_frame_in_hand_seconds": 8.982,
+          "first_frame_ball_free_seconds": 9.481,
+          "rim_contact_seconds": null,
+          "backboard_contact_seconds": null,
+          "made_missed": "uncertain",
+          "outcome_evidence": "P2 is seen holding the ball at 8.982 and then mid-jump with the ball in the air at 9.481→9.980; the ball approaches the hoop by 10.479 and a ball is later visible on the floor near the basket at 10.978. Multiple balls are on the court which makes it unclear whether this exact shot scored.",
+          "first_ground_contact_seconds": 10.978,
+          "ground_contact_status": "observed",
+          "shooting_zone": "other",
+          "evidence_timestamps_seconds": [
+            8.982,
+            9.481,
+            9.98,
+            10.479,
+            10.978
+          ],
+          "confidence": "medium",
+          "reasoning": "Release is visible as the ball leaves P2 between frames 8.982 and 9.481 (takeoff at 9.481 frame). The ball is later seen near/through the rim area and then on the floor, but the frames do not clearly show the ball passing through the hoop for a definitive make.",
+          "release_seconds_model": 9.481,
+          "release_to_ground_seconds": 1.746,
+          "segment_index": 0
+        },
+        {
+          "event_id": "seg0_02_shot_3",
+          "shooter_id": "P1",
+          "shooter_label": "player in black shirt, pink shoes (right side)",
+          "attempt_start_seconds": 11.477,
+          "release_seconds": 11.727,
+          "release_basis": "nearest_frame_estimate",
+          "last_frame_in_hand_seconds": 11.477,
+          "first_frame_ball_free_seconds": 11.976,
+          "rim_contact_seconds": null,
+          "backboard_contact_seconds": null,
+          "made_missed": "uncertain",
+          "outcome_evidence": "A ball is visible near the basket in flight around 11.477→11.976 and P1 is seen in a follow-through/celebratory posture at 12.525→13.024; a ball is visible on the floor at 13.024. The clip does not show the ball clearly passing through the net, and multiple balls are on court, so result is unclear.",
+          "first_ground_contact_seconds": 13.024,
+          "ground_contact_status": "observed",
+          "shooting_zone": "other",
+          "evidence_timestamps_seconds": [
+            11.477,
+            11.976,
+            12.525,
+            13.024
+          ],
+          "confidence": "medium",
+          "reasoning": "Frames show a distinct shot-looking trajectory around 11.477–11.976 and P1 reacting afterward, with the ball later on the floor at 13.024. Because the footage never clearly shows the ball passing through the hoop, the outcome is marked uncertain.",
+          "release_seconds_model": 11.976,
+          "release_to_ground_seconds": 1.297,
+          "segment_index": 0
+        }
+      ]
+    },
+    "schema_errors": [],
+    "raw_text": null,
+    "request_id": "req_c8421737172140e499acb24717e6d4c6",
+    "request_ids": [
+      "req_c8421737172140e499acb24717e6d4c6"
+    ],
+    "merge": {
+      "dropped_outside_core": 0,
+      "dropped_duplicates": 0
+    },
+    "model_version": "gpt-5-mini-2025-08-07",
+    "finish_reason": "stop"
+  },
+  "usage_record": {
+    "status": "ok",
+    "model_version": "gpt-5-mini-2025-08-07",
+    "requests": 1,
+    "requests_completed": 1,
+    "request_ids": [
+      "req_c8421737172140e499acb24717e6d4c6"
+    ],
+    "request_id": "req_c8421737172140e499acb24717e6d4c6",
+    "latency_seconds": 41.825,
+    "attempts": 1,
+    "retry_count": 0,
+    "attempt_errors": [],
+    "possible_duplicate_charge": false,
+    "usage": {
+      "input_tokens_total": 13618,
+      "cached_input_tokens": 0,
+      "cache_write_tokens": null,
+      "output_tokens_total": 3837,
+      "reasoning_tokens": 2688,
+      "modality_input_tokens": null,
+      "raw": {
+        "completion_tokens": 3837,
+        "prompt_tokens": 13618,
+        "total_tokens": 17455,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 2688,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cached_tokens": 0
+        }
+      }
+    },
+    "usage_source": "provider_reported",
+    "cost": {
+      "status": "estimated_from_provider_usage",
+      "input_cost_usd": 0.0034045,
+      "output_cost_usd": 0.007674,
+      "total_cost_usd": 0.0110785,
+      "pricing_entry_id": "gpt-5-mini@2026-10",
+      "notes": [
+        "estimate = provider-reported tokens x configured price; not an invoice"
+      ]
+    },
+    "segments": [
+      {
+        "index": 0,
+        "core_start": 0.0,
+        "core_end": 16.567,
+        "context_start": 0.0,
+        "context_end": 16.567,
+        "n_frames": 30,
+        "request_id": "req_c8421737172140e499acb24717e6d4c6"
+      }
+    ],
+    "missing_usage_fields": [
+      "modality_input_tokens"
+    ]
+  }
+}

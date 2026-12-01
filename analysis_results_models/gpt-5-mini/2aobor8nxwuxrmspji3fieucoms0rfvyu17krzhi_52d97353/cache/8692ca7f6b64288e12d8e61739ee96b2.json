@@ -1,0 +1,271 @@
+{
+  "prediction_record": {
+    "status": "ok",
+    "prediction": {
+      "video_summary": "[0-15s] A single player (P1) takes a sequence of jump shots from the paint/three-point area; multiple shot attempts are shown between 0.00s and 15.00s with the ball's flight visible in the frames. [15-25s] A single player (P1) takes one jump shot visible in the clip starting around 13.5s; the ball is released in the 16s range and travels to the right of the rim, never seen going through the hoop in the provided frames.",
+      "sport": "basketball",
+      "attempt_count": 5,
+      "shots": [
+        {
+          "event_id": "seg0_00_shot_1",
+          "shooter_id": "P1",
+          "shooter_label": "P1",
+          "attempt_start_seconds": 1.0,
+          "release_seconds": 2.25,
+          "release_basis": "nearest_frame_estimate",
+          "last_frame_in_hand_seconds": 2.0,
+          "first_frame_ball_free_seconds": 2.5,
+          "rim_contact_seconds": null,
+          "backboard_contact_seconds": null,
+          "made_missed": "uncertain",
+          "outcome_evidence": "Ball seen in hands at 2.000s and in flight above rim at 2.500–3.000s; no clear view of ball passing through hoop or hitting rim; subsequent frames do not show ground contact.",
+          "first_ground_contact_seconds": null,
+          "ground_contact_status": "not_in_clip",
+          "shooting_zone": "free_throw",
+          "evidence_timestamps_seconds": [
+            1.0,
+            1.5,
+            2.0,
+            2.5,
+            3.0
+          ],
+          "confidence": "medium",
+          "reasoning": "Player prepares at ~1.0s and releases between 2.0 and 2.5s (ball seen in flight at 2.5s). The ball's result is not explicitly shown (no clear pass-through or rim collision), so outcome is uncertain.",
+          "release_seconds_model": 2.5,
+          "release_to_ground_seconds": null,
+          "segment_index": 0
+        },
+        {
+          "event_id": "seg0_01_shot_2",
+          "shooter_id": "P1",
+          "shooter_label": "P1",
+          "attempt_start_seconds": 3.5,
+          "release_seconds": 4.25,
+          "release_basis": "nearest_frame_estimate",
+          "last_frame_in_hand_seconds": 4.0,
+          "first_frame_ball_free_seconds": 4.5,
+          "rim_contact_seconds": null,
+          "backboard_contact_seconds": null,
+          "made_missed": "missed",
+          "outcome_evidence": "Ball is in player's hands at 4.000s and in flight at 4.500s; later frames (5.5s–6.0s) show the ball below the rim and then on the floor at 6.000s, indicating a miss.",
+          "first_ground_contact_seconds": 6.0,
+          "ground_contact_status": "observed",
+          "shooting_zone": "free_throw",
+          "evidence_timestamps_seconds": [
+            3.5,
+            4.0,
+            4.5,
+            5.0,
+            5.5,
+            6.0
+          ],
+          "confidence": "medium",
+          "reasoning": "Release occurs between 4.0s and 4.5s (ball first seen free at 4.5s). The ball is visible later on the court at 6.0s, so the attempt is clearly a miss (ground contact observed).",
+          "release_seconds_model": 4.5,
+          "release_to_ground_seconds": 1.75,
+          "segment_index": 0
+        },
+        {
+          "event_id": "seg0_02_shot_3",
+          "shooter_id": "P1",
+          "shooter_label": "P1",
+          "attempt_start_seconds": 6.5,
+          "release_seconds": 7.25,
+          "release_basis": "nearest_frame_estimate",
+          "last_frame_in_hand_seconds": 7.0,
+          "first_frame_ball_free_seconds": 7.5,
+          "rim_contact_seconds": null,
+          "backboard_contact_seconds": null,
+          "made_missed": "missed",
+          "outcome_evidence": "Player shoots after 6.5s; ball first seen in flight at 7.5s and later is visible off to the right and on the floor by 9.5–10.0s, indicating the shot did not score.",
+          "first_ground_contact_seconds": 9.5,
+          "ground_contact_status": "observed",
+          "shooting_zone": "three_point",
+          "evidence_timestamps_seconds": [
+            6.5,
+            7.0,
+            7.5,
+            8.0,
+            8.5,
+            9.5
+          ],
+          "confidence": "medium",
+          "reasoning": "Release between 7.0s and 7.5s (ball free at 7.5s). The ball is later seen away from the hoop and on the floor (9.5s), so the attempt is a miss.",
+          "release_seconds_model": 7.5,
+          "release_to_ground_seconds": 2.25,
+          "segment_index": 0
+        },
+        {
+          "event_id": "seg0_03_shot_4",
+          "shooter_id": "P1",
+          "shooter_label": "P1",
+          "attempt_start_seconds": 10.5,
+          "release_seconds": 10.75,
+          "release_basis": "nearest_frame_estimate",
+          "last_frame_in_hand_seconds": 10.5,
+          "first_frame_ball_free_seconds": 11.0,
+          "rim_contact_seconds": null,
+          "backboard_contact_seconds": null,
+          "made_missed": "made",
+          "outcome_evidence": "Ball seen in flight at 11.000s and visible inside/through the hoop area by 12.000s — the ball is shown going through the basket (frames around 12.0s), indicating a made shot.",
+          "first_ground_contact_seconds": null,
+          "ground_contact_status": "not_in_clip",
+          "shooting_zone": "three_point",
+          "evidence_timestamps_seconds": [
+            10.5,
+            11.0,
+            11.5,
+            12.0
+          ],
+          "confidence": "high",
+          "reasoning": "Clear sequence: ball leaves player's hands between 10.5–11.0s and is subsequently seen in the rim/net area at 12.0s; no ground contact visible—therefore the attempt is made.",
+          "release_seconds_model": 11.0,
+          "release_to_ground_seconds": null,
+          "segment_index": 0
+        },
+        {
+          "event_id": "seg1_00_shot_1",
+          "shooter_id": "P1",
+          "shooter_label": "P1",
+          "attempt_start_seconds": 13.5,
+          "release_seconds": 16.25,
+          "release_basis": "seen_in_frame",
+          "last_frame_in_hand_seconds": 16.0,
+          "first_frame_ball_free_seconds": 16.5,
+          "rim_contact_seconds": null,
+          "backboard_contact_seconds": null,
+          "made_missed": "missed",
+          "outcome_evidence": "Frames at 17.0–19.5s show the ball passing to the right of the rim and continuing rightward; it is never seen passing through the hoop or contacting rim/backboard in the provided frames.",
+          "first_ground_contact_seconds": null,
+          "ground_contact_status": "not_in_clip",
+          "shooting_zone": "top_of_key",
+          "evidence_timestamps_seconds": [
+            13.5,
+            15.0,
+            16.0,
+            16.5,
+            17.0,
+            17.5,
+            18.0,
+            18.5,
+            19.0,
+            19.5,
+            20.0,
+            20.5,
+            21.0
+          ],
+          "confidence": "medium",
+          "reasoning": "Player begins shooting motion before 15s (13.5s), ball last touches hands at 16.00s and is first clearly free at 16.50s (release seen). Subsequent frames show the ball arcing to the right of the basket and never entering the rim; no clear rim/backboard contact or floor contact is visible before the clip/framed sequence ends.",
+          "release_seconds_model": 16.5,
+          "release_to_ground_seconds": null,
+          "segment_index": 1
+        }
+      ]
+    },
+    "schema_errors": [],
+    "raw_text": null,
+    "request_id": null,
+    "request_ids": [
+      "req_be2763f21d824a63830e3d6d9df1782d",
+      "req_5ef1fc8d8b974765a0e6fba3daf8a04f"
+    ],
+    "merge": {
+      "dropped_outside_core": 0,
+      "dropped_duplicates": 0
+    },
+    "model_version": "gpt-5-mini-2025-08-07",
+    "finish_reason": "stop"
+  },
+  "usage_record": {
+    "status": "ok",
+    "model_version": "gpt-5-mini-2025-08-07",
+    "requests": 2,
+    "requests_completed": 2,
+    "request_ids": [
+      "req_be2763f21d824a63830e3d6d9df1782d",
+      "req_5ef1fc8d8b974765a0e6fba3daf8a04f"
+    ],
+    "request_id": null,
+    "latency_seconds": 92.35,
+    "attempts": 2,
+    "retry_count": 0,
+    "attempt_errors": [],
+    "possible_duplicate_charge": false,
+    "usage": {
+      "input_tokens_total": 22306,
+      "cached_input_tokens": 0,
+      "cache_write_tokens": null,
+      "output_tokens_total": 7649,
+      "reasoning_tokens": 5824,
+      "modality_input_tokens": null,
+      "raw": {
+        "per_request": [
+          {
+            "completion_tokens": 5507,
+            "prompt_tokens": 14441,
+            "total_tokens": 19948,
+            "completion_tokens_details": {
+              "accepted_prediction_tokens": 0,
+              "audio_tokens": 0,
+              "reasoning_tokens": 4160,
+              "rejected_prediction_tokens": 0
+            },
+            "prompt_tokens_details": {
+              "audio_tokens": 0,
+              "cached_tokens": 0
+            }
+          },
+          {
+            "completion_tokens": 2142,
+            "prompt_tokens": 7865,
+            "total_tokens": 10007,
+            "completion_tokens_details": {
+              "accepted_prediction_tokens": 0,
+              "audio_tokens": 0,
+              "reasoning_tokens": 1664,
+              "rejected_prediction_tokens": 0
+            },
+            "prompt_tokens_details": {
+              "audio_tokens": 0,
+              "cached_tokens": 0
+            }
+          }
+        ]
+      }
+    },
+    "usage_source": "provider_reported",
+    "cost": {
+      "status": "estimated_from_provider_usage",
+      "input_cost_usd": 0.0055765,
+      "output_cost_usd": 0.015298,
+      "total_cost_usd": 0.0208745,
+      "pricing_entry_id": "gpt-5-mini@2026-10",
+      "notes": [
+        "sum of 2 per-request estimates; not an invoice"
+      ]
+    },
+    "segments": [
+      {
+        "index": 0,
+        "core_start": 0.0,
+        "core_end": 15.0,
+        "context_start": 0.0,
+        "context_end": 17.0,
+        "n_frames": 32,
+        "request_id": "req_be2763f21d824a63830e3d6d9df1782d"
+      },
+      {
+        "index": 1,
+        "core_start": 15.0,
+        "core_end": 24.6,
+        "context_start": 13.0,
+        "context_end": 24.6,
+        "n_frames": 16,
+        "request_id": "req_5ef1fc8d8b974765a0e6fba3daf8a04f"
+      }
+    ],
+    "missing_usage_fields": [
+      "modality_input_tokens"
+    ]
+  }
+}

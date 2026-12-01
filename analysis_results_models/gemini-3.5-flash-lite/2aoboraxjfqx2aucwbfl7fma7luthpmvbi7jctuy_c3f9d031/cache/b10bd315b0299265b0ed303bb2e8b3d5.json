@@ -1,0 +1,42 @@
+{
+  "answer": {
+    "is_scoring_attempt": "yes",
+    "last_frame_in_hand_seconds": 11.967,
+    "first_frame_ball_free_seconds": 12.1,
+    "made_missed": "made",
+    "outcome_seconds": 13.3,
+    "outcome_evidence": "The ball passes down through the net and basket.",
+    "rim_contact_seconds": 13.167,
+    "backboard_contact_seconds": null,
+    "first_ground_contact_seconds": 14.067,
+    "ground_contact_status": "observed",
+    "confidence": "high",
+    "reasoning": "The player in the white t-shirt shoots the basketball at t=11.967s, releasing it by t=12.100s. The ball travels toward the hoop, goes cleanly through the net around t=13.300s after slight rim contact, and bounces on the floor at t=14.067s."
+  },
+  "usage": {
+    "input_tokens_total": 29307,
+    "cached_input_tokens": null,
+    "cache_write_tokens": null,
+    "output_tokens_total": 250,
+    "reasoning_tokens": null,
+    "modality_input_tokens": {
+      "TEXT": 707,
+      "IMAGE": 28600
+    },
+    "raw": {
+      "candidates_token_count": 250,
+      "prompt_token_count": 29307,
+      "prompt_tokens_details": [
+        {
+          "modality": "TEXT",
+          "token_count": 707
+        },
+        {
+          "modality": "IMAGE",
+          "token_count": 28600
+        }
+      ],
+      "total_token_count": 29557
+    }
+  }
+}

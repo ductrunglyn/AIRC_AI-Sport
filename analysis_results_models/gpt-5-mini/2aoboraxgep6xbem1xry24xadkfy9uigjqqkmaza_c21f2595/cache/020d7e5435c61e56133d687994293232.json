@@ -1,0 +1,54 @@
+{
+  "answer": {
+    "assignments": [
+      {
+        "attempt": 1,
+        "person_id": "person_1",
+        "description": "Red sleeveless top with white logo, black shorts, slim build — shooter in red shirt."
+      },
+      {
+        "attempt": 2,
+        "person_id": "person_2",
+        "description": "White sleeveless jersey over black undershirt and pink shorts, tall/slim — shooter in white/pink."
+      },
+      {
+        "attempt": 3,
+        "person_id": "person_3",
+        "description": "Black tank top with green side stripes and matching black/green shorts, lean build — shooter in black/green."
+      },
+      {
+        "attempt": 4,
+        "person_id": "person_3",
+        "description": "Same black/green tank and shorts as attempt 3 (visible arm and body) — same shooter as attempt 3."
+      },
+      {
+        "attempt": 5,
+        "person_id": "person_3",
+        "description": "Partial arm/side visible at left edge matching black/green sleeve/kit — same black/green shooter."
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens_total": 2277,
+    "cached_input_tokens": 0,
+    "cache_write_tokens": null,
+    "output_tokens_total": 1353,
+    "reasoning_tokens": 1152,
+    "modality_input_tokens": null,
+    "raw": {
+      "completion_tokens": 1353,
+      "prompt_tokens": 2277,
+      "total_tokens": 3630,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": 0,
+        "audio_tokens": 0,
+        "reasoning_tokens": 1152,
+        "rejected_prediction_tokens": 0
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cached_tokens": 0
+      }
+    }
+  }
+}
