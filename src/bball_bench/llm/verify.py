@@ -183,6 +183,8 @@ def run_verification(videos: list[dict[str, Any]], stage1: dict[str, dict[str, A
             frames_rec = extract_window(PROJECT_ROOT / v["relative_path"], v["video_id"], VERIFY_FRAMES_DIR, v["fps"],
                                         v["total_frames"], t - cfg.pre_seconds, t + cfg.post_seconds,
                                         cfg.interval_seconds, cfg.max_side)
+            if not frames_rec:
+                return [], None, None
             frames = [FrameInput(VERIFY_FRAMES_DIR / v["video_id"] / f.path, f.timestamp_seconds) for f in frames_rec]
             task = verify_task(pred.get("sport"), t, frames, shot.get("shooter_label"))
             key = stable_hash({"video": v["source_sha256"], "provider": provider.name, "model": provider.model,
@@ -195,8 +197,8 @@ def run_verification(videos: list[dict[str, Any]], stage1: dict[str, dict[str, A
         def work(job):
             i, shot = job
             frames, task, key = prepare(shot)
-            if frames is None:
-                return i, None, None, 0, False, None
+            if not frames:
+                return i, None, None, 0, False, None if frames is None else "no frame could be read around this attempt"
             cached = cache.get(key) if use_cache else None
             if cached:
                 return i, cached["answer"], Usage(**cached["usage"]), len(frames), True, None
@@ -322,12 +324,14 @@ def run_linking(videos: list[dict[str, Any]], source: dict[str, dict[str, Any]],
         shots = src["prediction"]["shots"]
         usage, cost, err, assignments = None, None, None, None
         timed = [(k, anchor(s)) for k, s in enumerate(shots, start=1) if anchor(s) is not None]
+        frames = []
         if len(timed) >= 2:
-            frames = []
-            for k, t in timed:
-                rec = extract_window(PROJECT_ROOT / v["relative_path"], v["video_id"], VERIFY_FRAMES_DIR, v["fps"],
-                                     v["total_frames"], t, t, 1.0, max_side)
-                frames.append(FrameInput(VERIFY_FRAMES_DIR / v["video_id"] / rec[0].path, rec[0].timestamp_seconds))
+            recs = [extract_window(PROJECT_ROOT / v["relative_path"], v["video_id"], VERIFY_FRAMES_DIR, v["fps"],
+                                   v["total_frames"], t, t, 1.0, max_side) for _, t in timed]
+            timed = [kt for kt, rec in zip(timed, recs) if rec]        # an attempt without a readable frame keeps its id
+            frames = [FrameInput(VERIFY_FRAMES_DIR / v["video_id"] / rec[0].path, rec[0].timestamp_seconds)
+                      for rec in recs if rec]
+        if len(frames) >= 2:
             task = ("Attempts in order: " + "; ".join(f"attempt {k} at t={t:.2f}s" for k, t in timed)
                     + f". Frame i corresponds to attempt {', '.join(str(k) for k, _ in timed)} respectively. Return one "
                     "assignment per attempt number with a short visual description of the person.")

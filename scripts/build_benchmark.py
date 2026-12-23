@@ -6,8 +6,9 @@ same videos, and one comparison table. No API call.
   python scripts/build_benchmark.py --version 1.0 --check    # only verify that videos and labels match dataset.json
 
 Every configuration must have a result for every video of the set (otherwise it is refused, so no model is compared on
-an easier subset). Accuracy is computed on the videos whose labels a person has verified; the others are run and listed
-as "waiting for labels", and are scored by the next build once they are verified.
+an easier subset); a run that was sent no picture of the video is not a result. Accuracy is computed on the videos whose
+labels a person has verified; the others are run and listed as "waiting for labels", and are scored by the next build
+once they are verified. A hand-written benchmark/v<version>/CHANGES.md is copied into the README.
 """
 
 from __future__ import annotations
@@ -84,6 +85,8 @@ def shot_records(root: Path, man: dict, stage: str) -> tuple[dict, dict]:
         if vid is None:
             continue
         usage = list(read_jsonl(d / "usage.jsonl"))
+        if not any(u.get("submitted_frames") for u in usage if u["mode"] == "segmented_frames" and u.get("status") == "ok"):
+            continue                                # the model was never shown the video: its "no attempts" says nothing
         if stage == "detect":
             recs = [r for r in read_jsonl(d / "predictions.jsonl") if r["mode"] == "segmented_frames" and r["status"] == "ok"]
             shots, sport = recs[-1]["prediction"]["shots"], recs[-1]["prediction"].get("sport")
@@ -251,21 +254,27 @@ def main() -> int:
     for k, b in res["brands"].items():
         brand.append([k, f"{b['found']}/{b['reference_brands']} ({pct(b['recall_vs_reference'])})", b["known_wrong"], b["not_checked"],
                       f"{b['input_tokens']:,} / {b['output_tokens']:,}", f"${b['cost_usd']:.3f}"])
-    wait = "".join(f"\n- `{v}`" for v in res["waiting_for_labels"]) or " none."
-    note = (f" {len(prefilled)} of these labels were filled in from the frames by an assistant that is not one of the compared\n"
-            "  models, then checked and signed by the person named in `verified_by`.") if prefilled else ""
+    wait = "".join(f"\n- `{v}`" for v in res["waiting_for_labels"])
+    labelled = (f"**{len(verified)}** have labels verified by a person ({res['label_shots']} attempts):\n  accuracy is measured on these."
+                if wait else f"All have labels verified by a person ({res['label_shots']} attempts).")
+    if prefilled:
+        labelled += (f" The labels of {len(prefilled)} of them were first filled in\n  from the frames by Claude, which is not one of"
+                     " the compared models, then checked and signed by the person named in `verified_by`.")
+    if wait:
+        labelled += f" The rest wait for a person to label them:{wait}"
+    changes = out / "CHANGES.md"
+    changes = f"## Changes since the previous version\n\n{changes.read_text(encoding='utf8').strip()}\n\n" if changes.exists() else ""
     (out / "README.md").write_text(f"""# Sport/Brand benchmark v{args.version}
 
 Built {res['built']} by `scripts/build_benchmark.py`. Every number below is also in `results.json`; the frozen set (videos and
 labels by SHA-256, source, split) is in `dataset.json`, a copy of the labels in `labels/`. Check it with `python scripts/build_benchmark.py --version {args.version} --check`.
 
-- **{len(ids)} videos** in the set. **{len(verified)}** have labels verified by a person ({res['label_shots']} attempts):
-  accuracy is measured on these.{note} The rest wait for a person to label them:{wait}
+- **{len(ids)} videos** in the set. {labelled}
 - **Split v2** (`config/split_v2.yaml`): {len(part['tuning'])} tuning and {len(part['test'])} test videos; no account, venue or series is in both.
 - A predicted attempt is right when its release is within {TOLERANCE:.0f} s of a labelled one. Small sample: differences of a few points between
-  configurations are not significant.
+  configurations are not significant (`intervals.md`).
 
-## Shots, all labelled videos ({n['all']['videos']} videos, {n['all']['label_shots']} attempts)
+{changes}## Shots, all labelled videos ({n['all']['videos']} videos, {n['all']['label_shots']} attempts)
 
 {shot_table('all')}
 

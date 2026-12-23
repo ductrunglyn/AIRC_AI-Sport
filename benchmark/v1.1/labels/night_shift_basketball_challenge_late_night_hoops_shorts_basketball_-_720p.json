@@ -1,0 +1,109 @@
+{
+  "schema_version": "1.1.0",
+  "video_id": "night_shift_basketball_challenge_late_night_hoops_shorts_basketball_-_720p",
+  "source_filename": "Night Shift Basketball Challenge 🏀 Late Night Hoops #Shorts #basketball - 720p.mp4",
+  "source_sha256": "5c62d9120a8a35f01224ea950040882415ba5201af4cd61cfca9974ccb149883",
+  "duration_seconds": 21.4548,
+  "fps": 29.97,
+  "width": 720,
+  "height": 1280,
+  "total_frames": 643,
+  "sport": "basketball",
+  "environment": "indoor",
+  "context": "shooting_challenge",
+  "annotation_status": "verified",
+  "annotator": "Claude Opus 5.6 (pre-label)",
+  "verified_by": "trung",
+  "verified_at": "2026-12-23T17:12:06+00:00",
+  "notes": "P1 = nữ, áo xám chữ JUST DO IT, quần đùi đen; một người ném cả 4 cú. Khung rời tay của S01, S02 và S04 có thể lệch 1 khung vì tay khuất sau đầu hoặc bóng ra khỏi mép trên khung hình.",
+  "shots": [
+    {
+      "shot_id": "S01",
+      "shooter_id": "P1",
+      "shooter_label": "unknown",
+      "attempt_start_seconds": null,
+      "release_seconds": 3.704,
+      "rim_contact_seconds": null,
+      "backboard_contact_seconds": null,
+      "other_contacts": [],
+      "made_missed": "made",
+      "outcome_evidence": "ball seen passing through the hoop (at 5.17s)",
+      "first_ground_contact_seconds": null,
+      "release_to_ground_seconds": null,
+      "ground_contact_status": "uncertain",
+      "shooting_zone": "unknown",
+      "body_movement_notes": "",
+      "evidence_timestamps_seconds": [
+        5.172
+      ],
+      "confidence": "medium",
+      "notes": ""
+    },
+    {
+      "shot_id": "S02",
+      "shooter_id": "P1",
+      "shooter_label": "unknown",
+      "attempt_start_seconds": null,
+      "release_seconds": 9.743,
+      "rim_contact_seconds": null,
+      "backboard_contact_seconds": null,
+      "other_contacts": [],
+      "made_missed": "made",
+      "outcome_evidence": "ball seen passing through the hoop (at 11.21s)",
+      "first_ground_contact_seconds": null,
+      "release_to_ground_seconds": null,
+      "ground_contact_status": "uncertain",
+      "shooting_zone": "unknown",
+      "body_movement_notes": "",
+      "evidence_timestamps_seconds": [
+        11.211
+      ],
+      "confidence": "medium",
+      "notes": ""
+    },
+    {
+      "shot_id": "S03",
+      "shooter_id": "P1",
+      "shooter_label": "unknown",
+      "attempt_start_seconds": null,
+      "release_seconds": 14.915,
+      "rim_contact_seconds": null,
+      "backboard_contact_seconds": null,
+      "other_contacts": [],
+      "made_missed": "made",
+      "outcome_evidence": "ball seen passing through the hoop (at 16.25s)",
+      "first_ground_contact_seconds": null,
+      "release_to_ground_seconds": null,
+      "ground_contact_status": "uncertain",
+      "shooting_zone": "unknown",
+      "body_movement_notes": "",
+      "evidence_timestamps_seconds": [
+        16.25
+      ],
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "shot_id": "S04",
+      "shooter_id": "P1",
+      "shooter_label": "unknown",
+      "attempt_start_seconds": null,
+      "release_seconds": 19.586,
+      "rim_contact_seconds": null,
+      "backboard_contact_seconds": null,
+      "other_contacts": [],
+      "made_missed": "made",
+      "outcome_evidence": "ball seen passing through the hoop (at 21.02s)",
+      "first_ground_contact_seconds": null,
+      "release_to_ground_seconds": null,
+      "ground_contact_status": "uncertain",
+      "shooting_zone": "unknown",
+      "body_movement_notes": "",
+      "evidence_timestamps_seconds": [
+        21.021
+      ],
+      "confidence": "medium",
+      "notes": ""
+    }
+  ]
+}

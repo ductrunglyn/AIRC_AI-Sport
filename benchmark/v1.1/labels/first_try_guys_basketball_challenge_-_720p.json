@@ -1,0 +1,132 @@
+{
+  "schema_version": "1.1.0",
+  "video_id": "first_try_guys_basketball_challenge_-_720p",
+  "source_filename": "First try guys #basketball #challenge - 720p.mp4",
+  "source_sha256": "11353589adb09a046d7ca4aaedaecbb6fdd011a19cf0734bfbeb2d9408279908",
+  "duration_seconds": 36.5667,
+  "fps": 30.0,
+  "width": 720,
+  "height": 1280,
+  "total_frames": 1097,
+  "sport": "basketball",
+  "environment": "outdoor",
+  "context": "shooting_challenge",
+  "annotation_status": "verified",
+  "annotator": "trung, Claude Opus 5.6 (pre-label)",
+  "verified_by": "trung",
+  "verified_at": "2026-12-23T17:11:29+00:00",
+  "notes": "P1 = nữ áo thun đen, quần trắng; một người ném cả 5 cú. S01 do trung gán (7,300 s và 7,833 s), giữ nguyên hai mốc; S02-S05 là nhãn điền sẵn. Không tính các lần người áo xanh đứng dưới rổ tung bóng trả lại.",
+  "shots": [
+    {
+      "shot_id": "S01",
+      "shooter_id": "P1",
+      "shooter_label": "unknown",
+      "attempt_start_seconds": null,
+      "release_seconds": 7.3,
+      "rim_contact_seconds": null,
+      "backboard_contact_seconds": null,
+      "other_contacts": [],
+      "made_missed": "made",
+      "outcome_evidence": "ball seen passing through the hoop (at 7.83s)",
+      "first_ground_contact_seconds": null,
+      "release_to_ground_seconds": null,
+      "ground_contact_status": "uncertain",
+      "shooting_zone": "unknown",
+      "body_movement_notes": "",
+      "evidence_timestamps_seconds": [
+        7.3,
+        7.833
+      ],
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "shot_id": "S02",
+      "shooter_id": "P1",
+      "shooter_label": "unknown",
+      "attempt_start_seconds": null,
+      "release_seconds": 10.967,
+      "rim_contact_seconds": null,
+      "backboard_contact_seconds": null,
+      "other_contacts": [],
+      "made_missed": "made",
+      "outcome_evidence": "ball seen passing through the hoop (at 12.13s)",
+      "first_ground_contact_seconds": null,
+      "release_to_ground_seconds": null,
+      "ground_contact_status": "uncertain",
+      "shooting_zone": "unknown",
+      "body_movement_notes": "",
+      "evidence_timestamps_seconds": [
+        12.133
+      ],
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "shot_id": "S03",
+      "shooter_id": "P1",
+      "shooter_label": "unknown",
+      "attempt_start_seconds": null,
+      "release_seconds": 15.033,
+      "rim_contact_seconds": null,
+      "backboard_contact_seconds": null,
+      "other_contacts": [],
+      "made_missed": "missed",
+      "outcome_evidence": "ball seen bouncing off rim/backboard and not going in (at 16.67s)",
+      "first_ground_contact_seconds": null,
+      "release_to_ground_seconds": null,
+      "ground_contact_status": "uncertain",
+      "shooting_zone": "unknown",
+      "body_movement_notes": "",
+      "evidence_timestamps_seconds": [
+        16.667
+      ],
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "shot_id": "S04",
+      "shooter_id": "P1",
+      "shooter_label": "unknown",
+      "attempt_start_seconds": null,
+      "release_seconds": 20.333,
+      "rim_contact_seconds": null,
+      "backboard_contact_seconds": null,
+      "other_contacts": [],
+      "made_missed": "made",
+      "outcome_evidence": "ball seen passing through the hoop (at 21.70s)",
+      "first_ground_contact_seconds": null,
+      "release_to_ground_seconds": null,
+      "ground_contact_status": "uncertain",
+      "shooting_zone": "unknown",
+      "body_movement_notes": "",
+      "evidence_timestamps_seconds": [
+        21.7
+      ],
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "shot_id": "S05",
+      "shooter_id": "P1",
+      "shooter_label": "unknown",
+      "attempt_start_seconds": null,
+      "release_seconds": 27.433,
+      "rim_contact_seconds": null,
+      "backboard_contact_seconds": null,
+      "other_contacts": [],
+      "made_missed": "made",
+      "outcome_evidence": "ball seen passing through the hoop (at 29.20s)",
+      "first_ground_contact_seconds": null,
+      "release_to_ground_seconds": null,
+      "ground_contact_status": "uncertain",
+      "shooting_zone": "unknown",
+      "body_movement_notes": "",
+      "evidence_timestamps_seconds": [
+        29.2
+      ],
+      "confidence": "high",
+      "notes": ""
+    }
+  ]
+}

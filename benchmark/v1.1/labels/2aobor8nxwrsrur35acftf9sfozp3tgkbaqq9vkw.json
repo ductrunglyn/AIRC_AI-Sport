@@ -1,0 +1,65 @@
+{
+  "schema_version": "1.1.0",
+  "video_id": "2aobor8nxwrsrur35acftf9sfozp3tgkbaqq9vkw",
+  "source_filename": "2aOboR8NXWRsRuR35Acftf9sfOZp3TGkBAqQ9vkW.mp4",
+  "source_sha256": "ed0c640be991516ed85bfd68307317cb08f88f911605d433e7349eae3a1cfbea",
+  "duration_seconds": 21.9333,
+  "fps": 30.0,
+  "width": 576,
+  "height": 1024,
+  "total_frames": 658,
+  "sport": "basketball",
+  "environment": "outdoor",
+  "context": "match",
+  "annotation_status": "verified",
+  "annotator": "hoanganh",
+  "verified_by": "hoanganh",
+  "verified_at": "2026-11-05T15:24:14+00:00",
+  "notes": "",
+  "shots": [
+    {
+      "shot_id": "S01",
+      "shooter_id": "P1",
+      "shooter_label": "unknown",
+      "attempt_start_seconds": null,
+      "release_seconds": 4.967,
+      "rim_contact_seconds": null,
+      "backboard_contact_seconds": null,
+      "other_contacts": [],
+      "made_missed": "made",
+      "outcome_evidence": "ball seen passing through the hoop (at 6.30s)",
+      "first_ground_contact_seconds": null,
+      "release_to_ground_seconds": null,
+      "ground_contact_status": "not_in_clip",
+      "shooting_zone": "unknown",
+      "body_movement_notes": "",
+      "evidence_timestamps_seconds": [
+        6.3
+      ],
+      "confidence": "medium",
+      "notes": ""
+    },
+    {
+      "shot_id": "S02",
+      "shooter_id": "P2",
+      "shooter_label": "unknown",
+      "attempt_start_seconds": null,
+      "release_seconds": 15.533,
+      "rim_contact_seconds": null,
+      "backboard_contact_seconds": null,
+      "other_contacts": [],
+      "made_missed": "made",
+      "outcome_evidence": "ball seen passing through the hoop (at 16.77s)",
+      "first_ground_contact_seconds": null,
+      "release_to_ground_seconds": null,
+      "ground_contact_status": "not_in_clip",
+      "shooting_zone": "unknown",
+      "body_movement_notes": "",
+      "evidence_timestamps_seconds": [
+        16.767
+      ],
+      "confidence": "medium",
+      "notes": ""
+    }
+  ]
+}

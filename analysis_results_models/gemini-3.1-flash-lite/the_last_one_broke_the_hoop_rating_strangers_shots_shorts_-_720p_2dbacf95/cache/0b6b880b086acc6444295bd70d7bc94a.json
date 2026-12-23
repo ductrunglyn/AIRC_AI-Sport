@@ -1,0 +1,87 @@
+{
+  "answer": {
+    "assignments": [
+      {
+        "attempt": 1,
+        "person_id": "person_1",
+        "description": "A person wearing a black hoodie and green sweatpants, seen from the back."
+      },
+      {
+        "attempt": 2,
+        "person_id": "person_2",
+        "description": "A person wearing a dark grey jacket and a grey beanie."
+      },
+      {
+        "attempt": 3,
+        "person_id": "person_1",
+        "description": "The same person from attempt 1, wearing a black hoodie and green sweatpants, seen from the back."
+      },
+      {
+        "attempt": 4,
+        "person_id": "person_3",
+        "description": "A person with short dark hair, wearing glasses and a dark blue jacket."
+      },
+      {
+        "attempt": 5,
+        "person_id": "person_4",
+        "description": "A young person with long light brown hair, wearing a black jacket with a fur-trimmed hood."
+      },
+      {
+        "attempt": 6,
+        "person_id": "person_5",
+        "description": "A person wearing a black beanie, a dark grey jacket, and a bright blue backpack."
+      },
+      {
+        "attempt": 7,
+        "person_id": "person_1",
+        "description": "The person from attempts 1 and 3, wearing a black hoodie and green sweatpants, seen from the back."
+      },
+      {
+        "attempt": 8,
+        "person_id": "person_5",
+        "description": "The person from attempt 6, wearing a black beanie and a black jacket."
+      },
+      {
+        "attempt": 9,
+        "person_id": "person_5",
+        "description": "The person from attempts 6 and 8, seen dunking the ball."
+      },
+      {
+        "attempt": 10,
+        "person_id": "person_5",
+        "description": "The person from attempts 6, 8, and 9, seen dunking the ball."
+      },
+      {
+        "attempt": 11,
+        "person_id": "person_6",
+        "description": "A person wearing a white baseball cap and a dark jacket, participating in a group celebration."
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens_total": 12482,
+    "cached_input_tokens": null,
+    "cache_write_tokens": null,
+    "output_tokens_total": 563,
+    "reasoning_tokens": null,
+    "modality_input_tokens": {
+      "TEXT": 382,
+      "IMAGE": 12100
+    },
+    "raw": {
+      "candidates_token_count": 563,
+      "prompt_token_count": 12482,
+      "prompt_tokens_details": [
+        {
+          "modality": "TEXT",
+          "token_count": 382
+        },
+        {
+          "modality": "IMAGE",
+          "token_count": 12100
+        }
+      ],
+      "total_token_count": 13045
+    }
+  }
+}

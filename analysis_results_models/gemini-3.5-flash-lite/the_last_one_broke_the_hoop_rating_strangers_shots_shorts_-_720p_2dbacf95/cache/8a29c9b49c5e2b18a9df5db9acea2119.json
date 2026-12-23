@@ -1,0 +1,52 @@
+{
+  "answer": {
+    "assignments": [
+      {
+        "attempt": 1,
+        "person_id": "person_0",
+        "description": "Person wearing a dark jacket, black beanie, dark pants, and a bright blue backpack."
+      },
+      {
+        "attempt": 2,
+        "person_id": "person_0",
+        "description": "Person wearing a dark jacket, black beanie, dark pants, and a bright blue backpack."
+      },
+      {
+        "attempt": 3,
+        "person_id": "person_0",
+        "description": "Person wearing a dark jacket, black beanie, dark pants, and a bright blue backpack."
+      },
+      {
+        "attempt": 4,
+        "person_id": "person_0",
+        "description": "Person wearing a dark jacket, black beanie, dark pants, and a bright blue backpack."
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens_total": 4597,
+    "cached_input_tokens": null,
+    "cache_write_tokens": null,
+    "output_tokens_total": 213,
+    "reasoning_tokens": null,
+    "modality_input_tokens": {
+      "TEXT": 197,
+      "IMAGE": 4400
+    },
+    "raw": {
+      "candidates_token_count": 213,
+      "prompt_token_count": 4597,
+      "prompt_tokens_details": [
+        {
+          "modality": "TEXT",
+          "token_count": 197
+        },
+        {
+          "modality": "IMAGE",
+          "token_count": 4400
+        }
+      ],
+      "total_token_count": 4810
+    }
+  }
+}

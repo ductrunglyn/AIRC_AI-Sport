@@ -1,0 +1,42 @@
+{
+  "answer": {
+    "is_scoring_attempt": "yes",
+    "last_frame_in_hand_seconds": 12.3,
+    "first_frame_ball_free_seconds": 12.467,
+    "made_missed": "made",
+    "outcome_seconds": 14.7,
+    "outcome_evidence": "The ball passes through the hoop in the final frame.",
+    "rim_contact_seconds": 14.7,
+    "backboard_contact_seconds": null,
+    "first_ground_contact_seconds": null,
+    "ground_contact_status": "not_in_clip",
+    "confidence": "high",
+    "reasoning": "The player P5 throws the ball, and it is seen traveling through the air until it enters the hoop at the end of the clip."
+  },
+  "usage": {
+    "input_tokens_total": 29303,
+    "cached_input_tokens": null,
+    "cache_write_tokens": null,
+    "output_tokens_total": 171,
+    "reasoning_tokens": null,
+    "modality_input_tokens": {
+      "TEXT": 703,
+      "IMAGE": 28600
+    },
+    "raw": {
+      "candidates_token_count": 171,
+      "prompt_token_count": 29303,
+      "prompt_tokens_details": [
+        {
+          "modality": "TEXT",
+          "token_count": 703
+        },
+        {
+          "modality": "IMAGE",
+          "token_count": 28600
+        }
+      ],
+      "total_token_count": 29474
+    }
+  }
+}

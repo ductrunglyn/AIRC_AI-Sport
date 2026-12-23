@@ -1,0 +1,65 @@
+{
+  "schema_version": "1.1.0",
+  "video_id": "v24044gl0000ctcr7kfog65sa9b0c0n0",
+  "source_filename": "v24044gl0000ctcr7kfog65sa9b0c0n0.MP4",
+  "source_sha256": "9bb416c0b12418970075db35e8cf38e2af9369cec68d9bcca7eb6fe614fbf9b0",
+  "duration_seconds": 15.1,
+  "fps": 30.0,
+  "width": 576,
+  "height": 1024,
+  "total_frames": 453,
+  "sport": "basketball",
+  "environment": "indoor",
+  "context": "shooting_challenge",
+  "annotation_status": "verified",
+  "annotator": "hoanganh",
+  "verified_by": "hoanganh",
+  "verified_at": "2026-10-17T09:32:43+00:00",
+  "notes": "",
+  "shots": [
+    {
+      "shot_id": "S01",
+      "shooter_id": "P1",
+      "shooter_label": "unknown",
+      "attempt_start_seconds": 6.767,
+      "release_seconds": 6.8,
+      "rim_contact_seconds": 8.067,
+      "backboard_contact_seconds": 8.067,
+      "other_contacts": [],
+      "made_missed": "made",
+      "outcome_evidence": "bóng lọt lưới ở  8.067s",
+      "first_ground_contact_seconds": 8.633,
+      "release_to_ground_seconds": 1.833,
+      "ground_contact_status": "observed",
+      "shooting_zone": "unknown",
+      "body_movement_notes": "",
+      "evidence_timestamps_seconds": [
+        8.067
+      ],
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "shot_id": "S02",
+      "shooter_id": "P2",
+      "shooter_label": "unknown",
+      "attempt_start_seconds": 6.833,
+      "release_seconds": 6.867,
+      "rim_contact_seconds": 8.2,
+      "backboard_contact_seconds": 8.2,
+      "other_contacts": [],
+      "made_missed": "made",
+      "outcome_evidence": "bóng lọt lưới ở 8.2s",
+      "first_ground_contact_seconds": 9.167,
+      "release_to_ground_seconds": 2.3,
+      "ground_contact_status": "observed",
+      "shooting_zone": "unknown",
+      "body_movement_notes": "",
+      "evidence_timestamps_seconds": [
+        8.2
+      ],
+      "confidence": "high",
+      "notes": ""
+    }
+  ]
+}

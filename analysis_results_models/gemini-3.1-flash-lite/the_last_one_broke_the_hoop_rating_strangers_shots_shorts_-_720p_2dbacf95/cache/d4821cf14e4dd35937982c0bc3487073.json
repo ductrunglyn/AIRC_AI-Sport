@@ -1,0 +1,42 @@
+{
+  "answer": {
+    "is_scoring_attempt": "yes",
+    "last_frame_in_hand_seconds": 20.333,
+    "first_frame_ball_free_seconds": 20.5,
+    "made_missed": "made",
+    "outcome_seconds": 22.133,
+    "outcome_evidence": "The ball is seen descending through the net.",
+    "rim_contact_seconds": 21.833,
+    "backboard_contact_seconds": null,
+    "first_ground_contact_seconds": 22.433,
+    "ground_contact_status": "observed",
+    "confidence": "high",
+    "reasoning": "The basketball player in the black jacket with the blue backpack performs a jump shot. The ball leaves his hands at approximately 20.5s, hits the rim at 21.833s, and goes through the hoop, confirming it is a made scoring attempt."
+  },
+  "usage": {
+    "input_tokens_total": 29305,
+    "cached_input_tokens": null,
+    "cache_write_tokens": null,
+    "output_tokens_total": 230,
+    "reasoning_tokens": null,
+    "modality_input_tokens": {
+      "IMAGE": 28600,
+      "TEXT": 705
+    },
+    "raw": {
+      "candidates_token_count": 230,
+      "prompt_token_count": 29305,
+      "prompt_tokens_details": [
+        {
+          "modality": "IMAGE",
+          "token_count": 28600
+        },
+        {
+          "modality": "TEXT",
+          "token_count": 705
+        }
+      ],
+      "total_token_count": 29535
+    }
+  }
+}

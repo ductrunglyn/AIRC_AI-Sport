@@ -1,0 +1,131 @@
+{
+  "schema_version": "1.1.0",
+  "video_id": "taking_on_the_hardest_basketball_challenge_ever_created_basketball_recovery_-_720p",
+  "source_filename": "Taking on the hardest basketball challenge ever created! #basketball #recovery - 720p.mp4",
+  "source_sha256": "13390ee20062f524077c4df4cba421d686ab7536dba25f7f2c75ce7799a7fb76",
+  "duration_seconds": 59.6667,
+  "fps": 30.0,
+  "width": 720,
+  "height": 1280,
+  "total_frames": 1790,
+  "sport": "basketball",
+  "environment": "outdoor",
+  "context": "shooting_challenge",
+  "annotation_status": "verified",
+  "annotator": "Claude Opus 5.6 (pre-label)",
+  "verified_by": "trung",
+  "verified_at": "2026-12-23T17:20:33+00:00",
+  "notes": "P1 = nam áo hoodie xanh rêu; một người ném cả 5 cú. Level 1 (0-11 s) chỉ đập bóng nên không tính. S01 (Level 2, đề bài là ném trúng vành) vẫn tính là một cú ném vào rổ, kết quả trượt. S02 là cú úp: bóng nằm trên vành rồi mới lọt lưới, khung rời tay có thể lệch 1-2 khung. S05 ném từ giữa sân, bóng rơi bên trái bảng rổ.",
+  "shots": [
+    {
+      "shot_id": "S01",
+      "shooter_id": "P1",
+      "shooter_label": "unknown",
+      "attempt_start_seconds": null,
+      "release_seconds": 16.1,
+      "rim_contact_seconds": null,
+      "backboard_contact_seconds": null,
+      "other_contacts": [],
+      "made_missed": "missed",
+      "outcome_evidence": "ball seen bouncing off rim/backboard and not going in (at 16.90s)",
+      "first_ground_contact_seconds": null,
+      "release_to_ground_seconds": null,
+      "ground_contact_status": "uncertain",
+      "shooting_zone": "unknown",
+      "body_movement_notes": "",
+      "evidence_timestamps_seconds": [
+        16.9
+      ],
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "shot_id": "S02",
+      "shooter_id": "P1",
+      "shooter_label": "unknown",
+      "attempt_start_seconds": null,
+      "release_seconds": 26.267,
+      "rim_contact_seconds": null,
+      "backboard_contact_seconds": null,
+      "other_contacts": [],
+      "made_missed": "made",
+      "outcome_evidence": "ball seen passing through the hoop (at 27.03s)",
+      "first_ground_contact_seconds": null,
+      "release_to_ground_seconds": null,
+      "ground_contact_status": "uncertain",
+      "shooting_zone": "unknown",
+      "body_movement_notes": "",
+      "evidence_timestamps_seconds": [
+        27.033
+      ],
+      "confidence": "medium",
+      "notes": ""
+    },
+    {
+      "shot_id": "S03",
+      "shooter_id": "P1",
+      "shooter_label": "unknown",
+      "attempt_start_seconds": null,
+      "release_seconds": 34.633,
+      "rim_contact_seconds": null,
+      "backboard_contact_seconds": null,
+      "other_contacts": [],
+      "made_missed": "made",
+      "outcome_evidence": "ball seen passing through the hoop (at 35.43s)",
+      "first_ground_contact_seconds": null,
+      "release_to_ground_seconds": null,
+      "ground_contact_status": "uncertain",
+      "shooting_zone": "unknown",
+      "body_movement_notes": "",
+      "evidence_timestamps_seconds": [
+        35.433
+      ],
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "shot_id": "S04",
+      "shooter_id": "P1",
+      "shooter_label": "unknown",
+      "attempt_start_seconds": null,
+      "release_seconds": 45.6,
+      "rim_contact_seconds": null,
+      "backboard_contact_seconds": null,
+      "other_contacts": [],
+      "made_missed": "made",
+      "outcome_evidence": "ball seen passing through the hoop (at 47.20s)",
+      "first_ground_contact_seconds": null,
+      "release_to_ground_seconds": null,
+      "ground_contact_status": "uncertain",
+      "shooting_zone": "unknown",
+      "body_movement_notes": "",
+      "evidence_timestamps_seconds": [
+        47.2
+      ],
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "shot_id": "S05",
+      "shooter_id": "P1",
+      "shooter_label": "unknown",
+      "attempt_start_seconds": null,
+      "release_seconds": 57.1,
+      "rim_contact_seconds": null,
+      "backboard_contact_seconds": null,
+      "other_contacts": [],
+      "made_missed": "missed",
+      "outcome_evidence": "ball seen missing rim and backboard (at 58.47s)",
+      "first_ground_contact_seconds": null,
+      "release_to_ground_seconds": null,
+      "ground_contact_status": "uncertain",
+      "shooting_zone": "unknown",
+      "body_movement_notes": "",
+      "evidence_timestamps_seconds": [
+        58.467
+      ],
+      "confidence": "high",
+      "notes": ""
+    }
+  ]
+}

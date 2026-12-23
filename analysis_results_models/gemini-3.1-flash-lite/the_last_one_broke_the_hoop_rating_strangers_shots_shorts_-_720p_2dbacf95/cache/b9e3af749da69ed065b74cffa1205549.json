@@ -1,0 +1,42 @@
+{
+  "answer": {
+    "is_scoring_attempt": "yes",
+    "last_frame_in_hand_seconds": 27.6,
+    "first_frame_ball_free_seconds": 27.733,
+    "made_missed": "made",
+    "outcome_seconds": 27.733,
+    "outcome_evidence": "the ball clearly goes through the hoop mesh",
+    "rim_contact_seconds": 27.733,
+    "backboard_contact_seconds": null,
+    "first_ground_contact_seconds": null,
+    "ground_contact_status": "not_in_clip",
+    "confidence": "high",
+    "reasoning": "The player in black performs a dunk, releasing the ball into the hoop at 27.733s, at which point the ball passes through the rim."
+  },
+  "usage": {
+    "input_tokens_total": 28193,
+    "cached_input_tokens": null,
+    "cache_write_tokens": null,
+    "output_tokens_total": 205,
+    "reasoning_tokens": null,
+    "modality_input_tokens": {
+      "TEXT": 693,
+      "IMAGE": 27500
+    },
+    "raw": {
+      "candidates_token_count": 205,
+      "prompt_token_count": 28193,
+      "prompt_tokens_details": [
+        {
+          "modality": "TEXT",
+          "token_count": 693
+        },
+        {
+          "modality": "IMAGE",
+          "token_count": 27500
+        }
+      ],
+      "total_token_count": 28398
+    }
+  }
+}

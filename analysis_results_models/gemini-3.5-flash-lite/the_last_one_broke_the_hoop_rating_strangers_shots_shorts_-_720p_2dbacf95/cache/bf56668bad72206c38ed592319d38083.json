@@ -1,0 +1,42 @@
+{
+  "answer": {
+    "is_scoring_attempt": "yes",
+    "last_frame_in_hand_seconds": 20.333,
+    "first_frame_ball_free_seconds": 20.5,
+    "made_missed": "missed",
+    "outcome_seconds": 22.0,
+    "outcome_evidence": "The ball hits the rim/backboard area around 21.833s - 22.0s and bounces away without going through the hoop.",
+    "rim_contact_seconds": 21.833,
+    "backboard_contact_seconds": null,
+    "first_ground_contact_seconds": 22.3,
+    "ground_contact_status": "observed",
+    "confidence": "high",
+    "reasoning": "The player in the black puffer jacket and beanie performs a jump shot at around 20.33-20.5s towards the hoop. The ball travels upward, misses the basket, hits near the rim at 21.833s, and bounces down to the ground."
+  },
+  "usage": {
+    "input_tokens_total": 29308,
+    "cached_input_tokens": null,
+    "cache_write_tokens": null,
+    "output_tokens_total": 256,
+    "reasoning_tokens": null,
+    "modality_input_tokens": {
+      "TEXT": 708,
+      "IMAGE": 28600
+    },
+    "raw": {
+      "candidates_token_count": 256,
+      "prompt_token_count": 29308,
+      "prompt_tokens_details": [
+        {
+          "modality": "TEXT",
+          "token_count": 708
+        },
+        {
+          "modality": "IMAGE",
+          "token_count": 28600
+        }
+      ],
+      "total_token_count": 29564
+    }
+  }
+}

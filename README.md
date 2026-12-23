@@ -36,18 +36,19 @@ baseline. The prompt was tuned on the original videos; the client videos were no
 partly hand-picked samples, so the figures are indicative only. Results of the AgonUp service (modules, per-player
 scores, rules, real-time latency) are in [docs/agonup/DICH_VU_AI.md](docs/agonup/DICH_VU_AI.md) (Vietnamese).
 
-**Benchmark v1.0 (23/12/2026)**, 33 videos with every configuration, 28 of them labelled and scored
-([benchmark/v1.0](benchmark/v1.0/README.md)):
+**Benchmark v1.1 (24/12/2026)**, every configuration on the same 33 labelled videos, 161 attempts; the test videos (22, 89
+attempts) share no account, venue or series with the tuning ones ([benchmark/v1.1](benchmark/v1.1/README.md)):
 
-| Configuration | F1 | Made/missed | Cost per video |
-|---|---|---|---|
-| gpt-6-luna, 3 stages | 0.935 | 89 % | $0.015 |
-| gpt-6-luna, real-time path as deployed for AgonUp | 0.968 | 92 % | $0.017 |
-| gemini-3.5-flash-lite, 3 stages | 0.844 | 65 % | $0.074 |
-| gemini-3.1-flash-lite, 3 stages | 0.771 | 62 % | $0.081 |
+| Configuration | F1 (95 % interval) | F1, test videos | Made/missed | Cost per video |
+|---|---|---|---|---|
+| gpt-6-luna, 3 stages | 0.938 (0.889–0.973) | 0.920 | 90 % | $0.015 |
+| gpt-6-luna, real-time path as deployed for AgonUp | 0.966 (0.935–0.988) | 0.955 | 92 % | $0.017 |
+| gemini-3.5-flash-lite, 3 stages | 0.828 (0.758–0.881) | 0.805 | 66 % | $0.077 |
+| gemini-3.1-flash-lite, 3 stages | 0.762 (0.721–0.807) | 0.773 | 59 % | $0.085 |
 
 Both Gemini models are clearly behind the default on both measures (95 % intervals of the paired differences in
-[intervals.md](benchmark/v1.0/intervals.md)).
+[intervals.md](benchmark/v1.1/intervals.md)). [Version 1.0](benchmark/v1.0/README.md) of 23/12 scored 28 of these videos and holds the
+runs that both versions use.
 
 gpt-5-mini, compared in November on 9 videos, has been withdrawn by OpenAI.
 
@@ -56,11 +57,12 @@ gpt-5-mini, compared in November on 9 videos, has been withdrawn by OpenAI.
 | Set | Videos | Labels |
 |---|---|---|
 | Original | 13 TikTok clips, 727 s: 7 basketball, 2 football shooting, 4 football juggling/skill | Shot labels, all verified. Fixed split: 9 tuning / 4 holdout (`config/split.yaml`) |
-| Client (AgonUp `Data/`) | 20 basketball clips, 8–60 s | 15 verified, labelled by the team in `sport-project`, commit de09ff3. 5 drafts (21 attempts) filled in by Claude from the frames, waiting for a person to check them; do not score a Claude model on these 5 |
+| Client (AgonUp `Data/`) | 20 basketball clips, 8–60 s | 20 verified. 15 were labelled by the team in `sport-project`, commit de09ff3. The other 5 (21 attempts) were filled in by Claude from the frames, then checked and signed by a person; do not score a Claude model on these 5 |
 | AgonUp module labels | 24 videos (9 original + 15 client) | `ground_truth/agonup_modules/labels_draft.json`: setting and people from the verified shot labels; context and activity are drafts awaiting review |
 | Juggling touches | 4 original juggling clips | Not labelled yet (`scripts/juggle_label_server.py`) |
 
-Videos, labels and results are not in git. The original set is on Google Drive:
+Videos, labels and results are not in git, except the frozen copies in `benchmark/` and the runs of the other models in
+`analysis_results_models/`. The original set is on Google Drive:
 **[Drive folder](https://drive.google.com/drive/folders/1gJgbjkjKQF-UM6atrqJQzI0MP8EA_PiE?usp=drive_link)**.
 Copy each item to the same path in the project root (`D` is the downloaded folder):
 
@@ -84,9 +86,9 @@ conda create -n sport python=3.11 -y && conda activate sport      # Python >= 3.
 pip install -e ".[all,agonup]"            # add ",juggling" for the juggling counter (pulls in torch)
 ```
 
-`ffmpeg` is needed for the real-time demo (it cuts the video into chunks). A GPU is needed only for the juggling
-counter, with the weights at `weights/yolo11m.pt`. Exact versions of the original experiments are in
-`requirements.lock.txt` (Python 3.12).
+`ffmpeg` is needed for the real-time demo (it cuts the video into chunks) and to read videos that OpenCV cannot decode (AV1
+with some builds). A GPU is needed only for the juggling counter, with the weights at `weights/yolo11m.pt`. Exact versions
+of the original experiments are in `requirements.lock.txt` (Python 3.12).
 
 ## Usage
 
@@ -94,15 +96,15 @@ counter, with the weights at `weights/yolo11m.pt`. Exact versions of the origina
 
 ```bash
 python -m pytest                                    # offline, no API cost
-python scripts/validate_annotations.py              # 33 files: 28 verified, 5 draft
+python scripts/validate_annotations.py              # 33 files: 33 verified
 
 python scripts/eval_analyze.py --dry-run            # plan and cost estimate, no API call
 python scripts/eval_analyze.py --yes --videos <video_id>   # try one video first
 python scripts/eval_analyze.py --yes                # all verified videos (cached videos cost nothing)
 
-python scripts/build_benchmark.py --version 1.0 --check     # what changed since v1.0 (the 5 drafts, filled in after it)
-python scripts/build_benchmark.py --version 1.1 --realtime benchmark/v1.0/runs/realtime_aws_2026-12-23.json   # after new labels
-python scripts/benchmark_intervals.py --version 1.0 --realtime benchmark/v1.0/runs/realtime_aws_2026-12-23.json   # 95 % intervals
+python scripts/build_benchmark.py --version 1.1 --check     # do the videos and labels still match v1.1?
+python scripts/build_benchmark.py --version 1.1 --realtime benchmark/v1.0/runs/realtime_aws_2026-12-23.json   # build it from finished runs
+python scripts/benchmark_intervals.py --version 1.1 --realtime benchmark/v1.0/runs/realtime_aws_2026-12-23.json   # 95 % intervals
 python scripts/realtime_start_options.py benchmark/v1.0/runs/realtime_aws_2026-12-23*.json --only Data   # playback after a fixed delay
 python scripts/realtime_repeats.py benchmark/v1.0/runs/realtime_aws_2026-12-23*.json   # the same videos measured three times
 
@@ -243,7 +245,7 @@ Costs are estimates from provider-reported tokens and `config/pricing.yaml`, not
 
 ## Limitations
 
-- Small samples (28 verified videos, mostly basketball), partly hand-picked: no statistical significance.
+- Small samples (33 verified videos, mostly basketball), partly hand-picked: no statistical significance.
 - Football made/missed accuracy is still well below basketball, so football scores and count rules return Unknown.
 - The juggling counter has not been measured against human labels yet.
 - Real-time scoring of shooting videos needs a start delay of about 23 s (at most 31 s), not the 10 s target.

@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "status": "ok",
-  "analyzed_at": "2026-12-23T10:59:15+00:00",
+  "analyzed_at": "2026-12-23T17:29:19+00:00",
   "video": {
     "video_id": "the_last_one_broke_the_hoop_rating_strangers_shots_shorts_-_720p_2dbacf95",
     "source_filename": "the_last_one_broke_the_hoop_rating_strangers_shots_shorts_-_720p.mp4",
@@ -11,7 +11,7 @@
     "width": 720,
     "height": 1280,
     "total_frames": 937,
-    "path": "/home/hoangtrung/AI_Sport/JD26_AI-Sport/videos/Data/the_last_one_broke_the_hoop_rating_strangers_shots_shorts_-_720p.mp4"
+    "path": "/home/hoangtrung/hdtrungoi/AI_Sport/JD26_AI-Sport/videos/Data/the_last_one_broke_the_hoop_rating_strangers_shots_shorts_-_720p.mp4"
   },
   "pipeline": {
     "provider": "gemini",
@@ -31,17 +31,70 @@
     }
   },
   "sport": "basketball",
-  "summary": "[0-15s] The video provides context and frames for a basketball training session, but contains no visible shots or scoring attempts within the specified time range. [15-31s] The video contains no basketball or soccer scoring attempts within the specified timestamp range.",
-  "attempts": [],
-  "outcome_counts": {},
-  "scoreboard": {},
+  "summary": "[0-15s] People are taking turns shooting a basketball into a portable hoop set up in a public square. [15-31s] People are taking turns shooting and dunking on a portable basketball hoop outdoors.",
+  "attempts": [
+    {
+      "n": 1,
+      "release_seconds": 20.416,
+      "shooter_id": "Lperson_0",
+      "shooter_label": "Person wearing a dark jacket, black beanie, dark pants, and a bright blue backpack.",
+      "outcome": "missed",
+      "evidence": "The ball hits the rim/backboard area around 21.833s - 22.0s and bounces away without going through the hoop.",
+      "confidence": "high",
+      "first_ground_contact_seconds": 22.3
+    },
+    {
+      "n": 2,
+      "release_seconds": 23.117,
+      "shooter_id": "Lperson_0",
+      "shooter_label": "Person wearing a dark jacket, black beanie, dark pants, and a bright blue backpack.",
+      "outcome": "uncertain",
+      "evidence": "ball leaves camera view going upwards",
+      "confidence": "medium",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 3,
+      "release_seconds": 27.316,
+      "shooter_id": "Lperson_0",
+      "shooter_label": "Person wearing a dark jacket, black beanie, dark pants, and a bright blue backpack.",
+      "outcome": "made",
+      "evidence": "The ball passes through the net and basket cleanly from above at t=27.700s.",
+      "confidence": "medium",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 4,
+      "release_seconds": 27.367,
+      "shooter_id": "Lperson_0",
+      "shooter_label": "Person wearing a dark jacket, black beanie, dark pants, and a bright blue backpack.",
+      "outcome": "made",
+      "evidence": "The ball is dunked downwards through the hoop and net, cleanly passing through at 27.433s.",
+      "confidence": "high",
+      "first_ground_contact_seconds": 27.733
+    }
+  ],
+  "outcome_counts": {
+    "missed": 1,
+    "uncertain": 1,
+    "made": 2
+  },
+  "scoreboard": {
+    "Lperson_0": {
+      "label": "Person wearing a dark jacket, black beanie, dark pants, and a bright blue backpack.",
+      "attempts": 4,
+      "made": 2,
+      "missed": 1,
+      "uncertain": 1
+    }
+  },
   "winner": null,
   "usage": {
-    "requests": 2,
-    "input_tokens": null,
-    "output_tokens": null,
-    "estimated_cost_usd": 0.0008817,
-    "latency_seconds": 2.695,
+    "requests": 8,
+    "input_tokens": 233122,
+    "output_tokens": 3211,
+    "estimated_cost_usd": 0.0779641,
+    "latency_seconds": 40.216,
     "note": "cost = provider-reported tokens x config/pricing.yaml (estimate, not an invoice)"
   },
   "warnings": [],

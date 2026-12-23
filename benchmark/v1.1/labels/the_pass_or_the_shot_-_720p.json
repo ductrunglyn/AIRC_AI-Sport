@@ -1,0 +1,65 @@
+{
+  "schema_version": "1.1.0",
+  "video_id": "the_pass_or_the_shot_-_720p",
+  "source_filename": "The PASS or The SHOT⁉️🤯 - 720p.mp4",
+  "source_sha256": "4490e6898d34a56d3ac18e673302489961a6608f2025141133d21a21fa2873ad",
+  "duration_seconds": 27.9333,
+  "fps": 30.0,
+  "width": 720,
+  "height": 1280,
+  "total_frames": 838,
+  "sport": "basketball",
+  "environment": "outdoor",
+  "context": "unknown",
+  "annotation_status": "verified",
+  "annotator": "Claude Opus 5.6 (pre-label)",
+  "verified_by": "trung",
+  "verified_at": "2026-12-23T17:12:32+00:00",
+  "notes": "P1 = nam áo thun đen, quần dài đen, giày hồng; P2 = nam áo ba lỗ trắng. S01 là cú úp rổ nhận bóng trên không, tính cho người úp (P1). Không tính hai lần P2 tung bóng cho P1 (khoảng 2,1 s và 4,8 s) vì là chuyền. Đoạn 19,3-23,5 s chiếu lại chậm cú S02 nên không tính.",
+  "shots": [
+    {
+      "shot_id": "S01",
+      "shooter_id": "P1",
+      "shooter_label": "unknown",
+      "attempt_start_seconds": null,
+      "release_seconds": 5.7,
+      "rim_contact_seconds": null,
+      "backboard_contact_seconds": null,
+      "other_contacts": [],
+      "made_missed": "made",
+      "outcome_evidence": "ball seen passing through the hoop (at 5.83s)",
+      "first_ground_contact_seconds": null,
+      "release_to_ground_seconds": null,
+      "ground_contact_status": "uncertain",
+      "shooting_zone": "unknown",
+      "body_movement_notes": "",
+      "evidence_timestamps_seconds": [
+        5.833
+      ],
+      "confidence": "high",
+      "notes": ""
+    },
+    {
+      "shot_id": "S02",
+      "shooter_id": "P2",
+      "shooter_label": "unknown",
+      "attempt_start_seconds": null,
+      "release_seconds": 17.233,
+      "rim_contact_seconds": null,
+      "backboard_contact_seconds": null,
+      "other_contacts": [],
+      "made_missed": "made",
+      "outcome_evidence": "ball seen passing through the hoop (at 18.83s)",
+      "first_ground_contact_seconds": null,
+      "release_to_ground_seconds": null,
+      "ground_contact_status": "uncertain",
+      "shooting_zone": "unknown",
+      "body_movement_notes": "",
+      "evidence_timestamps_seconds": [
+        18.833
+      ],
+      "confidence": "high",
+      "notes": ""
+    }
+  ]
+}

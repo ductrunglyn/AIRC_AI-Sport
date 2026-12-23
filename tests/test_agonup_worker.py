@@ -2,7 +2,7 @@
 
 The database tests run only when AGONUP_TEST_DB_HOST is set (and AGONUP_TEST_DB_PASSWORD / _USER / _PORT). They
 create a throwaway database with the three tables copied from the client's own schema file
-(agonup-backoffice/database/schema/agonup-baseline.sql, or AGONUP_SCHEMA_SQL), and never call an API.
+(agonup_ai/database/schema/agonup-baseline.sql, or AGONUP_SCHEMA_SQL), and never call an API.
 """
 
 from __future__ import annotations
@@ -19,7 +19,7 @@ from bball_bench.agonup.modules import MODULES, normalize, validate
 from bball_bench.agonup.worker import DbConfig, MediaResolver, NotAnalyzable, S3MediaSource, Worker
 
 SCHEMA_SQL = Path(os.environ.get("AGONUP_SCHEMA_SQL", Path(__file__).resolve().parents[2]
-                                 / "agonup-backoffice" / "database" / "schema" / "agonup-baseline.sql"))
+                                 / "agonup_ai" / "database" / "schema" / "agonup-baseline.sql"))
 
 
 # -- module format ----------------------------------------------------------------------------------------------------

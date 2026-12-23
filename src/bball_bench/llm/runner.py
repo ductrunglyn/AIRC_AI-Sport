@@ -301,6 +301,13 @@ def run_benchmark(
                 "cache_key": key, "created_at": datetime.now(timezone.utc).isoformat(timespec="seconds")}
         frame_info = {k: p[k] for k in ("original_total_frames", "candidate_frames", "unique_extracted_frames",
                                          "submitted_frames", "provider_sampled_frames_estimate", "duration_seconds")}
+        if fs is not None and not fs.frames:        # asked without pictures, a model answers "no attempts"
+            summary["errors"] += 1
+            append_jsonl(opts.results_dir / "predictions.jsonl", {**base, "status": "error", "failed_segment": None,
+                                                                   "error": "no frame of the video could be read",
+                                                                   "prediction": None, "cache_hit": False})
+            log(logger, logging.ERROR, "no frame of the video could be read; nothing was sent", video_id=v["video_id"])
+            continue
         cached = cache.get(key) if opts.use_cache else None
         if cached:
             summary["cache_hits"] += 1

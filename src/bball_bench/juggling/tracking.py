@@ -124,6 +124,8 @@ def detect_video(path: Path, weights: Path, imgsz: int = 1024, conf: float = 0.1
             partial({"fps": fps, "frames": len(cuts), "width": width, "height": height, "balls": balls,
                      "persons": persons, "cuts": cuts})
     cap.release()
+    if not cuts:                                    # otherwise the count would be 0, as if nobody had touched the ball
+        raise RuntimeError(f"No frame could be decoded: {path}")
     elapsed = time.perf_counter() - t0
     n = len(cuts)
     return {

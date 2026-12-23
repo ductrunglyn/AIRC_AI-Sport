@@ -1,0 +1,42 @@
+{
+  "answer": {
+    "is_scoring_attempt": "yes",
+    "last_frame_in_hand_seconds": 6.4,
+    "first_frame_ball_free_seconds": 6.567,
+    "made_missed": "made",
+    "outcome_seconds": 9.567,
+    "outcome_evidence": "The ball is seen entering and passing through the rim.",
+    "rim_contact_seconds": 9.567,
+    "backboard_contact_seconds": null,
+    "first_ground_contact_seconds": null,
+    "ground_contact_status": "not_in_clip",
+    "confidence": "high",
+    "reasoning": "The basketball player performs a shooting motion, releasing the ball at 6.4s-6.567s. The trajectory clearly heads toward the hoop, and the ball passes through the net at 9.567s."
+  },
+  "usage": {
+    "input_tokens_total": 29274,
+    "cached_input_tokens": null,
+    "cache_write_tokens": null,
+    "output_tokens_total": 218,
+    "reasoning_tokens": null,
+    "modality_input_tokens": {
+      "IMAGE": 28600,
+      "TEXT": 674
+    },
+    "raw": {
+      "candidates_token_count": 218,
+      "prompt_token_count": 29274,
+      "prompt_tokens_details": [
+        {
+          "modality": "IMAGE",
+          "token_count": 28600
+        },
+        {
+          "modality": "TEXT",
+          "token_count": 674
+        }
+      ],
+      "total_token_count": 29492
+    }
+  }
+}

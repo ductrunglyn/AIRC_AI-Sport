@@ -1,0 +1,42 @@
+{
+  "answer": {
+    "is_scoring_attempt": "yes",
+    "last_frame_in_hand_seconds": 3.0,
+    "first_frame_ball_free_seconds": 3.133,
+    "made_missed": "uncertain",
+    "outcome_seconds": null,
+    "outcome_evidence": "The clip ends immediately after the ball is released, so the outcome cannot be determined.",
+    "rim_contact_seconds": null,
+    "backboard_contact_seconds": null,
+    "first_ground_contact_seconds": null,
+    "ground_contact_status": "not_in_clip",
+    "confidence": "high",
+    "reasoning": "The clip shows P1 executing a shooting motion and releasing the ball. However, the video cuts off right after the release, making it impossible to see the outcome or any potential contact with the hoop."
+  },
+  "usage": {
+    "input_tokens_total": 24834,
+    "cached_input_tokens": null,
+    "cache_write_tokens": null,
+    "output_tokens_total": 179,
+    "reasoning_tokens": null,
+    "modality_input_tokens": {
+      "TEXT": 634,
+      "IMAGE": 24200
+    },
+    "raw": {
+      "candidates_token_count": 179,
+      "prompt_token_count": 24834,
+      "prompt_tokens_details": [
+        {
+          "modality": "TEXT",
+          "token_count": 634
+        },
+        {
+          "modality": "IMAGE",
+          "token_count": 24200
+        }
+      ],
+      "total_token_count": 25013
+    }
+  }
+}

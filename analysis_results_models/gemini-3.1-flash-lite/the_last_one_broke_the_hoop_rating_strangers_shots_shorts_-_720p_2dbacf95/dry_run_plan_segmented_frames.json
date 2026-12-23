@@ -1,5 +1,5 @@
 {
-  "run_id": "20261223T110122Z-942134",
+  "run_id": "20261223T172919Z-a94535",
   "dry_run": true,
   "provider": "gemini",
   "model": "gemini-3.1-flash-lite",
@@ -24,27 +24,27 @@
   },
   "pricing_entry": "gemini-3.1-flash-lite@2026-10",
   "video_count": 1,
-  "total_submitted_frames": 0,
-  "heuristic_total_cost_usd": 0.006538,
+  "total_submitted_frames": 72,
+  "heuristic_total_cost_usd": 0.026608,
   "uploads": "JPEG frames (base64) in the request body",
   "videos": [
     {
       "video_id": "the_last_one_broke_the_hoop_rating_strangers_shots_shorts_-_720p_2dbacf95",
       "duration_seconds": 31.2333,
-      "original_total_frames": 937,
+      "original_total_frames": 935,
       "candidate_frames": 63,
-      "unique_extracted_frames": 0,
-      "submitted_frames": 0,
+      "unique_extracted_frames": 63,
+      "submitted_frames": 72,
       "requests": 2,
       "provider_sampled_frames_estimate": null,
-      "heuristic_input_tokens": 2152,
+      "heuristic_input_tokens": 82432,
       "heuristic_output_tokens": 4000,
       "heuristic_basis": "gemini-3.x ~1100 tok/image (measured, default media resolution)",
       "heuristic_cost": {
         "status": "pre_run_heuristic_estimate",
-        "input_cost_usd": 0.000538,
+        "input_cost_usd": 0.020608,
         "output_cost_usd": 0.006,
-        "total_cost_usd": 0.006538,
+        "total_cost_usd": 0.026608,
         "pricing_entry_id": "gemini-3.1-flash-lite@2026-10",
         "notes": [
           "token counts are a pre-run heuristic, not provider-reported"

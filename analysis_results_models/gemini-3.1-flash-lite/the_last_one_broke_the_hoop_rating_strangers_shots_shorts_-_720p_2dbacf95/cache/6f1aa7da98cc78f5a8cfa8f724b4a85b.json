@@ -1,0 +1,42 @@
+{
+  "answer": {
+    "is_scoring_attempt": "yes",
+    "last_frame_in_hand_seconds": 30.2,
+    "first_frame_ball_free_seconds": 30.333,
+    "made_missed": "made",
+    "outcome_seconds": 31.1,
+    "outcome_evidence": "The ball passes through the hoop, and a checkmark graphic appears, signaling a successful score.",
+    "rim_contact_seconds": 30.633,
+    "backboard_contact_seconds": null,
+    "first_ground_contact_seconds": null,
+    "ground_contact_status": "not_in_clip",
+    "confidence": "high",
+    "reasoning": "The basketball player in the black jacket releases the ball towards the hoop at 30.333s. The ball touches the rim at 30.633s and falls through the net at 31.1s, which is confirmed by the checkmark icon displayed on screen."
+  },
+  "usage": {
+    "input_tokens_total": 13750,
+    "cached_input_tokens": null,
+    "cache_write_tokens": null,
+    "output_tokens_total": 241,
+    "reasoning_tokens": null,
+    "modality_input_tokens": {
+      "IMAGE": 13200,
+      "TEXT": 550
+    },
+    "raw": {
+      "candidates_token_count": 241,
+      "prompt_token_count": 13750,
+      "prompt_tokens_details": [
+        {
+          "modality": "IMAGE",
+          "token_count": 13200
+        },
+        {
+          "modality": "TEXT",
+          "token_count": 550
+        }
+      ],
+      "total_token_count": 13991
+    }
+  }
+}

@@ -271,14 +271,17 @@ def extract_frames(
 ) -> FrameSet:
     """Extract frames for one video into out_root/<video_id>/<config_key>/ and write index.json.
 
-    Re-uses an existing index for the same config unless force=True.
+    Re-uses an existing index for the same config unless force=True. One without frames is a failed decode (AV1 on some
+    OpenCV builds) and is tried again.
     """
     import cv2
 
     out_dir = out_root / video_id / cfg.key()
     index_path = out_dir / "index.json"
     if index_path.exists() and not force:
-        return FrameSet.from_json(read_json(index_path))
+        known = FrameSet.from_json(read_json(index_path))
+        if known.frames:
+            return known
 
     if cfg.strategy == "uniform":
         candidates = uniform_indices(total_frames, fps, cfg.interval_seconds)

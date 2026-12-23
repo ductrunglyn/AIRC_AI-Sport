@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "status": "ok",
-  "analyzed_at": "2026-12-23T11:01:25+00:00",
+  "analyzed_at": "2026-12-23T17:30:40+00:00",
   "video": {
     "video_id": "the_last_one_broke_the_hoop_rating_strangers_shots_shorts_-_720p_2dbacf95",
     "source_filename": "the_last_one_broke_the_hoop_rating_strangers_shots_shorts_-_720p.mp4",
@@ -11,7 +11,7 @@
     "width": 720,
     "height": 1280,
     "total_frames": 937,
-    "path": "/home/hoangtrung/AI_Sport/JD26_AI-Sport/videos/Data/the_last_one_broke_the_hoop_rating_strangers_shots_shorts_-_720p.mp4"
+    "path": "/home/hoangtrung/hdtrungoi/AI_Sport/JD26_AI-Sport/videos/Data/the_last_one_broke_the_hoop_rating_strangers_shots_shorts_-_720p.mp4"
   },
   "pipeline": {
     "provider": "gemini",
@@ -30,18 +30,180 @@
       "max_side": 768
     }
   },
-  "sport": "other",
-  "summary": "[0-15s] The provided video content does not contain any visual frames for analysis. As there are no frames to evaluate, no scoring attempts can be identified. [15-31s] The video shows a person performing parkour or tricking maneuvers, including front flips and jumps off walls, but no scoring attempts are visible.",
-  "attempts": [],
-  "outcome_counts": {},
-  "scoreboard": {},
-  "winner": null,
+  "sport": "basketball",
+  "summary": "[0-15s] A group of people are practicing basketball shooting on an outdoor court with a portable hoop. Multiple individuals take turns attempting shots from various distances. [15-31s] A video compilation of various individuals participating in a basketball shooting challenge, likely for a social media feature, with multiple consecutive shots toward a portable basketball hoop.",
+  "attempts": [
+    {
+      "n": 1,
+      "release_seconds": 0.25,
+      "shooter_id": "Lperson_1",
+      "shooter_label": "A person wearing a black hoodie and green sweatpants, seen from the back.",
+      "outcome": "uncertain",
+      "evidence": "The ball is shown in flight but the landing or hoop entry is not seen.",
+      "confidence": "high",
+      "first_ground_contact_seconds": 1.5
+    },
+    {
+      "n": 2,
+      "release_seconds": 3.267,
+      "shooter_id": "Lperson_2",
+      "shooter_label": "A person wearing a dark grey jacket and a grey beanie.",
+      "outcome": "made",
+      "evidence": "The ball is seen going through the hoop and net.",
+      "confidence": "high",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 3,
+      "release_seconds": 6.484,
+      "shooter_id": "Lperson_1",
+      "shooter_label": "The same person from attempt 1, wearing a black hoodie and green sweatpants, seen from the back.",
+      "outcome": "made",
+      "evidence": "The ball is seen entering and passing through the rim.",
+      "confidence": "high",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 4,
+      "release_seconds": 8.133,
+      "shooter_id": "Lperson_3",
+      "shooter_label": "A person with short dark hair, wearing glasses and a dark blue jacket.",
+      "outcome": "made",
+      "evidence": "The ball passes through the hoop, followed by confetti falling to celebrate the basket.",
+      "confidence": "high",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 5,
+      "release_seconds": 12.384,
+      "shooter_id": "Lperson_4",
+      "shooter_label": "A young person with long light brown hair, wearing a black jacket with a fur-trimmed hood.",
+      "outcome": "made",
+      "evidence": "The ball passes through the hoop in the final frame.",
+      "confidence": "high",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 6,
+      "release_seconds": 20.416,
+      "shooter_id": "Lperson_5",
+      "shooter_label": "A person wearing a black beanie, a dark grey jacket, and a bright blue backpack.",
+      "outcome": "made",
+      "evidence": "The ball is seen descending through the net.",
+      "confidence": "medium",
+      "first_ground_contact_seconds": 22.433
+    },
+    {
+      "n": 7,
+      "release_seconds": 23.117,
+      "shooter_id": "Lperson_1",
+      "shooter_label": "The person from attempts 1 and 3, wearing a black hoodie and green sweatpants, seen from the back.",
+      "outcome": "made",
+      "evidence": "The ball passes through the hoop, followed by the reaction of the people around the hoop.",
+      "confidence": "medium",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 8,
+      "release_seconds": 25.5,
+      "shooter_id": "Lperson_5",
+      "shooter_label": "The person from attempt 6, wearing a black beanie and a black jacket.",
+      "outcome": "made",
+      "evidence": "the ball passes through the hoop and net",
+      "confidence": "high",
+      "first_ground_contact_seconds": 27.533
+    },
+    {
+      "n": 9,
+      "release_seconds": 26.617,
+      "shooter_id": "Lperson_5",
+      "shooter_label": "The person from attempts 6 and 8, seen dunking the ball.",
+      "outcome": "made",
+      "evidence": "The ball passes through the hoop and downward motion is observed through the net.",
+      "confidence": "high",
+      "first_ground_contact_seconds": 27.6
+    },
+    {
+      "n": 10,
+      "release_seconds": 27.666,
+      "shooter_id": "Lperson_5",
+      "shooter_label": "The person from attempts 6, 8, and 9, seen dunking the ball.",
+      "outcome": "made",
+      "evidence": "the ball clearly goes through the hoop mesh",
+      "confidence": "high",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 11,
+      "release_seconds": 30.267,
+      "shooter_id": "Lperson_6",
+      "shooter_label": "A person wearing a white baseball cap and a dark jacket, participating in a group celebration.",
+      "outcome": "made",
+      "evidence": "The ball passes through the hoop, and a checkmark graphic appears, signaling a successful score.",
+      "confidence": "high",
+      "first_ground_contact_seconds": null
+    }
+  ],
+  "outcome_counts": {
+    "uncertain": 1,
+    "made": 10
+  },
+  "scoreboard": {
+    "Lperson_1": {
+      "label": "A person wearing a black hoodie and green sweatpants, seen from the back.",
+      "attempts": 3,
+      "made": 2,
+      "missed": 0,
+      "uncertain": 1
+    },
+    "Lperson_2": {
+      "label": "A person wearing a dark grey jacket and a grey beanie.",
+      "attempts": 1,
+      "made": 1,
+      "missed": 0,
+      "uncertain": 0
+    },
+    "Lperson_3": {
+      "label": "A person with short dark hair, wearing glasses and a dark blue jacket.",
+      "attempts": 1,
+      "made": 1,
+      "missed": 0,
+      "uncertain": 0
+    },
+    "Lperson_4": {
+      "label": "A young person with long light brown hair, wearing a black jacket with a fur-trimmed hood.",
+      "attempts": 1,
+      "made": 1,
+      "missed": 0,
+      "uncertain": 0
+    },
+    "Lperson_5": {
+      "label": "A person wearing a black beanie, a dark grey jacket, and a bright blue backpack.",
+      "attempts": 4,
+      "made": 4,
+      "missed": 0,
+      "uncertain": 0
+    },
+    "Lperson_6": {
+      "label": "A person wearing a white baseball cap and a dark jacket, participating in a group celebration.",
+      "attempts": 1,
+      "made": 1,
+      "missed": 0,
+      "uncertain": 0
+    }
+  },
+  "winner": {
+    "people": [
+      "Lperson_5"
+    ],
+    "made": 4
+  },
   "usage": {
-    "requests": 2,
-    "input_tokens": null,
-    "output_tokens": null,
-    "estimated_cost_usd": 0.0006775,
-    "latency_seconds": 2.794,
+    "requests": 15,
+    "input_tokens": 424905,
+    "output_tokens": 6987,
+    "estimated_cost_usd": 0.11670675,
+    "latency_seconds": 74.449,
     "note": "cost = provider-reported tokens x config/pricing.yaml (estimate, not an invoice)"
   },
   "warnings": [],

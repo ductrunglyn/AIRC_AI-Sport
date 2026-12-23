@@ -2,20 +2,351 @@
   "prediction_record": {
     "status": "ok",
     "prediction": {
-      "video_summary": "[0-15s] The provided video content does not contain any visual frames for analysis. As there are no frames to evaluate, no scoring attempts can be identified. [15-31s] The video shows a person performing parkour or tricking maneuvers, including front flips and jumps off walls, but no scoring attempts are visible.",
-      "sport": "other",
-      "attempt_count": 0,
-      "shots": []
+      "video_summary": "[0-15s] A group of people are practicing basketball shooting on an outdoor court with a portable hoop. Multiple individuals take turns attempting shots from various distances. [15-31s] A video compilation of various individuals participating in a basketball shooting challenge, likely for a social media feature, with multiple consecutive shots toward a portable basketball hoop.",
+      "sport": "basketball",
+      "attempt_count": 14,
+      "shots": [
+        {
+          "event_id": "seg0_00_S1",
+          "shooter_id": "P1",
+          "shooter_label": "P1",
+          "attempt_start_seconds": 0.0,
+          "release_seconds": 0.25,
+          "release_basis": "seen_in_frame",
+          "last_frame_in_hand_seconds": 0.0,
+          "first_frame_ball_free_seconds": 0.5,
+          "rim_contact_seconds": null,
+          "backboard_contact_seconds": null,
+          "made_missed": "uncertain",
+          "outcome_evidence": "The ball is shown in flight but the landing or hoop entry is not seen.",
+          "first_ground_contact_seconds": 1.5,
+          "ground_contact_status": "observed",
+          "shooting_zone": "other",
+          "evidence_timestamps_seconds": [
+            0.0,
+            0.5,
+            1.0,
+            1.5
+          ],
+          "confidence": "high",
+          "reasoning": "The shooter completes a shooting motion, releases the ball, and it is seen bouncing on the ground.",
+          "release_seconds_model": 0.5,
+          "release_to_ground_seconds": 1.25,
+          "segment_index": 0
+        },
+        {
+          "event_id": "seg0_01_S2",
+          "shooter_id": "P2",
+          "shooter_label": "P2",
+          "attempt_start_seconds": 2.5,
+          "release_seconds": 3.25,
+          "release_basis": "seen_in_frame",
+          "last_frame_in_hand_seconds": 3.0,
+          "first_frame_ball_free_seconds": 3.5,
+          "rim_contact_seconds": 4.5,
+          "backboard_contact_seconds": null,
+          "made_missed": "made",
+          "outcome_evidence": "The ball passes through the hoop while surrounded by confetti.",
+          "first_ground_contact_seconds": null,
+          "ground_contact_status": "not_in_clip",
+          "shooting_zone": "other",
+          "evidence_timestamps_seconds": [
+            2.5,
+            3.0,
+            3.5,
+            4.0,
+            4.5
+          ],
+          "confidence": "high",
+          "reasoning": "The shooter takes a jump shot that clearly goes through the hoop.",
+          "release_seconds_model": 3.0,
+          "release_to_ground_seconds": null,
+          "segment_index": 0
+        },
+        {
+          "event_id": "seg0_02_S3",
+          "shooter_id": "P3",
+          "shooter_label": "P3",
+          "attempt_start_seconds": 5.0,
+          "release_seconds": 6.75,
+          "release_basis": "nearest_frame_estimate",
+          "last_frame_in_hand_seconds": 6.5,
+          "first_frame_ball_free_seconds": 7.0,
+          "rim_contact_seconds": null,
+          "backboard_contact_seconds": null,
+          "made_missed": "uncertain",
+          "outcome_evidence": "The ball is seen released, but the final outcome is not visible.",
+          "first_ground_contact_seconds": null,
+          "ground_contact_status": "not_in_clip",
+          "shooting_zone": "other",
+          "evidence_timestamps_seconds": [
+            6.5,
+            7.0
+          ],
+          "confidence": "high",
+          "reasoning": "A shooting motion is visible, ending in a release.",
+          "release_seconds_model": 6.5,
+          "release_to_ground_seconds": null,
+          "segment_index": 0
+        },
+        {
+          "event_id": "seg0_03_S4",
+          "shooter_id": "P4",
+          "shooter_label": "P4",
+          "attempt_start_seconds": 7.5,
+          "release_seconds": 8.25,
+          "release_basis": "seen_in_frame",
+          "last_frame_in_hand_seconds": 8.0,
+          "first_frame_ball_free_seconds": 8.5,
+          "rim_contact_seconds": 9.5,
+          "backboard_contact_seconds": null,
+          "made_missed": "missed",
+          "outcome_evidence": "The ball hits the rim and bounces out.",
+          "first_ground_contact_seconds": null,
+          "ground_contact_status": "not_in_clip",
+          "shooting_zone": "other",
+          "evidence_timestamps_seconds": [
+            7.5,
+            8.0,
+            8.5,
+            9.0,
+            9.5
+          ],
+          "confidence": "high",
+          "reasoning": "The shot is taken and clearly hits the rim without going in.",
+          "release_seconds_model": 8.0,
+          "release_to_ground_seconds": null,
+          "segment_index": 0
+        },
+        {
+          "event_id": "seg0_04_S5",
+          "shooter_id": "P5",
+          "shooter_label": "P5",
+          "attempt_start_seconds": 11.0,
+          "release_seconds": 11.75,
+          "release_basis": "seen_in_frame",
+          "last_frame_in_hand_seconds": 11.5,
+          "first_frame_ball_free_seconds": 12.0,
+          "rim_contact_seconds": 15.5,
+          "backboard_contact_seconds": null,
+          "made_missed": "made",
+          "outcome_evidence": "The ball goes through the hoop.",
+          "first_ground_contact_seconds": null,
+          "ground_contact_status": "not_in_clip",
+          "shooting_zone": "other",
+          "evidence_timestamps_seconds": [
+            11.0,
+            11.5,
+            12.0,
+            14.5,
+            15.0,
+            15.5
+          ],
+          "confidence": "high",
+          "reasoning": "The shooter takes a shot that is confirmed to pass through the hoop.",
+          "release_seconds_model": 11.5,
+          "release_to_ground_seconds": null,
+          "segment_index": 0
+        },
+        {
+          "event_id": "seg1_01_2",
+          "shooter_id": "P2",
+          "shooter_label": "person in red vest",
+          "attempt_start_seconds": 16.5,
+          "release_seconds": 17.25,
+          "release_basis": "seen_in_frame",
+          "last_frame_in_hand_seconds": 17.0,
+          "first_frame_ball_free_seconds": 17.5,
+          "rim_contact_seconds": null,
+          "backboard_contact_seconds": null,
+          "made_missed": "uncertain",
+          "outcome_evidence": "ball goes off screen",
+          "first_ground_contact_seconds": null,
+          "ground_contact_status": "not_in_clip",
+          "shooting_zone": "other",
+          "evidence_timestamps_seconds": [
+            16.5,
+            17.0,
+            17.5
+          ],
+          "confidence": "medium",
+          "reasoning": "Shot motion is clear, but outcome is not visible as it leaves the frame.",
+          "release_seconds_model": 17.5,
+          "release_to_ground_seconds": null,
+          "segment_index": 1
+        },
+        {
+          "event_id": "seg1_02_3",
+          "shooter_id": "P3",
+          "shooter_label": "person with blue backpack",
+          "attempt_start_seconds": 20.0,
+          "release_seconds": 20.25,
+          "release_basis": "seen_in_frame",
+          "last_frame_in_hand_seconds": 20.0,
+          "first_frame_ball_free_seconds": 20.5,
+          "rim_contact_seconds": null,
+          "backboard_contact_seconds": null,
+          "made_missed": "uncertain",
+          "outcome_evidence": "ball leaves frame",
+          "first_ground_contact_seconds": null,
+          "ground_contact_status": "not_in_clip",
+          "shooting_zone": "other",
+          "evidence_timestamps_seconds": [
+            20.0,
+            20.5
+          ],
+          "confidence": "medium",
+          "reasoning": "Standard shooting motion performed, ball travels up and out of view.",
+          "release_seconds_model": 20.5,
+          "release_to_ground_seconds": null,
+          "segment_index": 1
+        },
+        {
+          "event_id": "seg1_03_4",
+          "shooter_id": "P4",
+          "shooter_label": "person in dark hoodie",
+          "attempt_start_seconds": 23.0,
+          "release_seconds": 23.25,
+          "release_basis": "seen_in_frame",
+          "last_frame_in_hand_seconds": 23.0,
+          "first_frame_ball_free_seconds": 23.5,
+          "rim_contact_seconds": null,
+          "backboard_contact_seconds": null,
+          "made_missed": "uncertain",
+          "outcome_evidence": "ball flight cut",
+          "first_ground_contact_seconds": null,
+          "ground_contact_status": "not_in_clip",
+          "shooting_zone": "other",
+          "evidence_timestamps_seconds": [
+            23.0,
+            23.5
+          ],
+          "confidence": "medium",
+          "reasoning": "Shooter shoots ball, sequence changes before landing.",
+          "release_seconds_model": 23.5,
+          "release_to_ground_seconds": null,
+          "segment_index": 1
+        },
+        {
+          "event_id": "seg1_04_5",
+          "shooter_id": "P5",
+          "shooter_label": "person in black",
+          "attempt_start_seconds": 24.5,
+          "release_seconds": 25.5,
+          "release_basis": "nearest_frame_estimate",
+          "last_frame_in_hand_seconds": 25.0,
+          "first_frame_ball_free_seconds": 26.0,
+          "rim_contact_seconds": 26.5,
+          "backboard_contact_seconds": null,
+          "made_missed": "made",
+          "outcome_evidence": "ball goes through hoop in a dunk motion",
+          "first_ground_contact_seconds": null,
+          "ground_contact_status": "not_in_clip",
+          "shooting_zone": "other",
+          "evidence_timestamps_seconds": [
+            25.0,
+            25.5,
+            26.0,
+            26.5
+          ],
+          "confidence": "high",
+          "reasoning": "Player performs a dunk, visible at the rim and successful.",
+          "release_seconds_model": 25.5,
+          "release_to_ground_seconds": null,
+          "segment_index": 1
+        },
+        {
+          "event_id": "seg1_05_6",
+          "shooter_id": "P5",
+          "shooter_label": "person in black",
+          "attempt_start_seconds": 26.5,
+          "release_seconds": 26.75,
+          "release_basis": "seen_in_frame",
+          "last_frame_in_hand_seconds": 26.5,
+          "first_frame_ball_free_seconds": 27.0,
+          "rim_contact_seconds": 27.5,
+          "backboard_contact_seconds": null,
+          "made_missed": "made",
+          "outcome_evidence": "ball seen going through hoop",
+          "first_ground_contact_seconds": null,
+          "ground_contact_status": "not_in_clip",
+          "shooting_zone": "other",
+          "evidence_timestamps_seconds": [
+            26.5,
+            27.0,
+            27.5
+          ],
+          "confidence": "high",
+          "reasoning": "Successful dunk attempt.",
+          "release_seconds_model": 27.0,
+          "release_to_ground_seconds": null,
+          "segment_index": 1
+        },
+        {
+          "event_id": "seg1_06_7",
+          "shooter_id": "P5",
+          "shooter_label": "person in black",
+          "attempt_start_seconds": 28.0,
+          "release_seconds": 28.25,
+          "release_basis": "seen_in_frame",
+          "last_frame_in_hand_seconds": 28.0,
+          "first_frame_ball_free_seconds": 28.5,
+          "rim_contact_seconds": 29.0,
+          "backboard_contact_seconds": null,
+          "made_missed": "made",
+          "outcome_evidence": "ball seen going through hoop",
+          "first_ground_contact_seconds": null,
+          "ground_contact_status": "not_in_clip",
+          "shooting_zone": "other",
+          "evidence_timestamps_seconds": [
+            28.0,
+            28.5,
+            29.0
+          ],
+          "confidence": "high",
+          "reasoning": "Successful dunk attempt.",
+          "release_seconds_model": 28.5,
+          "release_to_ground_seconds": null,
+          "segment_index": 1
+        },
+        {
+          "event_id": "seg1_07_8",
+          "shooter_id": "P5",
+          "shooter_label": "person in black",
+          "attempt_start_seconds": 30.0,
+          "release_seconds": 30.25,
+          "release_basis": "seen_in_frame",
+          "last_frame_in_hand_seconds": 30.0,
+          "first_frame_ball_free_seconds": 30.5,
+          "rim_contact_seconds": 31.0,
+          "backboard_contact_seconds": null,
+          "made_missed": "made",
+          "outcome_evidence": "ball seen going through hoop",
+          "first_ground_contact_seconds": null,
+          "ground_contact_status": "not_in_clip",
+          "shooting_zone": "other",
+          "evidence_timestamps_seconds": [
+            30.0,
+            30.5,
+            31.0
+          ],
+          "confidence": "high",
+          "reasoning": "Successful dunk attempt.",
+          "release_seconds_model": 30.5,
+          "release_to_ground_seconds": null,
+          "segment_index": 1
+        }
+      ]
     },
     "schema_errors": [],
     "raw_text": null,
     "request_id": null,
     "request_ids": [
-      "Aqora6mDLs652roPm4KUoAo",
-      "A6ora5fnIpTb9tMPv8aq8As"
+      "8AQsa9vHLuLF1e8Prvba8Ak",
+      "_gQsa--ZJ_O02roPusPqqQk"
     ],
     "merge": {
-      "dropped_outside_core": 0,
+      "dropped_outside_core": 2,
       "dropped_duplicates": 0
     },
     "model_version": "gemini-3.1-flash-lite",
@@ -27,47 +358,56 @@
     "requests": 2,
     "requests_completed": 2,
     "request_ids": [
-      "Aqora6mDLs652roPm4KUoAo",
-      "A6ora5fnIpTb9tMPv8aq8As"
+      "8AQsa9vHLuLF1e8Prvba8Ak",
+      "_gQsa--ZJ_O02roPusPqqQk"
     ],
     "request_id": null,
-    "latency_seconds": 2.794,
+    "latency_seconds": 24.055,
     "attempts": 2,
     "retry_count": 0,
     "attempt_errors": [],
     "possible_duplicate_charge": false,
     "usage": {
-      "input_tokens_total": 2014,
+      "input_tokens_total": 81988,
       "cached_input_tokens": null,
       "cache_write_tokens": null,
-      "output_tokens_total": 116,
+      "output_tokens_total": 3898,
       "reasoning_tokens": null,
       "modality_input_tokens": {
-        "TEXT": 2014
+        "IMAGE": 79200,
+        "TEXT": 2788
       },
       "raw": {
         "per_request": [
           {
-            "candidates_token_count": 63,
-            "prompt_token_count": 1006,
+            "candidates_token_count": 1699,
+            "prompt_token_count": 39872,
             "prompt_tokens_details": [
               {
+                "modality": "IMAGE",
+                "token_count": 38500
+              },
+              {
                 "modality": "TEXT",
-                "token_count": 1006
+                "token_count": 1372
               }
             ],
-            "total_token_count": 1069
+            "total_token_count": 41571
           },
           {
-            "candidates_token_count": 53,
-            "prompt_token_count": 1008,
+            "candidates_token_count": 2199,
+            "prompt_token_count": 42116,
             "prompt_tokens_details": [
               {
+                "modality": "IMAGE",
+                "token_count": 40700
+              },
+              {
                 "modality": "TEXT",
-                "token_count": 1008
+                "token_count": 1416
               }
             ],
-            "total_token_count": 1061
+            "total_token_count": 44315
           }
         ]
       }
@@ -75,9 +415,9 @@
     "usage_source": "provider_reported",
     "cost": {
       "status": "estimated_from_provider_usage",
-      "input_cost_usd": 0.0005035,
-      "output_cost_usd": 0.000174,
-      "total_cost_usd": 0.0006775,
+      "input_cost_usd": 0.020497,
+      "output_cost_usd": 0.005847,
+      "total_cost_usd": 0.026344,
       "pricing_entry_id": "gemini-3.1-flash-lite@2026-10",
       "notes": [
         "sum of 2 per-request estimates; not an invoice"
@@ -90,17 +430,17 @@
         "core_end": 15.0,
         "context_start": 0.0,
         "context_end": 17.0,
-        "n_frames": 0,
-        "request_id": "Aqora6mDLs652roPm4KUoAo"
+        "n_frames": 35,
+        "request_id": "8AQsa9vHLuLF1e8Prvba8Ak"
       },
       {
         "index": 1,
         "core_start": 15.0,
-        "core_end": 31.233,
+        "core_end": 31.167,
         "context_start": 13.0,
-        "context_end": 31.233,
-        "n_frames": 0,
-        "request_id": "A6ora5fnIpTb9tMPv8aq8As"
+        "context_end": 31.167,
+        "n_frames": 37,
+        "request_id": "_gQsa--ZJ_O02roPusPqqQk"
       }
     ],
     "missing_usage_fields": []

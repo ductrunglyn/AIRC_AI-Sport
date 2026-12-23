@@ -1,0 +1,42 @@
+{
+  "answer": {
+    "is_scoring_attempt": "yes",
+    "last_frame_in_hand_seconds": 23.033,
+    "first_frame_ball_free_seconds": 23.2,
+    "made_missed": "made",
+    "outcome_seconds": 26.2,
+    "outcome_evidence": "The ball passes through the hoop, followed by the reaction of the people around the hoop.",
+    "rim_contact_seconds": null,
+    "backboard_contact_seconds": null,
+    "first_ground_contact_seconds": null,
+    "ground_contact_status": "not_in_clip",
+    "confidence": "high",
+    "reasoning": "The person in the dark hoodie performs a clear shooting motion, releasing the ball at 23.2s. The ball trajectory is towards the hoop, and the reaction of the surrounding people confirms it was a successful shot."
+  },
+  "usage": {
+    "input_tokens_total": 29305,
+    "cached_input_tokens": null,
+    "cache_write_tokens": null,
+    "output_tokens_total": 217,
+    "reasoning_tokens": null,
+    "modality_input_tokens": {
+      "TEXT": 705,
+      "IMAGE": 28600
+    },
+    "raw": {
+      "candidates_token_count": 217,
+      "prompt_token_count": 29305,
+      "prompt_tokens_details": [
+        {
+          "modality": "TEXT",
+          "token_count": 705
+        },
+        {
+          "modality": "IMAGE",
+          "token_count": 28600
+        }
+      ],
+      "total_token_count": 29522
+    }
+  }
+}

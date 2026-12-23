@@ -1,0 +1,42 @@
+{
+  "answer": {
+    "is_scoring_attempt": "yes",
+    "last_frame_in_hand_seconds": 26.5,
+    "first_frame_ball_free_seconds": 26.633,
+    "made_missed": "made",
+    "outcome_seconds": 26.8,
+    "outcome_evidence": "the ball passes through the hoop and net",
+    "rim_contact_seconds": 26.633,
+    "backboard_contact_seconds": null,
+    "first_ground_contact_seconds": 27.533,
+    "ground_contact_status": "observed",
+    "confidence": "high",
+    "reasoning": "The player performs a dunk attempt, elevating to the hoop and successfully placing the ball through the rim at approximately 26.633s to 26.8s."
+  },
+  "usage": {
+    "input_tokens_total": 29304,
+    "cached_input_tokens": null,
+    "cache_write_tokens": null,
+    "output_tokens_total": 208,
+    "reasoning_tokens": null,
+    "modality_input_tokens": {
+      "IMAGE": 28600,
+      "TEXT": 704
+    },
+    "raw": {
+      "candidates_token_count": 208,
+      "prompt_token_count": 29304,
+      "prompt_tokens_details": [
+        {
+          "modality": "IMAGE",
+          "token_count": 28600
+        },
+        {
+          "modality": "TEXT",
+          "token_count": 704
+        }
+      ],
+      "total_token_count": 29512
+    }
+  }
+}

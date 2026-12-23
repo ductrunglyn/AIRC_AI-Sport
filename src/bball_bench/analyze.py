@@ -33,6 +33,7 @@ from .llm.runner import RunOptions, run_benchmark
 from .llm.types import ConfigurationError, Provider
 from .llm.verify import LINK_VERSION, MERGE_POLICY, VERIFY_VERSION, VerifyConfig, run_linking, run_verification, select_stage1
 from .video.discovery import probe_video
+from .video.frames import decodable_copy
 
 RESULT_VERSION = "1.0.0"
 
@@ -243,10 +244,18 @@ def analyze_video(path: Path, settings: BenchmarkSettings, out_dir: Path, *, int
 
     v = check_input(path, limits)
     report("input", status="finished", video_id=v["video_id"], duration_seconds=v["duration_seconds"])
+    # Frames of a video this OpenCV cannot decode come from an H.264 copy; its id, hash and name stay the original's.
+    src = decodable_copy(Path(v["relative_path"]), runner_mod.BENCH_FRAMES_DIR / "_decodable", v["source_sha256"][:16])
+    seen = v
+    if str(src) != v["relative_path"]:
+        copy = probe_video(src)
+        seen = {**v, "relative_path": str(src), "fps": copy["fps"], "total_frames": copy["total_frames"]}
     settings = replace(settings, frame_interval_seconds=interval)
     out_dir.mkdir(parents=True, exist_ok=True)
     factory = provider_factory or get_provider
-    plan = run_benchmark([v], settings, RunOptions(mode="segmented_frames", dry_run=True, results_dir=out_dir))
+    plan = run_benchmark([seen], settings, RunOptions(mode="segmented_frames", dry_run=True, results_dir=out_dir))
+    if not plan["videos"][0]["submitted_frames"]:
+        raise AnalysisError("video_unreadable", f"no frame of the video could be decoded: {path.name}")
     if dry_run:
         return {"dry_run": True, "video": v, "plan": plan}
     if confirm is not None and not confirm(plan):
@@ -257,7 +266,7 @@ def analyze_video(path: Path, settings: BenchmarkSettings, out_dir: Path, *, int
         # stage 1 (cached per out_dir: re-running the same file and settings does not call the API again)
         report("detect", status="started", requests=plan["videos"][0]["requests"])
         s1_settings = settings if detect_effort is None else replace(settings, reasoning_effort=detect_effort)
-        s1 = run_benchmark([v], s1_settings, RunOptions(mode="segmented_frames", dry_run=False, results_dir=out_dir),
+        s1 = run_benchmark([seen], s1_settings, RunOptions(mode="segmented_frames", dry_run=False, results_dir=out_dir),
                            provider_factory=factory)
         effort = effective_effort(s1_settings) if settings.provider == "openai" else ""   # only this effort's result counts
         stage1 = select_stage1(out_dir, settings.provider, settings.model, PROMPT_VERSION, "segmented_frames", interval, 0,
@@ -273,7 +282,7 @@ def analyze_video(path: Path, settings: BenchmarkSettings, out_dir: Path, *, int
         cfg = VerifyConfig()
         if verify:
             report("verify", status="started", attempts=n_candidates)
-            run_verification([v], stage1, provider, cfg, settings.max_retries, results_dir=out_dir, workers=workers,
+            run_verification([seen], stage1, provider, cfg, settings.max_retries, results_dir=out_dir, workers=workers,
                              only_between=only_between)
             ver = _latest(out_dir, lambda r: r["mode"] == "two_stage" and r["prompt_version"] == f"{PROMPT_VERSION}+{VERIFY_VERSION}"
                           and r["sampling"].get("verify_merge") == MERGE_POLICY and r["source_sha256"] == v["source_sha256"])
@@ -290,7 +299,7 @@ def analyze_video(path: Path, settings: BenchmarkSettings, out_dir: Path, *, int
         if link:
             report("link", status="started")
             src_prompt = final["prompt_version"]
-            run_linking([v], {v["video_id"]: final}, provider, settings.max_retries, results_dir=out_dir)
+            run_linking([seen], {v["video_id"]: final}, provider, settings.max_retries, results_dir=out_dir)
             lnk = _latest(out_dir, lambda r: r["prompt_version"] == f"{src_prompt}+{LINK_VERSION}"
                           and r["source_sha256"] == v["source_sha256"])
             if lnk is None or lnk.get("link_error"):
@@ -333,13 +342,15 @@ def analyze_video(path: Path, settings: BenchmarkSettings, out_dir: Path, *, int
                   "note": "cost = provider-reported tokens x config/pricing.yaml (estimate, not an invoice)"},
         "warnings": warnings,
         "logs": {"predictions": str(out_dir / "predictions.jsonl"), "usage": str(out_dir / "usage.jsonl")},
-        "caveats": "Model output, not ground truth. Benchmark accuracy of this pipeline (13 videos): attempt F1 ~0.96, "
-                   "made/missed ~89%, shooter identity ~90%; per-person winner detection is unreliable.",
+        "caveats": "Model output, not ground truth. Accuracy of this pipeline in benchmark v1.1 (33 videos): attempt F1 0.94, "
+                   "made/missed 90%, shooter identity 91%; per-person winner detection is unreliable.",
     }
     validate_result(result)
     write_json_atomic(out_dir / "result.json", result)
     if not keep_frames:
         for root in (runner_mod.BENCH_FRAMES_DIR, verify_mod.VERIFY_FRAMES_DIR):
             shutil.rmtree(root / v["video_id"], ignore_errors=True)
+        if seen is not v:
+            src.unlink(missing_ok=True)
     report("done", status="finished", attempts=len(shots), warnings=len(warnings))
     return result
