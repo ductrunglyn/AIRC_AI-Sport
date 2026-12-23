@@ -25,7 +25,7 @@ import _bootstrap  # noqa: F401
 import yaml
 
 from bball_bench.agonup.brands import norm
-from bball_bench.annotation.core import load_annotations, load_verified
+from bball_bench.annotation.core import is_prelabelled, load_annotations, load_verified
 from bball_bench.config import ANNOTATIONS_DIR, MANIFEST_PATH, PROJECT_ROOT
 from bball_bench.evaluation.metrics import evaluate
 from bball_bench.jsonio import read_json, read_jsonl, sha256_file, write_json_atomic
@@ -221,8 +221,10 @@ def main() -> int:
                         "latency_p95_s": round(quantile(lat, .95), 1) if lat else None,
                         "latency_videos": len(lat),
                         "videos_failed": 0, "failed_runs_repeated": sum(u["failed_runs"] for u in got)}
+    prefilled = sorted(vid for vid, a in verified.items() if is_prelabelled(a))
     res = {"version": args.version, "built": date.today().isoformat(), "tolerance_seconds": TOLERANCE,
            "videos": len(ids), "videos_scored": len(verified), "label_shots": sum(len(a["shots"]) for a in verified.values()),
+           "labels_prefilled": prefilled,
            "waiting_for_labels": sorted(ids - set(verified)), "configs": configs, "brands": brand_scores(), "not_complete": skipped}
     out.mkdir(parents=True, exist_ok=True)
     write_json_atomic(out / "dataset.json", ds)
@@ -250,13 +252,15 @@ def main() -> int:
         brand.append([k, f"{b['found']}/{b['reference_brands']} ({pct(b['recall_vs_reference'])})", b["known_wrong"], b["not_checked"],
                       f"{b['input_tokens']:,} / {b['output_tokens']:,}", f"${b['cost_usd']:.3f}"])
     wait = "".join(f"\n- `{v}`" for v in res["waiting_for_labels"]) or " none."
+    note = (f" {len(prefilled)} of these labels were filled in from the frames by an assistant that is not one of the compared\n"
+            "  models, then checked and signed by the person named in `verified_by`.") if prefilled else ""
     (out / "README.md").write_text(f"""# Sport/Brand benchmark v{args.version}
 
 Built {res['built']} by `scripts/build_benchmark.py`. Every number below is also in `results.json`; the frozen set (videos and
 labels by SHA-256, source, split) is in `dataset.json`, a copy of the labels in `labels/`. Check it with `python scripts/build_benchmark.py --version {args.version} --check`.
 
 - **{len(ids)} videos** in the set. **{len(verified)}** have labels verified by a person ({res['label_shots']} attempts):
-  accuracy is measured on these. The rest wait for a person to label them:{wait}
+  accuracy is measured on these.{note} The rest wait for a person to label them:{wait}
 - **Split v2** (`config/split_v2.yaml`): {len(part['tuning'])} tuning and {len(part['test'])} test videos; no account, venue or series is in both.
 - A predicted attempt is right when its release is within {TOLERANCE:.0f} s of a labelled one. Small sample: differences of a few points between
   configurations are not significant.
