@@ -189,7 +189,7 @@ JD26_AI-Sport/
 ├── scripts/           command-line entry points, agonup_demo.html (demo page), juggle_label.html
 ├── tests/             unit tests (external APIs mocked; MySQL tests opt-in)
 ├── config/            pricing.yaml, split.yaml
-├── docs/agonup/       client notes, security review, AI service report (Vietnamese; one English security report)
+├── docs/agonup/       AI service report and the skill score / rules proposal (Vietnamese)
 ├── ground_truth/schemas/
 ├── pyproject.toml  requirements.lock.txt  .env.example
 │
@@ -221,7 +221,6 @@ Costs are estimates from provider-reported tokens and `config/pricing.yaml`, not
 - Football made/missed accuracy is still well below basketball, so football scores and count rules return Unknown.
 - The juggling counter has not been measured against human labels yet.
 - Real-time scoring of shooting videos needs a start delay of about 40–95 s, not the 10 s target.
-- The AgonUp worker reads videos from S3 (`--s3-bucket`, AWS credential chain) or a local folder. While the backoffice
-  stores S3 objects under its local `root` path (issue R1 in `docs/agonup/E2E_INTEGRATION_REPORT_EN.md`), pass that
-  path as `--s3-prefix`.
+- The AgonUp worker reads videos from S3 (`--s3-bucket`, AWS credential chain) or a local folder. For a backoffice
+  that stores S3 objects under its local `root` path, pass that path as `--s3-prefix`.
 - Timestamps assume a constant frame rate; 1 fps sampling bounds timing precision to roughly 0.3–0.5 s.

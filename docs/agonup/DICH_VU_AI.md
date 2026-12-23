@@ -1,6 +1,6 @@
 # Dịch vụ AI cho AgonUp: cách làm và kết quả trên 24 video
 
-Ngày 06/11/2026. Làm theo 7 quyết định ngày 05/11 (README §6) và đề xuất đã duyệt `DE_XUAT_DIEM_KY_NANG_VA_LUAT.md`. Theo ý người dùng ngày 06/11, chỉ đánh giá trên 9 video có nhãn (7 bóng rổ, 2 bóng đá sút); tạm bỏ 4 video tâng bóng vì chưa có nhãn chạm bóng.
+Ngày 06/11/2026. Làm theo 7 quyết định ngày 05/11 và đề xuất đã duyệt `DE_XUAT_DIEM_KY_NANG_VA_LUAT.md`. Theo ý người dùng ngày 06/11, chỉ đánh giá trên 9 video có nhãn (7 bóng rổ, 2 bóng đá sút); tạm bỏ 4 video tâng bóng vì chưa có nhãn chạm bóng.
 
 Cập nhật tối 06/11: thêm 15 video Data của khách, có nhãn cú ném đã kiểm, nên tổng cộng là 24 video. Đã thêm cách mở trang demo ra ngoài qua tunnel (mục 3). Trang demo nay bằng tiếng Anh, theo hệ thiết kế backoffice của khách (nền tối, nhấn vàng).
 
@@ -10,7 +10,7 @@ Cập nhật tối 06/11: thêm 15 video Data của khách, có nhãn cú ném �
 
 | Quyết định | Đã làm |
 |---|---|
-| 1. Rà bảo mật trước | Xong lượt 3; báo cáo tiếng Anh `SECURITY_REVIEW_EN.md` (xem `REVIEW_2026-11-04.md`). So sánh với bộ phân tích Claude của khách: chưa làm, cần `ANTHROPIC_API_KEY` |
+| 1. Rà bảo mật trước | Xong lượt 3; báo cáo riêng, lưu ngoài repo. So sánh với bộ phân tích Claude của khách: chưa làm, cần `ANTHROPIC_API_KEY` |
 | 2. Giữ 4 module và định dạng | Đúng 4 module, đúng các khoá và giá trị trong `ClaudeVisionAnalyzer.php` của khách |
 | 3. Dùng gpt-6-luna | Có (trả phí; xem mục 5) |
 | 4. Dịch vụ riêng nhận việc từ hàng đợi, video local | Worker Python đọc bảng `ai_analyses`; đã chạy thật trên MySQL 8.4 với đúng schema của khách |

@@ -36,8 +36,13 @@ videos/
 # brand-recognition probe outputs (scripts/brand_probe.py)
 brand_results/
 
-# client originals kept locally only (large PDF, docx); text copies live in docs/agonup/spec/
-docs/agonup/local/
+# KPI reports and client backoffice documents (specs, security, AWS...) are not part of this project: they are kept
+# outside the repository, in ../KPI/
+docs/report/
+docs/agonup/*
+!docs/agonup/DICH_VU_AI.md
+!docs/agonup/DE_XUAT_DIEM_KY_NANG_VA_LUAT.md
+*.pdf
 
 # juggling counter (scripts/juggle_count.py): detector weights, outputs, human labels (hosted with the other data)
 weights/
