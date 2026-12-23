@@ -44,6 +44,9 @@ scores, rules, real-time latency) are in [docs/agonup/DICH_VU_AI.md](docs/agonup
 | gemini-3.5-flash-lite, 3 stages | 0.844 | 65 % | $0.074 |
 | gemini-3.1-flash-lite, 3 stages | 0.771 | 62 % | $0.081 |
 
+Both Gemini models are clearly behind the default on both measures (95 % intervals of the paired differences in
+[intervals.md](benchmark/v1.0/intervals.md)).
+
 gpt-5-mini, compared in November on 9 videos, has been withdrawn by OpenAI.
 
 ## Data
@@ -97,6 +100,9 @@ python scripts/eval_analyze.py --yes                # all verified videos (cache
 
 python scripts/build_benchmark.py --version 1.0 --check     # videos and labels are still those of v1.0
 python scripts/build_benchmark.py --version 1.1 --realtime benchmark/v1.0/runs/realtime_aws_2026-12-23.json   # after new labels
+python scripts/benchmark_intervals.py --version 1.0 --realtime benchmark/v1.0/runs/realtime_aws_2026-12-23.json   # 95 % intervals
+python scripts/realtime_start_options.py benchmark/v1.0/runs/realtime_aws_2026-12-23*.json --only Data   # playback after a fixed delay
+python scripts/realtime_repeats.py benchmark/v1.0/runs/realtime_aws_2026-12-23*.json   # the same videos measured three times
 
 python scripts/analyze_video.py path/to/video.mp4 --dry-run
 python scripts/analyze_video.py path/to/video.mp4 --yes
@@ -159,7 +165,8 @@ type and rules, and press Analyze. The page shows a processing screen while the 
 analysed is replayed from the cache at no cost.
 
 Measured start delay for shooting videos on the client's test server: median 22 s, at most 29 s (33 videos, 23/12/2026; before:
-48 s and 108 s on 20 of them). The two answers of the model for the first segment take about that long, so the 10 s target is
+48 s and 108 s on 20 of them). Two more passes of those 20 gave the same median (23 s) and at most 31 s; 17 of the 60 playbacks
+paused, 9 of them for more than 2 s, the longest 19 s. The two answers of the model for the first segment take about that long, so the 10 s target is
 not met. Juggling runs on the local GPU and starts after about 4 s.
 
 To share the demo outside the machine, run it in public mode behind a tunnel:
@@ -237,7 +244,7 @@ Costs are estimates from provider-reported tokens and `config/pricing.yaml`, not
 - Small samples (28 verified videos, mostly basketball), partly hand-picked: no statistical significance.
 - Football made/missed accuracy is still well below basketball, so football scores and count rules return Unknown.
 - The juggling counter has not been measured against human labels yet.
-- Real-time scoring of shooting videos needs a start delay of about 22 s (at most 29 s), not the 10 s target.
+- Real-time scoring of shooting videos needs a start delay of about 23 s (at most 31 s), not the 10 s target.
 - The AgonUp worker reads videos from S3 (`--s3-bucket`, AWS credential chain) or a local folder. For a backoffice
   that stores S3 objects under its local `root` path, pass that path as `--s3-prefix`.
 - Timestamps assume a constant frame rate; 1 fps sampling bounds timing precision to roughly 0.3–0.5 s.
