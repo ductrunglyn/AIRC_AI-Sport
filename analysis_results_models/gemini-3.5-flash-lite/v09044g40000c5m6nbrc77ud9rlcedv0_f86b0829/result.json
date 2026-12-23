@@ -1,0 +1,137 @@
+{
+  "schema_version": "1.0.0",
+  "status": "ok",
+  "analyzed_at": "2026-12-23T09:53:15+00:00",
+  "video": {
+    "video_id": "v09044g40000c5m6nbrc77ud9rlcedv0_f86b0829",
+    "source_filename": "v09044g40000c5m6nbrc77ud9rlcedv0.MP4",
+    "source_sha256": "f86b0829c5444d72721011b3ad1b11964f672897f49baebba36b8d29f1bdf3e2",
+    "duration_seconds": 37.4333,
+    "fps": 30.0,
+    "width": 576,
+    "height": 1024,
+    "total_frames": 1123,
+    "path": "/home/hoangtrung/AI_Sport/JD26_AI-Sport/videos/v09044g40000c5m6nbrc77ud9rlcedv0.MP4"
+  },
+  "pipeline": {
+    "provider": "gemini",
+    "model": "gemini-3.5-flash-lite",
+    "prompt": "v1.3+verify-v1+link-v1",
+    "stages": [
+      "detect",
+      "verify",
+      "link"
+    ],
+    "frame_interval_seconds": 0.5,
+    "verify": {
+      "pre_seconds": 0.8,
+      "post_seconds": 3.0,
+      "interval_seconds": 0.15,
+      "max_side": 768
+    }
+  },
+  "sport": "basketball",
+  "summary": "[0-15s] People taking shots at a portable basketball hoop on a city street. [15-30s] A person plays basketball outdoors on a portable hoop in a public square while others watch and rate the shots. [30-37s] People are playing basketball outdoors on a street hoop. The frames between 30.00s and 37.43s show celebration and conclusion screens without any new shots being released.",
+  "attempts": [
+    {
+      "n": 1,
+      "release_seconds": 4.334,
+      "shooter_id": "Lperson_1",
+      "shooter_label": "A person wearing a black t-shirt and dark pants with a black bag.",
+      "outcome": "missed",
+      "evidence": "The ball hits the front of the rim and bounces away without going through the basket.",
+      "confidence": "high",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 2,
+      "release_seconds": 10.784,
+      "shooter_id": "Lperson_2",
+      "shooter_label": "A person in a black jacket and dark pants jumping up to the hoop.",
+      "outcome": "missed",
+      "evidence": "The basketball hits the rim and bounces away from the basket, failing to go through the hoop.",
+      "confidence": "high",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 3,
+      "release_seconds": 19.666,
+      "shooter_id": "Lperson_2",
+      "shooter_label": "A person in a black jacket and dark pants near the hoop.",
+      "outcome": "made",
+      "evidence": "The ball passes through the net and comes down behind the backboard at 21.100s.",
+      "confidence": "high",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 4,
+      "release_seconds": 24.267,
+      "shooter_id": "Lperson_3",
+      "shooter_label": "A person wearing a white t-shirt and shorts facing the camera and shooting the basketball.",
+      "outcome": "uncertain",
+      "evidence": "The hoop is shown knocked over in subsequent frames, making the outcome uncertain.",
+      "confidence": "medium",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 5,
+      "release_seconds": 27.767,
+      "shooter_id": "Lperson_4",
+      "shooter_label": "A person wearing a light blue button-down shirt and olive green cargo shorts.",
+      "outcome": "made",
+      "evidence": "The ball passes through the hoop and net from above at t=28.733s.",
+      "confidence": "high",
+      "first_ground_contact_seconds": null
+    }
+  ],
+  "outcome_counts": {
+    "missed": 2,
+    "made": 2,
+    "uncertain": 1
+  },
+  "scoreboard": {
+    "Lperson_1": {
+      "label": "A person wearing a black t-shirt and dark pants with a black bag.",
+      "attempts": 1,
+      "made": 0,
+      "missed": 1,
+      "uncertain": 0
+    },
+    "Lperson_2": {
+      "label": "A person in a black jacket and dark pants jumping up to the hoop.",
+      "attempts": 2,
+      "made": 1,
+      "missed": 1,
+      "uncertain": 0
+    },
+    "Lperson_3": {
+      "label": "A person wearing a white t-shirt and shorts facing the camera and shooting the basketball.",
+      "attempts": 1,
+      "made": 0,
+      "missed": 0,
+      "uncertain": 1
+    },
+    "Lperson_4": {
+      "label": "A person wearing a light blue button-down shirt and olive green cargo shorts.",
+      "attempts": 1,
+      "made": 1,
+      "missed": 0,
+      "uncertain": 0
+    }
+  },
+  "winner": null,
+  "usage": {
+    "requests": 10,
+    "input_tokens": 282285,
+    "output_tokens": 3861,
+    "estimated_cost_usd": 0.0829521,
+    "latency_seconds": 67.099,
+    "note": "cost = provider-reported tokens x config/pricing.yaml (estimate, not an invoice)"
+  },
+  "warnings": [],
+  "logs": {
+    "predictions": "analysis_results_models/gemini-3.5-flash-lite/v09044g40000c5m6nbrc77ud9rlcedv0_f86b0829/predictions.jsonl",
+    "usage": "analysis_results_models/gemini-3.5-flash-lite/v09044g40000c5m6nbrc77ud9rlcedv0_f86b0829/usage.jsonl"
+  },
+  "caveats": "Model output, not ground truth. Benchmark accuracy of this pipeline (13 videos): attempt F1 ~0.96, made/missed ~89%, shooter identity ~90%; per-person winner detection is unreliable."
+}

@@ -1,0 +1,52 @@
+{
+  "answer": {
+    "assignments": [
+      {
+        "attempt": 1,
+        "person_id": "p1",
+        "description": "Person wearing a dark t-shirt, dark shorts over leggings, and a backwards cap."
+      },
+      {
+        "attempt": 2,
+        "person_id": "p1",
+        "description": "Person wearing a dark t-shirt, dark shorts over leggings, and a backwards cap."
+      },
+      {
+        "attempt": 3,
+        "person_id": "p1",
+        "description": "Person wearing a dark t-shirt, dark shorts over leggings, and a backwards cap."
+      },
+      {
+        "attempt": 4,
+        "person_id": "p1",
+        "description": "Person wearing a dark t-shirt, dark shorts over leggings, and a backwards cap."
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens_total": 4513,
+    "cached_input_tokens": null,
+    "cache_write_tokens": null,
+    "output_tokens_total": 208,
+    "reasoning_tokens": null,
+    "modality_input_tokens": {
+      "TEXT": 193,
+      "IMAGE": 4320
+    },
+    "raw": {
+      "candidates_token_count": 208,
+      "prompt_token_count": 4513,
+      "prompt_tokens_details": [
+        {
+          "modality": "TEXT",
+          "token_count": 193
+        },
+        {
+          "modality": "IMAGE",
+          "token_count": 4320
+        }
+      ],
+      "total_token_count": 4721
+    }
+  }
+}

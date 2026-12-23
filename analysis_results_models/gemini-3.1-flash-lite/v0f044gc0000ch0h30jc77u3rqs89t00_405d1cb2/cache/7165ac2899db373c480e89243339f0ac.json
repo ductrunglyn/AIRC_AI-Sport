@@ -1,0 +1,42 @@
+{
+  "answer": {
+    "is_scoring_attempt": "yes",
+    "last_frame_in_hand_seconds": 4.967,
+    "first_frame_ball_free_seconds": 5.1,
+    "made_missed": "made",
+    "outcome_seconds": 6.167,
+    "outcome_evidence": "The ball passes through the net.",
+    "rim_contact_seconds": 6.0,
+    "backboard_contact_seconds": null,
+    "first_ground_contact_seconds": 6.9,
+    "ground_contact_status": "observed",
+    "confidence": "high",
+    "reasoning": "The player performs a free throw motion, releases the ball at 5.1s, and the ball goes through the hoop at 6.167s."
+  },
+  "usage": {
+    "input_tokens_total": 29276,
+    "cached_input_tokens": null,
+    "cache_write_tokens": null,
+    "output_tokens_total": 196,
+    "reasoning_tokens": null,
+    "modality_input_tokens": {
+      "TEXT": 676,
+      "IMAGE": 28600
+    },
+    "raw": {
+      "candidates_token_count": 196,
+      "prompt_token_count": 29276,
+      "prompt_tokens_details": [
+        {
+          "modality": "TEXT",
+          "token_count": 676
+        },
+        {
+          "modality": "IMAGE",
+          "token_count": 28600
+        }
+      ],
+      "total_token_count": 29472
+    }
+  }
+}

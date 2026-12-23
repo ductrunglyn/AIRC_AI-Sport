@@ -1,0 +1,67 @@
+{
+  "answer": {
+    "assignments": [
+      {
+        "attempt": 1,
+        "person_id": "person_A",
+        "description": "Person wearing a grey hoodie and blue shorts, shooting basketball in a large indoor arena"
+      },
+      {
+        "attempt": 2,
+        "person_id": "person_A",
+        "description": "Person wearing a grey hoodie and blue shorts, shooting basketball in a large indoor arena"
+      },
+      {
+        "attempt": 3,
+        "person_id": "person_A",
+        "description": "Person wearing a grey hoodie and blue shorts, shooting basketball on an outdoor court"
+      },
+      {
+        "attempt": 4,
+        "person_id": "person_A",
+        "description": "Person wearing a grey hoodie and blue shorts, shooting basketball on an outdoor court"
+      },
+      {
+        "attempt": 5,
+        "person_id": "person_A",
+        "description": "Person wearing a grey hoodie and blue shorts, shooting basketball on an outdoor court"
+      },
+      {
+        "attempt": 6,
+        "person_id": "person_A",
+        "description": "Person wearing a grey hoodie and blue shorts, shooting basketball in a large indoor arena"
+      },
+      {
+        "attempt": 7,
+        "person_id": "person_A",
+        "description": "Person wearing a dark top and blue shorts, shooting basketball in a large indoor arena"
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens_total": 7966,
+    "cached_input_tokens": null,
+    "cache_write_tokens": null,
+    "output_tokens_total": 352,
+    "reasoning_tokens": null,
+    "modality_input_tokens": {
+      "IMAGE": 7700,
+      "TEXT": 266
+    },
+    "raw": {
+      "candidates_token_count": 352,
+      "prompt_token_count": 7966,
+      "prompt_tokens_details": [
+        {
+          "modality": "IMAGE",
+          "token_count": 7700
+        },
+        {
+          "modality": "TEXT",
+          "token_count": 266
+        }
+      ],
+      "total_token_count": 8318
+    }
+  }
+}

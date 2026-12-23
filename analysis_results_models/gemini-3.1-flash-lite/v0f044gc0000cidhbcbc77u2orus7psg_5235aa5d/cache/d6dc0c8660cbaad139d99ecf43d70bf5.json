@@ -1,0 +1,42 @@
+{
+  "answer": {
+    "is_scoring_attempt": "yes",
+    "last_frame_in_hand_seconds": 50.1,
+    "first_frame_ball_free_seconds": 50.233,
+    "made_missed": "made",
+    "outcome_seconds": 51.3,
+    "outcome_evidence": "The ball is seen crossing the goal line and then being retrieved by the shooter.",
+    "rim_contact_seconds": null,
+    "backboard_contact_seconds": null,
+    "first_ground_contact_seconds": 51.3,
+    "ground_contact_status": "observed",
+    "confidence": "high",
+    "reasoning": "Keko (red jersey) performs a kicking motion at the ball, which travels into the goal area and is picked up by the shooter, indicating a goal was scored."
+  },
+  "usage": {
+    "input_tokens_total": 29310,
+    "cached_input_tokens": null,
+    "cache_write_tokens": null,
+    "output_tokens_total": 205,
+    "reasoning_tokens": null,
+    "modality_input_tokens": {
+      "IMAGE": 28600,
+      "TEXT": 710
+    },
+    "raw": {
+      "candidates_token_count": 205,
+      "prompt_token_count": 29310,
+      "prompt_tokens_details": [
+        {
+          "modality": "IMAGE",
+          "token_count": 28600
+        },
+        {
+          "modality": "TEXT",
+          "token_count": 710
+        }
+      ],
+      "total_token_count": 29515
+    }
+  }
+}

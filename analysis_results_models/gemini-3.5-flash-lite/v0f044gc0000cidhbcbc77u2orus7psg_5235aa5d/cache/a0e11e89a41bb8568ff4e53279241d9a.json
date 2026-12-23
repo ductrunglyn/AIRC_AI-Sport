@@ -1,0 +1,42 @@
+{
+  "answer": {
+    "is_scoring_attempt": "yes",
+    "last_frame_in_hand_seconds": 58.1,
+    "first_frame_ball_free_seconds": 58.233,
+    "made_missed": "missed",
+    "outcome_seconds": 58.833,
+    "outcome_evidence": "The ball travels towards the goal but misses wide to the left, hitting the outside netting/posts area.",
+    "rim_contact_seconds": null,
+    "backboard_contact_seconds": null,
+    "first_ground_contact_seconds": null,
+    "ground_contact_status": "not_in_clip",
+    "confidence": "high",
+    "reasoning": "The player named Keko takes a direct shot at the goal around 58.10s. The ball leaves his foot by 58.233s and travels towards the goal, missing wide to the left by 58.833s."
+  },
+  "usage": {
+    "input_tokens_total": 29306,
+    "cached_input_tokens": null,
+    "cache_write_tokens": null,
+    "output_tokens_total": 234,
+    "reasoning_tokens": null,
+    "modality_input_tokens": {
+      "TEXT": 706,
+      "IMAGE": 28600
+    },
+    "raw": {
+      "candidates_token_count": 234,
+      "prompt_token_count": 29306,
+      "prompt_tokens_details": [
+        {
+          "modality": "TEXT",
+          "token_count": 706
+        },
+        {
+          "modality": "IMAGE",
+          "token_count": 28600
+        }
+      ],
+      "total_token_count": 29540
+    }
+  }
+}

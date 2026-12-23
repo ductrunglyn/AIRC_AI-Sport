@@ -1,0 +1,231 @@
+{
+  "prediction_record": {
+    "status": "ok",
+    "prediction": {
+      "video_summary": "[0-15s] Two individuals are seen practicing basketball shots in an indoor arena. [15-28s] The video shows a basketball player taking three distinct shots toward the hoop. Each shot is a separate attempt.",
+      "sport": "basketball",
+      "attempt_count": 5,
+      "shots": [
+        {
+          "event_id": "seg0_00_S1",
+          "shooter_id": "P1",
+          "shooter_label": "individual in green long-sleeve shirt",
+          "attempt_start_seconds": 3.5,
+          "release_seconds": 4.75,
+          "release_basis": "seen_in_frame",
+          "last_frame_in_hand_seconds": 4.5,
+          "first_frame_ball_free_seconds": 5.0,
+          "rim_contact_seconds": 6.0,
+          "backboard_contact_seconds": null,
+          "made_missed": "made",
+          "outcome_evidence": "the ball passes through the hoop",
+          "first_ground_contact_seconds": 7.0,
+          "ground_contact_status": "observed",
+          "shooting_zone": "other",
+          "evidence_timestamps_seconds": [
+            3.5,
+            4.5,
+            5.0,
+            6.0,
+            7.0
+          ],
+          "confidence": "high",
+          "reasoning": "the shooter prepares and releases the ball which is then seen going through the hoop and subsequently hitting the ground.",
+          "release_seconds_model": 4.5,
+          "release_to_ground_seconds": 2.25,
+          "segment_index": 0
+        },
+        {
+          "event_id": "seg0_01_S2",
+          "shooter_id": "P2",
+          "shooter_label": "individual in white t-shirt",
+          "attempt_start_seconds": 11.5,
+          "release_seconds": 12.25,
+          "release_basis": "seen_in_frame",
+          "last_frame_in_hand_seconds": 12.0,
+          "first_frame_ball_free_seconds": 12.5,
+          "rim_contact_seconds": 13.5,
+          "backboard_contact_seconds": null,
+          "made_missed": "made",
+          "outcome_evidence": "the ball passes through the hoop",
+          "first_ground_contact_seconds": 14.5,
+          "ground_contact_status": "observed",
+          "shooting_zone": "other",
+          "evidence_timestamps_seconds": [
+            11.5,
+            12.0,
+            12.5,
+            13.5,
+            14.5
+          ],
+          "confidence": "high",
+          "reasoning": "the shooter prepares and releases the ball which is then seen going through the hoop and subsequently hitting the ground.",
+          "release_seconds_model": 12.0,
+          "release_to_ground_seconds": 2.25,
+          "segment_index": 0
+        },
+        {
+          "event_id": "seg1_01_2",
+          "shooter_id": "P2",
+          "shooter_label": "P2",
+          "attempt_start_seconds": 19.5,
+          "release_seconds": 20.25,
+          "release_basis": "seen_in_frame",
+          "last_frame_in_hand_seconds": 20.0,
+          "first_frame_ball_free_seconds": 20.5,
+          "rim_contact_seconds": 21.0,
+          "backboard_contact_seconds": null,
+          "made_missed": "made",
+          "outcome_evidence": "The ball is seen going through the net.",
+          "first_ground_contact_seconds": 22.0,
+          "ground_contact_status": "observed",
+          "shooting_zone": "unknown",
+          "evidence_timestamps_seconds": [
+            19.5,
+            20.0,
+            20.5,
+            21.0,
+            21.5,
+            22.0
+          ],
+          "confidence": "high",
+          "reasoning": "P2 shoots and the ball goes through the hoop.",
+          "release_seconds_model": 20.0,
+          "release_to_ground_seconds": 1.75,
+          "segment_index": 1
+        },
+        {
+          "event_id": "seg1_02_3",
+          "shooter_id": "P2",
+          "shooter_label": "P2",
+          "attempt_start_seconds": 23.5,
+          "release_seconds": 24.0,
+          "release_basis": "seen_in_frame",
+          "last_frame_in_hand_seconds": 24.0,
+          "first_frame_ball_free_seconds": null,
+          "rim_contact_seconds": null,
+          "backboard_contact_seconds": null,
+          "made_missed": "uncertain",
+          "outcome_evidence": "The video ends before the ball reaches the hoop or goal.",
+          "first_ground_contact_seconds": null,
+          "ground_contact_status": "not_in_clip",
+          "shooting_zone": "unknown",
+          "evidence_timestamps_seconds": [
+            23.5,
+            24.0
+          ],
+          "confidence": "medium",
+          "reasoning": "P2 performs a shooting motion at 24.0s but the video cuts before the shot outcome.",
+          "release_to_ground_seconds": null,
+          "segment_index": 1
+        }
+      ]
+    },
+    "schema_errors": [],
+    "raw_text": null,
+    "request_id": null,
+    "request_ids": [
+      "LqQra_G6J8XNrfcP7qf16A0",
+      "NqQra5HwJfbl1e8P4q656AQ"
+    ],
+    "merge": {
+      "dropped_outside_core": 1,
+      "dropped_duplicates": 0
+    },
+    "model_version": "gemini-3.1-flash-lite",
+    "finish_reason": "STOP"
+  },
+  "usage_record": {
+    "status": "ok",
+    "model_version": "gemini-3.1-flash-lite",
+    "requests": 2,
+    "requests_completed": 2,
+    "request_ids": [
+      "LqQra_G6J8XNrfcP7qf16A0",
+      "NqQra5HwJfbl1e8P4q656AQ"
+    ],
+    "request_id": null,
+    "latency_seconds": 22.025,
+    "attempts": 2,
+    "retry_count": 0,
+    "attempt_errors": [],
+    "possible_duplicate_charge": false,
+    "usage": {
+      "input_tokens_total": 69767,
+      "cached_input_tokens": null,
+      "cache_write_tokens": null,
+      "output_tokens_total": 1530,
+      "reasoning_tokens": null,
+      "modality_input_tokens": {
+        "IMAGE": 67100,
+        "TEXT": 2667
+      },
+      "raw": {
+        "per_request": [
+          {
+            "candidates_token_count": 621,
+            "prompt_token_count": 39872,
+            "prompt_tokens_details": [
+              {
+                "modality": "IMAGE",
+                "token_count": 38500
+              },
+              {
+                "modality": "TEXT",
+                "token_count": 1372
+              }
+            ],
+            "total_token_count": 40493
+          },
+          {
+            "candidates_token_count": 909,
+            "prompt_token_count": 29895,
+            "prompt_tokens_details": [
+              {
+                "modality": "TEXT",
+                "token_count": 1295
+              },
+              {
+                "modality": "IMAGE",
+                "token_count": 28600
+              }
+            ],
+            "total_token_count": 30804
+          }
+        ]
+      }
+    },
+    "usage_source": "provider_reported",
+    "cost": {
+      "status": "estimated_from_provider_usage",
+      "input_cost_usd": 0.01744175,
+      "output_cost_usd": 0.002295,
+      "total_cost_usd": 0.01973675,
+      "pricing_entry_id": "gemini-3.1-flash-lite@2026-10",
+      "notes": [
+        "sum of 2 per-request estimates; not an invoice"
+      ]
+    },
+    "segments": [
+      {
+        "index": 0,
+        "core_start": 0.0,
+        "core_end": 15.0,
+        "context_start": 0.0,
+        "context_end": 17.0,
+        "n_frames": 35,
+        "request_id": "LqQra_G6J8XNrfcP7qf16A0"
+      },
+      {
+        "index": 1,
+        "core_start": 15.0,
+        "core_end": 28.4,
+        "context_start": 13.0,
+        "context_end": 28.4,
+        "n_frames": 26,
+        "request_id": "NqQra5HwJfbl1e8P4q656AQ"
+      }
+    ],
+    "missing_usage_fields": []
+  }
+}

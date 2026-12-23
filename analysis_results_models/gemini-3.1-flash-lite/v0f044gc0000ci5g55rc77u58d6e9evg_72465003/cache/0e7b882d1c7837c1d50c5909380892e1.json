@@ -1,0 +1,42 @@
+{
+  "answer": {
+    "is_scoring_attempt": "yes",
+    "last_frame_in_hand_seconds": 74.942,
+    "first_frame_ball_free_seconds": 75.108,
+    "made_missed": "missed",
+    "outcome_seconds": 77.344,
+    "outcome_evidence": "The ball hits the backboard and rebounds without entering the hoop.",
+    "rim_contact_seconds": null,
+    "backboard_contact_seconds": 77.211,
+    "first_ground_contact_seconds": null,
+    "ground_contact_status": "not_in_clip",
+    "confidence": "high",
+    "reasoning": "The individual in the jersey performs a shooting motion, releasing the ball at 74.942s. The ball travels towards the backboard, makes contact at 77.211s, and rebounds away from the hoop, clearly missing the shot."
+  },
+  "usage": {
+    "input_tokens_total": 29304,
+    "cached_input_tokens": null,
+    "cache_write_tokens": null,
+    "output_tokens_total": 233,
+    "reasoning_tokens": null,
+    "modality_input_tokens": {
+      "IMAGE": 28600,
+      "TEXT": 704
+    },
+    "raw": {
+      "candidates_token_count": 233,
+      "prompt_token_count": 29304,
+      "prompt_tokens_details": [
+        {
+          "modality": "IMAGE",
+          "token_count": 28600
+        },
+        {
+          "modality": "TEXT",
+          "token_count": 704
+        }
+      ],
+      "total_token_count": 29537
+    }
+  }
+}

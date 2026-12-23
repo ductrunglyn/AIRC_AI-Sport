@@ -1,0 +1,47 @@
+{
+  "answer": {
+    "assignments": [
+      {
+        "attempt": 1,
+        "person_id": "person_1",
+        "description": "A person wearing a white shirt, grey shorts, and a red baseball cap with BSU on it"
+      },
+      {
+        "attempt": 2,
+        "person_id": "person_1",
+        "description": "A person wearing a white shirt, grey shorts, and a red baseball cap with BSU on it"
+      },
+      {
+        "attempt": 3,
+        "person_id": "person_1",
+        "description": "A person wearing a white shirt, grey shorts, and a red baseball cap with BSU on it"
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens_total": 3464,
+    "cached_input_tokens": null,
+    "cache_write_tokens": null,
+    "output_tokens_total": 171,
+    "reasoning_tokens": null,
+    "modality_input_tokens": {
+      "TEXT": 164,
+      "IMAGE": 3300
+    },
+    "raw": {
+      "candidates_token_count": 171,
+      "prompt_token_count": 3464,
+      "prompt_tokens_details": [
+        {
+          "modality": "TEXT",
+          "token_count": 164
+        },
+        {
+          "modality": "IMAGE",
+          "token_count": 3300
+        }
+      ],
+      "total_token_count": 3635
+    }
+  }
+}

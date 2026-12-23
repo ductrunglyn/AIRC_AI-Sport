@@ -1,0 +1,42 @@
+{
+  "answer": {
+    "is_scoring_attempt": "no",
+    "last_frame_in_hand_seconds": null,
+    "first_frame_ball_free_seconds": null,
+    "made_missed": "uncertain",
+    "outcome_seconds": null,
+    "outcome_evidence": "The video shows a player standing over a ball on the ground; he performs some juggling/tricks (kicking it up into the air) but there is no shot at a goal. The action is clearly just showing ball skills/tricks, not a scoring attempt.",
+    "rim_contact_seconds": null,
+    "backboard_contact_seconds": null,
+    "first_ground_contact_seconds": 52.133,
+    "ground_contact_status": "observed",
+    "confidence": "high",
+    "reasoning": "The provided frames show Francesco Totti practicing ball control and juggling, which constitutes a trick, not a scoring attempt. There is no goal visible to shoot at."
+  },
+  "usage": {
+    "input_tokens_total": 29306,
+    "cached_input_tokens": null,
+    "cache_write_tokens": null,
+    "output_tokens_total": 203,
+    "reasoning_tokens": null,
+    "modality_input_tokens": {
+      "TEXT": 706,
+      "IMAGE": 28600
+    },
+    "raw": {
+      "candidates_token_count": 203,
+      "prompt_token_count": 29306,
+      "prompt_tokens_details": [
+        {
+          "modality": "TEXT",
+          "token_count": 706
+        },
+        {
+          "modality": "IMAGE",
+          "token_count": 28600
+        }
+      ],
+      "total_token_count": 29509
+    }
+  }
+}

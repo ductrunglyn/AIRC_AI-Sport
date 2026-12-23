@@ -1,0 +1,84 @@
+{
+  "schema_version": "1.0.0",
+  "status": "ok",
+  "analyzed_at": "2026-12-23T09:53:57+00:00",
+  "video": {
+    "video_id": "v09044g40000cq65denog65jhcgk22sg_1466b4d1",
+    "source_filename": "v09044g40000cq65denog65jhcgk22sg.MP4",
+    "source_sha256": "1466b4d1872cfdf794b6bbc54bb2c77833b579f332b7b837f9468a212a793436",
+    "duration_seconds": 32.2,
+    "fps": 30.0,
+    "width": 576,
+    "height": 1024,
+    "total_frames": 966,
+    "path": "/home/hoangtrung/AI_Sport/JD26_AI-Sport/videos/v09044g40000cq65denog65jhcgk22sg.MP4"
+  },
+  "pipeline": {
+    "provider": "gemini",
+    "model": "gemini-3.5-flash-lite",
+    "prompt": "v1.3+verify-v1+link-v1",
+    "stages": [
+      "detect",
+      "verify",
+      "link"
+    ],
+    "frame_interval_seconds": 0.5,
+    "verify": {
+      "pre_seconds": 0.8,
+      "post_seconds": 3.0,
+      "interval_seconds": 0.15,
+      "max_side": 768
+    }
+  },
+  "sport": "basketball",
+  "summary": "[0-15s] A young basketball player performs a skills challenge drill including dribbling around cones and finishing with a jump shot. [15-32s] A young basketball player participates in a camp skills challenge, taking multiple shots at hoops during the course.",
+  "attempts": [
+    {
+      "n": 1,
+      "release_seconds": 14.616,
+      "shooter_id": "Lperson_0",
+      "shooter_label": "Person sitting in a white chair wearing a dark short-sleeve shirt, seen from behind.",
+      "outcome": "made",
+      "evidence": "The ball passes completely through the net from top to bottom.",
+      "confidence": "high",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 2,
+      "release_seconds": 25.767,
+      "shooter_id": "Lperson_0",
+      "shooter_label": "Person standing wearing a dark short-sleeve shirt and light orange/pinkish shorts, launching a basketball.",
+      "outcome": "made",
+      "evidence": "The ball is seen passing completely through the net downwards.",
+      "confidence": "high",
+      "first_ground_contact_seconds": null
+    }
+  ],
+  "outcome_counts": {
+    "made": 2
+  },
+  "scoreboard": {
+    "Lperson_0": {
+      "label": "Person sitting in a white chair wearing a dark short-sleeve shirt, seen from behind.",
+      "attempts": 2,
+      "made": 2,
+      "missed": 0,
+      "uncertain": 0
+    }
+  },
+  "winner": null,
+  "usage": {
+    "requests": 6,
+    "input_tokens": 167806,
+    "output_tokens": 2173,
+    "estimated_cost_usd": 0.0557743,
+    "latency_seconds": 67.614,
+    "note": "cost = provider-reported tokens x config/pricing.yaml (estimate, not an invoice)"
+  },
+  "warnings": [],
+  "logs": {
+    "predictions": "analysis_results_models/gemini-3.5-flash-lite/v09044g40000cq65denog65jhcgk22sg_1466b4d1/predictions.jsonl",
+    "usage": "analysis_results_models/gemini-3.5-flash-lite/v09044g40000cq65denog65jhcgk22sg_1466b4d1/usage.jsonl"
+  },
+  "caveats": "Model output, not ground truth. Benchmark accuracy of this pipeline (13 videos): attempt F1 ~0.96, made/missed ~89%, shooter identity ~90%; per-person winner detection is unreliable."
+}

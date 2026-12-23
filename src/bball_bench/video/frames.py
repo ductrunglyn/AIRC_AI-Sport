@@ -7,6 +7,7 @@ always yields the same frames. A frame is selected for target time t as frame_in
 from __future__ import annotations
 
 import logging
+import threading
 from dataclasses import asdict, dataclass, field
 from pathlib import Path
 from typing import Any
@@ -148,6 +149,43 @@ def can_decode(path: Path) -> bool:
         return bool(cap.isOpened() and cap.read()[0])
     finally:
         cap.release()
+
+
+def keyframe_times(path: Path, timeout_s: float = 30.0) -> list[float]:
+    """Seconds (from the first frame) of the video's keyframes, read from the container without decoding. [] when
+    ffprobe is missing or fails."""
+    import shutil
+    import subprocess
+
+    if not shutil.which("ffprobe"):
+        return []
+    cmd = ["ffprobe", "-v", "error", "-protocol_whitelist", "file", "-select_streams", "v:0",
+           "-show_entries", "packet=pts_time,flags", "-of", "csv=p=0", str(path)]
+    try:
+        out = subprocess.run(cmd, check=True, capture_output=True, text=True, timeout=timeout_s).stdout
+    except (subprocess.SubprocessError, OSError):
+        return []
+    rows = [line.split(",") for line in out.splitlines() if "," in line]
+    pts = [(float(r[0]), "K" in r[1]) for r in rows if r[0] not in ("", "N/A")]
+    first = min((t for t, _ in pts), default=0.0)
+    return sorted(round(t - first, 3) for t, key in pts if key)
+
+
+def wide_gamut(path: Path, timeout_s: float = 30.0) -> bool:
+    """True for a video tagged with wider colours than HD video's, such as an iPhone's Display P3. OpenCV 5 converts
+    every such frame to RGB about 20 times slower (70 ms on the test server). False when ffprobe cannot tell."""
+    import shutil
+    import subprocess
+
+    if not shutil.which("ffprobe"):
+        return False
+    cmd = ["ffprobe", "-v", "error", "-protocol_whitelist", "file", "-select_streams", "v:0",
+           "-show_entries", "stream=color_primaries", "-of", "csv=p=0", str(path)]
+    try:
+        out = subprocess.run(cmd, check=True, capture_output=True, text=True, timeout=timeout_s).stdout.strip()
+    except (subprocess.SubprocessError, OSError):
+        return False
+    return out in ("smpte432", "smpte431", "smpte428", "bt2020", "film")
 
 
 def decodable_copy(path: Path, out_dir: Path, name: str, timeout_s: float = 900.0) -> Path:
@@ -315,12 +353,17 @@ def extract_window(video_path: Path, video_id: str, out_root: Path, fps: float, 
             cap.set(cv2.CAP_PROP_POS_FRAMES, missing[0])
             want = set(missing)
             for i in range(missing[0], missing[-1] + 1):
-                ok, frame = cap.read()
-                if not ok:
+                if not cap.grab():
                     break
-                if i in want:
+                if i in want:                       # only these are converted to RGB, which can cost more than decoding
+                    ok, frame = cap.retrieve()
+                    if not ok:
+                        break
                     img = resize_keep_aspect(frame, max_side)
-                    cv2.imwrite(str(out_dir / names[i]), img, [cv2.IMWRITE_JPEG_QUALITY, jpeg_quality])
+                    # Whole or not at all: overlapping windows are decoded in parallel and share these files.
+                    part = out_dir / f"part_{threading.get_ident()}_{names[i]}"
+                    cv2.imwrite(str(part), img, [cv2.IMWRITE_JPEG_QUALITY, jpeg_quality])
+                    part.replace(out_dir / names[i])
                     sizes[i] = (int(img.shape[1]), int(img.shape[0]))
         finally:
             cap.release()

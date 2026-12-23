@@ -1,0 +1,94 @@
+{
+  "schema_version": "1.0.0",
+  "status": "ok",
+  "analyzed_at": "2026-12-23T10:57:19+00:00",
+  "video": {
+    "video_id": "2aoboraxgep6xbem1xry24xadkfy9uigjqqkmaza_c21f2595",
+    "source_filename": "2aoboraxgep6xbem1xry24xadkfy9uigjqqkmaza.mp4",
+    "source_sha256": "c21f259529d39691d36d4bbac11a0190cbccc351355173451df5aa67201c0e3c",
+    "duration_seconds": 38.0667,
+    "fps": 30.0,
+    "width": 576,
+    "height": 1024,
+    "total_frames": 1142,
+    "path": "/home/hoangtrung/AI_Sport/JD26_AI-Sport/videos/Data/2aoboraxgep6xbem1xry24xadkfy9uigjqqkmaza.mp4"
+  },
+  "pipeline": {
+    "provider": "gemini",
+    "model": "gemini-3.1-flash-lite",
+    "prompt": "v1.3+verify-v1+link-v1",
+    "stages": [
+      "detect",
+      "verify",
+      "link"
+    ],
+    "frame_interval_seconds": 0.5,
+    "verify": {
+      "pre_seconds": 0.8,
+      "post_seconds": 3.0,
+      "interval_seconds": 0.15,
+      "max_side": 768
+    }
+  },
+  "sport": "basketball",
+  "summary": "[0-15s] The video shows a basketball shooting drill where two players take turns shooting from a close distance near the basket. Several shots are performed with varying levels of success. [15-30s] The video shows a basketball shooting drill where two individuals take shots at a hoop in a gym setting. Several shooting attempts are visible throughout the video. [30-38s] A person in a red jersey performs a single basketball shooting attempt from the court, which is successful.",
+  "attempts": [
+    {
+      "n": 1,
+      "release_seconds": 7.784,
+      "shooter_id": "Lperson_1",
+      "shooter_label": "Person seen shooting, wearing a white t-shirt and pink shorts.",
+      "outcome": "made",
+      "evidence": "The ball passes through the hoop and net.",
+      "confidence": "high",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 2,
+      "release_seconds": 13.133,
+      "shooter_id": "Lperson_1",
+      "shooter_label": "Person seen shooting, wearing a white t-shirt and pink shorts.",
+      "outcome": "made",
+      "evidence": "The ball is seen passing through the net of the hoop, completing the score.",
+      "confidence": "high",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 3,
+      "release_seconds": 30.066,
+      "shooter_id": "Lperson_1",
+      "shooter_label": "Person seen shooting, only the arm is clearly visible but the build and setting match.",
+      "outcome": "made",
+      "evidence": "The ball passes through the hoop.",
+      "confidence": "high",
+      "first_ground_contact_seconds": 31.333
+    }
+  ],
+  "outcome_counts": {
+    "made": 3
+  },
+  "scoreboard": {
+    "Lperson_1": {
+      "label": "Person seen shooting, wearing a white t-shirt and pink shorts.",
+      "attempts": 3,
+      "made": 3,
+      "missed": 0,
+      "uncertain": 0
+    }
+  },
+  "winner": null,
+  "usage": {
+    "requests": 7,
+    "input_tokens": 188804,
+    "output_tokens": 2528,
+    "estimated_cost_usd": 0.050993,
+    "latency_seconds": 29.436,
+    "note": "cost = provider-reported tokens x config/pricing.yaml (estimate, not an invoice)"
+  },
+  "warnings": [],
+  "logs": {
+    "predictions": "analysis_results_models/gemini-3.1-flash-lite/2aoboraxgep6xbem1xry24xadkfy9uigjqqkmaza_c21f2595/predictions.jsonl",
+    "usage": "analysis_results_models/gemini-3.1-flash-lite/2aoboraxgep6xbem1xry24xadkfy9uigjqqkmaza_c21f2595/usage.jsonl"
+  },
+  "caveats": "Model output, not ground truth. Benchmark accuracy of this pipeline (13 videos): attempt F1 ~0.96, made/missed ~89%, shooter identity ~90%; per-person winner detection is unreliable."
+}

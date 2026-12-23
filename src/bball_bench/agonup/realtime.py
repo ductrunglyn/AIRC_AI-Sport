@@ -5,9 +5,14 @@ the service works ahead of playback, then plays the video from 0 with the live p
 ("processing...") only if it catches up with the processed frontier.
 
 - **Shots** (basketball / football shooting, API pipeline): the video is cut into chunks (a short first chunk, then
-  15 s), each with 1 s of context before and 4 s after, and the chunks are analyzed in parallel with the benchmarked
+  up to 12.5 s), each with 1 s of context before and 4 s after, and the chunks are analyzed in parallel with the benchmarked
   pipeline (detect + verify). An attempt belongs to the chunk whose core contains its release time. After each
   chunk, one linking request over all attempts so far assigns consistent people; earlier names are kept stable.
+- **Short start delay** (December 2026): chunks begin at the video's keyframes, so cutting them copies packets
+  instead of encoding; each is short enough for one detection request; detection uses a low reasoning effort
+  (AGONUP_REALTIME_EFFORT) and verification, which decides made or missed, the model's own; and once detection knows
+  where a chunk's first candidate attempt is, the part before it can already be played while the attempts are still
+  being verified. `predicted_start` tells the page the earliest start that should not need a pause.
 - **Juggling** (local detector, no API): the counter runs faster than real time and touches are published as the
   frames are processed.
 - **Four modules**: the ModuleAnalyzer runs in parallel and its results appear when ready.
@@ -17,6 +22,7 @@ Every event goes into an append-only list (`Job.events`) that the HTTP layer str
 
 from __future__ import annotations
 
+import os
 import shutil
 import subprocess
 import threading
@@ -32,12 +38,16 @@ from ..jsonio import read_json
 from ..llm.retry import call_with_retries
 from ..llm.runner import replace_settings
 from ..llm.types import FrameInput
-from ..llm.verify import LINK_SCHEMA, LINK_SYSTEM, VERIFY_FRAMES_DIR
-from ..video.frames import extract_window
+from ..llm.verify import LINK_SCHEMA, LINK_SYSTEM, RELEASE_GUARD, VERIFY_FRAMES_DIR
+from ..video.discovery import probe_video
+from ..video.frames import can_decode, extract_window, keyframe_times, wide_gamut
 from .performance import Rule, check_rules, person_name, score_juggling, score_shots, summarize_verdicts
 
 CHUNK_CACHE = PROJECT_ROOT / "agonup_results" / "realtime_cache"
 SHOT_TYPES = ("basketball_shooting", "football_shooting")
+CHUNK_MAX_SIDE = 768        # the models never see larger frames (frame_max_side, VerifyConfig.max_side)
+DETECT_SECONDS = 13.0       # usual time from a chunk's start to its detected attempts (80 % take less)...
+VERIFY_SECONDS = 14.0       # ...and from there to verified attempts, on the test server with gpt-6-luna
 
 
 @dataclass(frozen=True)
@@ -49,27 +59,58 @@ class ChunkPlan:
     win_end: float
 
 
-def plan_chunks(duration: float, *, first_core: float = 8.0, core: float = 15.0, pre: float = 1.0,
-                post: float = 4.0) -> list[ChunkPlan]:
-    """A short first chunk (so playback can start sooner), then equal chunks. Cores tile [0, duration)."""
-    out, start, i = [], 0.0, 0
+PRE_SECONDS, POST_SECONDS = 1.0, 4.0
+FIRST_CORE, CORE = (5.0, 9.5), (4.0, 12.5)      # shortest and longest; 12.5 + context stays one detection request
+
+
+def plan_chunks(duration: float, keyframes: list[float] | None = None) -> list[ChunkPlan]:
+    """A short first chunk (so playback can start sooner), then chunks as long as one detection request allows.
+
+    Cores tile [0, duration). A chunk's window opens on a keyframe when there is one in reach (its core starts
+    PRE_SECONDS later), because such a window can be cut without encoding."""
+    opens = [k + PRE_SECONDS for k in keyframes or [] if k > 0]
+    out, start = [], 0.0
     while start < duration - 1e-6:
-        length = first_core if i == 0 else core
-        end = min(duration, start + length)
-        if duration - end < 3.0:          # do not leave a tiny last chunk
+        shortest, longest = FIRST_CORE if not out else CORE
+        end = max([t for t in opens if start + shortest <= t <= start + longest], default=start + longest - 1.5)
+        if duration - end < 3.0 and duration - start <= longest + POST_SECONDS:      # do not leave a tiny last chunk
             end = duration
-        out.append(ChunkPlan(i, round(start, 3), round(end, 3), round(max(0.0, start - pre), 3),
-                             round(min(duration, end + post), 3)))
-        start, i = end, i + 1
+        end = min(end, duration)
+        out.append(ChunkPlan(len(out), round(start, 3), round(end, 3), round(max(0.0, start - PRE_SECONDS), 3),
+                             round(min(duration, end + POST_SECONDS), 3)))
+        start = end
     return out
 
 
-def cut_chunk(src: Path, dst: Path, start: float, end: float) -> None:
-    """Re-encode [start, end] so the cut is frame-accurate and timestamps start at 0."""
+def cut_chunk(src: Path, dst: Path, start: float, end: float, at_keyframe: bool = False, retag: bool = False) -> None:
+    """[start, end] as its own file, frame-accurate, with timestamps from 0.
+
+    A cut that opens on a keyframe (or at 0) needs no encoding: its packets are copied, which takes no time. Any
+    other cut is re-encoded, scaled to the size the models see and with the fastest preset: on a 2-vCPU server the
+    cuts decide a good part of the start delay.
+
+    retag: mark the copy as ordinary HD colour (see `wide_gamut`). The picture data stays; colours look slightly paler,
+    as they did to the OpenCV the accuracy was measured with."""
     dst.parent.mkdir(parents=True, exist_ok=True)
-    cmd = ["ffmpeg", "-v", "error", "-y", "-ss", f"{start:.3f}", "-i", str(src), "-t", f"{end - start:.3f}",
-           "-map", "0:v:0", "-c:v", "libx264", "-preset", "veryfast", "-crf", "18", "-pix_fmt", "yuv420p", "-an",
-           "-protocol_whitelist", "file", str(dst)]
+    colour = ["-bsf:v", "h264_metadata=colour_primaries=1"] if retag else []
+    if start <= 0 or at_keyframe:
+        seek = ["-ss", f"{start + 0.002:.3f}"] if start > 0 else []      # just past it: the seek lands on this keyframe
+        cmd = ["ffmpeg", "-v", "error", "-y", "-protocol_whitelist", "file", *seek, "-i", str(src),
+               "-t", f"{end - start:.3f}", "-map", "0:v:0", "-c", "copy", "-an", "-avoid_negative_ts", "make_zero",
+               *colour, str(dst)]
+        try:
+            subprocess.run(cmd, check=True, capture_output=True, timeout=60)
+            got = probe_video(dst)
+            # Not AV1 with an OpenCV that cannot read it, and as long as asked (a wrong seek would shift every time).
+            if can_decode(dst) and got["duration_seconds"] and abs(got["duration_seconds"] - (end - start)) < 0.5:
+                return
+        except subprocess.SubprocessError:
+            pass
+    cmd = ["ffmpeg", "-v", "error", "-y", "-protocol_whitelist", "file", "-ss", f"{start:.3f}", "-i", str(src), "-t", f"{end - start:.3f}",
+           "-map", "0:v:0", "-vf",
+           f"scale=w='if(gte(iw,ih),min({CHUNK_MAX_SIDE},iw),-2)':h='if(gte(iw,ih),-2,min({CHUNK_MAX_SIDE},ih))'",
+           "-c:v", "libx264", "-preset", "ultrafast", "-crf", "18", "-pix_fmt", "yuv420p", "-an",
+           *colour, str(dst)]
     subprocess.run(cmd, check=True, capture_output=True, timeout=300)
 
 
@@ -90,18 +131,94 @@ def required_buffer(frontier_times: list[tuple[float, float]], duration: float, 
     return round(h, 1)
 
 
+def safe_until(p: ChunkPlan, candidates: list[float]) -> float:
+    """How far into its core a detected but not yet verified chunk can be played: up to the first candidate attempt,
+    less the most that verification can move a release. `candidates` are seconds in the chunk's own clip."""
+    times = [p.win_start + t for t in candidates]
+    times = [t for t in times if t >= p.core_start - RELEASE_GUARD]      # earlier ones belong to the chunk before
+    return p.core_end if not times else round(max(p.core_start, min(p.core_end, min(times) - RELEASE_GUARD)), 3)
+
+
+def predicted_start(plans: list[ChunkPlan], done: set[int], partial: dict[int, float], started: dict[int, float],
+                    detected: dict[int, float], now: float, parallel: int, margin: float = 1.0) -> float:
+    """Wall second at which playback can start and, if every chunk takes the usual time, never wait.
+
+    A chunk is playable from the point it is already safe to (`partial`), or from its core's start, once verified:
+    about VERIFY_SECONDS after detection, or DETECT_SECONDS + VERIFY_SECONDS after it began. Playback started at H
+    reaches position x at H + x, so H >= ready time - x for each unfinished chunk."""
+    h = now
+    whole = DETECT_SECONDS + VERIFY_SECONDS
+    running = [started[p.i] + whole for p in plans if p.i in started and p.i not in done]
+    slot_free = max(now, min(running)) if running else now
+    queued = 0
+    for p in plans:
+        if p.i in done:
+            continue
+        if p.i in detected:
+            ready = detected[p.i] + VERIFY_SECONDS
+        elif p.i in started:
+            ready = started[p.i] + whole
+        else:                                      # waiting for a free slot
+            ready = slot_free + whole * (1 + queued // max(1, parallel))
+            queued += 1
+        h = max(h, max(now + 0.5, ready) + margin - partial.get(p.i, p.core_start))
+    return round(h, 1)
+
+
+def simulate_playback(events: list[dict[str, Any]], duration: float) -> dict[str, float | int | None]:
+    """What a viewer gets from a job's events, with the page's own rules: start delay, pauses and their total."""
+    evs = [e for e in events if e["type"] in ("frontier", "done")]
+    pts = [(e["wall"], e["seconds"]) for e in evs if e["type"] == "frontier"]
+    start, f = None, 0.0
+    for k, e in enumerate(evs):
+        if e["type"] == "frontier":
+            f = e["seconds"]
+        if e["type"] == "done" or f >= duration - 0.01:
+            begin = e["wall"]
+        elif f > 0 and e.get("start_at") is not None:
+            begin = max(e["wall"], e["start_at"])
+        else:
+            continue
+        if k + 1 >= len(evs) or begin <= evs[k + 1]["wall"]:
+            start = begin
+            break
+    if start is None:
+        return {"start": None, "pauses": 0, "paused_seconds": 0.0}
+    pos, wall, pauses, paused = 0.0, start, 0, 0.0
+    f = max([x for w, x in pts if w <= wall] or [0.0])
+    later = [(w, x) for w, x in pts if w > wall]
+    while f < duration - 0.01 and pos < duration:
+        if not later:
+            break
+        w, x = later.pop(0)
+        if wall + (f - pos) >= w:                    # the frontier moved before playback reached it
+            pos, wall, f = pos + (w - wall), w, max(f, x)
+            continue
+        wall, pos = wall + (f - pos), f               # playback reached the frontier: pause until 3 s ahead
+        pauses += 1
+        resume = w
+        f = max(f, x)
+        while f <= pos + 3 and f < duration - 0.01 and later:
+            resume, x = later.pop(0)
+            f = max(f, x)
+        paused += resume - wall
+        wall = resume
+    return {"start": round(start, 1), "pauses": pauses, "paused_seconds": round(paused, 1)}
+
+
 @dataclass
 class Job:
     id: str
     video: Path
     challenge_type: str
     rules: list[Rule]
-    parallel: int = 6
+    parallel: int = 8
     events: list[dict[str, Any]] = field(default_factory=list)
     done: bool = False
     t0: float = field(default_factory=time.monotonic)
     cond: threading.Condition = field(default_factory=threading.Condition)
     state: dict[str, Any] = field(default_factory=dict)
+    frames_ready: threading.Event = field(default_factory=threading.Event)   # every chunk's frames are decoded
 
     def emit(self, kind: str, **data: Any) -> None:
         with self.cond:
@@ -122,6 +239,11 @@ class Runner:
     def __init__(self, settings: BenchmarkSettings | None = None, module_analyzer=None,
                  juggle_weights: Path = PROJECT_ROOT / "weights" / "yolo11m.pt"):
         base = settings or BenchmarkSettings.from_env()
+        # Detection runs at a low effort: a third less time, and it finds the attempts as well (F1 on the labelled
+        # videos in docs/SPORT.md). Verification keeps the model's own effort: at a low one it gets made or missed
+        # wrong more often. "default" (or empty) uses the model's own effort for detection too.
+        effort = os.environ.get("AGONUP_REALTIME_EFFORT", "low").strip().lower()
+        self.detect_effort = "" if effort == "default" else effort
         self.settings = replace_settings(base, provider="openai", model="gpt-6-luna",
                                          request_timeout_seconds=max(base.request_timeout_seconds, 300.0))
         self.module_analyzer = module_analyzer
@@ -165,6 +287,10 @@ class Runner:
 
     # -- four modules ---------------------------------------------------------------------------------------------
     def _modules(self, job: Job) -> None:
+        # Playback waits for the first chunk, not for the modules: let the chunks' frames have the CPU first. The
+        # modules then decode theirs while the detection requests are out.
+        if job.challenge_type in SHOT_TYPES:
+            job.frames_ready.wait(20)
         try:
             res = self.module_analyzer.analyze(job.video)
             job.state["modules"] = res["modules"]
@@ -176,22 +302,50 @@ class Runner:
 
     # -- shots ----------------------------------------------------------------------------------------------------
     def _shots(self, job: Job, v: dict[str, Any]) -> None:
-        plans = plan_chunks(v["duration_seconds"])
+        keyframes = keyframe_times(job.video)
+        plans = plan_chunks(v["duration_seconds"], keyframes)
+        retag = wide_gamut(job.video)
         job.emit("plan", chunks=[p.__dict__ for p in plans], parallel=job.parallel)
         cache_root = CHUNK_CACHE / v["source_sha256"][:16]
+        effort = self.detect_effort
         done: dict[int, list[dict[str, Any]]] = {}
+        partial: dict[int, float] = {}        # chunk -> playable until here while its attempts are being verified
+        started: dict[int, float] = {}        # chunk -> wall second its analysis began
+        detected: dict[int, float] = {}       # chunk -> wall second its attempts were detected
         shots: list[dict[str, Any]] = []
+        decoded = {p.i: threading.Event() for p in plans}
         lock = threading.Lock()
         job.state["frontier_times"] = []
 
         def run_chunk(p: ChunkPlan) -> tuple[ChunkPlan, list[dict[str, Any]], dict[str, Any]]:
-            out_dir = cache_root / f"{p.win_start:.3f}_{p.win_end:.3f}"
+            out_dir = cache_root / (f"{p.win_start:.3f}_{p.win_end:.3f}" + (f"_{effort}" if effort else ""))
             clip = out_dir / "clip.mp4"
-            if not clip.exists():
-                cut_chunk(job.video, clip, p.win_start, p.win_end)
+            with lock:
+                started[p.i] = time.monotonic() - job.t0
+            cuts[p.i].result()
+            if p.i:
+                decoded[p.i - 1].wait(20)     # one chunk's frames at a time, in order: the first is not kept waiting
+
+            def on_progress(stage: str, info: dict[str, Any]) -> None:
+                if stage == "detect" and info.get("status") == "started":      # its frames are decoded
+                    decoded[p.i].set()
+                    if all(e.is_set() for e in decoded.values()):
+                        job.frames_ready.set()
+                if stage == "detect" and info.get("status") == "finished":
+                    with lock:
+                        detected[p.i] = time.monotonic() - job.t0
+                        partial[p.i] = safe_until(p, info.get("candidate_seconds") or [])
+                    advance()
+
             cached = (out_dir / "result.json").exists()
-            res = read_json(out_dir / "result.json") if cached else analyze_video(
-                clip, self.settings, out_dir, interval=0.5, verify=True, link=False, workers=4, keep_frames=False)
+            # Attempts in the context belong to the neighbouring chunk, which verifies them.
+            mine = (p.core_start - p.win_start - RELEASE_GUARD - 0.1, p.core_end - p.win_start + RELEASE_GUARD + 0.1)
+            try:
+                res = read_json(out_dir / "result.json") if cached else analyze_video(
+                    clip, self.settings, out_dir, interval=0.5, verify=True, link=False, workers=8, keep_frames=False,
+                    progress=on_progress, detect_effort=effort, only_between=mine)
+            finally:
+                decoded[p.i].set()            # also after a failure or a cached result: the next chunk must not wait
             got = []
             for n, a in enumerate(res["attempts"]):
                 t = a.get("release_seconds")
@@ -206,7 +360,33 @@ class Runner:
                                 "evidence": a.get("evidence")})
             return p, got, {"cached": cached, "cost_usd": (res.get("usage") or {}).get("estimated_cost_usd")}
 
+        def cut(p: ChunkPlan) -> None:
+            clip = cache_root / (f"{p.win_start:.3f}_{p.win_end:.3f}" + (f"_{effort}" if effort else "")) / "clip.mp4"
+            if not clip.exists():
+                tmp = clip.with_name(f"cut_{job.id}.mp4")
+                cut_chunk(job.video, tmp, p.win_start, p.win_end, at_keyframe=p.win_start in keyframes, retag=retag)
+                tmp.replace(clip)
+
         frontier = 0.0
+
+        def advance() -> None:
+            """Move the frontier over the finished chunks and the playable part of the next one."""
+            nonlocal frontier
+            with lock:
+                k = 0
+                while k in done:
+                    k += 1
+                new = plans[k - 1].core_end if k else 0.0
+                if k in partial:
+                    new = max(new, partial[k])
+                now = time.monotonic() - job.t0
+                start_at = predicted_start(plans, set(done), partial, started, detected, now, job.parallel)
+                if new <= frontier + 1e-6:
+                    return
+                frontier = new
+                job.state["frontier_times"].append((now, frontier))
+                job.emit("frontier", seconds=frontier, start_at=start_at)
+
         finished = threading.Event()
         relink_needed = threading.Event()
 
@@ -236,7 +416,9 @@ class Runner:
 
         rl = threading.Thread(target=relinker, daemon=True)
         rl.start()
-        with ThreadPoolExecutor(max_workers=max(1, job.parallel)) as pool:
+        # One cut at a time, in order: together they would share the CPU and the first one would be late.
+        with ThreadPoolExecutor(max_workers=1) as cutter, ThreadPoolExecutor(max_workers=max(1, job.parallel)) as pool:
+            cuts = {p.i: cutter.submit(cut, p) for p in plans}
             futures = [pool.submit(run_chunk, p) for p in plans]
             for fut in as_completed(futures):
                 try:
@@ -245,19 +427,13 @@ class Runner:
                     job.emit("chunk_error", message=f"{type(e).__name__}: {e}"[:300])
                     continue
                 with lock:
-                    done[p.i] = got
                     shots.extend(got)
                     shots.sort(key=lambda x: x["t"])
-                    k = 0
-                    while k in done:
-                        k += 1
-                    new_frontier = plans[k - 1].core_end if k else 0.0
                 job.emit("chunk", i=p.i, core=[p.core_start, p.core_end], attempts=len(got), **info)
-                publish()
-                if new_frontier > frontier:
-                    frontier = new_frontier
-                    job.state["frontier_times"].append((time.monotonic() - job.t0, frontier))
-                    job.emit("frontier", seconds=frontier)
+                publish()                     # the panel gets the attempts before the frontier lets playback reach them
+                with lock:
+                    done[p.i] = got
+                advance()
                 relink_needed.set()
         finished.set()
         relink_needed.set()

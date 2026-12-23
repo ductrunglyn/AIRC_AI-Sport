@@ -1,0 +1,42 @@
+{
+  "answer": {
+    "is_scoring_attempt": "no",
+    "last_frame_in_hand_seconds": null,
+    "first_frame_ball_free_seconds": null,
+    "made_missed": "uncertain",
+    "outcome_seconds": null,
+    "outcome_evidence": "",
+    "rim_contact_seconds": null,
+    "backboard_contact_seconds": null,
+    "first_ground_contact_seconds": null,
+    "ground_contact_status": "not_in_clip",
+    "confidence": "high",
+    "reasoning": "The candidate time t=1.25s occurs while Keko is pointing/talking away from the goal and another person in the background is holding/throwing a ball. Keko only attempts a shot later around t=3.73s, meaning the specified candidate attempt at 1.25s is not a scoring attempt."
+  },
+  "usage": {
+    "input_tokens_total": 29277,
+    "cached_input_tokens": null,
+    "cache_write_tokens": null,
+    "output_tokens_total": 209,
+    "reasoning_tokens": null,
+    "modality_input_tokens": {
+      "TEXT": 677,
+      "IMAGE": 28600
+    },
+    "raw": {
+      "candidates_token_count": 209,
+      "prompt_token_count": 29277,
+      "prompt_tokens_details": [
+        {
+          "modality": "TEXT",
+          "token_count": 677
+        },
+        {
+          "modality": "IMAGE",
+          "token_count": 28600
+        }
+      ],
+      "total_token_count": 29486
+    }
+  }
+}

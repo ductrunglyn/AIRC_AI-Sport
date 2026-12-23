@@ -1,0 +1,57 @@
+{
+  "answer": {
+    "assignments": [
+      {
+        "attempt": 1,
+        "person_id": "shooter_1",
+        "description": "Person wearing a black and camouflage hoodie, pink shorts, and a black baseball cap"
+      },
+      {
+        "attempt": 2,
+        "person_id": "shooter_1",
+        "description": "Person wearing a black and camouflage hoodie, pink shorts, and a black baseball cap"
+      },
+      {
+        "attempt": 3,
+        "person_id": "shooter_1",
+        "description": "Person wearing a black and camouflage hoodie, pink shorts, and a black baseball cap"
+      },
+      {
+        "attempt": 4,
+        "person_id": "shooter_1",
+        "description": "Person wearing a black and camouflage hoodie, pink shorts, and a black baseball cap"
+      },
+      {
+        "attempt": 5,
+        "person_id": "shooter_1",
+        "description": "Person wearing a black and camouflage hoodie, pink shorts, and a black baseball cap"
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens_total": 5716,
+    "cached_input_tokens": null,
+    "cache_write_tokens": null,
+    "output_tokens_total": 257,
+    "reasoning_tokens": null,
+    "modality_input_tokens": {
+      "IMAGE": 5500,
+      "TEXT": 216
+    },
+    "raw": {
+      "candidates_token_count": 257,
+      "prompt_token_count": 5716,
+      "prompt_tokens_details": [
+        {
+          "modality": "IMAGE",
+          "token_count": 5500
+        },
+        {
+          "modality": "TEXT",
+          "token_count": 216
+        }
+      ],
+      "total_token_count": 5973
+    }
+  }
+}

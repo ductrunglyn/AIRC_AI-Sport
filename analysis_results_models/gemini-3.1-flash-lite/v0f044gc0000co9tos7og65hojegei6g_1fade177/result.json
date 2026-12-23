@@ -1,0 +1,157 @@
+{
+  "schema_version": "1.0.0",
+  "status": "ok",
+  "analyzed_at": "2026-12-23T10:56:45+00:00",
+  "video": {
+    "video_id": "v0f044gc0000co9tos7og65hojegei6g_1fade177",
+    "source_filename": "v0f044gc0000co9tos7og65hojegei6g.MP4",
+    "source_sha256": "1fade17704953847987d7556275e3f20ebe9088d9791faf8128908c3341768a9",
+    "duration_seconds": 93.7333,
+    "fps": 30.0,
+    "width": 576,
+    "height": 1024,
+    "total_frames": 2812,
+    "path": "/home/hoangtrung/AI_Sport/JD26_AI-Sport/videos/v0f044gc0000co9tos7og65hojegei6g.MP4"
+  },
+  "pipeline": {
+    "provider": "gemini",
+    "model": "gemini-3.1-flash-lite",
+    "prompt": "v1.3+verify-v1+link-v1",
+    "stages": [
+      "detect",
+      "verify",
+      "link"
+    ],
+    "frame_interval_seconds": 0.5,
+    "verify": {
+      "pre_seconds": 0.8,
+      "post_seconds": 3.0,
+      "interval_seconds": 0.15,
+      "max_side": 768
+    }
+  },
+  "sport": "basketball",
+  "summary": "[0-15s] The video shows a 1v1 basketball game where two individuals play streetball. [15-30s] The video shows a 1v1 basketball game on an outdoor court where one player takes a shot at the hoop. [30-45s] Two players are playing one-on-one basketball on an outdoor court. The video shows sequences of dribbling and two successful shots made by one of the players. [45-60s] Two players are playing street basketball in a park, with one player making a shot toward the hoop. [60-75s] Two players are playing street basketball in an outdoor court. One player makes a shot toward the hoop at the end of the clip. [75-94s] The video shows a street basketball practice with two individuals performing dunk attempts and layup drills.",
+  "attempts": [
+    {
+      "n": 1,
+      "release_seconds": 8.534,
+      "shooter_id": "Lperson_1",
+      "shooter_label": "Young male wearing a black t-shirt and grey sweatpants",
+      "outcome": "uncertain",
+      "evidence": "The video cuts before the ball approaches the hoop, so the outcome is unknown.",
+      "confidence": "high",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 2,
+      "release_seconds": 27.867,
+      "shooter_id": "Lperson_2",
+      "shooter_label": "Young male with long hair in a ponytail, wearing a black tank top, black shorts, and black leggings underneath",
+      "outcome": "made",
+      "evidence": "the ball passes through the hoop and net",
+      "confidence": "high",
+      "first_ground_contact_seconds": 30.933
+    },
+    {
+      "n": 3,
+      "release_seconds": 37.983,
+      "shooter_id": "Lperson_1",
+      "shooter_label": "Young male wearing a black t-shirt and grey sweatpants",
+      "outcome": "made",
+      "evidence": "The ball is seen falling through the hoop from above, and the trajectory suggests a successful shot.",
+      "confidence": "high",
+      "first_ground_contact_seconds": 40.3
+    },
+    {
+      "n": 4,
+      "release_seconds": 48.267,
+      "shooter_id": "Lperson_1",
+      "shooter_label": "Young male wearing a black t-shirt and grey sweatpants",
+      "outcome": "made",
+      "evidence": "The ball is seen passing through the net at t=49.833s.",
+      "confidence": "high",
+      "first_ground_contact_seconds": 50.133
+    },
+    {
+      "n": 5,
+      "release_seconds": 75.633,
+      "shooter_id": "Lperson_2",
+      "shooter_label": "Young male with long hair in a ponytail, wearing a black tank top, black shorts, and black leggings underneath",
+      "outcome": "made",
+      "evidence": "The ball passes through the net and descends below the level of the rim.",
+      "confidence": "high",
+      "first_ground_contact_seconds": 77.067
+    },
+    {
+      "n": 6,
+      "release_seconds": 86.483,
+      "shooter_id": "Lperson_2",
+      "shooter_label": "Young male with long hair in a ponytail, wearing a black tank top, black shorts, and black leggings underneath",
+      "outcome": "made",
+      "evidence": "The ball is seen traveling into the hoop and then descending through the net.",
+      "confidence": "high",
+      "first_ground_contact_seconds": 88.0
+    },
+    {
+      "n": 7,
+      "release_seconds": 88.584,
+      "shooter_id": "Lperson_1",
+      "shooter_label": "Young male wearing a black t-shirt and grey sweatpants",
+      "outcome": "made",
+      "evidence": "The ball is seen passing through the net and moving downwards behind the backboard assembly.",
+      "confidence": "medium",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 8,
+      "release_seconds": 88.683,
+      "shooter_id": "Lperson_1",
+      "shooter_label": "Young male wearing a black t-shirt and grey sweatpants",
+      "outcome": "made",
+      "evidence": "The ball passes through the hoop, causing the net to move.",
+      "confidence": "medium",
+      "first_ground_contact_seconds": null
+    }
+  ],
+  "outcome_counts": {
+    "uncertain": 1,
+    "made": 7
+  },
+  "scoreboard": {
+    "Lperson_1": {
+      "label": "Young male wearing a black t-shirt and grey sweatpants",
+      "attempts": 5,
+      "made": 4,
+      "missed": 0,
+      "uncertain": 1
+    },
+    "Lperson_2": {
+      "label": "Young male with long hair in a ponytail, wearing a black tank top, black shorts, and black leggings underneath",
+      "attempts": 3,
+      "made": 3,
+      "missed": 0,
+      "uncertain": 0
+    }
+  },
+  "winner": {
+    "people": [
+      "Lperson_1"
+    ],
+    "made": 4
+  },
+  "usage": {
+    "requests": 16,
+    "input_tokens": 528832,
+    "output_tokens": 5903,
+    "estimated_cost_usd": 0.1410625,
+    "latency_seconds": 184.323,
+    "note": "cost = provider-reported tokens x config/pricing.yaml (estimate, not an invoice)"
+  },
+  "warnings": [],
+  "logs": {
+    "predictions": "analysis_results_models/gemini-3.1-flash-lite/v0f044gc0000co9tos7og65hojegei6g_1fade177/predictions.jsonl",
+    "usage": "analysis_results_models/gemini-3.1-flash-lite/v0f044gc0000co9tos7og65hojegei6g_1fade177/usage.jsonl"
+  },
+  "caveats": "Model output, not ground truth. Benchmark accuracy of this pipeline (13 videos): attempt F1 ~0.96, made/missed ~89%, shooter identity ~90%; per-person winner detection is unreliable."
+}

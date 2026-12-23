@@ -1,0 +1,42 @@
+{
+  "answer": {
+    "is_scoring_attempt": "yes",
+    "last_frame_in_hand_seconds": 41.433,
+    "first_frame_ball_free_seconds": 41.6,
+    "made_missed": "made",
+    "outcome_seconds": 42.933,
+    "outcome_evidence": "The ball is seen inside the goal area near the net at t=42.933s.",
+    "rim_contact_seconds": null,
+    "backboard_contact_seconds": null,
+    "first_ground_contact_seconds": 43.1,
+    "ground_contact_status": "observed",
+    "confidence": "high",
+    "reasoning": "Adonis takes a shot towards the goal around t=41.50s. The ball travels into the net, scoring a goal by t=42.933s and touches the ground inside the goal area at t=43.100s."
+  },
+  "usage": {
+    "input_tokens_total": 29306,
+    "cached_input_tokens": null,
+    "cache_write_tokens": null,
+    "output_tokens_total": 236,
+    "reasoning_tokens": null,
+    "modality_input_tokens": {
+      "TEXT": 706,
+      "IMAGE": 28600
+    },
+    "raw": {
+      "candidates_token_count": 236,
+      "prompt_token_count": 29306,
+      "prompt_tokens_details": [
+        {
+          "modality": "TEXT",
+          "token_count": 706
+        },
+        {
+          "modality": "IMAGE",
+          "token_count": 28600
+        }
+      ],
+      "total_token_count": 29542
+    }
+  }
+}

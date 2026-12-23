@@ -1,0 +1,112 @@
+{
+  "schema_version": "1.1.0",
+  "video_id": "snaptik.vn_7503560712019643655",
+  "source_filename": "snaptik.vn_7503560712019643655.mp4",
+  "source_sha256": "235a25fa55dc58ff67633493600b235a3c25db939ddea927b4dd044d34bc6d84",
+  "duration_seconds": 14.2667,
+  "fps": 30.0,
+  "width": 576,
+  "height": 1048,
+  "total_frames": 428,
+  "sport": "basketball",
+  "environment": "indoor",
+  "context": "shooting_challenge",
+  "annotation_status": "verified",
+  "annotator": "hoanganh",
+  "verified_by": "hoanganh",
+  "verified_at": "2026-11-05T16:37:34+00:00",
+  "notes": "",
+  "shots": [
+    {
+      "shot_id": "S01",
+      "shooter_id": "P1",
+      "shooter_label": "unknown",
+      "attempt_start_seconds": null,
+      "release_seconds": 3.1,
+      "rim_contact_seconds": null,
+      "backboard_contact_seconds": null,
+      "other_contacts": [],
+      "made_missed": "missed",
+      "outcome_evidence": "ball seen bouncing off rim/backboard and not going in (at 4.23s)",
+      "first_ground_contact_seconds": 5.233,
+      "release_to_ground_seconds": 2.133,
+      "ground_contact_status": "observed",
+      "shooting_zone": "unknown",
+      "body_movement_notes": "",
+      "evidence_timestamps_seconds": [
+        4.2,
+        4.233,
+        5.233
+      ],
+      "confidence": "medium",
+      "notes": ""
+    },
+    {
+      "shot_id": "S02",
+      "shooter_id": "P2",
+      "shooter_label": "unknown",
+      "attempt_start_seconds": null,
+      "release_seconds": 6.967,
+      "rim_contact_seconds": null,
+      "backboard_contact_seconds": null,
+      "other_contacts": [],
+      "made_missed": "missed",
+      "outcome_evidence": "ball seen bouncing off rim/backboard and not going in (at 8.13s)",
+      "first_ground_contact_seconds": null,
+      "release_to_ground_seconds": null,
+      "ground_contact_status": "not_in_clip",
+      "shooting_zone": "unknown",
+      "body_movement_notes": "",
+      "evidence_timestamps_seconds": [
+        8.133
+      ],
+      "confidence": "medium",
+      "notes": ""
+    },
+    {
+      "shot_id": "S03",
+      "shooter_id": "P3",
+      "shooter_label": "unknown",
+      "attempt_start_seconds": null,
+      "release_seconds": 9.167,
+      "rim_contact_seconds": null,
+      "backboard_contact_seconds": null,
+      "other_contacts": [],
+      "made_missed": "missed",
+      "outcome_evidence": "ball seen bouncing off rim/backboard and not going in (at 10.50s)",
+      "first_ground_contact_seconds": null,
+      "release_to_ground_seconds": null,
+      "ground_contact_status": "not_in_clip",
+      "shooting_zone": "unknown",
+      "body_movement_notes": "",
+      "evidence_timestamps_seconds": [
+        10.5
+      ],
+      "confidence": "medium",
+      "notes": ""
+    },
+    {
+      "shot_id": "S04",
+      "shooter_id": "P4",
+      "shooter_label": "unknown",
+      "attempt_start_seconds": null,
+      "release_seconds": 11.433,
+      "rim_contact_seconds": null,
+      "backboard_contact_seconds": null,
+      "other_contacts": [],
+      "made_missed": "made",
+      "outcome_evidence": "ball seen passing through the hoop (at 12.90s)",
+      "first_ground_contact_seconds": 13.7,
+      "release_to_ground_seconds": 2.267,
+      "ground_contact_status": "observed",
+      "shooting_zone": "unknown",
+      "body_movement_notes": "",
+      "evidence_timestamps_seconds": [
+        12.9,
+        13.7
+      ],
+      "confidence": "medium",
+      "notes": ""
+    }
+  ]
+}

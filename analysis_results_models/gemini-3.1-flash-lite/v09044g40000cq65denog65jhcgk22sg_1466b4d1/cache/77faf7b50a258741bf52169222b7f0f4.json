@@ -1,0 +1,42 @@
+{
+  "answer": {
+    "is_scoring_attempt": "no",
+    "last_frame_in_hand_seconds": null,
+    "first_frame_ball_free_seconds": null,
+    "made_missed": "uncertain",
+    "outcome_seconds": null,
+    "outcome_evidence": "The player is performing drills, running through cones while dribbling, not attempting a shot.",
+    "rim_contact_seconds": null,
+    "backboard_contact_seconds": null,
+    "first_ground_contact_seconds": null,
+    "ground_contact_status": "not_in_clip",
+    "confidence": "high",
+    "reasoning": "The clip shows a young player running through an agility/dribbling drill with cones on the basketball court. They are dribbling the ball continuously and there is no intent or motion associated with shooting at a hoop."
+  },
+  "usage": {
+    "input_tokens_total": 29303,
+    "cached_input_tokens": null,
+    "cache_write_tokens": null,
+    "output_tokens_total": 201,
+    "reasoning_tokens": null,
+    "modality_input_tokens": {
+      "TEXT": 703,
+      "IMAGE": 28600
+    },
+    "raw": {
+      "candidates_token_count": 201,
+      "prompt_token_count": 29303,
+      "prompt_tokens_details": [
+        {
+          "modality": "TEXT",
+          "token_count": 703
+        },
+        {
+          "modality": "IMAGE",
+          "token_count": 28600
+        }
+      ],
+      "total_token_count": 29504
+    }
+  }
+}

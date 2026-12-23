@@ -1,0 +1,42 @@
+{
+  "answer": {
+    "is_scoring_attempt": "yes",
+    "last_frame_in_hand_seconds": 20.22,
+    "first_frame_ball_free_seconds": 20.387,
+    "made_missed": "uncertain",
+    "outcome_seconds": null,
+    "outcome_evidence": "",
+    "rim_contact_seconds": null,
+    "backboard_contact_seconds": null,
+    "first_ground_contact_seconds": null,
+    "ground_contact_status": "not_in_clip",
+    "confidence": "high",
+    "reasoning": "The female shooter in the grey shirt performs a jump shot, releasing the basketball between 20.220s and 20.387s. The video ends before the outcome, rim contact, or ground contact can be observed."
+  },
+  "usage": {
+    "input_tokens_total": 29306,
+    "cached_input_tokens": null,
+    "cache_write_tokens": null,
+    "output_tokens_total": 202,
+    "reasoning_tokens": null,
+    "modality_input_tokens": {
+      "TEXT": 706,
+      "IMAGE": 28600
+    },
+    "raw": {
+      "candidates_token_count": 202,
+      "prompt_token_count": 29306,
+      "prompt_tokens_details": [
+        {
+          "modality": "TEXT",
+          "token_count": 706
+        },
+        {
+          "modality": "IMAGE",
+          "token_count": 28600
+        }
+      ],
+      "total_token_count": 29508
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "answer": {
+    "is_scoring_attempt": "yes",
+    "last_frame_in_hand_seconds": 9.7,
+    "first_frame_ball_free_seconds": null,
+    "made_missed": "uncertain",
+    "outcome_seconds": null,
+    "outcome_evidence": "The video ends while the ball is at the peak of its flight and the trajectory towards the rim is not fully completed.",
+    "rim_contact_seconds": null,
+    "backboard_contact_seconds": null,
+    "first_ground_contact_seconds": null,
+    "ground_contact_status": "not_in_clip",
+    "confidence": "high",
+    "reasoning": "The player is shown taking a jump shot. The sequence ends while the ball is in the air, so the outcome cannot be determined."
+  },
+  "usage": {
+    "input_tokens_total": 29274,
+    "cached_input_tokens": null,
+    "cache_write_tokens": null,
+    "output_tokens_total": 195,
+    "reasoning_tokens": null,
+    "modality_input_tokens": {
+      "IMAGE": 28600,
+      "TEXT": 674
+    },
+    "raw": {
+      "candidates_token_count": 195,
+      "prompt_token_count": 29274,
+      "prompt_tokens_details": [
+        {
+          "modality": "IMAGE",
+          "token_count": 28600
+        },
+        {
+          "modality": "TEXT",
+          "token_count": 674
+        }
+      ],
+      "total_token_count": 29469
+    }
+  }
+}

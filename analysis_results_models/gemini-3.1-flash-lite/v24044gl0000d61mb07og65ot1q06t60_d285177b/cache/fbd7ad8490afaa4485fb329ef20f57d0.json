@@ -1,0 +1,57 @@
+{
+  "answer": {
+    "assignments": [
+      {
+        "attempt": 1,
+        "person_id": "person_1",
+        "description": "Person wearing an all-black long-sleeved outfit and shorts, kicking with their right foot."
+      },
+      {
+        "attempt": 2,
+        "person_id": "person_2",
+        "description": "Person with short light-colored hair, wearing a long-sleeved black top and black shorts, kicking with their right foot."
+      },
+      {
+        "attempt": 3,
+        "person_id": "person_3",
+        "description": "Person wearing a dark grey/black windbreaker jacket and dark pants, kicking with their right foot."
+      },
+      {
+        "attempt": 4,
+        "person_id": "person_4",
+        "description": "Person with short dark hair, wearing a white Real Madrid jersey with the number 7, and black shorts, seen from behind."
+      },
+      {
+        "attempt": 5,
+        "person_id": "person_4",
+        "description": "Same person as in attempt 4, wearing the same white Real Madrid number 7 jersey and black shorts, kicking with their right foot."
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens_total": 5720,
+    "cached_input_tokens": null,
+    "cache_write_tokens": null,
+    "output_tokens_total": 292,
+    "reasoning_tokens": null,
+    "modality_input_tokens": {
+      "IMAGE": 5500,
+      "TEXT": 220
+    },
+    "raw": {
+      "candidates_token_count": 292,
+      "prompt_token_count": 5720,
+      "prompt_tokens_details": [
+        {
+          "modality": "IMAGE",
+          "token_count": 5500
+        },
+        {
+          "modality": "TEXT",
+          "token_count": 220
+        }
+      ],
+      "total_token_count": 6012
+    }
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "schema_version": "1.0.0",
+  "status": "ok",
+  "analyzed_at": "2026-11-30T04:38:04+00:00",
+  "video": {
+    "video_id": "kyrie_irving_crossing_up_the_usa_team_-_720p_b20b3dc0",
+    "source_filename": "kyrie_irving_crossing_up_the_usa_team_-_720p.mp4",
+    "source_sha256": "b20b3dc091fdbc3521ab8189cbffabf2640a7005610b627dbb6ba8c9dd878d3f",
+    "duration_seconds": 17.4508,
+    "fps": 29.97,
+    "width": 720,
+    "height": 1280,
+    "total_frames": 523,
+    "path": "/home/hoangtrung/hdtrungoi/JD26_AI-Sport/videos/Data/kyrie_irving_crossing_up_the_usa_team_-_720p.mp4"
+  },
+  "pipeline": {
+    "provider": "openai",
+    "model": "gpt-6-luna",
+    "prompt": "v1.3+verify-v1+link-v1",
+    "stages": [
+      "detect",
+      "verify",
+      "link"
+    ],
+    "frame_interval_seconds": 0.5,
+    "verify": {
+      "pre_seconds": 0.8,
+      "post_seconds": 3.0,
+      "interval_seconds": 0.15,
+      "max_side": 768
+    }
+  },
+  "sport": "basketball",
+  "summary": "[0-17s] A navy-uniformed player wearing number 23 dribbles through defenders and makes a close-range attempt, then later takes a jump shot that reaches the rim. The intervening play is dribbling and driving rather than additional visible shots.",
+  "attempts": [
+    {
+      "n": 1,
+      "release_seconds": 8.125,
+      "shooter_id": "Lperson_1",
+      "shooter_label": "Dark-skinned, compact athletic player with close-cropped hair, wearing a navy jersey with number 22.",
+      "outcome": "made",
+      "evidence": "The ball is visibly below the rim with the net displaced, having passed through the hoop.",
+      "confidence": "medium",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 2,
+      "release_seconds": 11.945,
+      "shooter_id": "Lperson_2",
+      "shooter_label": "Dark-skinned, leaner player with short hair, wearing a navy jersey; seen rising for a shot.",
+      "outcome": "made",
+      "evidence": "The ball is visible passing through and below the net at 13.213 s.",
+      "confidence": "medium",
+      "first_ground_contact_seconds": null
+    }
+  ],
+  "outcome_counts": {
+    "made": 2
+  },
+  "scoreboard": {
+    "Lperson_1": {
+      "label": "Dark-skinned, compact athletic player with close-cropped hair, wearing a navy jersey with number 22.",
+      "attempts": 1,
+      "made": 1,
+      "missed": 0,
+      "uncertain": 0
+    },
+    "Lperson_2": {
+      "label": "Dark-skinned, leaner player with short hair, wearing a navy jersey; seen rising for a shot.",
+      "attempts": 1,
+      "made": 1,
+      "missed": 0,
+      "uncertain": 0
+    }
+  },
+  "winner": null,
+  "usage": {
+    "requests": 4,
+    "input_tokens": 39206,
+    "output_tokens": 3992,
+    "estimated_cost_usd": 0.0059166,
+    "latency_seconds": 19.764,
+    "note": "cost = provider-reported tokens x config/pricing.yaml (estimate, not an invoice)"
+  },
+  "warnings": [],
+  "logs": {
+    "predictions": "/home/hoangtrung/hdtrungoi/JD26_AI-Sport/analysis_results/kyrie_irving_crossing_up_the_usa_team_-_720p_b20b3dc0/predictions.jsonl",
+    "usage": "/home/hoangtrung/hdtrungoi/JD26_AI-Sport/analysis_results/kyrie_irving_crossing_up_the_usa_team_-_720p_b20b3dc0/usage.jsonl"
+  },
+  "caveats": "Model output, not ground truth. Benchmark accuracy of this pipeline (13 videos): attempt F1 ~0.96, made/missed ~89%, shooter identity ~90%; per-person winner detection is unreliable."
+}

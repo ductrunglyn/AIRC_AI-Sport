@@ -1,0 +1,42 @@
+{
+  "answer": {
+    "is_scoring_attempt": "yes",
+    "last_frame_in_hand_seconds": 15.215,
+    "first_frame_ball_free_seconds": 15.349,
+    "made_missed": "made",
+    "outcome_seconds": 16.416,
+    "outcome_evidence": "The ball passes cleanly through the hoop and net.",
+    "rim_contact_seconds": null,
+    "backboard_contact_seconds": null,
+    "first_ground_contact_seconds": null,
+    "ground_contact_status": "not_in_clip",
+    "confidence": "high",
+    "reasoning": "The player in the white shirt and white cap shoots the basketball at t=15.215s, releasing it by t=15.349s. The ball travels upward, peaks, and goes straight through the net by t=16.416s without touching the rim or backboard."
+  },
+  "usage": {
+    "input_tokens_total": 29308,
+    "cached_input_tokens": null,
+    "cache_write_tokens": null,
+    "output_tokens_total": 236,
+    "reasoning_tokens": null,
+    "modality_input_tokens": {
+      "TEXT": 708,
+      "IMAGE": 28600
+    },
+    "raw": {
+      "candidates_token_count": 236,
+      "prompt_token_count": 29308,
+      "prompt_tokens_details": [
+        {
+          "modality": "TEXT",
+          "token_count": 708
+        },
+        {
+          "modality": "IMAGE",
+          "token_count": 28600
+        }
+      ],
+      "total_token_count": 29544
+    }
+  }
+}

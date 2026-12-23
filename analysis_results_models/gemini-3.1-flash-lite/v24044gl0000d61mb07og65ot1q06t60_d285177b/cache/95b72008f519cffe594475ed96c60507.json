@@ -1,0 +1,42 @@
+{
+  "answer": {
+    "is_scoring_attempt": "yes",
+    "last_frame_in_hand_seconds": 8.7,
+    "first_frame_ball_free_seconds": 8.867,
+    "made_missed": "made",
+    "outcome_seconds": 9.467,
+    "outcome_evidence": "The ball is seen inside the goal net.",
+    "rim_contact_seconds": null,
+    "backboard_contact_seconds": null,
+    "first_ground_contact_seconds": null,
+    "ground_contact_status": "not_in_clip",
+    "confidence": "high",
+    "reasoning": "The player clearly kicks the ball at the goal, which then enters the net, confirming a successful scoring attempt."
+  },
+  "usage": {
+    "input_tokens_total": 29290,
+    "cached_input_tokens": null,
+    "cache_write_tokens": null,
+    "output_tokens_total": 186,
+    "reasoning_tokens": null,
+    "modality_input_tokens": {
+      "TEXT": 690,
+      "IMAGE": 28600
+    },
+    "raw": {
+      "candidates_token_count": 186,
+      "prompt_token_count": 29290,
+      "prompt_tokens_details": [
+        {
+          "modality": "TEXT",
+          "token_count": 690
+        },
+        {
+          "modality": "IMAGE",
+          "token_count": 28600
+        }
+      ],
+      "total_token_count": 29476
+    }
+  }
+}

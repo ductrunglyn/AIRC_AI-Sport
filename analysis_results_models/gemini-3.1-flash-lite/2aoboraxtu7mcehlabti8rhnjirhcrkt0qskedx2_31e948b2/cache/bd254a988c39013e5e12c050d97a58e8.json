@@ -1,0 +1,42 @@
+{
+  "answer": {
+    "is_scoring_attempt": "yes",
+    "last_frame_in_hand_seconds": 9.667,
+    "first_frame_ball_free_seconds": 9.8,
+    "made_missed": "missed",
+    "outcome_seconds": 10.7,
+    "outcome_evidence": "The ball misses the rim and backboard completely, falling to the ground in the background.",
+    "rim_contact_seconds": null,
+    "backboard_contact_seconds": null,
+    "first_ground_contact_seconds": null,
+    "ground_contact_status": "not_in_clip",
+    "confidence": "high",
+    "reasoning": "The player performs a jump shot release around 9.6-9.8s. The trajectory of the ball clearly misses the rim and backboard, landing behind the basket area."
+  },
+  "usage": {
+    "input_tokens_total": 29280,
+    "cached_input_tokens": null,
+    "cache_write_tokens": null,
+    "output_tokens_total": 182,
+    "reasoning_tokens": null,
+    "modality_input_tokens": {
+      "TEXT": 680,
+      "IMAGE": 28600
+    },
+    "raw": {
+      "candidates_token_count": 182,
+      "prompt_token_count": 29280,
+      "prompt_tokens_details": [
+        {
+          "modality": "TEXT",
+          "token_count": 680
+        },
+        {
+          "modality": "IMAGE",
+          "token_count": 28600
+        }
+      ],
+      "total_token_count": 29462
+    }
+  }
+}

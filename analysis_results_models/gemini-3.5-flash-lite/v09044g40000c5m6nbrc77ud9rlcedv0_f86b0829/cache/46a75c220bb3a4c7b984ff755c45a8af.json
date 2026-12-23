@@ -1,0 +1,42 @@
+{
+  "answer": {
+    "is_scoring_attempt": "yes",
+    "last_frame_in_hand_seconds": 10.7,
+    "first_frame_ball_free_seconds": 10.867,
+    "made_missed": "missed",
+    "outcome_seconds": 11.467,
+    "outcome_evidence": "The basketball hits the rim and bounces away from the basket, failing to go through the hoop.",
+    "rim_contact_seconds": 11.0,
+    "backboard_contact_seconds": null,
+    "first_ground_contact_seconds": null,
+    "ground_contact_status": "not_in_clip",
+    "confidence": "high",
+    "reasoning": "The man with dreadlocks and black jacket attempts a dunk/shot at the basket around t=10.75s, releasing the ball near t=10.70s-10.867s. The ball hits the rim at 11.0s and clearly misses going into the basket."
+  },
+  "usage": {
+    "input_tokens_total": 29306,
+    "cached_input_tokens": null,
+    "cache_write_tokens": null,
+    "output_tokens_total": 248,
+    "reasoning_tokens": null,
+    "modality_input_tokens": {
+      "IMAGE": 28600,
+      "TEXT": 706
+    },
+    "raw": {
+      "candidates_token_count": 248,
+      "prompt_token_count": 29306,
+      "prompt_tokens_details": [
+        {
+          "modality": "IMAGE",
+          "token_count": 28600
+        },
+        {
+          "modality": "TEXT",
+          "token_count": 706
+        }
+      ],
+      "total_token_count": 29554
+    }
+  }
+}

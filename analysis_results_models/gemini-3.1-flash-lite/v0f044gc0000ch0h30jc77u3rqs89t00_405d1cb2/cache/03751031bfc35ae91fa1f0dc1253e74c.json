@@ -1,0 +1,42 @@
+{
+  "answer": {
+    "is_scoring_attempt": "yes",
+    "last_frame_in_hand_seconds": 71.367,
+    "first_frame_ball_free_seconds": 71.5,
+    "made_missed": "missed",
+    "outcome_seconds": 71.8,
+    "outcome_evidence": "The ball hits the front of the rim and bounces away.",
+    "rim_contact_seconds": 71.667,
+    "backboard_contact_seconds": null,
+    "first_ground_contact_seconds": null,
+    "ground_contact_status": "not_in_clip",
+    "confidence": "high",
+    "reasoning": "The player in the background performs a shooting motion, releases the ball around 71.5s, the ball makes contact with the rim at 71.667s, and it clearly misses at 71.8s."
+  },
+  "usage": {
+    "input_tokens_total": 29304,
+    "cached_input_tokens": null,
+    "cache_write_tokens": null,
+    "output_tokens_total": 197,
+    "reasoning_tokens": null,
+    "modality_input_tokens": {
+      "TEXT": 704,
+      "IMAGE": 28600
+    },
+    "raw": {
+      "candidates_token_count": 197,
+      "prompt_token_count": 29304,
+      "prompt_tokens_details": [
+        {
+          "modality": "TEXT",
+          "token_count": 704
+        },
+        {
+          "modality": "IMAGE",
+          "token_count": 28600
+        }
+      ],
+      "total_token_count": 29501
+    }
+  }
+}

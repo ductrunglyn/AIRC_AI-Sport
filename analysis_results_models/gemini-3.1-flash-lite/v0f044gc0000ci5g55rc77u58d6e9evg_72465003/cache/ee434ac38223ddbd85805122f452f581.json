@@ -1,0 +1,197 @@
+{
+  "answer": {
+    "assignments": [
+      {
+        "attempt": 1,
+        "person_id": "P1",
+        "description": "Person in a white cap and light-colored t-shirt jumping while shooting"
+      },
+      {
+        "attempt": 2,
+        "person_id": "P1",
+        "description": "Person in a white cap and light-colored t-shirt jumping while shooting"
+      },
+      {
+        "attempt": 3,
+        "person_id": "P1",
+        "description": "Person in a white cap and light-colored t-shirt jumping while shooting"
+      },
+      {
+        "attempt": 4,
+        "person_id": "P1",
+        "description": "Person in a white cap and light-colored t-shirt jumping while shooting"
+      },
+      {
+        "attempt": 5,
+        "person_id": "P1",
+        "description": "Person in a white cap and light-colored t-shirt jumping while shooting"
+      },
+      {
+        "attempt": 6,
+        "person_id": "P2",
+        "description": "Person in a white jersey with number 30 shooting a basketball"
+      },
+      {
+        "attempt": 7,
+        "person_id": "P1",
+        "description": "Person in a white cap and light-colored t-shirt jumping while shooting"
+      },
+      {
+        "attempt": 8,
+        "person_id": "P1",
+        "description": "Person in a white cap and light-colored t-shirt jumping while shooting"
+      },
+      {
+        "attempt": 9,
+        "person_id": "P1",
+        "description": "Person in a white cap and light-colored t-shirt jumping while shooting"
+      },
+      {
+        "attempt": 10,
+        "person_id": "P1",
+        "description": "Person in a white cap and light-colored t-shirt jumping while shooting"
+      },
+      {
+        "attempt": 11,
+        "person_id": "P1",
+        "description": "Person in a white cap and light-colored t-shirt jumping while shooting"
+      },
+      {
+        "attempt": 12,
+        "person_id": "P1",
+        "description": "Person in a white cap and light-colored t-shirt jumping while shooting"
+      },
+      {
+        "attempt": 13,
+        "person_id": "P1",
+        "description": "Person in a white cap and light-colored t-shirt jumping while shooting"
+      },
+      {
+        "attempt": 14,
+        "person_id": "P1",
+        "description": "Person in a white cap and light-colored t-shirt jumping while shooting"
+      },
+      {
+        "attempt": 15,
+        "person_id": "P1",
+        "description": "Person in a white cap and light-colored t-shirt jumping while shooting"
+      },
+      {
+        "attempt": 16,
+        "person_id": "P2",
+        "description": "Person in a white jersey with number 30 shooting a basketball"
+      },
+      {
+        "attempt": 17,
+        "person_id": "P2",
+        "description": "Person in a white jersey with number 30 shooting a basketball"
+      },
+      {
+        "attempt": 18,
+        "person_id": "P2",
+        "description": "Person in a white jersey with number 30 shooting a basketball"
+      },
+      {
+        "attempt": 19,
+        "person_id": "P2",
+        "description": "Person in a white jersey with number 30 shooting a basketball"
+      },
+      {
+        "attempt": 20,
+        "person_id": "P2",
+        "description": "Person in a white jersey with number 30 shooting a basketball"
+      },
+      {
+        "attempt": 21,
+        "person_id": "P2",
+        "description": "Person in a white jersey with number 30 shooting a basketball"
+      },
+      {
+        "attempt": 22,
+        "person_id": "P2",
+        "description": "Person in a white jersey with number 30 shooting a basketball"
+      },
+      {
+        "attempt": 23,
+        "person_id": "P2",
+        "description": "Person in a white jersey with number 30 shooting a basketball"
+      },
+      {
+        "attempt": 24,
+        "person_id": "P2",
+        "description": "Person in a white jersey with number 30 shooting a basketball"
+      },
+      {
+        "attempt": 25,
+        "person_id": "P2",
+        "description": "Person in a white jersey with number 30 shooting a basketball"
+      },
+      {
+        "attempt": 26,
+        "person_id": "P2",
+        "description": "Person in a white jersey with number 30 shooting a basketball"
+      },
+      {
+        "attempt": 27,
+        "person_id": "P2",
+        "description": "Person in a white jersey with number 30 shooting a basketball"
+      },
+      {
+        "attempt": 28,
+        "person_id": "P2",
+        "description": "Person in a white jersey with number 30 shooting a basketball"
+      },
+      {
+        "attempt": 29,
+        "person_id": "P2",
+        "description": "Person in a white jersey with number 30 shooting a basketball"
+      },
+      {
+        "attempt": 30,
+        "person_id": "P2",
+        "description": "Person in a white jersey with number 30 shooting a basketball"
+      },
+      {
+        "attempt": 31,
+        "person_id": "P2",
+        "description": "Person in a white jersey with number 30 shooting a basketball"
+      },
+      {
+        "attempt": 32,
+        "person_id": "P2",
+        "description": "Person in a white jersey with number 30 shooting a basketball"
+      },
+      {
+        "attempt": 33,
+        "person_id": "P2",
+        "description": "Person in a white jersey with number 30 shooting a basketball"
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens_total": 37322,
+    "cached_input_tokens": null,
+    "cache_write_tokens": null,
+    "output_tokens_total": 1145,
+    "reasoning_tokens": null,
+    "modality_input_tokens": {
+      "TEXT": 1022,
+      "IMAGE": 36300
+    },
+    "raw": {
+      "candidates_token_count": 1145,
+      "prompt_token_count": 37322,
+      "prompt_tokens_details": [
+        {
+          "modality": "TEXT",
+          "token_count": 1022
+        },
+        {
+          "modality": "IMAGE",
+          "token_count": 36300
+        }
+      ],
+      "total_token_count": 38467
+    }
+  }
+}

@@ -58,6 +58,7 @@ class BenchmarkSettings:
     native_video_fps: float
     gemini_media_resolution: str  # "", "low", "medium", "high"
     segment_seconds: float = 15.0          # segmented_frames: core window length per request
+    reasoning_effort: str = ""             # OpenAI reasoning models; "" = model default
     segment_overlap_seconds: float = 2.0   # segmented_frames: context frames added on each side
 
     @classmethod
@@ -78,3 +79,8 @@ class BenchmarkSettings:
             segment_seconds=_env_float("BENCHMARK_SEGMENT_SECONDS", 15.0) or 15.0,
             segment_overlap_seconds=_env_float("BENCHMARK_SEGMENT_OVERLAP_SECONDS", 2.0) or 0.0,
         )
+
+
+def effective_effort(settings: BenchmarkSettings) -> str:
+    """Reasoning effort a run uses: the settings' own value, else BENCHMARK_OPENAI_REASONING_EFFORT ("" = default)."""
+    return (settings.reasoning_effort or os.environ.get("BENCHMARK_OPENAI_REASONING_EFFORT", "")).strip()

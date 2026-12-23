@@ -1,0 +1,42 @@
+{
+  "answer": {
+    "is_scoring_attempt": "yes",
+    "last_frame_in_hand_seconds": 59.7,
+    "first_frame_ball_free_seconds": 59.833,
+    "made_missed": "made",
+    "outcome_seconds": 61.333,
+    "outcome_evidence": "The ball passes completely through the net from above at t=61.333s.",
+    "rim_contact_seconds": null,
+    "backboard_contact_seconds": null,
+    "first_ground_contact_seconds": null,
+    "ground_contact_status": "not_in_clip",
+    "confidence": "high",
+    "reasoning": "Max Landis shoots a basketball at t=59.7s, releasing it by t=59.833s. The ball travels cleanly through the hoop at t=61.333s, resulting in a made basket."
+  },
+  "usage": {
+    "input_tokens_total": 29304,
+    "cached_input_tokens": null,
+    "cache_write_tokens": null,
+    "output_tokens_total": 228,
+    "reasoning_tokens": null,
+    "modality_input_tokens": {
+      "TEXT": 704,
+      "IMAGE": 28600
+    },
+    "raw": {
+      "candidates_token_count": 228,
+      "prompt_token_count": 29304,
+      "prompt_tokens_details": [
+        {
+          "modality": "TEXT",
+          "token_count": 704
+        },
+        {
+          "modality": "IMAGE",
+          "token_count": 28600
+        }
+      ],
+      "total_token_count": 29532
+    }
+  }
+}

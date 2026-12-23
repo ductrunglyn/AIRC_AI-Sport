@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "status": "ok",
-  "analyzed_at": "2026-11-30T07:31:41+00:00",
+  "analyzed_at": "2026-12-23T10:13:28+00:00",
   "video": {
     "video_id": "2aoboraxtrfdpn4xqc6jqvr10ckce2zl6nafqqmm_449498ea",
     "source_filename": "2aoboraxtrfdpn4xqc6jqvr10ckce2zl6nafqqmm.mp4",
@@ -11,7 +11,7 @@
     "width": 854,
     "height": 480,
     "total_frames": 691,
-    "path": "/home/hoangtrung/hdtrungoi/JD26_AI-Sport/videos/Data/2aoboraxtrfdpn4xqc6jqvr10ckce2zl6nafqqmm.mp4"
+    "path": "/home/hoangtrung/AI_Sport/JD26_AI-Sport/videos/Data/2aoboraxtrfdpn4xqc6jqvr10ckce2zl6nafqqmm.mp4"
   },
   "pipeline": {
     "provider": "gemini",
@@ -109,8 +109,8 @@
   },
   "warnings": [],
   "logs": {
-    "predictions": "/home/hoangtrung/hdtrungoi/JD26_AI-Sport/analysis_results_models/gemini-3.5-flash-lite/2aoboraxtrfdpn4xqc6jqvr10ckce2zl6nafqqmm_449498ea/predictions.jsonl",
-    "usage": "/home/hoangtrung/hdtrungoi/JD26_AI-Sport/analysis_results_models/gemini-3.5-flash-lite/2aoboraxtrfdpn4xqc6jqvr10ckce2zl6nafqqmm_449498ea/usage.jsonl"
+    "predictions": "analysis_results_models/gemini-3.5-flash-lite/2aoboraxtrfdpn4xqc6jqvr10ckce2zl6nafqqmm_449498ea/predictions.jsonl",
+    "usage": "analysis_results_models/gemini-3.5-flash-lite/2aoboraxtrfdpn4xqc6jqvr10ckce2zl6nafqqmm_449498ea/usage.jsonl"
   },
   "caveats": "Model output, not ground truth. Benchmark accuracy of this pipeline (13 videos): attempt F1 ~0.96, made/missed ~89%, shooter identity ~90%; per-person winner detection is unreliable."
 }

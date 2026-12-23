@@ -1,0 +1,143 @@
+{
+  "schema_version": "1.0.0",
+  "status": "ok",
+  "analyzed_at": "2026-12-23T11:32:56+00:00",
+  "video": {
+    "video_id": "the_last_one_broke_the_hoop_rating_strangers_shots_shorts_-_720p_2dbacf95",
+    "source_filename": "the_last_one_broke_the_hoop_rating_strangers_shots_shorts_-_720p.mp4",
+    "source_sha256": "2dbacf95b77cfc7625ff8ac52d30192d8624857dbf1ade459e603cb9ebb52192",
+    "duration_seconds": 31.2333,
+    "fps": 30.0,
+    "width": 720,
+    "height": 1280,
+    "total_frames": 937,
+    "path": "/var/www/agonup/ai/videos/Data/the_last_one_broke_the_hoop_rating_strangers_shots_shorts_-_720p.mp4"
+  },
+  "pipeline": {
+    "provider": "openai",
+    "model": "gpt-6-luna",
+    "prompt": "v1.3+verify-v1+link-v1",
+    "stages": [
+      "detect",
+      "verify",
+      "link"
+    ],
+    "frame_interval_seconds": 0.5,
+    "verify": {
+      "pre_seconds": 0.8,
+      "post_seconds": 3.0,
+      "interval_seconds": 0.15,
+      "max_side": 768
+    }
+  },
+  "sport": "basketball",
+  "summary": "[0-15s] People pass and shoot a basketball toward a portable hoop in an outdoor plaza. Three shots are visible; the ball is not seen entering the hoop on any of them. [15-31s] People take turns handling and shooting a basketball at a portable hoop in a plaza. Two scoring attempts are visible in the requested time range: a long shot that misses and a close-range dunk attempt whose result is not visually conclusive.",
+  "attempts": [
+    {
+      "n": 1,
+      "release_seconds": 3.134,
+      "shooter_id": "Lperson_1",
+      "shooter_label": "Person seen from behind wearing a gray cap, dark gray jacket, and light blue jeans.",
+      "outcome": "missed",
+      "evidence": "The ball rebounds to the right of the backboard and does not pass through the hoop.",
+      "confidence": "medium",
+      "first_ground_contact_seconds": 5.6
+    },
+    {
+      "n": 2,
+      "release_seconds": 8.133,
+      "shooter_id": "Lperson_2",
+      "shooter_label": "Short-haired person in a long navy coat and dark gray trousers.",
+      "outcome": "missed",
+      "evidence": "The ball comes away to the left of the hoop after reaching the backboard area; it does not pass through the hoop.",
+      "confidence": "medium",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 3,
+      "release_seconds": 13.934,
+      "shooter_id": "Lperson_3",
+      "shooter_label": "Person seen from behind in a black jacket with a fur-trimmed hood and shiny purple trousers.",
+      "outcome": "missed",
+      "evidence": "The ball rebounds away from the basket and is visibly below and left of the hoop; it does not pass through the net.",
+      "confidence": "medium",
+      "first_ground_contact_seconds": 15.667
+    },
+    {
+      "n": 4,
+      "release_seconds": 20.416,
+      "shooter_id": "Lperson_4",
+      "shooter_label": "Short-haired person wearing a dark gray jacket, bright blue backpack, black trousers, and white sneakers.",
+      "outcome": "missed",
+      "evidence": "The ball passes to the left of the hoop and is seen moving away from the basket rather than through the net.",
+      "confidence": "medium",
+      "first_ground_contact_seconds": 22.3
+    },
+    {
+      "n": 5,
+      "release_seconds": 27.017,
+      "shooter_id": "Lperson_5",
+      "shooter_label": "Tall person seen from behind in a black outfit and white sneakers.",
+      "outcome": "made",
+      "evidence": "The ball is visible descending to the right of the hoop after the player dunks; the net is displaced.",
+      "confidence": "medium",
+      "first_ground_contact_seconds": null
+    }
+  ],
+  "outcome_counts": {
+    "missed": 4,
+    "made": 1
+  },
+  "scoreboard": {
+    "Lperson_1": {
+      "label": "Person seen from behind wearing a gray cap, dark gray jacket, and light blue jeans.",
+      "attempts": 1,
+      "made": 0,
+      "missed": 1,
+      "uncertain": 0
+    },
+    "Lperson_2": {
+      "label": "Short-haired person in a long navy coat and dark gray trousers.",
+      "attempts": 1,
+      "made": 0,
+      "missed": 1,
+      "uncertain": 0
+    },
+    "Lperson_3": {
+      "label": "Person seen from behind in a black jacket with a fur-trimmed hood and shiny purple trousers.",
+      "attempts": 1,
+      "made": 0,
+      "missed": 1,
+      "uncertain": 0
+    },
+    "Lperson_4": {
+      "label": "Short-haired person wearing a dark gray jacket, bright blue backpack, black trousers, and white sneakers.",
+      "attempts": 1,
+      "made": 0,
+      "missed": 1,
+      "uncertain": 0
+    },
+    "Lperson_5": {
+      "label": "Tall person seen from behind in a black outfit and white sneakers.",
+      "attempts": 1,
+      "made": 1,
+      "missed": 0,
+      "uncertain": 0
+    }
+  },
+  "winner": null,
+  "usage": {
+    "requests": 8,
+    "input_tokens": 90797,
+    "output_tokens": 11457,
+    "estimated_cost_usd": 0.0148082,
+    "latency_seconds": 67.133,
+    "note": "cost = provider-reported tokens x config/pricing.yaml (estimate, not an invoice)"
+  },
+  "warnings": [],
+  "logs": {
+    "predictions": "/tmp/agonup_bench/luna_drafts/the_last_one_broke_the_hoop_rating_strangers_shots_shorts_-_720p_2dbacf95/predictions.jsonl",
+    "usage": "/tmp/agonup_bench/luna_drafts/the_last_one_broke_the_hoop_rating_strangers_shots_shorts_-_720p_2dbacf95/usage.jsonl"
+  },
+  "caveats": "Model output, not ground truth. Benchmark accuracy of this pipeline (13 videos): attempt F1 ~0.96, made/missed ~89%, shooter identity ~90%; per-person winner detection is unreliable."
+}

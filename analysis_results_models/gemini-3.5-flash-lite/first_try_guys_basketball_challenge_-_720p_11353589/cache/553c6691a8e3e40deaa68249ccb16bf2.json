@@ -1,0 +1,42 @@
+{
+  "answer": {
+    "assignments": [
+      {
+        "attempt": 1,
+        "person_id": "person_0",
+        "description": "person with dark hair, black short sleeve crop top, and white sweatpants jumping to shoot a basketball"
+      },
+      {
+        "attempt": 2,
+        "person_id": "person_0",
+        "description": "person with dark hair, black short sleeve crop top, and white sweatpants jumping to shoot a basketball"
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens_total": 2343,
+    "cached_input_tokens": null,
+    "cache_write_tokens": null,
+    "output_tokens_total": 118,
+    "reasoning_tokens": null,
+    "modality_input_tokens": {
+      "IMAGE": 2200,
+      "TEXT": 143
+    },
+    "raw": {
+      "candidates_token_count": 118,
+      "prompt_token_count": 2343,
+      "prompt_tokens_details": [
+        {
+          "modality": "IMAGE",
+          "token_count": 2200
+        },
+        {
+          "modality": "TEXT",
+          "token_count": 143
+        }
+      ],
+      "total_token_count": 2461
+    }
+  }
+}

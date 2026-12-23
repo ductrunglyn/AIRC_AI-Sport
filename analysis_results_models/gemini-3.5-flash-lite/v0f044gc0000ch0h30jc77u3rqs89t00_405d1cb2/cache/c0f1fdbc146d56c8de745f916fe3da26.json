@@ -1,0 +1,42 @@
+{
+  "answer": {
+    "is_scoring_attempt": "yes",
+    "last_frame_in_hand_seconds": 4.867,
+    "first_frame_ball_free_seconds": 5.0,
+    "made_missed": "made",
+    "outcome_seconds": 6.2,
+    "outcome_evidence": "The ball passes cleanly through the net and hoop at t=6.200s, and a red checkmark graphic appears above the shooter.",
+    "rim_contact_seconds": null,
+    "backboard_contact_seconds": null,
+    "first_ground_contact_seconds": null,
+    "ground_contact_status": "not_in_clip",
+    "confidence": "high",
+    "reasoning": "Teyvon Myers takes a free throw shot at approximately 4.86s. The ball leaves his hands around t=5.00s, travels through the air without touching the rim or backboard, and goes straight through the net at t=6.200s."
+  },
+  "usage": {
+    "input_tokens_total": 29276,
+    "cached_input_tokens": null,
+    "cache_write_tokens": null,
+    "output_tokens_total": 241,
+    "reasoning_tokens": null,
+    "modality_input_tokens": {
+      "IMAGE": 28600,
+      "TEXT": 676
+    },
+    "raw": {
+      "candidates_token_count": 241,
+      "prompt_token_count": 29276,
+      "prompt_tokens_details": [
+        {
+          "modality": "IMAGE",
+          "token_count": 28600
+        },
+        {
+          "modality": "TEXT",
+          "token_count": 676
+        }
+      ],
+      "total_token_count": 29517
+    }
+  }
+}

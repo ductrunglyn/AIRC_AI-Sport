@@ -1,0 +1,42 @@
+{
+  "answer": {
+    "is_scoring_attempt": "yes",
+    "last_frame_in_hand_seconds": 4.0,
+    "first_frame_ball_free_seconds": 4.133,
+    "made_missed": "made",
+    "outcome_seconds": 4.767,
+    "outcome_evidence": "The ball is seen in motion towards the goal and then disappears behind the goalkeeper's net, implying a goal.",
+    "rim_contact_seconds": null,
+    "backboard_contact_seconds": null,
+    "first_ground_contact_seconds": 5.067,
+    "ground_contact_status": "observed",
+    "confidence": "high",
+    "reasoning": "The player takes a clear strike at the soccer ball at approximately 4s, which travels towards the goal. The ball is clearly in flight and enters the goal area, confirming a scoring attempt."
+  },
+  "usage": {
+    "input_tokens_total": 29276,
+    "cached_input_tokens": null,
+    "cache_write_tokens": null,
+    "output_tokens_total": 190,
+    "reasoning_tokens": null,
+    "modality_input_tokens": {
+      "TEXT": 676,
+      "IMAGE": 28600
+    },
+    "raw": {
+      "candidates_token_count": 190,
+      "prompt_token_count": 29276,
+      "prompt_tokens_details": [
+        {
+          "modality": "TEXT",
+          "token_count": 676
+        },
+        {
+          "modality": "IMAGE",
+          "token_count": 28600
+        }
+      ],
+      "total_token_count": 29466
+    }
+  }
+}

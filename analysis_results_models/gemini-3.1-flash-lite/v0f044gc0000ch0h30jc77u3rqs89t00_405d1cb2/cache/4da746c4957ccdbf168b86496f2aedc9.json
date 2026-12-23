@@ -1,0 +1,42 @@
+{
+  "answer": {
+    "is_scoring_attempt": "yes",
+    "last_frame_in_hand_seconds": 38.2,
+    "first_frame_ball_free_seconds": 38.333,
+    "made_missed": "made",
+    "outcome_seconds": 39.4,
+    "outcome_evidence": "The ball passes directly through the rim and net.",
+    "rim_contact_seconds": null,
+    "backboard_contact_seconds": null,
+    "first_ground_contact_seconds": 40.133,
+    "ground_contact_status": "observed",
+    "confidence": "high",
+    "reasoning": "The player is seen initiating a jump shot, releasing the ball at 38.200s, and it clearly enters the basket by 39.400s."
+  },
+  "usage": {
+    "input_tokens_total": 29302,
+    "cached_input_tokens": null,
+    "cache_write_tokens": null,
+    "output_tokens_total": 182,
+    "reasoning_tokens": null,
+    "modality_input_tokens": {
+      "TEXT": 702,
+      "IMAGE": 28600
+    },
+    "raw": {
+      "candidates_token_count": 182,
+      "prompt_token_count": 29302,
+      "prompt_tokens_details": [
+        {
+          "modality": "TEXT",
+          "token_count": 702
+        },
+        {
+          "modality": "IMAGE",
+          "token_count": 28600
+        }
+      ],
+      "total_token_count": 29484
+    }
+  }
+}

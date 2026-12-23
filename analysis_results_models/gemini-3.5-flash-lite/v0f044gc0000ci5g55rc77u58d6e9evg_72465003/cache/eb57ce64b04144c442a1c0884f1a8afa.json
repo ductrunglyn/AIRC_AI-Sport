@@ -1,0 +1,42 @@
+{
+  "answer": {
+    "is_scoring_attempt": "yes",
+    "last_frame_in_hand_seconds": 21.188,
+    "first_frame_ball_free_seconds": 21.321,
+    "made_missed": "made",
+    "outcome_seconds": 22.523,
+    "outcome_evidence": "The ball passes cleanly through the hoop and net at t=22.523 s.",
+    "rim_contact_seconds": null,
+    "backboard_contact_seconds": null,
+    "first_ground_contact_seconds": null,
+    "ground_contact_status": "not_in_clip",
+    "confidence": "high",
+    "reasoning": "The player in the white shirt and white cap shoots a basketball towards the hoop around t=21.24 s. The ball leaves his hands at t=21.321 s, travels upward, and cleanly passes through the hoop at t=22.523 s without touching the rim or backboard."
+  },
+  "usage": {
+    "input_tokens_total": 29308,
+    "cached_input_tokens": null,
+    "cache_write_tokens": null,
+    "output_tokens_total": 246,
+    "reasoning_tokens": null,
+    "modality_input_tokens": {
+      "TEXT": 708,
+      "IMAGE": 28600
+    },
+    "raw": {
+      "candidates_token_count": 246,
+      "prompt_token_count": 29308,
+      "prompt_tokens_details": [
+        {
+          "modality": "TEXT",
+          "token_count": 708
+        },
+        {
+          "modality": "IMAGE",
+          "token_count": 28600
+        }
+      ],
+      "total_token_count": 29554
+    }
+  }
+}

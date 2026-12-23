@@ -1,0 +1,42 @@
+{
+  "answer": {
+    "is_scoring_attempt": "yes",
+    "last_frame_in_hand_seconds": 80.1,
+    "first_frame_ball_free_seconds": 80.267,
+    "made_missed": "made",
+    "outcome_seconds": 81.167,
+    "outcome_evidence": "The ball is clearly seen entering the hoop and passing through the net between t=81.000s and t=81.300s.",
+    "rim_contact_seconds": 81.0,
+    "backboard_contact_seconds": null,
+    "first_ground_contact_seconds": null,
+    "ground_contact_status": "not_in_clip",
+    "confidence": "high",
+    "reasoning": "The player executes a clear shooting motion, releasing the ball towards the hoop. The ball hits the rim and then passes through the net, indicating a successful scoring attempt."
+  },
+  "usage": {
+    "input_tokens_total": 29303,
+    "cached_input_tokens": null,
+    "cache_write_tokens": null,
+    "output_tokens_total": 231,
+    "reasoning_tokens": null,
+    "modality_input_tokens": {
+      "IMAGE": 28600,
+      "TEXT": 703
+    },
+    "raw": {
+      "candidates_token_count": 231,
+      "prompt_token_count": 29303,
+      "prompt_tokens_details": [
+        {
+          "modality": "IMAGE",
+          "token_count": 28600
+        },
+        {
+          "modality": "TEXT",
+          "token_count": 703
+        }
+      ],
+      "total_token_count": 29534
+    }
+  }
+}

@@ -1,0 +1,132 @@
+{
+  "schema_version": "1.0.0",
+  "status": "ok",
+  "analyzed_at": "2026-12-23T10:57:29+00:00",
+  "video": {
+    "video_id": "2aoboraxtriftfvu8t17i7i31fhvy957pwajnfvy_89f1d0bc",
+    "source_filename": "2aoboraxtriftfvu8t17i7i31fhvy957pwajnfvy.mp4",
+    "source_sha256": "89f1d0bc5b4e5743c0ff57a27a770257ad7372e630c67f62bac6f54b5250e44a",
+    "duration_seconds": 15.3667,
+    "fps": 30.0,
+    "width": 576,
+    "height": 1024,
+    "total_frames": 461,
+    "path": "/home/hoangtrung/AI_Sport/JD26_AI-Sport/videos/Data/2aoboraxtriftfvu8t17i7i31fhvy957pwajnfvy.mp4"
+  },
+  "pipeline": {
+    "provider": "gemini",
+    "model": "gemini-3.1-flash-lite",
+    "prompt": "v1.3+verify-v1+link-v1",
+    "stages": [
+      "detect",
+      "verify",
+      "link"
+    ],
+    "frame_interval_seconds": 0.5,
+    "verify": {
+      "pre_seconds": 0.8,
+      "post_seconds": 3.0,
+      "interval_seconds": 0.15,
+      "max_side": 768
+    }
+  },
+  "sport": "basketball",
+  "summary": "[0-15s] Two players are repeatedly shooting basketballs at a hoop. Several shot attempts are shown.",
+  "attempts": [
+    {
+      "n": 1,
+      "release_seconds": 2.5,
+      "shooter_id": "Lperson_1",
+      "shooter_label": "Person on the left, wearing a black t-shirt with a colorful cactus graphic and patterned shorts",
+      "outcome": "missed",
+      "evidence": "the ball is seen flying through the air and passing clearly over the hoop without entering it",
+      "confidence": "medium",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 2,
+      "release_seconds": 3.5,
+      "shooter_id": "Lperson_1",
+      "shooter_label": "Same person on the left with the cactus graphic t-shirt and patterned shorts",
+      "outcome": "made",
+      "evidence": "The ball is seen passing through the hoop at 6.000s.",
+      "confidence": "medium",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 3,
+      "release_seconds": 4.834,
+      "shooter_id": "Lperson_1",
+      "shooter_label": "Same person on the left with the cactus graphic t-shirt and patterned shorts",
+      "outcome": "missed",
+      "evidence": "The ball is clearly seen missing the hoop as it goes above and to the left of the rim.",
+      "confidence": "medium",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 4,
+      "release_seconds": 6.934,
+      "shooter_id": "Lperson_1",
+      "shooter_label": "Same person on the left with the cactus graphic t-shirt and patterned shorts",
+      "outcome": "missed",
+      "evidence": "The ball clearly misses the rim and passes behind the hoop, descending without entering the net.",
+      "confidence": "high",
+      "first_ground_contact_seconds": 8.067
+    },
+    {
+      "n": 5,
+      "release_seconds": 7.034,
+      "shooter_id": "Lperson_1",
+      "shooter_label": "Same person on the left with the cactus graphic t-shirt and patterned shorts",
+      "outcome": "made",
+      "evidence": "The ball passes through the hoop, momentarily appearing behind the backboard in the net.",
+      "confidence": "high",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 6,
+      "release_seconds": 9.034,
+      "shooter_id": "Lperson_2",
+      "shooter_label": "Person on the right, wearing a black long-sleeved shirt and black shorts",
+      "outcome": "made",
+      "evidence": "The ball is seen passing through the hoop and falling into the net.",
+      "confidence": "medium",
+      "first_ground_contact_seconds": 11.2
+    }
+  ],
+  "outcome_counts": {
+    "missed": 3,
+    "made": 3
+  },
+  "scoreboard": {
+    "Lperson_1": {
+      "label": "Person on the left, wearing a black t-shirt with a colorful cactus graphic and patterned shorts",
+      "attempts": 5,
+      "made": 2,
+      "missed": 3,
+      "uncertain": 0
+    },
+    "Lperson_2": {
+      "label": "Person on the right, wearing a black long-sleeved shirt and black shorts",
+      "attempts": 1,
+      "made": 1,
+      "missed": 0,
+      "uncertain": 0
+    }
+  },
+  "winner": null,
+  "usage": {
+    "requests": 10,
+    "input_tokens": 268699,
+    "output_tokens": 4083,
+    "estimated_cost_usd": 0.07329925,
+    "latency_seconds": 25.55,
+    "note": "cost = provider-reported tokens x config/pricing.yaml (estimate, not an invoice)"
+  },
+  "warnings": [],
+  "logs": {
+    "predictions": "analysis_results_models/gemini-3.1-flash-lite/2aoboraxtriftfvu8t17i7i31fhvy957pwajnfvy_89f1d0bc/predictions.jsonl",
+    "usage": "analysis_results_models/gemini-3.1-flash-lite/2aoboraxtriftfvu8t17i7i31fhvy957pwajnfvy_89f1d0bc/usage.jsonl"
+  },
+  "caveats": "Model output, not ground truth. Benchmark accuracy of this pipeline (13 videos): attempt F1 ~0.96, made/missed ~89%, shooter identity ~90%; per-person winner detection is unreliable."
+}

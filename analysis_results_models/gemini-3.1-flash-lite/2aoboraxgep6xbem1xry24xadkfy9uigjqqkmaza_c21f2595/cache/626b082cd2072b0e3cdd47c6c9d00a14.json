@@ -1,0 +1,42 @@
+{
+  "answer": {
+    "is_scoring_attempt": "yes",
+    "last_frame_in_hand_seconds": 7.7,
+    "first_frame_ball_free_seconds": 7.867,
+    "made_missed": "made",
+    "outcome_seconds": 8.9,
+    "outcome_evidence": "The ball passes through the hoop and net.",
+    "rim_contact_seconds": 8.767,
+    "backboard_contact_seconds": null,
+    "first_ground_contact_seconds": null,
+    "ground_contact_status": "not_in_clip",
+    "confidence": "high",
+    "reasoning": "The player in the red jersey completes a shooting motion and releases the ball at 7.7s. The ball travels to the hoop, makes contact with the rim at 8.767s, and goes through the hoop at 8.9s."
+  },
+  "usage": {
+    "input_tokens_total": 29282,
+    "cached_input_tokens": null,
+    "cache_write_tokens": null,
+    "output_tokens_total": 219,
+    "reasoning_tokens": null,
+    "modality_input_tokens": {
+      "IMAGE": 28600,
+      "TEXT": 682
+    },
+    "raw": {
+      "candidates_token_count": 219,
+      "prompt_token_count": 29282,
+      "prompt_tokens_details": [
+        {
+          "modality": "IMAGE",
+          "token_count": 28600
+        },
+        {
+          "modality": "TEXT",
+          "token_count": 682
+        }
+      ],
+      "total_token_count": 29501
+    }
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "schema_version": "1.0.0",
+  "status": "ok",
+  "analyzed_at": "2026-11-06T08:36:35+00:00",
+  "video": {
+    "video_id": "v24044gl0000d4afq9nog65rl2dka06g_35bd8556",
+    "source_filename": "v24044gl0000d4afq9nog65rl2dka06g.MP4",
+    "source_sha256": "35bd85564fd7a3528a0d01c43f0aea20d1fb2d4f1ef719f25dede4aec4ab4451",
+    "duration_seconds": 44.7,
+    "fps": 30.0,
+    "width": 576,
+    "height": 1024,
+    "total_frames": 1341,
+    "path": "/home/hoangtrung/hdtrungoi/JD26_AI-Sport/videos/v24044gl0000d4afq9nog65rl2dka06g.MP4"
+  },
+  "pipeline": {
+    "provider": "openai",
+    "model": "gpt-6-luna",
+    "prompt": "v1.3+verify-v1+link-v1",
+    "stages": [
+      "detect",
+      "verify",
+      "link"
+    ],
+    "frame_interval_seconds": 0.5,
+    "verify": {
+      "pre_seconds": 0.8,
+      "post_seconds": 3.0,
+      "interval_seconds": 0.15,
+      "max_side": 768
+    }
+  },
+  "sport": "soccer",
+  "summary": "[0-15s] A person handles and repeatedly juggles a small yellow ball with their feet indoors. No kick or header aimed at a goal is visible. [15-30s] A person repeatedly juggles a small ball with their feet indoors. No kick or header aimed at a goal is visible. [30-45s] A person in a soccer kit repeatedly juggles a small ball with their feet indoors. No kick or header aimed at a goal is visible in the sampled frames.",
+  "attempts": [],
+  "outcome_counts": {},
+  "scoreboard": {},
+  "winner": null,
+  "usage": {
+    "requests": 3,
+    "input_tokens": null,
+    "output_tokens": null,
+    "estimated_cost_usd": 0.0047586,
+    "latency_seconds": 12.7,
+    "note": "cost = provider-reported tokens x config/pricing.yaml (estimate, not an invoice)"
+  },
+  "warnings": [],
+  "logs": {
+    "predictions": "/home/hoangtrung/hdtrungoi/JD26_AI-Sport/analysis_results/v24044gl0000d4afq9nog65rl2dka06g_35bd8556/predictions.jsonl",
+    "usage": "/home/hoangtrung/hdtrungoi/JD26_AI-Sport/analysis_results/v24044gl0000d4afq9nog65rl2dka06g_35bd8556/usage.jsonl"
+  },
+  "caveats": "Model output, not ground truth. Benchmark accuracy of this pipeline (13 videos): attempt F1 ~0.96, made/missed ~89%, shooter identity ~90%; per-person winner detection is unreliable."
+}

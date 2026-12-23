@@ -1,0 +1,390 @@
+{
+  "prediction_record": {
+    "status": "ok",
+    "prediction": {
+      "video_summary": "[0-15s] Two individuals are practicing basketball shooting on an indoor court, with one person acting as a coach and the other as the shooter. The shooter takes several shots while receiving feedback on their form. [15-26s] Two basketball players are practicing jump shots in an indoor basketball court. One player is shooting while the other observes.",
+      "sport": "basketball",
+      "attempt_count": 11,
+      "shots": [
+        {
+          "event_id": "seg0_00_1",
+          "shooter_id": "P1",
+          "shooter_label": "P1",
+          "attempt_start_seconds": 0.5,
+          "release_seconds": 0.75,
+          "release_basis": "seen_in_frame",
+          "last_frame_in_hand_seconds": 0.5,
+          "first_frame_ball_free_seconds": 1.0,
+          "rim_contact_seconds": null,
+          "backboard_contact_seconds": null,
+          "made_missed": "uncertain",
+          "outcome_evidence": "The ball's flight path is observed but it leaves the frame before a clear basket or miss outcome.",
+          "first_ground_contact_seconds": null,
+          "ground_contact_status": "not_in_clip",
+          "shooting_zone": "other",
+          "evidence_timestamps_seconds": [
+            0.5,
+            1.0,
+            1.5
+          ],
+          "confidence": "high",
+          "reasoning": "The shooter initiates a shot and releases the ball at 1.0 seconds.",
+          "release_seconds_model": 1.0,
+          "release_to_ground_seconds": null,
+          "segment_index": 0
+        },
+        {
+          "event_id": "seg0_01_2",
+          "shooter_id": "P1",
+          "shooter_label": "P1",
+          "attempt_start_seconds": 2.5,
+          "release_seconds": 2.75,
+          "release_basis": "seen_in_frame",
+          "last_frame_in_hand_seconds": 2.5,
+          "first_frame_ball_free_seconds": 3.0,
+          "rim_contact_seconds": null,
+          "backboard_contact_seconds": null,
+          "made_missed": "missed",
+          "outcome_evidence": "The text overlay states 'touches bottom too long' and the shot appears to fall short of the rim.",
+          "first_ground_contact_seconds": null,
+          "ground_contact_status": "not_in_clip",
+          "shooting_zone": "other",
+          "evidence_timestamps_seconds": [
+            2.5,
+            3.0,
+            3.5
+          ],
+          "confidence": "high",
+          "reasoning": "The shooter takes a jump shot, which is marked as poor by the overlay text.",
+          "release_seconds_model": 3.0,
+          "release_to_ground_seconds": null,
+          "segment_index": 0
+        },
+        {
+          "event_id": "seg0_02_3",
+          "shooter_id": "P1",
+          "shooter_label": "P1",
+          "attempt_start_seconds": 3.5,
+          "release_seconds": 3.75,
+          "release_basis": "seen_in_frame",
+          "last_frame_in_hand_seconds": 3.5,
+          "first_frame_ball_free_seconds": 4.0,
+          "rim_contact_seconds": null,
+          "backboard_contact_seconds": null,
+          "made_missed": "missed",
+          "outcome_evidence": "Text says 'too slow' and the shot trajectory is clearly off target.",
+          "first_ground_contact_seconds": null,
+          "ground_contact_status": "not_in_clip",
+          "shooting_zone": "other",
+          "evidence_timestamps_seconds": [
+            3.5,
+            4.0,
+            4.5
+          ],
+          "confidence": "high",
+          "reasoning": "The shooter attempts another shot that is described as being too slow.",
+          "release_seconds_model": 4.0,
+          "release_to_ground_seconds": null,
+          "segment_index": 0
+        },
+        {
+          "event_id": "seg0_03_4",
+          "shooter_id": "P1",
+          "shooter_label": "P1",
+          "attempt_start_seconds": 4.5,
+          "release_seconds": 4.75,
+          "release_basis": "seen_in_frame",
+          "last_frame_in_hand_seconds": 4.5,
+          "first_frame_ball_free_seconds": 5.0,
+          "rim_contact_seconds": null,
+          "backboard_contact_seconds": null,
+          "made_missed": "missed",
+          "outcome_evidence": "Shot misses the basket significantly.",
+          "first_ground_contact_seconds": null,
+          "ground_contact_status": "not_in_clip",
+          "shooting_zone": "other",
+          "evidence_timestamps_seconds": [
+            4.5,
+            5.0
+          ],
+          "confidence": "high",
+          "reasoning": "The shooter continues to practice with a failed shot attempt.",
+          "release_seconds_model": 5.0,
+          "release_to_ground_seconds": null,
+          "segment_index": 0
+        },
+        {
+          "event_id": "seg0_04_5",
+          "shooter_id": "P1",
+          "shooter_label": "P1",
+          "attempt_start_seconds": 10.5,
+          "release_seconds": 10.75,
+          "release_basis": "seen_in_frame",
+          "last_frame_in_hand_seconds": 10.5,
+          "first_frame_ball_free_seconds": 11.0,
+          "rim_contact_seconds": null,
+          "backboard_contact_seconds": null,
+          "made_missed": "uncertain",
+          "outcome_evidence": "The trajectory is towards the basket but outcome is not visible.",
+          "first_ground_contact_seconds": null,
+          "ground_contact_status": "not_in_clip",
+          "shooting_zone": "other",
+          "evidence_timestamps_seconds": [
+            10.5,
+            11.0,
+            11.5
+          ],
+          "confidence": "high",
+          "reasoning": "The shooter takes a jump shot following feedback on their technique.",
+          "release_seconds_model": 11.0,
+          "release_to_ground_seconds": null,
+          "segment_index": 0
+        },
+        {
+          "event_id": "seg0_05_6",
+          "shooter_id": "P1",
+          "shooter_label": "P1",
+          "attempt_start_seconds": 12.0,
+          "release_seconds": 12.25,
+          "release_basis": "seen_in_frame",
+          "last_frame_in_hand_seconds": 12.0,
+          "first_frame_ball_free_seconds": 12.5,
+          "rim_contact_seconds": null,
+          "backboard_contact_seconds": null,
+          "made_missed": "uncertain",
+          "outcome_evidence": "Shot goes towards the basket.",
+          "first_ground_contact_seconds": null,
+          "ground_contact_status": "not_in_clip",
+          "shooting_zone": "other",
+          "evidence_timestamps_seconds": [
+            12.0,
+            12.5,
+            13.0
+          ],
+          "confidence": "high",
+          "reasoning": "The shooter repeats a jump shot during the training session.",
+          "release_seconds_model": 12.5,
+          "release_to_ground_seconds": null,
+          "segment_index": 0
+        },
+        {
+          "event_id": "seg0_06_7",
+          "shooter_id": "P1",
+          "shooter_label": "P1",
+          "attempt_start_seconds": 14.0,
+          "release_seconds": 14.25,
+          "release_basis": "seen_in_frame",
+          "last_frame_in_hand_seconds": 14.0,
+          "first_frame_ball_free_seconds": 14.5,
+          "rim_contact_seconds": null,
+          "backboard_contact_seconds": null,
+          "made_missed": "made",
+          "outcome_evidence": "Text overlay shows green checkmark indicating a good/made shot.",
+          "first_ground_contact_seconds": null,
+          "ground_contact_status": "not_in_clip",
+          "shooting_zone": "other",
+          "evidence_timestamps_seconds": [
+            14.0,
+            14.5,
+            15.0
+          ],
+          "confidence": "high",
+          "reasoning": "The shooter executes a corrected shot and is praised by the text overlay.",
+          "release_seconds_model": 14.5,
+          "release_to_ground_seconds": null,
+          "segment_index": 0
+        },
+        {
+          "event_id": "seg1_00_shot_1",
+          "shooter_id": "P1",
+          "shooter_label": "shooter in dark blue t-shirt",
+          "attempt_start_seconds": 15.0,
+          "release_seconds": 15.5,
+          "release_basis": "nearest_frame_estimate",
+          "last_frame_in_hand_seconds": 15.0,
+          "first_frame_ball_free_seconds": 16.0,
+          "rim_contact_seconds": 16.0,
+          "backboard_contact_seconds": null,
+          "made_missed": "made",
+          "outcome_evidence": "The ball is seen going through the net in the clip sequence.",
+          "first_ground_contact_seconds": null,
+          "ground_contact_status": "not_in_clip",
+          "shooting_zone": "other",
+          "evidence_timestamps_seconds": [
+            15.0,
+            15.5,
+            16.0
+          ],
+          "confidence": "high",
+          "reasoning": "The shooter completes a jump shot motion and the ball passes through the net.",
+          "release_seconds_model": 15.5,
+          "release_to_ground_seconds": null,
+          "segment_index": 1
+        },
+        {
+          "event_id": "seg1_01_shot_2",
+          "shooter_id": "P1",
+          "shooter_label": "shooter in dark blue t-shirt",
+          "attempt_start_seconds": 16.5,
+          "release_seconds": 17.5,
+          "release_basis": "nearest_frame_estimate",
+          "last_frame_in_hand_seconds": 17.0,
+          "first_frame_ball_free_seconds": 18.0,
+          "rim_contact_seconds": 18.5,
+          "backboard_contact_seconds": null,
+          "made_missed": "made",
+          "outcome_evidence": "The ball is seen passing through the net.",
+          "first_ground_contact_seconds": null,
+          "ground_contact_status": "not_in_clip",
+          "shooting_zone": "other",
+          "evidence_timestamps_seconds": [
+            17.0,
+            17.5,
+            18.0,
+            18.5
+          ],
+          "confidence": "high",
+          "reasoning": "The shooter performs another jump shot, the ball hits the rim, and enters the hoop.",
+          "release_seconds_model": 17.5,
+          "release_to_ground_seconds": null,
+          "segment_index": 1
+        },
+        {
+          "event_id": "seg1_02_shot_3",
+          "shooter_id": "P1",
+          "shooter_label": "shooter in dark blue t-shirt",
+          "attempt_start_seconds": 19.5,
+          "release_seconds": 20.25,
+          "release_basis": "nearest_frame_estimate",
+          "last_frame_in_hand_seconds": 20.0,
+          "first_frame_ball_free_seconds": 20.5,
+          "rim_contact_seconds": 21.5,
+          "backboard_contact_seconds": null,
+          "made_missed": "made",
+          "outcome_evidence": "The ball is seen passing through the net.",
+          "first_ground_contact_seconds": null,
+          "ground_contact_status": "not_in_clip",
+          "shooting_zone": "three_point",
+          "evidence_timestamps_seconds": [
+            19.5,
+            20.0,
+            20.5,
+            21.0,
+            21.5
+          ],
+          "confidence": "high",
+          "reasoning": "The shooter takes a longer range jump shot, the ball hits the net, and goes through.",
+          "release_seconds_model": 20.0,
+          "release_to_ground_seconds": null,
+          "segment_index": 1
+        }
+      ]
+    },
+    "schema_errors": [],
+    "raw_text": null,
+    "request_id": null,
+    "request_ids": [
+      "QKAra_epDsSy2roP4aa98QQ",
+      "TKAra4SqKrvr1e8PrcTGgQ4"
+    ],
+    "merge": {
+      "dropped_outside_core": 1,
+      "dropped_duplicates": 0
+    },
+    "model_version": "gemini-3.1-flash-lite",
+    "finish_reason": "STOP"
+  },
+  "usage_record": {
+    "status": "ok",
+    "model_version": "gemini-3.1-flash-lite",
+    "requests": 2,
+    "requests_completed": 2,
+    "request_ids": [
+      "QKAra_epDsSy2roP4aa98QQ",
+      "TKAra4SqKrvr1e8PrcTGgQ4"
+    ],
+    "request_id": null,
+    "latency_seconds": 18.973,
+    "attempts": 2,
+    "retry_count": 0,
+    "attempt_errors": [],
+    "possible_duplicate_charge": false,
+    "usage": {
+      "input_tokens_total": 61991,
+      "cached_input_tokens": null,
+      "cache_write_tokens": null,
+      "output_tokens_total": 3165,
+      "reasoning_tokens": null,
+      "modality_input_tokens": {
+        "IMAGE": 59400,
+        "TEXT": 2591
+      },
+      "raw": {
+        "per_request": [
+          {
+            "candidates_token_count": 2225,
+            "prompt_token_count": 37651,
+            "prompt_tokens_details": [
+              {
+                "modality": "IMAGE",
+                "token_count": 36300
+              },
+              {
+                "modality": "TEXT",
+                "token_count": 1351
+              }
+            ],
+            "total_token_count": 39876
+          },
+          {
+            "candidates_token_count": 940,
+            "prompt_token_count": 24340,
+            "prompt_tokens_details": [
+              {
+                "modality": "IMAGE",
+                "token_count": 23100
+              },
+              {
+                "modality": "TEXT",
+                "token_count": 1240
+              }
+            ],
+            "total_token_count": 25280
+          }
+        ]
+      }
+    },
+    "usage_source": "provider_reported",
+    "cost": {
+      "status": "estimated_from_provider_usage",
+      "input_cost_usd": 0.01549775,
+      "output_cost_usd": 0.0047475,
+      "total_cost_usd": 0.02024525,
+      "pricing_entry_id": "gemini-3.1-flash-lite@2026-10",
+      "notes": [
+        "sum of 2 per-request estimates; not an invoice"
+      ]
+    },
+    "segments": [
+      {
+        "index": 0,
+        "core_start": 0.0,
+        "core_end": 15.0,
+        "context_start": 0.0,
+        "context_end": 17.0,
+        "n_frames": 33,
+        "request_id": "QKAra_epDsSy2roP4aa98QQ"
+      },
+      {
+        "index": 1,
+        "core_start": 15.0,
+        "core_end": 25.867,
+        "context_start": 13.0,
+        "context_end": 25.867,
+        "n_frames": 21,
+        "request_id": "TKAra4SqKrvr1e8PrcTGgQ4"
+      }
+    ],
+    "missing_usage_fields": []
+  }
+}

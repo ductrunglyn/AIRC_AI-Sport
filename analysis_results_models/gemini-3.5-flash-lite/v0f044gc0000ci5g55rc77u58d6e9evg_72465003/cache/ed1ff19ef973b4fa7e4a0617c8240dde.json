@@ -1,0 +1,42 @@
+{
+  "answer": {
+    "is_scoring_attempt": "yes",
+    "last_frame_in_hand_seconds": 72.039,
+    "first_frame_ball_free_seconds": 72.206,
+    "made_missed": "uncertain",
+    "outcome_seconds": null,
+    "outcome_evidence": "",
+    "rim_contact_seconds": null,
+    "backboard_contact_seconds": null,
+    "first_ground_contact_seconds": null,
+    "ground_contact_status": "not_in_clip",
+    "confidence": "high",
+    "reasoning": "Player #30 shoots a basketball towards the hoop at around t=72.04s. The ball leaves the hands by t=72.21s, but the clip cuts off before the ball reaches the rim or backboard."
+  },
+  "usage": {
+    "input_tokens_total": 29310,
+    "cached_input_tokens": null,
+    "cache_write_tokens": null,
+    "output_tokens_total": 203,
+    "reasoning_tokens": null,
+    "modality_input_tokens": {
+      "IMAGE": 28600,
+      "TEXT": 710
+    },
+    "raw": {
+      "candidates_token_count": 203,
+      "prompt_token_count": 29310,
+      "prompt_tokens_details": [
+        {
+          "modality": "IMAGE",
+          "token_count": 28600
+        },
+        {
+          "modality": "TEXT",
+          "token_count": 710
+        }
+      ],
+      "total_token_count": 29513
+    }
+  }
+}

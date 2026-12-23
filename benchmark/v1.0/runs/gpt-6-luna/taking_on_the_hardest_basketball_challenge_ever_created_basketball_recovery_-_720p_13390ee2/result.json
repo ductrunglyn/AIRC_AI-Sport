@@ -1,0 +1,115 @@
+{
+  "schema_version": "1.0.0",
+  "status": "ok",
+  "analyzed_at": "2026-12-23T11:31:38+00:00",
+  "video": {
+    "video_id": "taking_on_the_hardest_basketball_challenge_ever_created_basketball_recovery_-_720p_13390ee2",
+    "source_filename": "taking_on_the_hardest_basketball_challenge_ever_created_basketball_recovery_-_720p.mp4",
+    "source_sha256": "13390ee20062f524077c4df4cba421d686ab7536dba25f7f2c75ce7799a7fb76",
+    "duration_seconds": 59.6667,
+    "fps": 30.0,
+    "width": 720,
+    "height": 1280,
+    "total_frames": 1790,
+    "path": "/var/www/agonup/ai/videos/Data/taking_on_the_hardest_basketball_challenge_ever_created_basketball_recovery_-_720p.mp4"
+  },
+  "pipeline": {
+    "provider": "openai",
+    "model": "gpt-6-luna",
+    "prompt": "v1.3+verify-v1+link-v1",
+    "stages": [
+      "detect",
+      "verify",
+      "link"
+    ],
+    "frame_interval_seconds": 0.5,
+    "verify": {
+      "pre_seconds": 0.8,
+      "post_seconds": 3.0,
+      "interval_seconds": 0.15,
+      "max_side": 768
+    }
+  },
+  "sport": "basketball",
+  "summary": "[0-15s] A man handles a basketball on an outdoor court, briefly dropping and recovering it. He later prepares a close-range shot, but the visible release occurs after 15 seconds, outside the requested reporting window. [15-30s] A man in an olive hoodie makes a close-range attempt at one hoop, then later jumps and scores at a second hoop. The first ball travels to the right of the hoop; the second passes through the net. [30-45s] A man approaches the hoop and makes a close-range layup. He begins setting up another shot near the end of the sampled frames, but its release is outside the requested time range. [45-60s] A man takes one shot toward a nearby hoop, then later attempts a long shot toward a distant hoop. The first clearly misses to the right; the second outcome is not clearly visible.",
+  "attempts": [
+    {
+      "n": 1,
+      "release_seconds": 16.133,
+      "shooter_id": "Lperson_1",
+      "shooter_label": "Adult with short dark hair and a stocky build, wearing an olive-green hoodie, dark pants, and white sneakers with dark a",
+      "outcome": "missed",
+      "evidence": "The ball strikes/deflects off the rim and is clearly moving away to the right of the hoop by 16.933 s.",
+      "confidence": "medium",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 2,
+      "release_seconds": 26.416,
+      "shooter_id": "Lperson_1",
+      "shooter_label": "Adult with short dark hair and a stocky build, wearing an olive-green hoodie, dark pants, and white sneakers with dark a",
+      "outcome": "made",
+      "evidence": "The ball is visibly passing down through the net at 26.933 s and is below the hoop by 27.100 s.",
+      "confidence": "high",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 3,
+      "release_seconds": 34.617,
+      "shooter_id": "Lperson_1",
+      "shooter_label": "Adult with short dark hair and a stocky build, wearing an olive-green hoodie, dark pants, and white sneakers with dark a",
+      "outcome": "made",
+      "evidence": "The ball is visibly below the hoop, coming through the net.",
+      "confidence": "high",
+      "first_ground_contact_seconds": 36.0
+    },
+    {
+      "n": 4,
+      "release_seconds": 45.617,
+      "shooter_id": "Lperson_1",
+      "shooter_label": "Adult with short dark hair and a stocky build, wearing an olive-green hoodie, dark pants, and white sneakers with dark a",
+      "outcome": "made",
+      "evidence": "The ball passes through the net and is visible below the hoop at 47.2 s.",
+      "confidence": "medium",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 5,
+      "release_seconds": 56.983,
+      "shooter_id": "Lperson_1",
+      "shooter_label": "Adult with short dark hair and a stocky build, wearing an olive-green hoodie, dark pants, and white sneakers with dark a",
+      "outcome": "missed",
+      "evidence": "The ball is clearly left and below the hoop, continuing downward without passing through it.",
+      "confidence": "low",
+      "first_ground_contact_seconds": 58.833
+    }
+  ],
+  "outcome_counts": {
+    "missed": 2,
+    "made": 3
+  },
+  "scoreboard": {
+    "Lperson_1": {
+      "label": "Adult with short dark hair and a stocky build, wearing an olive-green hoodie, dark pants, and white sneakers with dark a",
+      "attempts": 5,
+      "made": 3,
+      "missed": 2,
+      "uncertain": 0
+    }
+  },
+  "winner": null,
+  "usage": {
+    "requests": 10,
+    "input_tokens": 121704,
+    "output_tokens": 10320,
+    "estimated_cost_usd": 0.0173304,
+    "latency_seconds": 74.213,
+    "note": "cost = provider-reported tokens x config/pricing.yaml (estimate, not an invoice)"
+  },
+  "warnings": [],
+  "logs": {
+    "predictions": "/tmp/agonup_bench/luna_drafts/taking_on_the_hardest_basketball_challenge_ever_created_basketball_recovery_-_720p_13390ee2/predictions.jsonl",
+    "usage": "/tmp/agonup_bench/luna_drafts/taking_on_the_hardest_basketball_challenge_ever_created_basketball_recovery_-_720p_13390ee2/usage.jsonl"
+  },
+  "caveats": "Model output, not ground truth. Benchmark accuracy of this pipeline (13 videos): attempt F1 ~0.96, made/missed ~89%, shooter identity ~90%; per-person winner detection is unreliable."
+}

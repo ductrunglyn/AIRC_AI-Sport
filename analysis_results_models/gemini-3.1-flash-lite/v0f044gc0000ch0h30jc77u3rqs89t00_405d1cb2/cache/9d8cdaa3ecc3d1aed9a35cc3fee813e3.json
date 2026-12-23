@@ -1,0 +1,42 @@
+{
+  "answer": {
+    "is_scoring_attempt": "yes",
+    "last_frame_in_hand_seconds": 79.4,
+    "first_frame_ball_free_seconds": 79.567,
+    "made_missed": "made",
+    "outcome_seconds": 80.767,
+    "outcome_evidence": "The ball is seen falling through the hoop after it enters the net at 80.767s.",
+    "rim_contact_seconds": 80.6,
+    "backboard_contact_seconds": null,
+    "first_ground_contact_seconds": null,
+    "ground_contact_status": "not_in_clip",
+    "confidence": "high",
+    "reasoning": "The player P1 performs a jump shot, releasing the ball at 79.4s. The ball travels towards the hoop, makes contact with the rim at 80.6s, and passes through the net, confirming a made basket at 80.767s."
+  },
+  "usage": {
+    "input_tokens_total": 29303,
+    "cached_input_tokens": null,
+    "cache_write_tokens": null,
+    "output_tokens_total": 243,
+    "reasoning_tokens": null,
+    "modality_input_tokens": {
+      "TEXT": 703,
+      "IMAGE": 28600
+    },
+    "raw": {
+      "candidates_token_count": 243,
+      "prompt_token_count": 29303,
+      "prompt_tokens_details": [
+        {
+          "modality": "TEXT",
+          "token_count": 703
+        },
+        {
+          "modality": "IMAGE",
+          "token_count": 28600
+        }
+      ],
+      "total_token_count": 29546
+    }
+  }
+}

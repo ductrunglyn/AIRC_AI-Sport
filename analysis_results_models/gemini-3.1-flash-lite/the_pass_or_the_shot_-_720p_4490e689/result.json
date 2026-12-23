@@ -1,0 +1,126 @@
+{
+  "schema_version": "1.0.0",
+  "status": "ok",
+  "analyzed_at": "2026-12-23T11:01:21+00:00",
+  "video": {
+    "video_id": "the_pass_or_the_shot_-_720p_4490e689",
+    "source_filename": "the_pass_or_the_shot_-_720p.mp4",
+    "source_sha256": "4490e6898d34a56d3ac18e673302489961a6608f2025141133d21a21fa2873ad",
+    "duration_seconds": 27.9333,
+    "fps": 30.0,
+    "width": 720,
+    "height": 1280,
+    "total_frames": 838,
+    "path": "/home/hoangtrung/AI_Sport/JD26_AI-Sport/videos/Data/the_pass_or_the_shot_-_720p.mp4"
+  },
+  "pipeline": {
+    "provider": "gemini",
+    "model": "gemini-3.1-flash-lite",
+    "prompt": "v1.3+verify-v1+link-v1",
+    "stages": [
+      "detect",
+      "verify",
+      "link"
+    ],
+    "frame_interval_seconds": 0.5,
+    "verify": {
+      "pre_seconds": 0.8,
+      "post_seconds": 3.0,
+      "interval_seconds": 0.15,
+      "max_side": 768
+    }
+  },
+  "sport": "basketball",
+  "summary": "[0-15s] The video features multiple players practicing basketball shots on an outdoor court at night. [15-28s] Several people are playing basketball on an outdoor court at night, with multiple players taking shots at the hoop.",
+  "attempts": [
+    {
+      "n": 1,
+      "release_seconds": 2.333,
+      "shooter_id": "Lp1",
+      "shooter_label": "Person in a white tank top and patterned shorts, making a jump shot.",
+      "outcome": "made",
+      "evidence": "The man in the black t-shirt slams the ball into the hoop.",
+      "confidence": "high",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 2,
+      "release_seconds": 5.784,
+      "shooter_id": "Lp2",
+      "shooter_label": "Person in a plain black t-shirt and dark pants, jumping to dunk a basketball.",
+      "outcome": "made",
+      "evidence": "The ball is seen passing through the net after the player dunks it.",
+      "confidence": "high",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 3,
+      "release_seconds": 16.267,
+      "shooter_id": "Lp3",
+      "shooter_label": "Person in a white t-shirt and patterned basketball shorts, dribbling/shooting.",
+      "outcome": "missed",
+      "evidence": "The ball hits the backboard and rim, then bounces out and moves away from the net.",
+      "confidence": "high",
+      "first_ground_contact_seconds": 18.3
+    },
+    {
+      "n": 4,
+      "release_seconds": 21.617,
+      "shooter_id": "Lp4",
+      "shooter_label": "Person in a black t-shirt and white shorts, preparing to shoot a basketball.",
+      "outcome": "made",
+      "evidence": "The ball is seen falling into the net and passing through the hoop.",
+      "confidence": "high",
+      "first_ground_contact_seconds": 24.5
+    }
+  ],
+  "outcome_counts": {
+    "made": 3,
+    "missed": 1
+  },
+  "scoreboard": {
+    "Lp1": {
+      "label": "Person in a white tank top and patterned shorts, making a jump shot.",
+      "attempts": 1,
+      "made": 1,
+      "missed": 0,
+      "uncertain": 0
+    },
+    "Lp2": {
+      "label": "Person in a plain black t-shirt and dark pants, jumping to dunk a basketball.",
+      "attempts": 1,
+      "made": 1,
+      "missed": 0,
+      "uncertain": 0
+    },
+    "Lp3": {
+      "label": "Person in a white t-shirt and patterned basketball shorts, dribbling/shooting.",
+      "attempts": 1,
+      "made": 0,
+      "missed": 1,
+      "uncertain": 0
+    },
+    "Lp4": {
+      "label": "Person in a black t-shirt and white shorts, preparing to shoot a basketball.",
+      "attempts": 1,
+      "made": 1,
+      "missed": 0,
+      "uncertain": 0
+    }
+  },
+  "winner": null,
+  "usage": {
+    "requests": 8,
+    "input_tokens": 225274,
+    "output_tokens": 2873,
+    "estimated_cost_usd": 0.060628,
+    "latency_seconds": 163.708,
+    "note": "cost = provider-reported tokens x config/pricing.yaml (estimate, not an invoice)"
+  },
+  "warnings": [],
+  "logs": {
+    "predictions": "analysis_results_models/gemini-3.1-flash-lite/the_pass_or_the_shot_-_720p_4490e689/predictions.jsonl",
+    "usage": "analysis_results_models/gemini-3.1-flash-lite/the_pass_or_the_shot_-_720p_4490e689/usage.jsonl"
+  },
+  "caveats": "Model output, not ground truth. Benchmark accuracy of this pipeline (13 videos): attempt F1 ~0.96, made/missed ~89%, shooter identity ~90%; per-person winner detection is unreliable."
+}

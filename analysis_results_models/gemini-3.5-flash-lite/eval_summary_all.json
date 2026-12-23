@@ -19,11 +19,37 @@
     "2aoboraxtu7mcehlabti8rhnjirhcrkt0qskedx2",
     "basketball_shooting_challenge_easy_medium_and_impossible_-_720p",
     "kyrie_irving_crossing_up_the_usa_team_-_720p",
-    "snaptik.vn_7503560712019643655"
+    "snaptik.vn_7503560712019643655",
+    "v09044g40000c5m6nbrc77ud9rlcedv0",
+    "v09044g40000cq65denog65jhcgk22sg",
+    "v0f044gc0000ch0h30jc77u3rqs89t00",
+    "v0f044gc0000ci5g55rc77u58d6e9evg",
+    "v0f044gc0000cidhbcbc77u2orus7psg",
+    "v0f044gc0000co9tos7og65hojegei6g",
+    "v0f044gc0000cs6inh7og65j0vm10l40",
+    "v15044gf0000cvg9l7fog65iptvclogg",
+    "v24044gl0000ctcr7kfog65sa9b0c0n0",
+    "v24044gl0000d44ar8vog65ie7v4hucg",
+    "v24044gl0000d4afq9nog65rl2dka06g",
+    "v24044gl0000d61mb07og65ot1q06t60",
+    "v26044gc0000d9urcu7og65oufpig7h0"
   ],
   "errors": {},
   "wall_seconds": {
-    "2aobor8n7xhdtvjwowwvnsbicnl5zmvi79lhciz6": 0.3,
+    "v09044g40000c5m6nbrc77ud9rlcedv0": 70.4,
+    "v09044g40000cq65denog65jhcgk22sg": 42.4,
+    "v0f044gc0000ch0h30jc77u3rqs89t00": 196.7,
+    "v0f044gc0000ci5g55rc77u58d6e9evg": 307.9,
+    "v0f044gc0000cidhbcbc77u2orus7psg": 204.2,
+    "v0f044gc0000co9tos7og65hojegei6g": 154.1,
+    "v0f044gc0000cs6inh7og65j0vm10l40": 41.3,
+    "v15044gf0000cvg9l7fog65iptvclogg": 101.4,
+    "v24044gl0000ctcr7kfog65sa9b0c0n0": 7.7,
+    "v24044gl0000d44ar8vog65ie7v4hucg": 58.2,
+    "v24044gl0000d4afq9nog65rl2dka06g": 22.8,
+    "v24044gl0000d61mb07og65ot1q06t60": 75.6,
+    "v26044gc0000d9urcu7og65oufpig7h0": 0.0,
+    "2aobor8n7xhdtvjwowwvnsbicnl5zmvi79lhciz6": 0.1,
     "2aobor8nxwrsrur35acftf9sfozp3tgkbaqq9vkw": 0.1,
     "2aobor8nxwuxrmspji3fieucoms0rfvyu17krzhi": 0.2,
     "2aoboraxgep6xbem1xry24xadkfy9uigjqqkmaza": 0.1,
@@ -32,144 +58,146 @@
     "2aoboraxjjkyywvsnubaz26tvpkm9dt8eogx2qlk": 0.1,
     "2aoboraxjjorns8zd2i5yohz5xpvm5penms9fyma": 0.1,
     "2aoboraxtrfdpn4xqc6jqvadqi9zkuyhq0uqmayq": 0.1,
-    "2aoboraxtrfdpn4xqc6jqvr10ckce2zl6nafqqmm": 0.2,
+    "2aoboraxtrfdpn4xqc6jqvr10ckce2zl6nafqqmm": 0.1,
     "2aoboraxtriftfvu8t17i7i31fhvy957pwajnfvy": 0.1,
     "2aoboraxtu7mcehlabti8rhnjirhcrkt0qskedx2": 0.1,
     "basketball_shooting_challenge_easy_medium_and_impossible_-_720p": 0.2,
     "kyrie_irving_crossing_up_the_usa_team_-_720p": 0.1,
     "snaptik.vn_7503560712019643655": 0.1
   },
-  "total_cost_usd": 0.7333,
+  "total_cost_usd": 2.1653,
   "overall": {
-    "n_gt_shots": 54,
+    "n_gt_shots": 140,
     "detection": {
-      "tp": 41,
-      "fp": 7,
-      "fn": 13,
+      "tp": 111,
+      "fp": 12,
+      "fn": 29,
       "precision": {
-        "value": 0.8542,
-        "n": 48
+        "value": 0.9024,
+        "n": 123
       },
       "recall": {
-        "value": 0.7593,
-        "n": 54
+        "value": 0.7929,
+        "n": 140
       },
       "f1": {
-        "value": 0.8039,
-        "n": 61
+        "value": 0.8441,
+        "n": 152
       }
     },
     "made_missed": {
       "accuracy": {
-        "value": 0.6341,
-        "n": 41
+        "value": 0.6545,
+        "n": 110
       },
       "accuracy_on_answered": {
-        "value": 0.6842,
-        "n": 38
+        "value": 0.6857,
+        "n": 105
       },
       "macro_f1": {
-        "value": 0.5729,
-        "n": 41
+        "value": 0.5703,
+        "n": 110
       },
       "per_class": {
         "made": {
           "precision": {
-            "value": 0.88,
-            "n": 25
+            "value": 0.7561,
+            "n": 82
           },
           "recall": {
-            "value": 0.6471,
-            "n": 34
+            "value": 0.7848,
+            "n": 79
           },
-          "gt_count": 34,
-          "predicted_count": 25
+          "gt_count": 79,
+          "predicted_count": 82
         },
         "missed": {
           "precision": {
-            "value": 0.3077,
-            "n": 13
+            "value": 0.4348,
+            "n": 23
           },
           "recall": {
-            "value": 0.5714,
-            "n": 7
+            "value": 0.3226,
+            "n": 31
           },
-          "gt_count": 7,
-          "predicted_count": 13
+          "gt_count": 31,
+          "predicted_count": 23
         }
       },
       "prediction_abstention_rate": {
-        "value": 0.0732,
-        "n": 41
+        "value": 0.0455,
+        "n": 110
       },
       "gt_uncertain_matched": {
-        "n": 0,
-        "predicted_distribution": {}
+        "n": 1,
+        "predicted_distribution": {
+          "uncertain": 1
+        }
       },
       "rule": "uncertain predictions on made/missed GT count as incorrect in `accuracy`; GT-uncertain shots are excluded"
     },
     "shooter": {
       "accuracy": {
-        "value": 0.7561,
-        "n": 41
+        "value": 0.8829,
+        "n": 111
       },
       "prediction_abstentions": 0,
       "rule": "per-video best one-to-one mapping of predicted to GT shooter ids; null predictions count as incorrect"
     },
     "timing": {
       "release_mae_seconds": {
-        "value": 0.114,
-        "n": 41
+        "value": 0.1173,
+        "n": 111
       },
       "release_bias_seconds": {
-        "value": 0.0613,
-        "n": 41
+        "value": 0.0457,
+        "n": 111
       },
       "first_ground_contact_mae_seconds": {
-        "value": 0.0768,
-        "n": 5
+        "value": 0.3208,
+        "n": 12
       },
       "gt_ground_contact_coverage": {
-        "value": 0.3333,
-        "n": 54
+        "value": 0.3429,
+        "n": 140
       },
       "release_to_ground_mae_seconds": {
         "value": null,
         "n": 0
       },
       "prediction_missing_when_gt_present": {
-        "first_ground_contact": 10,
-        "release_to_ground": 15
+        "first_ground_contact": 28,
+        "release_to_ground": 40
       },
       "rule": "MAE only over matched pairs where both GT and prediction have the value; GT ground only if status=observed"
     },
     "shooting_zone": {
       "accuracy": {
-        "value": null,
-        "n": 0
+        "value": 0.0,
+        "n": 28
       },
       "rule": "GT zone 'unknown' excluded; predicted 'unknown' counts as incorrect"
     },
     "abstention": {
       "made_missed_uncertain": {
-        "value": 0.0732,
-        "n": 41
+        "value": 0.0541,
+        "n": 111
       },
       "shooter_unknown": {
         "value": 0.0,
-        "n": 41
+        "n": 111
       },
       "zone_unknown": {
         "value": 0.0,
-        "n": 41
+        "n": 111
       },
       "release_null": {
         "value": 0.0,
-        "n": 41
+        "n": 111
       },
       "ground_not_observed": {
         "value": 1.0,
-        "n": 41
+        "n": 111
       }
     }
   },
@@ -2145,41 +2173,1748 @@
           "n": 4
         }
       }
+    },
+    "v09044g40000c5m6nbrc77ud9rlcedv0": {
+      "n_gt_shots": 5,
+      "detection": {
+        "tp": 4,
+        "fp": 1,
+        "fn": 1,
+        "precision": {
+          "value": 0.8,
+          "n": 5
+        },
+        "recall": {
+          "value": 0.8,
+          "n": 5
+        },
+        "f1": {
+          "value": 0.8,
+          "n": 6
+        }
+      },
+      "made_missed": {
+        "accuracy": {
+          "value": 0.75,
+          "n": 4
+        },
+        "accuracy_on_answered": {
+          "value": 0.75,
+          "n": 4
+        },
+        "macro_f1": {
+          "value": 0.7333,
+          "n": 4
+        },
+        "per_class": {
+          "made": {
+            "precision": {
+              "value": 0.5,
+              "n": 2
+            },
+            "recall": {
+              "value": 1.0,
+              "n": 1
+            },
+            "gt_count": 1,
+            "predicted_count": 2
+          },
+          "missed": {
+            "precision": {
+              "value": 1.0,
+              "n": 2
+            },
+            "recall": {
+              "value": 0.6667,
+              "n": 3
+            },
+            "gt_count": 3,
+            "predicted_count": 2
+          }
+        },
+        "prediction_abstention_rate": {
+          "value": 0.0,
+          "n": 4
+        },
+        "gt_uncertain_matched": {
+          "n": 0,
+          "predicted_distribution": {}
+        },
+        "rule": "uncertain predictions on made/missed GT count as incorrect in `accuracy`; GT-uncertain shots are excluded"
+      },
+      "shooter": {
+        "accuracy": {
+          "value": 0.75,
+          "n": 4
+        },
+        "prediction_abstentions": 0,
+        "rule": "per-video best one-to-one mapping of predicted to GT shooter ids; null predictions count as incorrect"
+      },
+      "timing": {
+        "release_mae_seconds": {
+          "value": 0.0962,
+          "n": 4
+        },
+        "release_bias_seconds": {
+          "value": 0.0627,
+          "n": 4
+        },
+        "first_ground_contact_mae_seconds": {
+          "value": null,
+          "n": 0
+        },
+        "gt_ground_contact_coverage": {
+          "value": 0.0,
+          "n": 5
+        },
+        "release_to_ground_mae_seconds": {
+          "value": null,
+          "n": 0
+        },
+        "prediction_missing_when_gt_present": {},
+        "rule": "MAE only over matched pairs where both GT and prediction have the value; GT ground only if status=observed"
+      },
+      "shooting_zone": {
+        "accuracy": {
+          "value": null,
+          "n": 0
+        },
+        "rule": "GT zone 'unknown' excluded; predicted 'unknown' counts as incorrect"
+      },
+      "abstention": {
+        "made_missed_uncertain": {
+          "value": 0.0,
+          "n": 4
+        },
+        "shooter_unknown": {
+          "value": 0.0,
+          "n": 4
+        },
+        "zone_unknown": {
+          "value": 0.0,
+          "n": 4
+        },
+        "release_null": {
+          "value": 0.0,
+          "n": 4
+        },
+        "ground_not_observed": {
+          "value": 1.0,
+          "n": 4
+        }
+      }
+    },
+    "v09044g40000cq65denog65jhcgk22sg": {
+      "n_gt_shots": 2,
+      "detection": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "precision": {
+          "value": 1.0,
+          "n": 2
+        },
+        "recall": {
+          "value": 1.0,
+          "n": 2
+        },
+        "f1": {
+          "value": 1.0,
+          "n": 2
+        }
+      },
+      "made_missed": {
+        "accuracy": {
+          "value": 1.0,
+          "n": 2
+        },
+        "accuracy_on_answered": {
+          "value": 1.0,
+          "n": 2
+        },
+        "macro_f1": {
+          "value": 1.0,
+          "n": 2
+        },
+        "per_class": {
+          "made": {
+            "precision": {
+              "value": 1.0,
+              "n": 2
+            },
+            "recall": {
+              "value": 1.0,
+              "n": 2
+            },
+            "gt_count": 2,
+            "predicted_count": 2
+          },
+          "missed": {
+            "precision": {
+              "value": null,
+              "n": 0
+            },
+            "recall": {
+              "value": null,
+              "n": 0
+            },
+            "gt_count": 0,
+            "predicted_count": 0
+          }
+        },
+        "prediction_abstention_rate": {
+          "value": 0.0,
+          "n": 2
+        },
+        "gt_uncertain_matched": {
+          "n": 0,
+          "predicted_distribution": {}
+        },
+        "rule": "uncertain predictions on made/missed GT count as incorrect in `accuracy`; GT-uncertain shots are excluded"
+      },
+      "shooter": {
+        "accuracy": {
+          "value": 1.0,
+          "n": 2
+        },
+        "prediction_abstentions": 0,
+        "rule": "per-video best one-to-one mapping of predicted to GT shooter ids; null predictions count as incorrect"
+      },
+      "timing": {
+        "release_mae_seconds": {
+          "value": 0.1245,
+          "n": 2
+        },
+        "release_bias_seconds": {
+          "value": 0.1245,
+          "n": 2
+        },
+        "first_ground_contact_mae_seconds": {
+          "value": null,
+          "n": 0
+        },
+        "gt_ground_contact_coverage": {
+          "value": 0.0,
+          "n": 2
+        },
+        "release_to_ground_mae_seconds": {
+          "value": null,
+          "n": 0
+        },
+        "prediction_missing_when_gt_present": {},
+        "rule": "MAE only over matched pairs where both GT and prediction have the value; GT ground only if status=observed"
+      },
+      "shooting_zone": {
+        "accuracy": {
+          "value": null,
+          "n": 0
+        },
+        "rule": "GT zone 'unknown' excluded; predicted 'unknown' counts as incorrect"
+      },
+      "abstention": {
+        "made_missed_uncertain": {
+          "value": 0.0,
+          "n": 2
+        },
+        "shooter_unknown": {
+          "value": 0.0,
+          "n": 2
+        },
+        "zone_unknown": {
+          "value": 0.0,
+          "n": 2
+        },
+        "release_null": {
+          "value": 0.0,
+          "n": 2
+        },
+        "ground_not_observed": {
+          "value": 1.0,
+          "n": 2
+        }
+      }
+    },
+    "v0f044gc0000ch0h30jc77u3rqs89t00": {
+      "n_gt_shots": 25,
+      "detection": {
+        "tp": 19,
+        "fp": 0,
+        "fn": 6,
+        "precision": {
+          "value": 1.0,
+          "n": 19
+        },
+        "recall": {
+          "value": 0.76,
+          "n": 25
+        },
+        "f1": {
+          "value": 0.8636,
+          "n": 25
+        }
+      },
+      "made_missed": {
+        "accuracy": {
+          "value": 0.6316,
+          "n": 19
+        },
+        "accuracy_on_answered": {
+          "value": 0.6316,
+          "n": 19
+        },
+        "macro_f1": {
+          "value": 0.4905,
+          "n": 19
+        },
+        "per_class": {
+          "made": {
+            "precision": {
+              "value": 0.6471,
+              "n": 17
+            },
+            "recall": {
+              "value": 0.9167,
+              "n": 12
+            },
+            "gt_count": 12,
+            "predicted_count": 17
+          },
+          "missed": {
+            "precision": {
+              "value": 0.5,
+              "n": 2
+            },
+            "recall": {
+              "value": 0.1429,
+              "n": 7
+            },
+            "gt_count": 7,
+            "predicted_count": 2
+          }
+        },
+        "prediction_abstention_rate": {
+          "value": 0.0,
+          "n": 19
+        },
+        "gt_uncertain_matched": {
+          "n": 0,
+          "predicted_distribution": {}
+        },
+        "rule": "uncertain predictions on made/missed GT count as incorrect in `accuracy`; GT-uncertain shots are excluded"
+      },
+      "shooter": {
+        "accuracy": {
+          "value": 1.0,
+          "n": 19
+        },
+        "prediction_abstentions": 0,
+        "rule": "per-video best one-to-one mapping of predicted to GT shooter ids; null predictions count as incorrect"
+      },
+      "timing": {
+        "release_mae_seconds": {
+          "value": 0.1229,
+          "n": 19
+        },
+        "release_bias_seconds": {
+          "value": 0.0791,
+          "n": 19
+        },
+        "first_ground_contact_mae_seconds": {
+          "value": 0.6997,
+          "n": 4
+        },
+        "gt_ground_contact_coverage": {
+          "value": 0.36,
+          "n": 25
+        },
+        "release_to_ground_mae_seconds": {
+          "value": null,
+          "n": 0
+        },
+        "prediction_missing_when_gt_present": {
+          "release_to_ground": 8,
+          "first_ground_contact": 4
+        },
+        "rule": "MAE only over matched pairs where both GT and prediction have the value; GT ground only if status=observed"
+      },
+      "shooting_zone": {
+        "accuracy": {
+          "value": null,
+          "n": 0
+        },
+        "rule": "GT zone 'unknown' excluded; predicted 'unknown' counts as incorrect"
+      },
+      "abstention": {
+        "made_missed_uncertain": {
+          "value": 0.0,
+          "n": 19
+        },
+        "shooter_unknown": {
+          "value": 0.0,
+          "n": 19
+        },
+        "zone_unknown": {
+          "value": 0.0,
+          "n": 19
+        },
+        "release_null": {
+          "value": 0.0,
+          "n": 19
+        },
+        "ground_not_observed": {
+          "value": 1.0,
+          "n": 19
+        }
+      }
+    },
+    "v0f044gc0000ci5g55rc77u58d6e9evg": {
+      "n_gt_shots": 24,
+      "detection": {
+        "tp": 21,
+        "fp": 0,
+        "fn": 3,
+        "precision": {
+          "value": 1.0,
+          "n": 21
+        },
+        "recall": {
+          "value": 0.875,
+          "n": 24
+        },
+        "f1": {
+          "value": 0.9333,
+          "n": 24
+        }
+      },
+      "made_missed": {
+        "accuracy": {
+          "value": 0.6667,
+          "n": 21
+        },
+        "accuracy_on_answered": {
+          "value": 0.7,
+          "n": 20
+        },
+        "macro_f1": {
+          "value": 0.6293,
+          "n": 21
+        },
+        "per_class": {
+          "made": {
+            "precision": {
+              "value": 0.6875,
+              "n": 16
+            },
+            "recall": {
+              "value": 0.8462,
+              "n": 13
+            },
+            "gt_count": 13,
+            "predicted_count": 16
+          },
+          "missed": {
+            "precision": {
+              "value": 0.75,
+              "n": 4
+            },
+            "recall": {
+              "value": 0.375,
+              "n": 8
+            },
+            "gt_count": 8,
+            "predicted_count": 4
+          }
+        },
+        "prediction_abstention_rate": {
+          "value": 0.0476,
+          "n": 21
+        },
+        "gt_uncertain_matched": {
+          "n": 0,
+          "predicted_distribution": {}
+        },
+        "rule": "uncertain predictions on made/missed GT count as incorrect in `accuracy`; GT-uncertain shots are excluded"
+      },
+      "shooter": {
+        "accuracy": {
+          "value": 1.0,
+          "n": 21
+        },
+        "prediction_abstentions": 0,
+        "rule": "per-video best one-to-one mapping of predicted to GT shooter ids; null predictions count as incorrect"
+      },
+      "timing": {
+        "release_mae_seconds": {
+          "value": 0.1112,
+          "n": 21
+        },
+        "release_bias_seconds": {
+          "value": -0.0031,
+          "n": 21
+        },
+        "first_ground_contact_mae_seconds": {
+          "value": null,
+          "n": 0
+        },
+        "gt_ground_contact_coverage": {
+          "value": 0.25,
+          "n": 24
+        },
+        "release_to_ground_mae_seconds": {
+          "value": null,
+          "n": 0
+        },
+        "prediction_missing_when_gt_present": {
+          "first_ground_contact": 6,
+          "release_to_ground": 6
+        },
+        "rule": "MAE only over matched pairs where both GT and prediction have the value; GT ground only if status=observed"
+      },
+      "shooting_zone": {
+        "accuracy": {
+          "value": 0.0,
+          "n": 21
+        },
+        "rule": "GT zone 'unknown' excluded; predicted 'unknown' counts as incorrect"
+      },
+      "abstention": {
+        "made_missed_uncertain": {
+          "value": 0.0476,
+          "n": 21
+        },
+        "shooter_unknown": {
+          "value": 0.0,
+          "n": 21
+        },
+        "zone_unknown": {
+          "value": 0.0,
+          "n": 21
+        },
+        "release_null": {
+          "value": 0.0,
+          "n": 21
+        },
+        "ground_not_observed": {
+          "value": 1.0,
+          "n": 21
+        }
+      }
+    },
+    "v0f044gc0000cidhbcbc77u2orus7psg": {
+      "n_gt_shots": 10,
+      "detection": {
+        "tp": 8,
+        "fp": 2,
+        "fn": 2,
+        "precision": {
+          "value": 0.8,
+          "n": 10
+        },
+        "recall": {
+          "value": 0.8,
+          "n": 10
+        },
+        "f1": {
+          "value": 0.8,
+          "n": 12
+        }
+      },
+      "made_missed": {
+        "accuracy": {
+          "value": 0.375,
+          "n": 8
+        },
+        "accuracy_on_answered": {
+          "value": 0.375,
+          "n": 8
+        },
+        "macro_f1": {
+          "value": 0.2727,
+          "n": 8
+        },
+        "per_class": {
+          "made": {
+            "precision": {
+              "value": 0.5,
+              "n": 6
+            },
+            "recall": {
+              "value": 0.6,
+              "n": 5
+            },
+            "gt_count": 5,
+            "predicted_count": 6
+          },
+          "missed": {
+            "precision": {
+              "value": 0.0,
+              "n": 2
+            },
+            "recall": {
+              "value": 0.0,
+              "n": 3
+            },
+            "gt_count": 3,
+            "predicted_count": 2
+          }
+        },
+        "prediction_abstention_rate": {
+          "value": 0.0,
+          "n": 8
+        },
+        "gt_uncertain_matched": {
+          "n": 0,
+          "predicted_distribution": {}
+        },
+        "rule": "uncertain predictions on made/missed GT count as incorrect in `accuracy`; GT-uncertain shots are excluded"
+      },
+      "shooter": {
+        "accuracy": {
+          "value": 1.0,
+          "n": 8
+        },
+        "prediction_abstentions": 0,
+        "rule": "per-video best one-to-one mapping of predicted to GT shooter ids; null predictions count as incorrect"
+      },
+      "timing": {
+        "release_mae_seconds": {
+          "value": 0.127,
+          "n": 8
+        },
+        "release_bias_seconds": {
+          "value": -0.048,
+          "n": 8
+        },
+        "first_ground_contact_mae_seconds": {
+          "value": 0.5,
+          "n": 1
+        },
+        "gt_ground_contact_coverage": {
+          "value": 0.8,
+          "n": 10
+        },
+        "release_to_ground_mae_seconds": {
+          "value": null,
+          "n": 0
+        },
+        "prediction_missing_when_gt_present": {
+          "first_ground_contact": 5,
+          "release_to_ground": 6
+        },
+        "rule": "MAE only over matched pairs where both GT and prediction have the value; GT ground only if status=observed"
+      },
+      "shooting_zone": {
+        "accuracy": {
+          "value": null,
+          "n": 0
+        },
+        "rule": "GT zone 'unknown' excluded; predicted 'unknown' counts as incorrect"
+      },
+      "abstention": {
+        "made_missed_uncertain": {
+          "value": 0.0,
+          "n": 8
+        },
+        "shooter_unknown": {
+          "value": 0.0,
+          "n": 8
+        },
+        "zone_unknown": {
+          "value": 0.0,
+          "n": 8
+        },
+        "release_null": {
+          "value": 0.0,
+          "n": 8
+        },
+        "ground_not_observed": {
+          "value": 1.0,
+          "n": 8
+        }
+      }
+    },
+    "v0f044gc0000co9tos7og65hojegei6g": {
+      "n_gt_shots": 7,
+      "detection": {
+        "tp": 5,
+        "fp": 1,
+        "fn": 2,
+        "precision": {
+          "value": 0.8333,
+          "n": 6
+        },
+        "recall": {
+          "value": 0.7143,
+          "n": 7
+        },
+        "f1": {
+          "value": 0.7692,
+          "n": 8
+        }
+      },
+      "made_missed": {
+        "accuracy": {
+          "value": 1.0,
+          "n": 4
+        },
+        "accuracy_on_answered": {
+          "value": 1.0,
+          "n": 4
+        },
+        "macro_f1": {
+          "value": 1.0,
+          "n": 4
+        },
+        "per_class": {
+          "made": {
+            "precision": {
+              "value": 1.0,
+              "n": 4
+            },
+            "recall": {
+              "value": 1.0,
+              "n": 4
+            },
+            "gt_count": 4,
+            "predicted_count": 4
+          },
+          "missed": {
+            "precision": {
+              "value": null,
+              "n": 0
+            },
+            "recall": {
+              "value": null,
+              "n": 0
+            },
+            "gt_count": 0,
+            "predicted_count": 0
+          }
+        },
+        "prediction_abstention_rate": {
+          "value": 0.0,
+          "n": 4
+        },
+        "gt_uncertain_matched": {
+          "n": 1,
+          "predicted_distribution": {
+            "uncertain": 1
+          }
+        },
+        "rule": "uncertain predictions on made/missed GT count as incorrect in `accuracy`; GT-uncertain shots are excluded"
+      },
+      "shooter": {
+        "accuracy": {
+          "value": 0.6,
+          "n": 5
+        },
+        "prediction_abstentions": 0,
+        "rule": "per-video best one-to-one mapping of predicted to GT shooter ids; null predictions count as incorrect"
+      },
+      "timing": {
+        "release_mae_seconds": {
+          "value": 0.2268,
+          "n": 5
+        },
+        "release_bias_seconds": {
+          "value": 0.2004,
+          "n": 5
+        },
+        "first_ground_contact_mae_seconds": {
+          "value": 0.166,
+          "n": 1
+        },
+        "gt_ground_contact_coverage": {
+          "value": 0.2857,
+          "n": 7
+        },
+        "release_to_ground_mae_seconds": {
+          "value": null,
+          "n": 0
+        },
+        "prediction_missing_when_gt_present": {
+          "release_to_ground": 2,
+          "first_ground_contact": 1
+        },
+        "rule": "MAE only over matched pairs where both GT and prediction have the value; GT ground only if status=observed"
+      },
+      "shooting_zone": {
+        "accuracy": {
+          "value": null,
+          "n": 0
+        },
+        "rule": "GT zone 'unknown' excluded; predicted 'unknown' counts as incorrect"
+      },
+      "abstention": {
+        "made_missed_uncertain": {
+          "value": 0.2,
+          "n": 5
+        },
+        "shooter_unknown": {
+          "value": 0.0,
+          "n": 5
+        },
+        "zone_unknown": {
+          "value": 0.0,
+          "n": 5
+        },
+        "release_null": {
+          "value": 0.0,
+          "n": 5
+        },
+        "ground_not_observed": {
+          "value": 1.0,
+          "n": 5
+        }
+      }
+    },
+    "v0f044gc0000cs6inh7og65j0vm10l40": {
+      "n_gt_shots": 0,
+      "detection": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "precision": {
+          "value": null,
+          "n": 0
+        },
+        "recall": {
+          "value": null,
+          "n": 0
+        },
+        "f1": {
+          "value": null,
+          "n": 0
+        }
+      },
+      "made_missed": {
+        "accuracy": {
+          "value": null,
+          "n": 0
+        },
+        "accuracy_on_answered": {
+          "value": null,
+          "n": 0
+        },
+        "macro_f1": {
+          "value": null,
+          "n": 0
+        },
+        "per_class": {
+          "made": {
+            "precision": {
+              "value": null,
+              "n": 0
+            },
+            "recall": {
+              "value": null,
+              "n": 0
+            },
+            "gt_count": 0,
+            "predicted_count": 0
+          },
+          "missed": {
+            "precision": {
+              "value": null,
+              "n": 0
+            },
+            "recall": {
+              "value": null,
+              "n": 0
+            },
+            "gt_count": 0,
+            "predicted_count": 0
+          }
+        },
+        "prediction_abstention_rate": {
+          "value": null,
+          "n": 0
+        },
+        "gt_uncertain_matched": {
+          "n": 0,
+          "predicted_distribution": {}
+        },
+        "rule": "uncertain predictions on made/missed GT count as incorrect in `accuracy`; GT-uncertain shots are excluded"
+      },
+      "shooter": {
+        "accuracy": {
+          "value": null,
+          "n": 0
+        },
+        "prediction_abstentions": 0,
+        "rule": "per-video best one-to-one mapping of predicted to GT shooter ids; null predictions count as incorrect"
+      },
+      "timing": {
+        "release_mae_seconds": {
+          "value": null,
+          "n": 0
+        },
+        "release_bias_seconds": {
+          "value": null,
+          "n": 0
+        },
+        "first_ground_contact_mae_seconds": {
+          "value": null,
+          "n": 0
+        },
+        "gt_ground_contact_coverage": {
+          "value": null,
+          "n": 0
+        },
+        "release_to_ground_mae_seconds": {
+          "value": null,
+          "n": 0
+        },
+        "prediction_missing_when_gt_present": {},
+        "rule": "MAE only over matched pairs where both GT and prediction have the value; GT ground only if status=observed"
+      },
+      "shooting_zone": {
+        "accuracy": {
+          "value": null,
+          "n": 0
+        },
+        "rule": "GT zone 'unknown' excluded; predicted 'unknown' counts as incorrect"
+      },
+      "abstention": {
+        "made_missed_uncertain": {
+          "value": null,
+          "n": 0
+        },
+        "shooter_unknown": {
+          "value": null,
+          "n": 0
+        },
+        "zone_unknown": {
+          "value": null,
+          "n": 0
+        },
+        "release_null": {
+          "value": null,
+          "n": 0
+        },
+        "ground_not_observed": {
+          "value": null,
+          "n": 0
+        }
+      }
+    },
+    "v15044gf0000cvg9l7fog65iptvclogg": {
+      "n_gt_shots": 7,
+      "detection": {
+        "tp": 7,
+        "fp": 1,
+        "fn": 0,
+        "precision": {
+          "value": 0.875,
+          "n": 8
+        },
+        "recall": {
+          "value": 1.0,
+          "n": 7
+        },
+        "f1": {
+          "value": 0.9333,
+          "n": 8
+        }
+      },
+      "made_missed": {
+        "accuracy": {
+          "value": 0.5714,
+          "n": 7
+        },
+        "accuracy_on_answered": {
+          "value": 0.6667,
+          "n": 6
+        },
+        "macro_f1": {
+          "value": 0.4,
+          "n": 7
+        },
+        "per_class": {
+          "made": {
+            "precision": {
+              "value": 0.6667,
+              "n": 6
+            },
+            "recall": {
+              "value": 1.0,
+              "n": 4
+            },
+            "gt_count": 4,
+            "predicted_count": 6
+          },
+          "missed": {
+            "precision": {
+              "value": null,
+              "n": 0
+            },
+            "recall": {
+              "value": 0.0,
+              "n": 3
+            },
+            "gt_count": 3,
+            "predicted_count": 0
+          }
+        },
+        "prediction_abstention_rate": {
+          "value": 0.1429,
+          "n": 7
+        },
+        "gt_uncertain_matched": {
+          "n": 0,
+          "predicted_distribution": {}
+        },
+        "rule": "uncertain predictions on made/missed GT count as incorrect in `accuracy`; GT-uncertain shots are excluded"
+      },
+      "shooter": {
+        "accuracy": {
+          "value": 1.0,
+          "n": 7
+        },
+        "prediction_abstentions": 0,
+        "rule": "per-video best one-to-one mapping of predicted to GT shooter ids; null predictions count as incorrect"
+      },
+      "timing": {
+        "release_mae_seconds": {
+          "value": 0.0733,
+          "n": 7
+        },
+        "release_bias_seconds": {
+          "value": 0.0361,
+          "n": 7
+        },
+        "first_ground_contact_mae_seconds": {
+          "value": null,
+          "n": 0
+        },
+        "gt_ground_contact_coverage": {
+          "value": 0.0,
+          "n": 7
+        },
+        "release_to_ground_mae_seconds": {
+          "value": null,
+          "n": 0
+        },
+        "prediction_missing_when_gt_present": {},
+        "rule": "MAE only over matched pairs where both GT and prediction have the value; GT ground only if status=observed"
+      },
+      "shooting_zone": {
+        "accuracy": {
+          "value": 0.0,
+          "n": 7
+        },
+        "rule": "GT zone 'unknown' excluded; predicted 'unknown' counts as incorrect"
+      },
+      "abstention": {
+        "made_missed_uncertain": {
+          "value": 0.1429,
+          "n": 7
+        },
+        "shooter_unknown": {
+          "value": 0.0,
+          "n": 7
+        },
+        "zone_unknown": {
+          "value": 0.0,
+          "n": 7
+        },
+        "release_null": {
+          "value": 0.0,
+          "n": 7
+        },
+        "ground_not_observed": {
+          "value": 1.0,
+          "n": 7
+        }
+      }
+    },
+    "v24044gl0000ctcr7kfog65sa9b0c0n0": {
+      "n_gt_shots": 2,
+      "detection": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 2,
+        "precision": {
+          "value": null,
+          "n": 0
+        },
+        "recall": {
+          "value": 0.0,
+          "n": 2
+        },
+        "f1": {
+          "value": 0.0,
+          "n": 2
+        }
+      },
+      "made_missed": {
+        "accuracy": {
+          "value": null,
+          "n": 0
+        },
+        "accuracy_on_answered": {
+          "value": null,
+          "n": 0
+        },
+        "macro_f1": {
+          "value": null,
+          "n": 0
+        },
+        "per_class": {
+          "made": {
+            "precision": {
+              "value": null,
+              "n": 0
+            },
+            "recall": {
+              "value": null,
+              "n": 0
+            },
+            "gt_count": 0,
+            "predicted_count": 0
+          },
+          "missed": {
+            "precision": {
+              "value": null,
+              "n": 0
+            },
+            "recall": {
+              "value": null,
+              "n": 0
+            },
+            "gt_count": 0,
+            "predicted_count": 0
+          }
+        },
+        "prediction_abstention_rate": {
+          "value": null,
+          "n": 0
+        },
+        "gt_uncertain_matched": {
+          "n": 0,
+          "predicted_distribution": {}
+        },
+        "rule": "uncertain predictions on made/missed GT count as incorrect in `accuracy`; GT-uncertain shots are excluded"
+      },
+      "shooter": {
+        "accuracy": {
+          "value": null,
+          "n": 0
+        },
+        "prediction_abstentions": 0,
+        "rule": "per-video best one-to-one mapping of predicted to GT shooter ids; null predictions count as incorrect"
+      },
+      "timing": {
+        "release_mae_seconds": {
+          "value": null,
+          "n": 0
+        },
+        "release_bias_seconds": {
+          "value": null,
+          "n": 0
+        },
+        "first_ground_contact_mae_seconds": {
+          "value": null,
+          "n": 0
+        },
+        "gt_ground_contact_coverage": {
+          "value": 1.0,
+          "n": 2
+        },
+        "release_to_ground_mae_seconds": {
+          "value": null,
+          "n": 0
+        },
+        "prediction_missing_when_gt_present": {},
+        "rule": "MAE only over matched pairs where both GT and prediction have the value; GT ground only if status=observed"
+      },
+      "shooting_zone": {
+        "accuracy": {
+          "value": null,
+          "n": 0
+        },
+        "rule": "GT zone 'unknown' excluded; predicted 'unknown' counts as incorrect"
+      },
+      "abstention": {
+        "made_missed_uncertain": {
+          "value": null,
+          "n": 0
+        },
+        "shooter_unknown": {
+          "value": null,
+          "n": 0
+        },
+        "zone_unknown": {
+          "value": null,
+          "n": 0
+        },
+        "release_null": {
+          "value": null,
+          "n": 0
+        },
+        "ground_not_observed": {
+          "value": null,
+          "n": 0
+        }
+      }
+    },
+    "v24044gl0000d44ar8vog65ie7v4hucg": {
+      "n_gt_shots": 0,
+      "detection": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "precision": {
+          "value": null,
+          "n": 0
+        },
+        "recall": {
+          "value": null,
+          "n": 0
+        },
+        "f1": {
+          "value": null,
+          "n": 0
+        }
+      },
+      "made_missed": {
+        "accuracy": {
+          "value": null,
+          "n": 0
+        },
+        "accuracy_on_answered": {
+          "value": null,
+          "n": 0
+        },
+        "macro_f1": {
+          "value": null,
+          "n": 0
+        },
+        "per_class": {
+          "made": {
+            "precision": {
+              "value": null,
+              "n": 0
+            },
+            "recall": {
+              "value": null,
+              "n": 0
+            },
+            "gt_count": 0,
+            "predicted_count": 0
+          },
+          "missed": {
+            "precision": {
+              "value": null,
+              "n": 0
+            },
+            "recall": {
+              "value": null,
+              "n": 0
+            },
+            "gt_count": 0,
+            "predicted_count": 0
+          }
+        },
+        "prediction_abstention_rate": {
+          "value": null,
+          "n": 0
+        },
+        "gt_uncertain_matched": {
+          "n": 0,
+          "predicted_distribution": {}
+        },
+        "rule": "uncertain predictions on made/missed GT count as incorrect in `accuracy`; GT-uncertain shots are excluded"
+      },
+      "shooter": {
+        "accuracy": {
+          "value": null,
+          "n": 0
+        },
+        "prediction_abstentions": 0,
+        "rule": "per-video best one-to-one mapping of predicted to GT shooter ids; null predictions count as incorrect"
+      },
+      "timing": {
+        "release_mae_seconds": {
+          "value": null,
+          "n": 0
+        },
+        "release_bias_seconds": {
+          "value": null,
+          "n": 0
+        },
+        "first_ground_contact_mae_seconds": {
+          "value": null,
+          "n": 0
+        },
+        "gt_ground_contact_coverage": {
+          "value": null,
+          "n": 0
+        },
+        "release_to_ground_mae_seconds": {
+          "value": null,
+          "n": 0
+        },
+        "prediction_missing_when_gt_present": {},
+        "rule": "MAE only over matched pairs where both GT and prediction have the value; GT ground only if status=observed"
+      },
+      "shooting_zone": {
+        "accuracy": {
+          "value": null,
+          "n": 0
+        },
+        "rule": "GT zone 'unknown' excluded; predicted 'unknown' counts as incorrect"
+      },
+      "abstention": {
+        "made_missed_uncertain": {
+          "value": null,
+          "n": 0
+        },
+        "shooter_unknown": {
+          "value": null,
+          "n": 0
+        },
+        "zone_unknown": {
+          "value": null,
+          "n": 0
+        },
+        "release_null": {
+          "value": null,
+          "n": 0
+        },
+        "ground_not_observed": {
+          "value": null,
+          "n": 0
+        }
+      }
+    },
+    "v24044gl0000d4afq9nog65rl2dka06g": {
+      "n_gt_shots": 0,
+      "detection": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "precision": {
+          "value": null,
+          "n": 0
+        },
+        "recall": {
+          "value": null,
+          "n": 0
+        },
+        "f1": {
+          "value": null,
+          "n": 0
+        }
+      },
+      "made_missed": {
+        "accuracy": {
+          "value": null,
+          "n": 0
+        },
+        "accuracy_on_answered": {
+          "value": null,
+          "n": 0
+        },
+        "macro_f1": {
+          "value": null,
+          "n": 0
+        },
+        "per_class": {
+          "made": {
+            "precision": {
+              "value": null,
+              "n": 0
+            },
+            "recall": {
+              "value": null,
+              "n": 0
+            },
+            "gt_count": 0,
+            "predicted_count": 0
+          },
+          "missed": {
+            "precision": {
+              "value": null,
+              "n": 0
+            },
+            "recall": {
+              "value": null,
+              "n": 0
+            },
+            "gt_count": 0,
+            "predicted_count": 0
+          }
+        },
+        "prediction_abstention_rate": {
+          "value": null,
+          "n": 0
+        },
+        "gt_uncertain_matched": {
+          "n": 0,
+          "predicted_distribution": {}
+        },
+        "rule": "uncertain predictions on made/missed GT count as incorrect in `accuracy`; GT-uncertain shots are excluded"
+      },
+      "shooter": {
+        "accuracy": {
+          "value": null,
+          "n": 0
+        },
+        "prediction_abstentions": 0,
+        "rule": "per-video best one-to-one mapping of predicted to GT shooter ids; null predictions count as incorrect"
+      },
+      "timing": {
+        "release_mae_seconds": {
+          "value": null,
+          "n": 0
+        },
+        "release_bias_seconds": {
+          "value": null,
+          "n": 0
+        },
+        "first_ground_contact_mae_seconds": {
+          "value": null,
+          "n": 0
+        },
+        "gt_ground_contact_coverage": {
+          "value": null,
+          "n": 0
+        },
+        "release_to_ground_mae_seconds": {
+          "value": null,
+          "n": 0
+        },
+        "prediction_missing_when_gt_present": {},
+        "rule": "MAE only over matched pairs where both GT and prediction have the value; GT ground only if status=observed"
+      },
+      "shooting_zone": {
+        "accuracy": {
+          "value": null,
+          "n": 0
+        },
+        "rule": "GT zone 'unknown' excluded; predicted 'unknown' counts as incorrect"
+      },
+      "abstention": {
+        "made_missed_uncertain": {
+          "value": null,
+          "n": 0
+        },
+        "shooter_unknown": {
+          "value": null,
+          "n": 0
+        },
+        "zone_unknown": {
+          "value": null,
+          "n": 0
+        },
+        "release_null": {
+          "value": null,
+          "n": 0
+        },
+        "ground_not_observed": {
+          "value": null,
+          "n": 0
+        }
+      }
+    },
+    "v24044gl0000d61mb07og65ot1q06t60": {
+      "n_gt_shots": 4,
+      "detection": {
+        "tp": 4,
+        "fp": 0,
+        "fn": 0,
+        "precision": {
+          "value": 1.0,
+          "n": 4
+        },
+        "recall": {
+          "value": 1.0,
+          "n": 4
+        },
+        "f1": {
+          "value": 1.0,
+          "n": 4
+        }
+      },
+      "made_missed": {
+        "accuracy": {
+          "value": 1.0,
+          "n": 4
+        },
+        "accuracy_on_answered": {
+          "value": 1.0,
+          "n": 4
+        },
+        "macro_f1": {
+          "value": 1.0,
+          "n": 4
+        },
+        "per_class": {
+          "made": {
+            "precision": {
+              "value": 1.0,
+              "n": 4
+            },
+            "recall": {
+              "value": 1.0,
+              "n": 4
+            },
+            "gt_count": 4,
+            "predicted_count": 4
+          },
+          "missed": {
+            "precision": {
+              "value": null,
+              "n": 0
+            },
+            "recall": {
+              "value": null,
+              "n": 0
+            },
+            "gt_count": 0,
+            "predicted_count": 0
+          }
+        },
+        "prediction_abstention_rate": {
+          "value": 0.0,
+          "n": 4
+        },
+        "gt_uncertain_matched": {
+          "n": 0,
+          "predicted_distribution": {}
+        },
+        "rule": "uncertain predictions on made/missed GT count as incorrect in `accuracy`; GT-uncertain shots are excluded"
+      },
+      "shooter": {
+        "accuracy": {
+          "value": 1.0,
+          "n": 4
+        },
+        "prediction_abstentions": 0,
+        "rule": "per-video best one-to-one mapping of predicted to GT shooter ids; null predictions count as incorrect"
+      },
+      "timing": {
+        "release_mae_seconds": {
+          "value": 0.0955,
+          "n": 4
+        },
+        "release_bias_seconds": {
+          "value": -0.0625,
+          "n": 4
+        },
+        "first_ground_contact_mae_seconds": {
+          "value": 0.0,
+          "n": 1
+        },
+        "gt_ground_contact_coverage": {
+          "value": 0.75,
+          "n": 4
+        },
+        "release_to_ground_mae_seconds": {
+          "value": null,
+          "n": 0
+        },
+        "prediction_missing_when_gt_present": {
+          "first_ground_contact": 2,
+          "release_to_ground": 3
+        },
+        "rule": "MAE only over matched pairs where both GT and prediction have the value; GT ground only if status=observed"
+      },
+      "shooting_zone": {
+        "accuracy": {
+          "value": null,
+          "n": 0
+        },
+        "rule": "GT zone 'unknown' excluded; predicted 'unknown' counts as incorrect"
+      },
+      "abstention": {
+        "made_missed_uncertain": {
+          "value": 0.0,
+          "n": 4
+        },
+        "shooter_unknown": {
+          "value": 0.0,
+          "n": 4
+        },
+        "zone_unknown": {
+          "value": 0.0,
+          "n": 4
+        },
+        "release_null": {
+          "value": 0.0,
+          "n": 4
+        },
+        "ground_not_observed": {
+          "value": 1.0,
+          "n": 4
+        }
+      }
+    },
+    "v26044gc0000d9urcu7og65oufpig7h0": {
+      "n_gt_shots": 0,
+      "detection": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "precision": {
+          "value": null,
+          "n": 0
+        },
+        "recall": {
+          "value": null,
+          "n": 0
+        },
+        "f1": {
+          "value": null,
+          "n": 0
+        }
+      },
+      "made_missed": {
+        "accuracy": {
+          "value": null,
+          "n": 0
+        },
+        "accuracy_on_answered": {
+          "value": null,
+          "n": 0
+        },
+        "macro_f1": {
+          "value": null,
+          "n": 0
+        },
+        "per_class": {
+          "made": {
+            "precision": {
+              "value": null,
+              "n": 0
+            },
+            "recall": {
+              "value": null,
+              "n": 0
+            },
+            "gt_count": 0,
+            "predicted_count": 0
+          },
+          "missed": {
+            "precision": {
+              "value": null,
+              "n": 0
+            },
+            "recall": {
+              "value": null,
+              "n": 0
+            },
+            "gt_count": 0,
+            "predicted_count": 0
+          }
+        },
+        "prediction_abstention_rate": {
+          "value": null,
+          "n": 0
+        },
+        "gt_uncertain_matched": {
+          "n": 0,
+          "predicted_distribution": {}
+        },
+        "rule": "uncertain predictions on made/missed GT count as incorrect in `accuracy`; GT-uncertain shots are excluded"
+      },
+      "shooter": {
+        "accuracy": {
+          "value": null,
+          "n": 0
+        },
+        "prediction_abstentions": 0,
+        "rule": "per-video best one-to-one mapping of predicted to GT shooter ids; null predictions count as incorrect"
+      },
+      "timing": {
+        "release_mae_seconds": {
+          "value": null,
+          "n": 0
+        },
+        "release_bias_seconds": {
+          "value": null,
+          "n": 0
+        },
+        "first_ground_contact_mae_seconds": {
+          "value": null,
+          "n": 0
+        },
+        "gt_ground_contact_coverage": {
+          "value": null,
+          "n": 0
+        },
+        "release_to_ground_mae_seconds": {
+          "value": null,
+          "n": 0
+        },
+        "prediction_missing_when_gt_present": {},
+        "rule": "MAE only over matched pairs where both GT and prediction have the value; GT ground only if status=observed"
+      },
+      "shooting_zone": {
+        "accuracy": {
+          "value": null,
+          "n": 0
+        },
+        "rule": "GT zone 'unknown' excluded; predicted 'unknown' counts as incorrect"
+      },
+      "abstention": {
+        "made_missed_uncertain": {
+          "value": null,
+          "n": 0
+        },
+        "shooter_unknown": {
+          "value": null,
+          "n": 0
+        },
+        "zone_unknown": {
+          "value": null,
+          "n": 0
+        },
+        "release_null": {
+          "value": null,
+          "n": 0
+        },
+        "ground_not_observed": {
+          "value": null,
+          "n": 0
+        }
+      }
     }
   },
   "sport_identification": {
     "accuracy": {
       "value": 1.0,
-      "n": 15
+      "n": 28
     },
     "confusions": {},
     "rule": "per video, GT sport vs predicted `sport` (prompt v1.3+ only)"
   },
   "per_person_summary": {
-    "n_persons": 32,
+    "n_persons": 54,
     "made_count_mae": {
-      "value": 0.9688,
-      "n": 32
-    },
-    "attempt_count_mae": {
-      "value": 0.9688,
-      "n": 32
-    },
-    "made_count_exact": {
-      "value": 0.3438,
-      "n": 32
-    },
-    "person_recall": {
-      "value": 0.7593,
+      "value": 0.8333,
       "n": 54
     },
+    "attempt_count_mae": {
+      "value": 0.9259,
+      "n": 54
+    },
+    "made_count_exact": {
+      "value": 0.4444,
+      "n": 54
+    },
+    "person_recall": {
+      "value": 0.7986,
+      "n": 139
+    },
     "person_outcome_accuracy": {
-      "value": 0.6341,
-      "n": 41
+      "value": 0.6545,
+      "n": 110
     },
     "winner_accuracy": {
-      "value": 1.0,
-      "n": 1
+      "value": 0.75,
+      "n": 4
     },
     "rule": "persons = GT shooter ids per video; model attempts attributed via best one-to-one id mapping; winner = person(s) with most made attempts (ties kept as a set), only in head-to-head videos (>= 2 people with >= 2 attempts each)"
   }

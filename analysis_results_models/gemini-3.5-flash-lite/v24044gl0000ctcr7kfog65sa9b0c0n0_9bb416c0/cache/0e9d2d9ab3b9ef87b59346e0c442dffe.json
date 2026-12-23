@@ -1,0 +1,87 @@
+{
+  "prediction_record": {
+    "status": "ok",
+    "prediction": {
+      "video_summary": "[0-15s] Two basketball players in an indoor gym perform coordinated shooting drills toward the hoop.",
+      "sport": "basketball",
+      "attempt_count": 0,
+      "shots": []
+    },
+    "schema_errors": [],
+    "raw_text": null,
+    "request_id": "JJ4ra6KHCLX3rfcP-eGxmQ0",
+    "request_ids": [
+      "JJ4ra6KHCLX3rfcP-eGxmQ0"
+    ],
+    "merge": {
+      "dropped_outside_core": 0,
+      "dropped_duplicates": 0
+    },
+    "model_version": "gemini-3.5-flash-lite",
+    "finish_reason": "STOP"
+  },
+  "usage_record": {
+    "status": "ok",
+    "model_version": "gemini-3.5-flash-lite",
+    "requests": 1,
+    "requests_completed": 1,
+    "request_ids": [
+      "JJ4ra6KHCLX3rfcP-eGxmQ0"
+    ],
+    "request_id": "JJ4ra6KHCLX3rfcP-eGxmQ0",
+    "latency_seconds": 7.687,
+    "attempts": 1,
+    "retry_count": 0,
+    "attempt_errors": [],
+    "possible_duplicate_charge": false,
+    "usage": {
+      "input_tokens_total": 28762,
+      "cached_input_tokens": null,
+      "cache_write_tokens": null,
+      "output_tokens_total": 50,
+      "reasoning_tokens": null,
+      "modality_input_tokens": {
+        "IMAGE": 27500,
+        "TEXT": 1262
+      },
+      "raw": {
+        "candidates_token_count": 50,
+        "prompt_token_count": 28762,
+        "prompt_tokens_details": [
+          {
+            "modality": "IMAGE",
+            "token_count": 27500
+          },
+          {
+            "modality": "TEXT",
+            "token_count": 1262
+          }
+        ],
+        "total_token_count": 28812
+      }
+    },
+    "usage_source": "provider_reported",
+    "cost": {
+      "status": "estimated_from_provider_usage",
+      "input_cost_usd": 0.0086286,
+      "output_cost_usd": 0.000125,
+      "total_cost_usd": 0.0087536,
+      "pricing_entry_id": "gemini-3.5-flash-lite@2026-10",
+      "notes": [
+        "estimate = provider-reported tokens x configured price; not an invoice"
+      ]
+    },
+    "segments": [
+      {
+        "index": 0,
+        "core_start": 0.0,
+        "core_end": 15.1,
+        "context_start": 0.0,
+        "context_end": 15.1,
+        "n_frames": 25,
+        "request_id": "JJ4ra6KHCLX3rfcP-eGxmQ0"
+      }
+    ],
+    "missing_usage_fields": []
+  }
+}

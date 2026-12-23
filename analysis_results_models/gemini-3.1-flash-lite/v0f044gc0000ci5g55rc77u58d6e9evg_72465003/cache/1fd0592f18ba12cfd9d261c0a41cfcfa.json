@@ -1,0 +1,42 @@
+{
+  "answer": {
+    "is_scoring_attempt": "yes",
+    "last_frame_in_hand_seconds": 55.489,
+    "first_frame_ball_free_seconds": 55.656,
+    "made_missed": "made",
+    "outcome_seconds": 56.69,
+    "outcome_evidence": "The ball passes through the hoop and descends.",
+    "rim_contact_seconds": 56.523,
+    "backboard_contact_seconds": null,
+    "first_ground_contact_seconds": null,
+    "ground_contact_status": "not_in_clip",
+    "confidence": "high",
+    "reasoning": "The player P1 performs a clear shooting motion, releasing the ball at 55.489s/55.656s. The ball travels toward the hoop, makes contact with the rim at 56.523s, and passes through the net, confirming a made basket."
+  },
+  "usage": {
+    "input_tokens_total": 29303,
+    "cached_input_tokens": null,
+    "cache_write_tokens": null,
+    "output_tokens_total": 236,
+    "reasoning_tokens": null,
+    "modality_input_tokens": {
+      "IMAGE": 28600,
+      "TEXT": 703
+    },
+    "raw": {
+      "candidates_token_count": 236,
+      "prompt_token_count": 29303,
+      "prompt_tokens_details": [
+        {
+          "modality": "IMAGE",
+          "token_count": 28600
+        },
+        {
+          "modality": "TEXT",
+          "token_count": 703
+        }
+      ],
+      "total_token_count": 29539
+    }
+  }
+}

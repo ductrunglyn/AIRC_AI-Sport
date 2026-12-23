@@ -1,0 +1,20 @@
+{
+  "schema_version": "1.1.0",
+  "video_id": "night_shift_basketball_challenge_late_night_hoops_shorts_basketball_-_720p",
+  "source_filename": "Night Shift Basketball Challenge 🏀 Late Night Hoops #Shorts #basketball - 720p.mp4",
+  "source_sha256": "5c62d9120a8a35f01224ea950040882415ba5201af4cd61cfca9974ccb149883",
+  "duration_seconds": 21.4548,
+  "fps": 29.97,
+  "width": 720,
+  "height": 1280,
+  "total_frames": 643,
+  "sport": "unknown",
+  "environment": "unknown",
+  "context": "unknown",
+  "annotation_status": "draft",
+  "annotator": "",
+  "verified_by": null,
+  "verified_at": null,
+  "notes": "",
+  "shots": []
+}

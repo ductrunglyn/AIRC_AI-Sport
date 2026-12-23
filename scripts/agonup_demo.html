@@ -222,7 +222,7 @@
           <option value="other">Other (not scored)</option>
         </select></label>
       <label class="field"><span class="label">Parallel chunks</span>
-        <input id="parallel" type="number" min="1" max="12" value="6"></label>
+        <input id="parallel" type="number" min="1" max="12" value="8"></label>
       <button class="btn primary" id="go">Analyze</button>
     </div>
     <div class="rules-head">
@@ -408,7 +408,8 @@
 
   function handle(s, e) {
     if (e.type === "start") { s.duration = e.video.duration_seconds; }
-    else if (e.type === "frontier") { s.frontier = Math.max(s.frontier, e.seconds); s.fts.push([e.wall, e.seconds]); if (e.incomplete) s.incomplete = true; }
+    else if (e.type === "frontier") { s.frontier = Math.max(s.frontier, e.seconds); s.fts.push([e.wall, e.seconds]); if (e.incomplete) s.incomplete = true;
+      if (e.start_at != null) s.startAt = (performance.now() - s.t0) / 1000 + e.start_at - e.wall; }
     else if (e.type === "performance") { s.perf = e.performance; }
     else if (e.type === "modules") { s.modules = e; renderModules(e); }
     else if (e.type === "modules_error") { $("modules").innerHTML = `<div class="empty">Module analysis failed: ${esc(e.message)}</div>`; }
@@ -429,17 +430,21 @@
     render();
   }
 
-  // Start when the frontier will stay ahead of playback (rate measured from the frontier so far).
+  // Start when the frontier will stay ahead of playback: at the time the service predicts (shots), or from the
+  // frontier's own rate so far (juggling).
   function maybeStart(s) {
     if (s.started || s.duration == null) return;
     const d = s.duration;
+    const waited = (performance.now() - s.t0) / 1000;
     let ready = s.frontier >= d - 0.01;
-    if (!ready && s.fts.length >= 2) {
+    if (!ready && s.startAt != null) {
+      ready = s.frontier > 0 && waited >= s.startAt;
+      if (!ready) { clearTimeout(s.startTimer); s.startTimer = setTimeout(() => { if (st === s) maybeStart(s); }, Math.max(100, (s.startAt - waited) * 1000)); }
+    } else if (!ready && s.fts.length >= 2) {
       const [w0, f0] = s.fts[0], [w1, f1] = s.fts[s.fts.length - 1];
       const rate = w1 > w0 ? (f1 - f0) / (w1 - w0) : 0;
       ready = rate > 0 && s.frontier >= d * Math.max(0, 1 - rate) + 3;
     }
-    const waited = (performance.now() - s.t0) / 1000;
     $("coverTitle").textContent = waited < 3 ? "Uploading video…" : "Uploading and analysing ahead…";
     $("coverBar").style.width = (100 * Math.min(1, s.frontier / d)) + "%";
     $("coverText").textContent = `Analysed ${s.frontier.toFixed(0)} of ${d.toFixed(0)} s · ${waited.toFixed(0)} s elapsed`;

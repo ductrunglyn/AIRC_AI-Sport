@@ -1,0 +1,329 @@
+{
+  "prediction_record": {
+    "status": "ok",
+    "prediction": {
+      "video_summary": "[0-15s] A person in a gray shirt and black shorts shoots several basketballs toward a hoop while another person in a white shirt and jeans collects the balls. [15-21s] A person is practicing basketball shots in a gym, with another person retrieving the ball and passing it back.",
+      "sport": "basketball",
+      "attempt_count": 10,
+      "shots": [
+        {
+          "event_id": "seg0_00_S1",
+          "shooter_id": "P1",
+          "shooter_label": "person in gray shirt",
+          "attempt_start_seconds": 3.504,
+          "release_seconds": 4.255,
+          "release_basis": "seen_in_frame",
+          "last_frame_in_hand_seconds": 4.004,
+          "first_frame_ball_free_seconds": 4.505,
+          "rim_contact_seconds": null,
+          "backboard_contact_seconds": null,
+          "made_missed": "uncertain",
+          "outcome_evidence": "The shot trajectory is not visible for the outcome, and it leaves the frame before landing.",
+          "first_ground_contact_seconds": null,
+          "ground_contact_status": "not_in_clip",
+          "shooting_zone": "other",
+          "evidence_timestamps_seconds": [
+            3.504,
+            4.004,
+            4.505
+          ],
+          "confidence": "high",
+          "reasoning": "The shooter initiates a shooting motion, releases the ball, and it travels towards the basket area.",
+          "release_seconds_model": 4.505,
+          "release_to_ground_seconds": null,
+          "segment_index": 0
+        },
+        {
+          "event_id": "seg0_01_S2",
+          "shooter_id": "P1",
+          "shooter_label": "person in gray shirt",
+          "attempt_start_seconds": 8.008,
+          "release_seconds": 8.759,
+          "release_basis": "seen_in_frame",
+          "last_frame_in_hand_seconds": 8.509,
+          "first_frame_ball_free_seconds": 9.009,
+          "rim_contact_seconds": null,
+          "backboard_contact_seconds": null,
+          "made_missed": "uncertain",
+          "outcome_evidence": "Ball trajectory is truncated.",
+          "first_ground_contact_seconds": null,
+          "ground_contact_status": "not_in_clip",
+          "shooting_zone": "other",
+          "evidence_timestamps_seconds": [
+            8.008,
+            8.509,
+            9.009
+          ],
+          "confidence": "high",
+          "reasoning": "The shooter performs a distinct shooting motion and releases the ball.",
+          "release_seconds_model": 9.009,
+          "release_to_ground_seconds": null,
+          "segment_index": 0
+        },
+        {
+          "event_id": "seg0_02_S3",
+          "shooter_id": "P1",
+          "shooter_label": "person in gray shirt",
+          "attempt_start_seconds": 10.01,
+          "release_seconds": 10.761,
+          "release_basis": "seen_in_frame",
+          "last_frame_in_hand_seconds": 10.511,
+          "first_frame_ball_free_seconds": 11.011,
+          "rim_contact_seconds": null,
+          "backboard_contact_seconds": null,
+          "made_missed": "uncertain",
+          "outcome_evidence": "Ball leaves view.",
+          "first_ground_contact_seconds": null,
+          "ground_contact_status": "not_in_clip",
+          "shooting_zone": "other",
+          "evidence_timestamps_seconds": [
+            10.01,
+            10.511,
+            11.011
+          ],
+          "confidence": "high",
+          "reasoning": "Shooting motion is observed followed by ball release.",
+          "release_seconds_model": 11.011,
+          "release_to_ground_seconds": null,
+          "segment_index": 0
+        },
+        {
+          "event_id": "seg0_03_S4",
+          "shooter_id": "P1",
+          "shooter_label": "person in gray shirt",
+          "attempt_start_seconds": 14.014,
+          "release_seconds": 14.264,
+          "release_basis": "nearest_frame_estimate",
+          "last_frame_in_hand_seconds": 14.014,
+          "first_frame_ball_free_seconds": 14.515,
+          "rim_contact_seconds": null,
+          "backboard_contact_seconds": null,
+          "made_missed": "uncertain",
+          "outcome_evidence": "Shot goes off frame.",
+          "first_ground_contact_seconds": null,
+          "ground_contact_status": "not_in_clip",
+          "shooting_zone": "other",
+          "evidence_timestamps_seconds": [
+            14.014,
+            14.515
+          ],
+          "confidence": "high",
+          "reasoning": "Standard basketball shot mechanics are evident.",
+          "release_seconds_model": 14.515,
+          "release_to_ground_seconds": null,
+          "segment_index": 0
+        },
+        {
+          "event_id": "seg1_01_shot_2",
+          "shooter_id": "P1",
+          "shooter_label": "person with ponytail",
+          "attempt_start_seconds": 15.516,
+          "release_seconds": 15.766,
+          "release_basis": "seen_in_frame",
+          "last_frame_in_hand_seconds": 15.516,
+          "first_frame_ball_free_seconds": 16.016,
+          "rim_contact_seconds": null,
+          "backboard_contact_seconds": null,
+          "made_missed": "uncertain",
+          "outcome_evidence": "The ball is in flight when the clip skips.",
+          "first_ground_contact_seconds": null,
+          "ground_contact_status": "not_in_clip",
+          "shooting_zone": "other",
+          "evidence_timestamps_seconds": [
+            15.516,
+            16.016
+          ],
+          "confidence": "high",
+          "reasoning": "The player performs a jump shot motion and releases the ball.",
+          "release_seconds_model": 16.016,
+          "release_to_ground_seconds": null,
+          "segment_index": 1
+        },
+        {
+          "event_id": "seg1_02_shot_3",
+          "shooter_id": "P1",
+          "shooter_label": "person with ponytail",
+          "attempt_start_seconds": 16.517,
+          "release_seconds": 16.751,
+          "release_basis": "nearest_frame_estimate",
+          "last_frame_in_hand_seconds": 16.517,
+          "first_frame_ball_free_seconds": 16.984,
+          "rim_contact_seconds": null,
+          "backboard_contact_seconds": null,
+          "made_missed": "uncertain",
+          "outcome_evidence": "Ball is in flight at the end of the frame range.",
+          "first_ground_contact_seconds": null,
+          "ground_contact_status": "not_in_clip",
+          "shooting_zone": "other",
+          "evidence_timestamps_seconds": [
+            16.517,
+            16.984
+          ],
+          "confidence": "high",
+          "reasoning": "Shooting motion leads to release between frames.",
+          "release_seconds_model": 16.984,
+          "release_to_ground_seconds": null,
+          "segment_index": 1
+        },
+        {
+          "event_id": "seg1_03_shot_4",
+          "shooter_id": "P1",
+          "shooter_label": "person with ponytail",
+          "attempt_start_seconds": 18.986,
+          "release_seconds": 19.236,
+          "release_basis": "seen_in_frame",
+          "last_frame_in_hand_seconds": 18.986,
+          "first_frame_ball_free_seconds": 19.486,
+          "rim_contact_seconds": null,
+          "backboard_contact_seconds": null,
+          "made_missed": "uncertain",
+          "outcome_evidence": "Ball is traveling toward the hoop.",
+          "first_ground_contact_seconds": null,
+          "ground_contact_status": "not_in_clip",
+          "shooting_zone": "other",
+          "evidence_timestamps_seconds": [
+            18.986,
+            19.486
+          ],
+          "confidence": "high",
+          "reasoning": "Standard shooting form and release observed.",
+          "release_seconds_model": 19.486,
+          "release_to_ground_seconds": null,
+          "segment_index": 1
+        },
+        {
+          "event_id": "seg1_04_shot_5",
+          "shooter_id": "P1",
+          "shooter_label": "person with ponytail",
+          "attempt_start_seconds": 20.487,
+          "release_seconds": 20.737,
+          "release_basis": "seen_in_frame",
+          "last_frame_in_hand_seconds": 20.487,
+          "first_frame_ball_free_seconds": 20.988,
+          "rim_contact_seconds": null,
+          "backboard_contact_seconds": null,
+          "made_missed": "uncertain",
+          "outcome_evidence": "Ball in flight at end of clip.",
+          "first_ground_contact_seconds": null,
+          "ground_contact_status": "not_in_clip",
+          "shooting_zone": "other",
+          "evidence_timestamps_seconds": [
+            20.487,
+            20.988
+          ],
+          "confidence": "high",
+          "reasoning": "Final shot attempt recorded in the provided frames.",
+          "release_seconds_model": 20.988,
+          "release_to_ground_seconds": null,
+          "segment_index": 1
+        }
+      ]
+    },
+    "schema_errors": [],
+    "raw_text": null,
+    "request_id": null,
+    "request_ids": [
+      "HK0ra-ubNIGT0-kP7P7BkAo",
+      "Jq0ra8W4CPe-1e8P67mN6Ag"
+    ],
+    "merge": {
+      "dropped_outside_core": 1,
+      "dropped_duplicates": 1
+    },
+    "model_version": "gemini-3.1-flash-lite",
+    "finish_reason": "STOP"
+  },
+  "usage_record": {
+    "status": "ok",
+    "model_version": "gemini-3.1-flash-lite",
+    "requests": 2,
+    "requests_completed": 2,
+    "request_ids": [
+      "HK0ra-ubNIGT0-kP7P7BkAo",
+      "Jq0ra8W4CPe-1e8P67mN6Ag"
+    ],
+    "request_id": null,
+    "latency_seconds": 290.383,
+    "attempts": 2,
+    "retry_count": 0,
+    "attempt_errors": [],
+    "possible_duplicate_charge": false,
+    "usage": {
+      "input_tokens_total": 59768,
+      "cached_input_tokens": null,
+      "cache_write_tokens": null,
+      "output_tokens_total": 2846,
+      "reasoning_tokens": null,
+      "modality_input_tokens": {
+        "TEXT": 2568,
+        "IMAGE": 57200
+      },
+      "raw": {
+        "per_request": [
+          {
+            "candidates_token_count": 1432,
+            "prompt_token_count": 39872,
+            "prompt_tokens_details": [
+              {
+                "modality": "TEXT",
+                "token_count": 1372
+              },
+              {
+                "modality": "IMAGE",
+                "token_count": 38500
+              }
+            ],
+            "total_token_count": 41304
+          },
+          {
+            "candidates_token_count": 1414,
+            "prompt_token_count": 19896,
+            "prompt_tokens_details": [
+              {
+                "modality": "TEXT",
+                "token_count": 1196
+              },
+              {
+                "modality": "IMAGE",
+                "token_count": 18700
+              }
+            ],
+            "total_token_count": 21310
+          }
+        ]
+      }
+    },
+    "usage_source": "provider_reported",
+    "cost": {
+      "status": "estimated_from_provider_usage",
+      "input_cost_usd": 0.014942,
+      "output_cost_usd": 0.004269,
+      "total_cost_usd": 0.019211,
+      "pricing_entry_id": "gemini-3.1-flash-lite@2026-10",
+      "notes": [
+        "sum of 2 per-request estimates; not an invoice"
+      ]
+    },
+    "segments": [
+      {
+        "index": 0,
+        "core_start": 0.0,
+        "core_end": 15.0,
+        "context_start": 0.0,
+        "context_end": 17.0,
+        "n_frames": 35,
+        "request_id": "HK0ra-ubNIGT0-kP7P7BkAo"
+      },
+      {
+        "index": 1,
+        "core_start": 15.0,
+        "core_end": 21.455,
+        "context_start": 13.0,
+        "context_end": 21.455,
+        "n_frames": 17,
+        "request_id": "Jq0ra8W4CPe-1e8P67mN6Ag"
+      }
+    ],
+    "missing_usage_fields": []
+  }
+}

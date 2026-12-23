@@ -1,0 +1,110 @@
+{
+  "schema_version": "1.0.0",
+  "status": "ok",
+  "analyzed_at": "2026-11-30T04:42:44+00:00",
+  "video": {
+    "video_id": "2aobor8nxwrsrur35acftf9sfozp3tgkbaqq9vkw_ed0c640b",
+    "source_filename": "2aobor8nxwrsrur35acftf9sfozp3tgkbaqq9vkw.mp4",
+    "source_sha256": "ed0c640be991516ed85bfd68307317cb08f88f911605d433e7349eae3a1cfbea",
+    "duration_seconds": 21.9333,
+    "fps": 30.0,
+    "width": 576,
+    "height": 1024,
+    "total_frames": 658,
+    "path": "/home/hoangtrung/hdtrungoi/JD26_AI-Sport/videos/Data/2aobor8nxwrsrur35acftf9sfozp3tgkbaqq9vkw.mp4"
+  },
+  "pipeline": {
+    "provider": "openai",
+    "model": "gpt-6-luna",
+    "prompt": "v1.3+verify-v1+link-v1",
+    "stages": [
+      "detect",
+      "verify",
+      "link"
+    ],
+    "frame_interval_seconds": 0.5,
+    "verify": {
+      "pre_seconds": 0.8,
+      "post_seconds": 3.0,
+      "interval_seconds": 0.15,
+      "max_side": 768
+    }
+  },
+  "sport": "basketball",
+  "summary": "[0-15s] Players play basketball on an outdoor court, with several possessions near the basket. Three apparent shots are visible, including a close-range attempt and two shots from farther out; their outcomes are not clearly shown. [15-22s] Players are playing basketball on an outdoor court. A player at the left side appears to shoot toward the basket, but the ball’s flight and outcome are not clearly visible before the footage cuts away.",
+  "attempts": [
+    {
+      "n": 1,
+      "release_seconds": 2.917,
+      "shooter_id": "Lperson_1",
+      "shooter_label": "Player in a bright yellow basketball jersey and matching shorts.",
+      "outcome": "uncertain",
+      "evidence": "The player rises toward the basket with the ball, but the ball's result is not clearly visible in the later frames.",
+      "confidence": "medium",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 2,
+      "release_seconds": 4.934,
+      "shooter_id": "Lperson_2",
+      "shooter_label": "Player in a red-and-blue sleeveless jersey with dark shorts.",
+      "outcome": "missed",
+      "evidence": "The ball reaches the hoop area and is then visible below and to the left of the rim rather than passing through.",
+      "confidence": "medium",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 3,
+      "release_seconds": 15.534,
+      "shooter_id": "Lperson_3",
+      "shooter_label": "Player in a dark top and white shorts, shooting near the left side of the court.",
+      "outcome": "made",
+      "evidence": "The ball appears at the basket and then below the rim in the net area, consistent with passing through the hoop.",
+      "confidence": "low",
+      "first_ground_contact_seconds": null
+    }
+  ],
+  "outcome_counts": {
+    "uncertain": 1,
+    "missed": 1,
+    "made": 1
+  },
+  "scoreboard": {
+    "Lperson_1": {
+      "label": "Player in a bright yellow basketball jersey and matching shorts.",
+      "attempts": 1,
+      "made": 0,
+      "missed": 0,
+      "uncertain": 1
+    },
+    "Lperson_2": {
+      "label": "Player in a red-and-blue sleeveless jersey with dark shorts.",
+      "attempts": 1,
+      "made": 0,
+      "missed": 1,
+      "uncertain": 0
+    },
+    "Lperson_3": {
+      "label": "Player in a dark top and white shorts, shooting near the left side of the court.",
+      "attempts": 1,
+      "made": 1,
+      "missed": 0,
+      "uncertain": 0
+    }
+  },
+  "winner": null,
+  "usage": {
+    "requests": 7,
+    "input_tokens": 68816,
+    "output_tokens": 11639,
+    "estimated_cost_usd": 0.0127011,
+    "latency_seconds": 47.599,
+    "note": "cost = provider-reported tokens x config/pricing.yaml (estimate, not an invoice)"
+  },
+  "warnings": [],
+  "logs": {
+    "predictions": "/home/hoangtrung/hdtrungoi/JD26_AI-Sport/analysis_results/2aobor8nxwrsrur35acftf9sfozp3tgkbaqq9vkw_ed0c640b/predictions.jsonl",
+    "usage": "/home/hoangtrung/hdtrungoi/JD26_AI-Sport/analysis_results/2aobor8nxwrsrur35acftf9sfozp3tgkbaqq9vkw_ed0c640b/usage.jsonl"
+  },
+  "caveats": "Model output, not ground truth. Benchmark accuracy of this pipeline (13 videos): attempt F1 ~0.96, made/missed ~89%, shooter identity ~90%; per-person winner detection is unreliable."
+}

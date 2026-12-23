@@ -1,0 +1,42 @@
+{
+  "answer": {
+    "is_scoring_attempt": "yes",
+    "last_frame_in_hand_seconds": 6.867,
+    "first_frame_ball_free_seconds": 7.0,
+    "made_missed": "missed",
+    "outcome_seconds": 8.067,
+    "outcome_evidence": "the ball is clearly seen hitting the front of the rim and bouncing away, failing to go through the hoop.",
+    "rim_contact_seconds": 8.067,
+    "backboard_contact_seconds": null,
+    "first_ground_contact_seconds": 8.5,
+    "ground_contact_status": "observed",
+    "confidence": "high",
+    "reasoning": "the video shows two players performing a simultaneous jump shot; the player on the left's ball trajectory is tracked, and it clearly hits the front of the rim (rim contact at 8.067s) and bounces back, indicating a missed shot."
+  },
+  "usage": {
+    "input_tokens_total": 29274,
+    "cached_input_tokens": null,
+    "cache_write_tokens": null,
+    "output_tokens_total": 233,
+    "reasoning_tokens": null,
+    "modality_input_tokens": {
+      "IMAGE": 28600,
+      "TEXT": 674
+    },
+    "raw": {
+      "candidates_token_count": 233,
+      "prompt_token_count": 29274,
+      "prompt_tokens_details": [
+        {
+          "modality": "IMAGE",
+          "token_count": 28600
+        },
+        {
+          "modality": "TEXT",
+          "token_count": 674
+        }
+      ],
+      "total_token_count": 29507
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "answer": {
+    "is_scoring_attempt": "yes",
+    "last_frame_in_hand_seconds": 72.139,
+    "first_frame_ball_free_seconds": 72.306,
+    "made_missed": "missed",
+    "outcome_seconds": 73.507,
+    "outcome_evidence": "The ball hits the backboard and the rim, clearly bouncing away without entering the net.",
+    "rim_contact_seconds": 73.34,
+    "backboard_contact_seconds": 73.207,
+    "first_ground_contact_seconds": 73.64,
+    "ground_contact_status": "observed",
+    "confidence": "high",
+    "reasoning": "The individual in the jersey performs a shooting motion, releasing the ball at 72.139s. The ball travels toward the basket, hits the backboard and rim, and then rebounds away, which constitutes a missed scoring attempt."
+  },
+  "usage": {
+    "input_tokens_total": 29304,
+    "cached_input_tokens": null,
+    "cache_write_tokens": null,
+    "output_tokens_total": 213,
+    "reasoning_tokens": null,
+    "modality_input_tokens": {
+      "IMAGE": 28600,
+      "TEXT": 704
+    },
+    "raw": {
+      "candidates_token_count": 213,
+      "prompt_token_count": 29304,
+      "prompt_tokens_details": [
+        {
+          "modality": "IMAGE",
+          "token_count": 28600
+        },
+        {
+          "modality": "TEXT",
+          "token_count": 704
+        }
+      ],
+      "total_token_count": 29517
+    }
+  }
+}

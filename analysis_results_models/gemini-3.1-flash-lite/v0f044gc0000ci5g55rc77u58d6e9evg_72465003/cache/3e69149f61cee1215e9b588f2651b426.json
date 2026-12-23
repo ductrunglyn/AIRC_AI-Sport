@@ -1,0 +1,42 @@
+{
+  "answer": {
+    "is_scoring_attempt": "yes",
+    "last_frame_in_hand_seconds": 75.108,
+    "first_frame_ball_free_seconds": 75.242,
+    "made_missed": "missed",
+    "outcome_seconds": 77.211,
+    "outcome_evidence": "The ball is seen trajectory missing the hoop entirely and traveling towards the background wall",
+    "rim_contact_seconds": null,
+    "backboard_contact_seconds": null,
+    "first_ground_contact_seconds": null,
+    "ground_contact_status": "not_in_clip",
+    "confidence": "high",
+    "reasoning": "The individual in the jersey performs a clear shooting motion, releasing the ball at 75.108s. The trajectory of the ball is visibly off target and misses the rim entirely, traveling to the wall behind the hoop."
+  },
+  "usage": {
+    "input_tokens_total": 29304,
+    "cached_input_tokens": null,
+    "cache_write_tokens": null,
+    "output_tokens_total": 222,
+    "reasoning_tokens": null,
+    "modality_input_tokens": {
+      "TEXT": 704,
+      "IMAGE": 28600
+    },
+    "raw": {
+      "candidates_token_count": 222,
+      "prompt_token_count": 29304,
+      "prompt_tokens_details": [
+        {
+          "modality": "TEXT",
+          "token_count": 704
+        },
+        {
+          "modality": "IMAGE",
+          "token_count": 28600
+        }
+      ],
+      "total_token_count": 29526
+    }
+  }
+}

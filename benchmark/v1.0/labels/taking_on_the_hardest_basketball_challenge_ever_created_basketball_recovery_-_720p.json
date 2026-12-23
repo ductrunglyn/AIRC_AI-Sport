@@ -1,0 +1,20 @@
+{
+  "schema_version": "1.1.0",
+  "video_id": "taking_on_the_hardest_basketball_challenge_ever_created_basketball_recovery_-_720p",
+  "source_filename": "Taking on the hardest basketball challenge ever created! #basketball #recovery - 720p.mp4",
+  "source_sha256": "13390ee20062f524077c4df4cba421d686ab7536dba25f7f2c75ce7799a7fb76",
+  "duration_seconds": 59.6667,
+  "fps": 30.0,
+  "width": 720,
+  "height": 1280,
+  "total_frames": 1790,
+  "sport": "unknown",
+  "environment": "unknown",
+  "context": "unknown",
+  "annotation_status": "draft",
+  "annotator": "",
+  "verified_by": null,
+  "verified_at": null,
+  "notes": "",
+  "shots": []
+}

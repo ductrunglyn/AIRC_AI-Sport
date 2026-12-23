@@ -1,0 +1,115 @@
+{
+  "schema_version": "1.0.0",
+  "status": "ok",
+  "analyzed_at": "2026-12-23T10:57:29+00:00",
+  "video": {
+    "video_id": "2aoboraxtrfdpn4xqc6jqvadqi9zkuyhq0uqmayq_82e60710",
+    "source_filename": "2aoboraxtrfdpn4xqc6jqvadqi9zkuyhq0uqmayq.mp4",
+    "source_sha256": "82e607100ae078b8318b0caa21bf3a23cbba21ff89fb5cf9ba2475accdd7374c",
+    "duration_seconds": 28.8,
+    "fps": 30.0,
+    "width": 576,
+    "height": 1024,
+    "total_frames": 864,
+    "path": "/home/hoangtrung/AI_Sport/JD26_AI-Sport/videos/Data/2aoboraxtrfdpn4xqc6jqvadqi9zkuyhq0uqmayq.mp4"
+  },
+  "pipeline": {
+    "provider": "gemini",
+    "model": "gemini-3.1-flash-lite",
+    "prompt": "v1.3+verify-v1+link-v1",
+    "stages": [
+      "detect",
+      "verify",
+      "link"
+    ],
+    "frame_interval_seconds": 0.5,
+    "verify": {
+      "pre_seconds": 0.8,
+      "post_seconds": 3.0,
+      "interval_seconds": 0.15,
+      "max_side": 768
+    }
+  },
+  "sport": "basketball",
+  "summary": "[0-15s] The video shows a player practicing basketball shooting motions while mimicking the styles of various NBA players. [15-29s] A person performs multiple basketball shooting imitations wearing different jerseys.",
+  "attempts": [
+    {
+      "n": 1,
+      "release_seconds": 2.917,
+      "shooter_id": "Lperson_1",
+      "shooter_label": "Male basketball player, white skin, short dark hair, seen from behind wearing a blue and yellow jersey numbered 77, grey",
+      "outcome": "made",
+      "evidence": "The ball is seen traveling through the hoop and then descending below the rim.",
+      "confidence": "high",
+      "first_ground_contact_seconds": 4.8
+    },
+    {
+      "n": 2,
+      "release_seconds": 8.233,
+      "shooter_id": "Lperson_1",
+      "shooter_label": "Male basketball player, same build and appearance as the first attempt, now wearing a green jersey numbered 34.",
+      "outcome": "made",
+      "evidence": "The ball passes through the hoop rim.",
+      "confidence": "high",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 3,
+      "release_seconds": 13.733,
+      "shooter_id": "Lperson_1",
+      "shooter_label": "Male basketball player, same build and appearance as the first attempt, now wearing a white jersey numbered 15.",
+      "outcome": "missed",
+      "evidence": "The ball is seen missing the rim entirely (airball) and bouncing on the court floor.",
+      "confidence": "high",
+      "first_ground_contact_seconds": 15.6
+    },
+    {
+      "n": 4,
+      "release_seconds": 19.517,
+      "shooter_id": "Lperson_1",
+      "shooter_label": "Male basketball player, same build and appearance as the first attempt, now wearing a white jersey numbered 2.",
+      "outcome": "made",
+      "evidence": "the ball is seen passing through the hoop",
+      "confidence": "high",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 5,
+      "release_seconds": 23.716,
+      "shooter_id": "Lperson_1",
+      "shooter_label": "Male basketball player, same build and appearance as the first attempt, now wearing a blue and yellow jersey numbered 30",
+      "outcome": "missed",
+      "evidence": "The ball is seen trajectorying towards the rim and clearly missing it, dropping downwards without passing through the net.",
+      "confidence": "high",
+      "first_ground_contact_seconds": null
+    }
+  ],
+  "outcome_counts": {
+    "made": 3,
+    "missed": 2
+  },
+  "scoreboard": {
+    "Lperson_1": {
+      "label": "Male basketball player, white skin, short dark hair, seen from behind wearing a blue and yellow jersey numbered 77, grey",
+      "attempts": 5,
+      "made": 3,
+      "missed": 2,
+      "uncertain": 0
+    }
+  },
+  "winner": null,
+  "usage": {
+    "requests": 8,
+    "input_tokens": 228641,
+    "output_tokens": 3413,
+    "estimated_cost_usd": 0.06227975,
+    "latency_seconds": 27.025,
+    "note": "cost = provider-reported tokens x config/pricing.yaml (estimate, not an invoice)"
+  },
+  "warnings": [],
+  "logs": {
+    "predictions": "analysis_results_models/gemini-3.1-flash-lite/2aoboraxtrfdpn4xqc6jqvadqi9zkuyhq0uqmayq_82e60710/predictions.jsonl",
+    "usage": "analysis_results_models/gemini-3.1-flash-lite/2aoboraxtrfdpn4xqc6jqvadqi9zkuyhq0uqmayq_82e60710/usage.jsonl"
+  },
+  "caveats": "Model output, not ground truth. Benchmark accuracy of this pipeline (13 videos): attempt F1 ~0.96, made/missed ~89%, shooter identity ~90%; per-person winner detection is unreliable."
+}

@@ -1,0 +1,42 @@
+{
+  "answer": {
+    "is_scoring_attempt": "yes",
+    "last_frame_in_hand_seconds": 6.237,
+    "first_frame_ball_free_seconds": 6.387,
+    "made_missed": "missed",
+    "outcome_seconds": 6.687,
+    "outcome_evidence": "The ball is seen in the air and fails to pass through the hoop, missing it completely.",
+    "rim_contact_seconds": null,
+    "backboard_contact_seconds": null,
+    "first_ground_contact_seconds": null,
+    "ground_contact_status": "not_in_clip",
+    "confidence": "high",
+    "reasoning": "The player initiates a shooting motion, releases the ball, and it is clearly seen missing the hoop and hitting neither the rim nor the backboard."
+  },
+  "usage": {
+    "input_tokens_total": 29274,
+    "cached_input_tokens": null,
+    "cache_write_tokens": null,
+    "output_tokens_total": 205,
+    "reasoning_tokens": null,
+    "modality_input_tokens": {
+      "IMAGE": 28600,
+      "TEXT": 674
+    },
+    "raw": {
+      "candidates_token_count": 205,
+      "prompt_token_count": 29274,
+      "prompt_tokens_details": [
+        {
+          "modality": "IMAGE",
+          "token_count": 28600
+        },
+        {
+          "modality": "TEXT",
+          "token_count": 674
+        }
+      ],
+      "total_token_count": 29479
+    }
+  }
+}

@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "status": "ok",
-  "analyzed_at": "2026-11-30T07:31:42+00:00",
+  "analyzed_at": "2026-12-23T10:13:29+00:00",
   "video": {
     "video_id": "basketball_shooting_challenge_easy_medium_and_impossible_-_720p_1858e40c",
     "source_filename": "basketball_shooting_challenge_easy_medium_and_impossible_-_720p.mp4",
@@ -11,7 +11,7 @@
     "width": 720,
     "height": 1280,
     "total_frames": 279,
-    "path": "/home/hoangtrung/hdtrungoi/JD26_AI-Sport/videos/Data/basketball_shooting_challenge_easy_medium_and_impossible_-_720p.mp4"
+    "path": "/home/hoangtrung/AI_Sport/JD26_AI-Sport/videos/Data/basketball_shooting_challenge_easy_medium_and_impossible_-_720p.mp4"
   },
   "pipeline": {
     "provider": "gemini",
@@ -88,8 +88,8 @@
   },
   "warnings": [],
   "logs": {
-    "predictions": "/home/hoangtrung/hdtrungoi/JD26_AI-Sport/analysis_results_models/gemini-3.5-flash-lite/basketball_shooting_challenge_easy_medium_and_impossible_-_720p_1858e40c/predictions.jsonl",
-    "usage": "/home/hoangtrung/hdtrungoi/JD26_AI-Sport/analysis_results_models/gemini-3.5-flash-lite/basketball_shooting_challenge_easy_medium_and_impossible_-_720p_1858e40c/usage.jsonl"
+    "predictions": "analysis_results_models/gemini-3.5-flash-lite/basketball_shooting_challenge_easy_medium_and_impossible_-_720p_1858e40c/predictions.jsonl",
+    "usage": "analysis_results_models/gemini-3.5-flash-lite/basketball_shooting_challenge_easy_medium_and_impossible_-_720p_1858e40c/usage.jsonl"
   },
   "caveats": "Model output, not ground truth. Benchmark accuracy of this pipeline (13 videos): attempt F1 ~0.96, made/missed ~89%, shooter identity ~90%; per-person winner detection is unreliable."
 }

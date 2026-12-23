@@ -1,0 +1,114 @@
+{
+  "schema_version": "1.0.0",
+  "status": "ok",
+  "analyzed_at": "2026-11-30T04:42:44+00:00",
+  "video": {
+    "video_id": "2aobor8nxwuxrmspji3fieucoms0rfvyu17krzhi_52d97353",
+    "source_filename": "2aobor8nxwuxrmspji3fieucoms0rfvyu17krzhi.mp4",
+    "source_sha256": "52d9735385309b65b7effd47c744ff9cfaede34e641941b81262eb8687358ffd",
+    "duration_seconds": 24.6,
+    "fps": 30.0,
+    "width": 576,
+    "height": 1024,
+    "total_frames": 738,
+    "path": "/home/hoangtrung/hdtrungoi/JD26_AI-Sport/videos/Data/2aobor8nxwuxrmspji3fieucoms0rfvyu17krzhi.mp4"
+  },
+  "pipeline": {
+    "provider": "openai",
+    "model": "gpt-6-luna",
+    "prompt": "v1.3+verify-v1+link-v1",
+    "stages": [
+      "detect",
+      "verify",
+      "link"
+    ],
+    "frame_interval_seconds": 0.5,
+    "verify": {
+      "pre_seconds": 0.8,
+      "post_seconds": 3.0,
+      "interval_seconds": 0.15,
+      "max_side": 768
+    }
+  },
+  "sport": "basketball",
+  "summary": "[0-15s] A single player practices repeated shots at a basketball hoop from several court positions. Four shots are released before 15 seconds; each appears to pass through the hoop. [15-25s] One player takes a long-range basketball shot toward the hoop. The ball appears to pass through the basket and later reaches the floor.",
+  "attempts": [
+    {
+      "n": 1,
+      "release_seconds": 1.616,
+      "shooter_id": "Lperson_1",
+      "shooter_label": "Tall, slim player in a light-blue sleeveless shirt, bright-blue shorts, white socks, and black shoes.",
+      "outcome": "made",
+      "evidence": "The ball is visibly below the rim and net at 2.3 s, continuing downward after passing through.",
+      "confidence": "medium",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 2,
+      "release_seconds": 3.767,
+      "shooter_id": "Lperson_1",
+      "shooter_label": "Tall, slim player in a light-blue sleeveless shirt, bright-blue shorts, white socks, and black shoes.",
+      "outcome": "made",
+      "evidence": "The ball is visible below the rim and net at 4.9 s after the shot.",
+      "confidence": "medium",
+      "first_ground_contact_seconds": 5.5
+    },
+    {
+      "n": 3,
+      "release_seconds": 6.784,
+      "shooter_id": "Lperson_1",
+      "shooter_label": "Tall, slim player in a light-blue sleeveless shirt, bright-blue shorts, white socks, and black shoes.",
+      "outcome": "made",
+      "evidence": "The ball is visibly below the hoop after passing through the net at 8.667 s.",
+      "confidence": "medium",
+      "first_ground_contact_seconds": 9.1
+    },
+    {
+      "n": 4,
+      "release_seconds": 10.284,
+      "shooter_id": "Lperson_1",
+      "shooter_label": "Tall, slim player in a light-blue sleeveless shirt, bright-blue shorts, white socks, and black shoes.",
+      "outcome": "made",
+      "evidence": "The ball is visibly going through the hoop/net at 11.567 s and is below the rim by 11.867 s.",
+      "confidence": "medium",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 5,
+      "release_seconds": 15.534,
+      "shooter_id": "Lperson_1",
+      "shooter_label": "Tall, slim player in a light-blue sleeveless shirt, bright-blue shorts, white socks, and black shoes.",
+      "outcome": "made",
+      "evidence": "The ball is visibly passing below the rim through the net at 17.833 s.",
+      "confidence": "medium",
+      "first_ground_contact_seconds": 20.0
+    }
+  ],
+  "outcome_counts": {
+    "made": 5
+  },
+  "scoreboard": {
+    "Lperson_1": {
+      "label": "Tall, slim player in a light-blue sleeveless shirt, bright-blue shorts, white socks, and black shoes.",
+      "attempts": 5,
+      "made": 5,
+      "missed": 0,
+      "uncertain": 0
+    }
+  },
+  "winner": null,
+  "usage": {
+    "requests": 8,
+    "input_tokens": 80908,
+    "output_tokens": 8601,
+    "estimated_cost_usd": 0.0123913,
+    "latency_seconds": 40.074,
+    "note": "cost = provider-reported tokens x config/pricing.yaml (estimate, not an invoice)"
+  },
+  "warnings": [],
+  "logs": {
+    "predictions": "/home/hoangtrung/hdtrungoi/JD26_AI-Sport/analysis_results/2aobor8nxwuxrmspji3fieucoms0rfvyu17krzhi_52d97353/predictions.jsonl",
+    "usage": "/home/hoangtrung/hdtrungoi/JD26_AI-Sport/analysis_results/2aobor8nxwuxrmspji3fieucoms0rfvyu17krzhi_52d97353/usage.jsonl"
+  },
+  "caveats": "Model output, not ground truth. Benchmark accuracy of this pipeline (13 videos): attempt F1 ~0.96, made/missed ~89%, shooter identity ~90%; per-person winner detection is unreliable."
+}

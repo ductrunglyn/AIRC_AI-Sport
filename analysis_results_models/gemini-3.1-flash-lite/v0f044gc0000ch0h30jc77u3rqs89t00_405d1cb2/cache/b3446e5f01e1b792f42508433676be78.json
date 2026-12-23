@@ -1,0 +1,42 @@
+{
+  "answer": {
+    "is_scoring_attempt": "yes",
+    "last_frame_in_hand_seconds": 35.533,
+    "first_frame_ball_free_seconds": 35.7,
+    "made_missed": "missed",
+    "outcome_seconds": 36.3,
+    "outcome_evidence": "The ball misses the hoop and drops to the ground in the background.",
+    "rim_contact_seconds": null,
+    "backboard_contact_seconds": null,
+    "first_ground_contact_seconds": 37.2,
+    "ground_contact_status": "observed",
+    "confidence": "high",
+    "reasoning": "The player identified as Teyvon performs a 3-point shooting motion. The ball is released at t=35.7s and the trajectory is clearly visible, resulting in a missed shot that bounces on the court behind the basket."
+  },
+  "usage": {
+    "input_tokens_total": 29304,
+    "cached_input_tokens": null,
+    "cache_write_tokens": null,
+    "output_tokens_total": 192,
+    "reasoning_tokens": null,
+    "modality_input_tokens": {
+      "IMAGE": 28600,
+      "TEXT": 704
+    },
+    "raw": {
+      "candidates_token_count": 192,
+      "prompt_token_count": 29304,
+      "prompt_tokens_details": [
+        {
+          "modality": "IMAGE",
+          "token_count": 28600
+        },
+        {
+          "modality": "TEXT",
+          "token_count": 704
+        }
+      ],
+      "total_token_count": 29496
+    }
+  }
+}

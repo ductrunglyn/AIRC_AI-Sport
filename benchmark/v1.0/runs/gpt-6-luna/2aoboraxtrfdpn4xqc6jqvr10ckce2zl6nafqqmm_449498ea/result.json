@@ -1,0 +1,84 @@
+{
+  "schema_version": "1.0.0",
+  "status": "ok",
+  "analyzed_at": "2026-11-30T04:38:04+00:00",
+  "video": {
+    "video_id": "2aoboraxtrfdpn4xqc6jqvr10ckce2zl6nafqqmm_449498ea",
+    "source_filename": "2aoboraxtrfdpn4xqc6jqvr10ckce2zl6nafqqmm.mp4",
+    "source_sha256": "449498ea555b4c7423ca3ef28df805bc906216de6167347008610e3e5d065c00",
+    "duration_seconds": 23.0333,
+    "fps": 30.0,
+    "width": 854,
+    "height": 480,
+    "total_frames": 691,
+    "path": "/home/hoangtrung/hdtrungoi/JD26_AI-Sport/videos/Data/2aoboraxtrfdpn4xqc6jqvr10ckce2zl6nafqqmm.mp4"
+  },
+  "pipeline": {
+    "provider": "openai",
+    "model": "gpt-6-luna",
+    "prompt": "v1.3+verify-v1+link-v1",
+    "stages": [
+      "detect",
+      "verify",
+      "link"
+    ],
+    "frame_interval_seconds": 0.5,
+    "verify": {
+      "pre_seconds": 0.8,
+      "post_seconds": 3.0,
+      "interval_seconds": 0.15,
+      "max_side": 768
+    }
+  },
+  "sport": "basketball",
+  "summary": "[0-15s] A basketball drill is visible on an indoor court, with a gray-shirted player moving through the foreground and a red-shirted player near the hoop. Two ball flights toward the basket are visible; other ball exchanges appear to be passes or catches. [15-23s] A woman in gray receives a ball and shoots toward the basketball hoop. The ball is visible at the rim in the final court frame.",
+  "attempts": [
+    {
+      "n": 1,
+      "release_seconds": 10.284,
+      "shooter_id": "Lperson_1",
+      "shooter_label": "Woman in the foreground with blonde hair tied up, wearing a dark gray shirt, black shorts, and white shoes.",
+      "outcome": "made",
+      "evidence": "The ball is visible in the hoop/net at 11.7–11.867 s and then below the hoop at 12.0 s.",
+      "confidence": "medium",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 2,
+      "release_seconds": 17.517,
+      "shooter_id": "Lperson_1",
+      "shooter_label": "Woman in the foreground with blonde hair tied up, wearing a dark gray shirt, black shorts, and white shoes.",
+      "outcome": "made",
+      "evidence": "At 19.0 s, the ball is visible at the hoop, appearing to pass through the rim/net.",
+      "confidence": "medium",
+      "first_ground_contact_seconds": null
+    }
+  ],
+  "outcome_counts": {
+    "made": 2
+  },
+  "scoreboard": {
+    "Lperson_1": {
+      "label": "Woman in the foreground with blonde hair tied up, wearing a dark gray shirt, black shorts, and white shoes.",
+      "attempts": 2,
+      "made": 2,
+      "missed": 0,
+      "uncertain": 0
+    }
+  },
+  "winner": null,
+  "usage": {
+    "requests": 6,
+    "input_tokens": 57924,
+    "output_tokens": 7244,
+    "estimated_cost_usd": 0.0094144,
+    "latency_seconds": 40.227,
+    "note": "cost = provider-reported tokens x config/pricing.yaml (estimate, not an invoice)"
+  },
+  "warnings": [],
+  "logs": {
+    "predictions": "/home/hoangtrung/hdtrungoi/JD26_AI-Sport/analysis_results/2aoboraxtrfdpn4xqc6jqvr10ckce2zl6nafqqmm_449498ea/predictions.jsonl",
+    "usage": "/home/hoangtrung/hdtrungoi/JD26_AI-Sport/analysis_results/2aoboraxtrfdpn4xqc6jqvr10ckce2zl6nafqqmm_449498ea/usage.jsonl"
+  },
+  "caveats": "Model output, not ground truth. Benchmark accuracy of this pipeline (13 videos): attempt F1 ~0.96, made/missed ~89%, shooter identity ~90%; per-person winner detection is unreliable."
+}

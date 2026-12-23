@@ -1,0 +1,167 @@
+{
+  "schema_version": "1.0.0",
+  "status": "ok",
+  "analyzed_at": "2026-12-23T10:56:45+00:00",
+  "video": {
+    "video_id": "v15044gf0000cvg9l7fog65iptvclogg_eabc0f60",
+    "source_filename": "v15044gf0000cvg9l7fog65iptvclogg.MP4",
+    "source_sha256": "eabc0f609d355493796e16352feac490c9ab73a1fcac5442b10765bc841b4a41",
+    "duration_seconds": 48.3,
+    "fps": 30.0,
+    "width": 576,
+    "height": 1024,
+    "total_frames": 1449,
+    "path": "/home/hoangtrung/AI_Sport/JD26_AI-Sport/videos/v15044gf0000cvg9l7fog65iptvclogg.MP4"
+  },
+  "pipeline": {
+    "provider": "gemini",
+    "model": "gemini-3.1-flash-lite",
+    "prompt": "v1.3+verify-v1+link-v1",
+    "stages": [
+      "detect",
+      "verify",
+      "link"
+    ],
+    "frame_interval_seconds": 0.5,
+    "verify": {
+      "pre_seconds": 0.8,
+      "post_seconds": 3.0,
+      "interval_seconds": 0.15,
+      "max_side": 768
+    }
+  },
+  "sport": "basketball",
+  "summary": "[0-15s] A person is practicing basketball shots including layups, free throws, three-pointers, and long-range shots. [15-30s] A man practices basketball shots on an indoor court. [30-48s] A man practices basketball shooting in an indoor arena, making a dunk at one point.",
+  "attempts": [
+    {
+      "n": 1,
+      "release_seconds": 4.383,
+      "shooter_id": "Lperson_1",
+      "shooter_label": "A man with short dark hair, wearing a black t-shirt, black athletic shorts, black socks, and white and black basketball ",
+      "outcome": "made",
+      "evidence": "The ball is seen passing through the net after leaving the shooter's hand.",
+      "confidence": "high",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 2,
+      "release_seconds": 7.534,
+      "shooter_id": "Lperson_1",
+      "shooter_label": "A man with short dark hair, wearing a black t-shirt, black athletic shorts, black socks, and white and black basketball ",
+      "outcome": "made",
+      "evidence": "The ball passes through the hoop.",
+      "confidence": "high",
+      "first_ground_contact_seconds": 10.0
+    },
+    {
+      "n": 3,
+      "release_seconds": 9.5,
+      "shooter_id": "Lperson_2",
+      "shooter_label": "A man with short dark hair, wearing a grey t-shirt, light patterned athletic shorts, and white sneakers.",
+      "outcome": "made",
+      "evidence": "the ball is seen passing through the rim",
+      "confidence": "high",
+      "first_ground_contact_seconds": 10.0
+    },
+    {
+      "n": 4,
+      "release_seconds": 11.534,
+      "shooter_id": "Lperson_1",
+      "shooter_label": "A man with short dark hair, wearing a black t-shirt, black athletic shorts, black socks, and white and black basketball ",
+      "outcome": "made",
+      "evidence": "The ball is seen passing through the net.",
+      "confidence": "high",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 5,
+      "release_seconds": 15.284,
+      "shooter_id": "Lperson_1",
+      "shooter_label": "A man with short dark hair, wearing a black t-shirt, black athletic shorts, black socks, and white and black basketball ",
+      "outcome": "made",
+      "evidence": "The ball is seen passing through the net.",
+      "confidence": "high",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 6,
+      "release_seconds": 19.066,
+      "shooter_id": "Lperson_1",
+      "shooter_label": "A man with short dark hair, wearing a black t-shirt, black athletic shorts, black socks, and white and black basketball ",
+      "outcome": "made",
+      "evidence": "the ball clearly goes through the hoop and net",
+      "confidence": "high",
+      "first_ground_contact_seconds": 21.0
+    },
+    {
+      "n": 7,
+      "release_seconds": 23.716,
+      "shooter_id": "Lperson_1",
+      "shooter_label": "A man with short dark hair, wearing a black t-shirt, black athletic shorts, black socks, and white and black basketball ",
+      "outcome": "missed",
+      "evidence": "The ball hits the back of the rim and bounces outward without going in.",
+      "confidence": "high",
+      "first_ground_contact_seconds": 25.5
+    },
+    {
+      "n": 8,
+      "release_seconds": 36.916,
+      "shooter_id": "Lperson_1",
+      "shooter_label": "A man with short dark hair, wearing a black t-shirt, black athletic shorts, black socks, and white and black basketball ",
+      "outcome": "made",
+      "evidence": "the ball is seen passing through the net hoop",
+      "confidence": "high",
+      "first_ground_contact_seconds": 37.733
+    },
+    {
+      "n": 9,
+      "release_seconds": 43.767,
+      "shooter_id": "Lperson_2",
+      "shooter_label": "A man with short dark hair, wearing a grey t-shirt, light patterned athletic shorts, and white sneakers.",
+      "outcome": "missed",
+      "evidence": "The ball is seen bouncing off the floor, far from the hoop, showing it's a missed shot.",
+      "confidence": "medium",
+      "first_ground_contact_seconds": 44.133
+    }
+  ],
+  "outcome_counts": {
+    "made": 7,
+    "missed": 2
+  },
+  "scoreboard": {
+    "Lperson_1": {
+      "label": "A man with short dark hair, wearing a black t-shirt, black athletic shorts, black socks, and white and black basketball ",
+      "attempts": 7,
+      "made": 6,
+      "missed": 1,
+      "uncertain": 0
+    },
+    "Lperson_2": {
+      "label": "A man with short dark hair, wearing a grey t-shirt, light patterned athletic shorts, and white sneakers.",
+      "attempts": 2,
+      "made": 1,
+      "missed": 1,
+      "uncertain": 0
+    }
+  },
+  "winner": {
+    "people": [
+      "Lperson_1"
+    ],
+    "made": 6
+  },
+  "usage": {
+    "requests": 15,
+    "input_tokens": 456611,
+    "output_tokens": 6667,
+    "estimated_cost_usd": 0.12415325,
+    "latency_seconds": 38.727,
+    "note": "cost = provider-reported tokens x config/pricing.yaml (estimate, not an invoice)"
+  },
+  "warnings": [],
+  "logs": {
+    "predictions": "analysis_results_models/gemini-3.1-flash-lite/v15044gf0000cvg9l7fog65iptvclogg_eabc0f60/predictions.jsonl",
+    "usage": "analysis_results_models/gemini-3.1-flash-lite/v15044gf0000cvg9l7fog65iptvclogg_eabc0f60/usage.jsonl"
+  },
+  "caveats": "Model output, not ground truth. Benchmark accuracy of this pipeline (13 videos): attempt F1 ~0.96, made/missed ~89%, shooter identity ~90%; per-person winner detection is unreliable."
+}

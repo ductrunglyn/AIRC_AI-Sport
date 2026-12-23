@@ -1,0 +1,261 @@
+{
+  "prediction_record": {
+    "status": "ok",
+    "prediction": {
+      "video_summary": "[0-15s] The video shows a player practicing basketball shooting motions while mimicking the styles of various NBA players. [15-29s] A person performs multiple basketball shooting imitations wearing different jerseys.",
+      "sport": "basketball",
+      "attempt_count": 7,
+      "shots": [
+        {
+          "event_id": "seg0_00_1",
+          "shooter_id": "P1",
+          "shooter_label": "Player in Luka Doncic jersey",
+          "attempt_start_seconds": 2.5,
+          "release_seconds": 2.75,
+          "release_basis": "seen_in_frame",
+          "last_frame_in_hand_seconds": 2.5,
+          "first_frame_ball_free_seconds": 3.0,
+          "rim_contact_seconds": 4.5,
+          "backboard_contact_seconds": null,
+          "made_missed": "made",
+          "outcome_evidence": "The ball is seen passing through the net.",
+          "first_ground_contact_seconds": null,
+          "ground_contact_status": "not_in_clip",
+          "shooting_zone": "other",
+          "evidence_timestamps_seconds": [
+            2.5,
+            3.0,
+            3.5,
+            4.0,
+            4.5
+          ],
+          "confidence": "high",
+          "reasoning": "The player executes a shooting motion, releases the ball, and it goes into the basket.",
+          "release_seconds_model": 3.0,
+          "release_to_ground_seconds": null,
+          "segment_index": 0
+        },
+        {
+          "event_id": "seg0_01_2",
+          "shooter_id": "P1",
+          "shooter_label": "Player in Giannis Antetokounmpo jersey",
+          "attempt_start_seconds": 7.5,
+          "release_seconds": 7.75,
+          "release_basis": "seen_in_frame",
+          "last_frame_in_hand_seconds": 7.5,
+          "first_frame_ball_free_seconds": 8.0,
+          "rim_contact_seconds": 9.5,
+          "backboard_contact_seconds": null,
+          "made_missed": "made",
+          "outcome_evidence": "The ball is seen passing through the net.",
+          "first_ground_contact_seconds": null,
+          "ground_contact_status": "not_in_clip",
+          "shooting_zone": "other",
+          "evidence_timestamps_seconds": [
+            7.5,
+            8.0,
+            8.5,
+            9.0,
+            9.5
+          ],
+          "confidence": "high",
+          "reasoning": "The player executes a shooting motion, releases the ball, and it goes into the basket.",
+          "release_seconds_model": 8.0,
+          "release_to_ground_seconds": null,
+          "segment_index": 0
+        },
+        {
+          "event_id": "seg0_02_3",
+          "shooter_id": "P1",
+          "shooter_label": "Player in Nikola Jokic jersey",
+          "attempt_start_seconds": 13.0,
+          "release_seconds": 13.25,
+          "release_basis": "seen_in_frame",
+          "last_frame_in_hand_seconds": 13.0,
+          "first_frame_ball_free_seconds": 13.5,
+          "rim_contact_seconds": 15.0,
+          "backboard_contact_seconds": null,
+          "made_missed": "made",
+          "outcome_evidence": "The ball is seen passing through the net.",
+          "first_ground_contact_seconds": null,
+          "ground_contact_status": "not_in_clip",
+          "shooting_zone": "other",
+          "evidence_timestamps_seconds": [
+            13.0,
+            13.5,
+            14.0,
+            14.5,
+            15.0
+          ],
+          "confidence": "high",
+          "reasoning": "The player executes a shooting motion, releases the ball, and it goes into the basket.",
+          "release_seconds_model": 13.5,
+          "release_to_ground_seconds": null,
+          "segment_index": 0
+        },
+        {
+          "event_id": "seg1_01_S2",
+          "shooter_id": "P1",
+          "shooter_label": "Person in Clippers 2 jersey",
+          "attempt_start_seconds": 18.0,
+          "release_seconds": 19.5,
+          "release_basis": "nearest_frame_estimate",
+          "last_frame_in_hand_seconds": 19.0,
+          "first_frame_ball_free_seconds": 20.0,
+          "rim_contact_seconds": null,
+          "backboard_contact_seconds": null,
+          "made_missed": "uncertain",
+          "outcome_evidence": "The ball is in the air as the clip ends.",
+          "first_ground_contact_seconds": null,
+          "ground_contact_status": "not_in_clip",
+          "shooting_zone": "other",
+          "evidence_timestamps_seconds": [
+            18.0,
+            19.0,
+            19.5,
+            20.0
+          ],
+          "confidence": "high",
+          "reasoning": "The shooter performs a jump shot motion and releases the ball.",
+          "release_seconds_model": 19.5,
+          "release_to_ground_seconds": null,
+          "segment_index": 1
+        },
+        {
+          "event_id": "seg1_02_S3",
+          "shooter_id": "P1",
+          "shooter_label": "Person in Warriors 30 jersey",
+          "attempt_start_seconds": 23.0,
+          "release_seconds": 24.0,
+          "release_basis": "nearest_frame_estimate",
+          "last_frame_in_hand_seconds": 23.5,
+          "first_frame_ball_free_seconds": 24.5,
+          "rim_contact_seconds": null,
+          "backboard_contact_seconds": null,
+          "made_missed": "uncertain",
+          "outcome_evidence": "The ball continues in flight after the frame cut.",
+          "first_ground_contact_seconds": null,
+          "ground_contact_status": "not_in_clip",
+          "shooting_zone": "other",
+          "evidence_timestamps_seconds": [
+            23.0,
+            23.5,
+            24.0,
+            24.5
+          ],
+          "confidence": "high",
+          "reasoning": "The shooter executes a jump shot and releases the ball.",
+          "release_seconds_model": 24.0,
+          "release_to_ground_seconds": null,
+          "segment_index": 1
+        }
+      ]
+    },
+    "schema_errors": [],
+    "raw_text": null,
+    "request_id": null,
+    "request_ids": [
+      "16Ura-_hBJLKrfcPre3SgAc",
+      "3aUra7LxHoPNrfcP1feX6Qs"
+    ],
+    "merge": {
+      "dropped_outside_core": 2,
+      "dropped_duplicates": 0
+    },
+    "model_version": "gemini-3.1-flash-lite",
+    "finish_reason": "STOP"
+  },
+  "usage_record": {
+    "status": "ok",
+    "model_version": "gemini-3.1-flash-lite",
+    "requests": 2,
+    "requests_completed": 2,
+    "request_ids": [
+      "16Ura-_hBJLKrfcPre3SgAc",
+      "3aUra7LxHoPNrfcP1feX6Qs"
+    ],
+    "request_id": null,
+    "latency_seconds": 27.024,
+    "attempts": 2,
+    "retry_count": 0,
+    "attempt_errors": [],
+    "possible_duplicate_charge": false,
+    "usage": {
+      "input_tokens_total": 76433,
+      "cached_input_tokens": null,
+      "cache_write_tokens": null,
+      "output_tokens_total": 2116,
+      "reasoning_tokens": null,
+      "modality_input_tokens": {
+        "IMAGE": 73700,
+        "TEXT": 2733
+      },
+      "raw": {
+        "per_request": [
+          {
+            "candidates_token_count": 1213,
+            "prompt_token_count": 39872,
+            "prompt_tokens_details": [
+              {
+                "modality": "IMAGE",
+                "token_count": 38500
+              },
+              {
+                "modality": "TEXT",
+                "token_count": 1372
+              }
+            ],
+            "total_token_count": 41085
+          },
+          {
+            "candidates_token_count": 903,
+            "prompt_token_count": 36561,
+            "prompt_tokens_details": [
+              {
+                "modality": "IMAGE",
+                "token_count": 35200
+              },
+              {
+                "modality": "TEXT",
+                "token_count": 1361
+              }
+            ],
+            "total_token_count": 37464
+          }
+        ]
+      }
+    },
+    "usage_source": "provider_reported",
+    "cost": {
+      "status": "estimated_from_provider_usage",
+      "input_cost_usd": 0.01910825,
+      "output_cost_usd": 0.003174,
+      "total_cost_usd": 0.02228225,
+      "pricing_entry_id": "gemini-3.1-flash-lite@2026-10",
+      "notes": [
+        "sum of 2 per-request estimates; not an invoice"
+      ]
+    },
+    "segments": [
+      {
+        "index": 0,
+        "core_start": 0.0,
+        "core_end": 15.0,
+        "context_start": 0.0,
+        "context_end": 17.0,
+        "n_frames": 35,
+        "request_id": "16Ura-_hBJLKrfcPre3SgAc"
+      },
+      {
+        "index": 1,
+        "core_start": 15.0,
+        "core_end": 28.8,
+        "context_start": 13.0,
+        "context_end": 28.8,
+        "n_frames": 32,
+        "request_id": "3aUra7LxHoPNrfcP1feX6Qs"
+      }
+    ],
+    "missing_usage_fields": []
+  }
+}

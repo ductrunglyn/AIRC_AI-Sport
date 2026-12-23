@@ -1,0 +1,42 @@
+{
+  "answer": {
+    "is_scoring_attempt": "no",
+    "last_frame_in_hand_seconds": null,
+    "first_frame_ball_free_seconds": null,
+    "made_missed": "uncertain",
+    "outcome_seconds": null,
+    "outcome_evidence": "The ball is already in the goal area at the start of the video, and the player is simply standing there or performing a celebration (showing his shirt). There is no actual kicking motion or scoring attempt shown in the clip.",
+    "rim_contact_seconds": null,
+    "backboard_contact_seconds": null,
+    "first_ground_contact_seconds": null,
+    "ground_contact_status": "not_in_clip",
+    "confidence": "high",
+    "reasoning": "The clip shows the aftermath of a potential score, but no actual scoring attempt (shot) occurs during the provided frames. The player is already celebrating."
+  },
+  "usage": {
+    "input_tokens_total": 29312,
+    "cached_input_tokens": null,
+    "cache_write_tokens": null,
+    "output_tokens_total": 215,
+    "reasoning_tokens": null,
+    "modality_input_tokens": {
+      "TEXT": 712,
+      "IMAGE": 28600
+    },
+    "raw": {
+      "candidates_token_count": 215,
+      "prompt_token_count": 29312,
+      "prompt_tokens_details": [
+        {
+          "modality": "TEXT",
+          "token_count": 712
+        },
+        {
+          "modality": "IMAGE",
+          "token_count": 28600
+        }
+      ],
+      "total_token_count": 29527
+    }
+  }
+}

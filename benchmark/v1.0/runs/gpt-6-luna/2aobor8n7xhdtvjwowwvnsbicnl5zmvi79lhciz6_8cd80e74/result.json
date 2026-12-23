@@ -1,0 +1,137 @@
+{
+  "schema_version": "1.0.0",
+  "status": "ok",
+  "analyzed_at": "2026-11-30T04:42:44+00:00",
+  "video": {
+    "video_id": "2aobor8n7xhdtvjwowwvnsbicnl5zmvi79lhciz6_8cd80e74",
+    "source_filename": "2aobor8n7xhdtvjwowwvnsbicnl5zmvi79lhciz6.mp4",
+    "source_sha256": "8cd80e74c68d1028b8929da3c1c137883463a36cce23153b755e395e3982c2e5",
+    "duration_seconds": 25.8667,
+    "fps": 30.0,
+    "width": 576,
+    "height": 1024,
+    "total_frames": 776,
+    "path": "/home/hoangtrung/hdtrungoi/JD26_AI-Sport/videos/Data/2aobor8n7xhdtvjwowwvnsbicnl5zmvi79lhciz6.mp4"
+  },
+  "pipeline": {
+    "provider": "openai",
+    "model": "gpt-6-luna",
+    "prompt": "v1.3+verify-v1+link-v1",
+    "stages": [
+      "detect",
+      "verify",
+      "link"
+    ],
+    "frame_interval_seconds": 0.5,
+    "verify": {
+      "pre_seconds": 0.8,
+      "post_seconds": 3.0,
+      "interval_seconds": 0.15,
+      "max_side": 768
+    }
+  },
+  "sport": "basketball",
+  "summary": "[0-15s] Two players take several basketball shots toward a hoop in a gym while one player gives shooting instruction. The sampled frames show four shot attempts released before 15 seconds. [15-26s] Two players take basketball shots toward the visible hoop. One earlier shot is already in flight before 15 seconds and is excluded; two later attempts are visible.",
+  "attempts": [
+    {
+      "n": 1,
+      "release_seconds": 0.984,
+      "shooter_id": "Lperson_1",
+      "shooter_label": "Tall, athletic person wearing a blue T-shirt, black shorts, white socks, and bright green shoes.",
+      "outcome": "made",
+      "evidence": "The ball is visibly at the hoop/net at 2.233 s and is seen going through the basket.",
+      "confidence": "medium",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 2,
+      "release_seconds": 3.267,
+      "shooter_id": "Lperson_2",
+      "shooter_label": "Slimmer person wearing a dark gray graphic T-shirt, black shorts, white socks, and purple shoes.",
+      "outcome": "missed",
+      "evidence": "The ball rebounds to the right of the hoop after reaching the backboard area; it does not pass through the basket.",
+      "confidence": "medium",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 3,
+      "release_seconds": 11.133,
+      "shooter_id": "Lperson_1",
+      "shooter_label": "Tall, athletic person wearing a blue T-shirt, black shorts, white socks, and bright green shoes.",
+      "outcome": "made",
+      "evidence": "The released ball descends toward the hoop and is visible at the rim/net around 12.567s, consistent with passing through.",
+      "confidence": "medium",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 4,
+      "release_seconds": 14.284,
+      "shooter_id": "Lperson_2",
+      "shooter_label": "Slimmer person wearing a dark gray graphic T-shirt, black shorts, white socks, and purple shoes.",
+      "outcome": "made",
+      "evidence": "The ball is visible below the hoop after passing through the net.",
+      "confidence": "medium",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 5,
+      "release_seconds": 17.117,
+      "shooter_id": "Lperson_1",
+      "shooter_label": "Tall, athletic person wearing a blue T-shirt, black shorts, white socks, and bright green shoes.",
+      "outcome": "made",
+      "evidence": "The ball is visible descending directly beneath the hoop after passing through the rim area.",
+      "confidence": "medium",
+      "first_ground_contact_seconds": 19.0
+    },
+    {
+      "n": 6,
+      "release_seconds": 19.816,
+      "shooter_id": "Lperson_2",
+      "shooter_label": "Slimmer person wearing a dark gray graphic T-shirt, black shorts, white socks, and purple shoes.",
+      "outcome": "made",
+      "evidence": "The ball is visible below the rim after descending toward the hoop, consistent with passing through the net.",
+      "confidence": "medium",
+      "first_ground_contact_seconds": null
+    }
+  ],
+  "outcome_counts": {
+    "made": 5,
+    "missed": 1
+  },
+  "scoreboard": {
+    "Lperson_1": {
+      "label": "Tall, athletic person wearing a blue T-shirt, black shorts, white socks, and bright green shoes.",
+      "attempts": 3,
+      "made": 3,
+      "missed": 0,
+      "uncertain": 0
+    },
+    "Lperson_2": {
+      "label": "Slimmer person wearing a dark gray graphic T-shirt, black shorts, white socks, and purple shoes.",
+      "attempts": 3,
+      "made": 2,
+      "missed": 1,
+      "uncertain": 0
+    }
+  },
+  "winner": {
+    "people": [
+      "Lperson_1"
+    ],
+    "made": 3
+  },
+  "usage": {
+    "requests": 9,
+    "input_tokens": 95083,
+    "output_tokens": 10520,
+    "estimated_cost_usd": 0.0147683,
+    "latency_seconds": 42.76,
+    "note": "cost = provider-reported tokens x config/pricing.yaml (estimate, not an invoice)"
+  },
+  "warnings": [],
+  "logs": {
+    "predictions": "/home/hoangtrung/hdtrungoi/JD26_AI-Sport/analysis_results/2aobor8n7xhdtvjwowwvnsbicnl5zmvi79lhciz6_8cd80e74/predictions.jsonl",
+    "usage": "/home/hoangtrung/hdtrungoi/JD26_AI-Sport/analysis_results/2aobor8n7xhdtvjwowwvnsbicnl5zmvi79lhciz6_8cd80e74/usage.jsonl"
+  },
+  "caveats": "Model output, not ground truth. Benchmark accuracy of this pipeline (13 videos): attempt F1 ~0.96, made/missed ~89%, shooter identity ~90%; per-person winner detection is unreliable."
+}

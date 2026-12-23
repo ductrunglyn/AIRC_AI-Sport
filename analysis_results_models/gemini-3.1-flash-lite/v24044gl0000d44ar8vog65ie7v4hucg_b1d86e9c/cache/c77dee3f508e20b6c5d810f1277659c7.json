@@ -1,0 +1,42 @@
+{
+  "answer": {
+    "is_scoring_attempt": "no",
+    "last_frame_in_hand_seconds": null,
+    "first_frame_ball_free_seconds": null,
+    "made_missed": "uncertain",
+    "outcome_seconds": null,
+    "outcome_evidence": "The provided video frames show a soccer ball on the ground in front of Totti and other participants. The ball remains stationary or is lightly moved during the clip, but there is no clear shooting action, kick toward a goal, or scoring attempt occurring in the provided frames.",
+    "rim_contact_seconds": null,
+    "backboard_contact_seconds": null,
+    "first_ground_contact_seconds": null,
+    "ground_contact_status": "not_in_clip",
+    "confidence": "high",
+    "reasoning": "The clip shows Totti and others standing around a soccer ball on the ground. No kicking motion or attempt to score is made; the ball is just present."
+  },
+  "usage": {
+    "input_tokens_total": 29306,
+    "cached_input_tokens": null,
+    "cache_write_tokens": null,
+    "output_tokens_total": 226,
+    "reasoning_tokens": null,
+    "modality_input_tokens": {
+      "IMAGE": 28600,
+      "TEXT": 706
+    },
+    "raw": {
+      "candidates_token_count": 226,
+      "prompt_token_count": 29306,
+      "prompt_tokens_details": [
+        {
+          "modality": "IMAGE",
+          "token_count": 28600
+        },
+        {
+          "modality": "TEXT",
+          "token_count": 706
+        }
+      ],
+      "total_token_count": 29532
+    }
+  }
+}

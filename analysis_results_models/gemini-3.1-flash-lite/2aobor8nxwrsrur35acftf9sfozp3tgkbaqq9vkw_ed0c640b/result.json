@@ -1,0 +1,119 @@
+{
+  "schema_version": "1.0.0",
+  "status": "ok",
+  "analyzed_at": "2026-12-23T10:57:10+00:00",
+  "video": {
+    "video_id": "2aobor8nxwrsrur35acftf9sfozp3tgkbaqq9vkw_ed0c640b",
+    "source_filename": "2aobor8nxwrsrur35acftf9sfozp3tgkbaqq9vkw.mp4",
+    "source_sha256": "ed0c640be991516ed85bfd68307317cb08f88f911605d433e7349eae3a1cfbea",
+    "duration_seconds": 21.9333,
+    "fps": 30.0,
+    "width": 576,
+    "height": 1024,
+    "total_frames": 658,
+    "path": "/home/hoangtrung/AI_Sport/JD26_AI-Sport/videos/Data/2aobor8nxwrsrur35acftf9sfozp3tgkbaqq9vkw.mp4"
+  },
+  "pipeline": {
+    "provider": "gemini",
+    "model": "gemini-3.1-flash-lite",
+    "prompt": "v1.3+verify-v1+link-v1",
+    "stages": [
+      "detect",
+      "verify",
+      "link"
+    ],
+    "frame_interval_seconds": 0.5,
+    "verify": {
+      "pre_seconds": 0.8,
+      "post_seconds": 3.0,
+      "interval_seconds": 0.15,
+      "max_side": 768
+    }
+  },
+  "sport": "basketball",
+  "summary": "[0-15s] Players are practicing basketball shots on an outdoor court. [15-22s] A video of a pickup basketball game showing multiple players performing shooting practice.",
+  "attempts": [
+    {
+      "n": 1,
+      "release_seconds": 0.25,
+      "shooter_id": "Lp1",
+      "shooter_label": "Person wearing a black jersey with number 85 on the back",
+      "outcome": "missed",
+      "evidence": "The ball is seen bouncing off the rim and away from the basket after the jump shot.",
+      "confidence": "high",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 2,
+      "release_seconds": 4.934,
+      "shooter_id": "Lp2",
+      "shooter_label": "Person wearing a red and blue jersey jumping to shoot",
+      "outcome": "missed",
+      "evidence": "the ball clearly misses the rim and backboard and goes out of frame before rebounding",
+      "confidence": "high",
+      "first_ground_contact_seconds": 7.4
+    },
+    {
+      "n": 3,
+      "release_seconds": 15.434,
+      "shooter_id": "Lp1",
+      "shooter_label": "Person wearing a black jersey with number 85 on the back",
+      "outcome": "missed",
+      "evidence": "The ball is seen trajectory towards the hoop and fails to pass through, clearly missing and bouncing away from the rim.",
+      "confidence": "high",
+      "first_ground_contact_seconds": 17.6
+    },
+    {
+      "n": 4,
+      "release_seconds": 16.767,
+      "shooter_id": "Lp3",
+      "shooter_label": "Person wearing a red jersey with number 23 on the back",
+      "outcome": "made",
+      "evidence": "The ball passes through the hoop and net.",
+      "confidence": "high",
+      "first_ground_contact_seconds": null
+    }
+  ],
+  "outcome_counts": {
+    "missed": 3,
+    "made": 1
+  },
+  "scoreboard": {
+    "Lp1": {
+      "label": "Person wearing a black jersey with number 85 on the back",
+      "attempts": 2,
+      "made": 0,
+      "missed": 2,
+      "uncertain": 0
+    },
+    "Lp2": {
+      "label": "Person wearing a red and blue jersey jumping to shoot",
+      "attempts": 1,
+      "made": 0,
+      "missed": 1,
+      "uncertain": 0
+    },
+    "Lp3": {
+      "label": "Person wearing a red jersey with number 23 on the back",
+      "attempts": 1,
+      "made": 1,
+      "missed": 0,
+      "uncertain": 0
+    }
+  },
+  "winner": null,
+  "usage": {
+    "requests": 7,
+    "input_tokens": 172642,
+    "output_tokens": 2567,
+    "estimated_cost_usd": 0.047011,
+    "latency_seconds": 15.613,
+    "note": "cost = provider-reported tokens x config/pricing.yaml (estimate, not an invoice)"
+  },
+  "warnings": [],
+  "logs": {
+    "predictions": "analysis_results_models/gemini-3.1-flash-lite/2aobor8nxwrsrur35acftf9sfozp3tgkbaqq9vkw_ed0c640b/predictions.jsonl",
+    "usage": "analysis_results_models/gemini-3.1-flash-lite/2aobor8nxwrsrur35acftf9sfozp3tgkbaqq9vkw_ed0c640b/usage.jsonl"
+  },
+  "caveats": "Model output, not ground truth. Benchmark accuracy of this pipeline (13 videos): attempt F1 ~0.96, made/missed ~89%, shooter identity ~90%; per-person winner detection is unreliable."
+}

@@ -1,0 +1,42 @@
+{
+  "answer": {
+    "is_scoring_attempt": "yes",
+    "last_frame_in_hand_seconds": 28.333,
+    "first_frame_ball_free_seconds": 28.5,
+    "made_missed": "uncertain",
+    "outcome_seconds": null,
+    "outcome_evidence": "The ball is still in the air at the end of the clip and does not reach the rim.",
+    "rim_contact_seconds": null,
+    "backboard_contact_seconds": null,
+    "first_ground_contact_seconds": null,
+    "ground_contact_status": "not_in_clip",
+    "confidence": "high",
+    "reasoning": "Player 2 performs a clear shooting motion, with the ball leaving their hands at approximately 28.500s. The clip ends while the ball is in flight, so the outcome is uncertain."
+  },
+  "usage": {
+    "input_tokens_total": 29304,
+    "cached_input_tokens": null,
+    "cache_write_tokens": null,
+    "output_tokens_total": 213,
+    "reasoning_tokens": null,
+    "modality_input_tokens": {
+      "TEXT": 704,
+      "IMAGE": 28600
+    },
+    "raw": {
+      "candidates_token_count": 213,
+      "prompt_token_count": 29304,
+      "prompt_tokens_details": [
+        {
+          "modality": "TEXT",
+          "token_count": 704
+        },
+        {
+          "modality": "IMAGE",
+          "token_count": 28600
+        }
+      ],
+      "total_token_count": 29517
+    }
+  }
+}

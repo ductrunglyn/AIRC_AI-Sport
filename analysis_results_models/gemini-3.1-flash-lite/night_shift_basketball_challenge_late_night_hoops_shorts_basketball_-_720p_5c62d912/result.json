@@ -1,0 +1,130 @@
+{
+  "schema_version": "1.0.0",
+  "status": "ok",
+  "analyzed_at": "2026-12-23T11:24:38+00:00",
+  "video": {
+    "video_id": "night_shift_basketball_challenge_late_night_hoops_shorts_basketball_-_720p_5c62d912",
+    "source_filename": "night_shift_basketball_challenge_late_night_hoops_shorts_basketball_-_720p.mp4",
+    "source_sha256": "5c62d9120a8a35f01224ea950040882415ba5201af4cd61cfca9974ccb149883",
+    "duration_seconds": 21.4548,
+    "fps": 29.97,
+    "width": 720,
+    "height": 1280,
+    "total_frames": 643,
+    "path": "/home/hoangtrung/AI_Sport/JD26_AI-Sport/videos/Data/night_shift_basketball_challenge_late_night_hoops_shorts_basketball_-_720p.mp4"
+  },
+  "pipeline": {
+    "provider": "gemini",
+    "model": "gemini-3.1-flash-lite",
+    "prompt": "v1.3+verify-v1+link-v1",
+    "stages": [
+      "detect",
+      "verify",
+      "link"
+    ],
+    "frame_interval_seconds": 0.5,
+    "verify": {
+      "pre_seconds": 0.8,
+      "post_seconds": 3.0,
+      "interval_seconds": 0.15,
+      "max_side": 768
+    }
+  },
+  "sport": "basketball",
+  "summary": "[0-15s] A person in a gray shirt and black shorts shoots several basketballs toward a hoop while another person in a white shirt and jeans collects the balls. [15-21s] A person is practicing basketball shots in a gym, with another person retrieving the ball and passing it back.",
+  "attempts": [
+    {
+      "n": 1,
+      "release_seconds": 4.287,
+      "shooter_id": "Lperson_1",
+      "shooter_label": "A person with long brown hair pulled back in a ponytail, wearing a grey t-shirt and black shorts, seen from behind.",
+      "outcome": "missed",
+      "evidence": "The ball misses the rim and backboard entirely, trajectory is clearly wide.",
+      "confidence": "high",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 2,
+      "release_seconds": 8.759,
+      "shooter_id": "Lperson_1",
+      "shooter_label": "A person with long brown hair pulled back in a ponytail, wearing a grey t-shirt and black shorts, seen from behind.",
+      "outcome": "missed",
+      "evidence": "The ball is clearly seen failing to reach the hoop and landing on the floor.",
+      "confidence": "high",
+      "first_ground_contact_seconds": 11.712
+    },
+    {
+      "n": 3,
+      "release_seconds": 10.494,
+      "shooter_id": "Lperson_1",
+      "shooter_label": "A person with long brown hair pulled back in a ponytail, wearing a grey t-shirt and black shorts, seen from behind.",
+      "outcome": "missed",
+      "evidence": "The ball trajectory clearly goes below the rim and towards the player standing on the court.",
+      "confidence": "high",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 4,
+      "release_seconds": 15.649,
+      "shooter_id": "Lperson_1",
+      "shooter_label": "A person with long brown hair pulled back in a ponytail, wearing a grey t-shirt and black shorts, seen from behind.",
+      "outcome": "missed",
+      "evidence": "The ball misses the rim and does not enter the net.",
+      "confidence": "high",
+      "first_ground_contact_seconds": 16.75
+    },
+    {
+      "n": 5,
+      "release_seconds": 19.236,
+      "shooter_id": "Lperson_1",
+      "shooter_label": "A person with long brown hair pulled back in a ponytail, wearing a grey t-shirt and black shorts, seen from behind.",
+      "outcome": "uncertain",
+      "evidence": "Ball is traveling toward the hoop.",
+      "confidence": "high",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 6,
+      "release_seconds": 20.171,
+      "shooter_id": "Lperson_1",
+      "shooter_label": "A person with long brown hair pulled back in a ponytail, wearing a grey t-shirt and black shorts, seen from behind.",
+      "outcome": "missed",
+      "evidence": "The ball clearly misses the rim and backboard, moving past the hoop area without entering it.",
+      "confidence": "high",
+      "first_ground_contact_seconds": null
+    }
+  ],
+  "outcome_counts": {
+    "missed": 5,
+    "uncertain": 1
+  },
+  "scoreboard": {
+    "Lperson_1": {
+      "label": "A person with long brown hair pulled back in a ponytail, wearing a grey t-shirt and black shorts, seen from behind.",
+      "attempts": 6,
+      "made": 0,
+      "missed": 5,
+      "uncertain": 1
+    }
+  },
+  "winner": null,
+  "usage": {
+    "requests": 11,
+    "input_tokens": 253924,
+    "output_tokens": 4588,
+    "estimated_cost_usd": 0.070363,
+    "latency_seconds": 597.402,
+    "note": "cost = provider-reported tokens x config/pricing.yaml (estimate, not an invoice)"
+  },
+  "warnings": [
+    {
+      "code": "verify_partial",
+      "message": "1/8 attempts could not be verified; their stage-1 values were kept"
+    }
+  ],
+  "logs": {
+    "predictions": "analysis_results_models/gemini-3.1-flash-lite/night_shift_basketball_challenge_late_night_hoops_shorts_basketball_-_720p_5c62d912/predictions.jsonl",
+    "usage": "analysis_results_models/gemini-3.1-flash-lite/night_shift_basketball_challenge_late_night_hoops_shorts_basketball_-_720p_5c62d912/usage.jsonl"
+  },
+  "caveats": "Model output, not ground truth. Benchmark accuracy of this pipeline (13 videos): attempt F1 ~0.96, made/missed ~89%, shooter identity ~90%; per-person winner detection is unreliable."
+}

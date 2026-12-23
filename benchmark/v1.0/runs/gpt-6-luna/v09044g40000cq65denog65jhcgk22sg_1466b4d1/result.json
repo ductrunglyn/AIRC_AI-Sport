@@ -1,0 +1,91 @@
+{
+  "schema_version": "1.0.0",
+  "status": "ok",
+  "analyzed_at": "2026-11-06T08:36:35+00:00",
+  "video": {
+    "video_id": "v09044g40000cq65denog65jhcgk22sg_1466b4d1",
+    "source_filename": "v09044g40000cq65denog65jhcgk22sg.MP4",
+    "source_sha256": "1466b4d1872cfdf794b6bbc54bb2c77833b579f332b7b837f9468a212a793436",
+    "duration_seconds": 32.2,
+    "fps": 30.0,
+    "width": 576,
+    "height": 1024,
+    "total_frames": 966,
+    "path": "/home/hoangtrung/hdtrungoi/JD26_AI-Sport/videos/v09044g40000cq65denog65jhcgk22sg.MP4"
+  },
+  "pipeline": {
+    "provider": "openai",
+    "model": "gpt-6-luna",
+    "prompt": "v1.3+verify-v1+link-v1",
+    "stages": [
+      "detect",
+      "verify",
+      "link"
+    ],
+    "frame_interval_seconds": 0.5,
+    "verify": {
+      "pre_seconds": 0.8,
+      "post_seconds": 3.0,
+      "interval_seconds": 0.15,
+      "max_side": 768
+    }
+  },
+  "sport": "basketball",
+  "summary": "[0-15s] A boy dribbles through a cone course toward a hoop, then takes a seated shot from directly in front of the basket. The ball is seen passing through the net. [15-32s] A boy dribbles through a cone course and then drives to the basket for a layup. The ball appears to pass through the hoop.",
+  "attempts": [
+    {
+      "n": 1,
+      "release_seconds": 14.616,
+      "shooter_id": "Lperson_1",
+      "shooter_label": "Person with dark hair wearing a black sleeveless top, seen from behind while seated.",
+      "outcome": "made",
+      "evidence": "The ball is visibly passing down through the rim and net at 15.467s, then continues below the hoop.",
+      "confidence": "medium",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 2,
+      "release_seconds": 25.617,
+      "shooter_id": "Lperson_2",
+      "shooter_label": "Slim person wearing a black T-shirt, tan shorts, and bright green shoes.",
+      "outcome": "made",
+      "evidence": "The ball passes through the net and is visible below the hoop at 26.900 s.",
+      "confidence": "medium",
+      "first_ground_contact_seconds": 28.0
+    }
+  ],
+  "outcome_counts": {
+    "made": 2
+  },
+  "scoreboard": {
+    "Lperson_1": {
+      "label": "Person with dark hair wearing a black sleeveless top, seen from behind while seated.",
+      "attempts": 1,
+      "made": 1,
+      "missed": 0,
+      "uncertain": 0
+    },
+    "Lperson_2": {
+      "label": "Slim person wearing a black T-shirt, tan shorts, and bright green shoes.",
+      "attempts": 1,
+      "made": 1,
+      "missed": 0,
+      "uncertain": 0
+    }
+  },
+  "winner": null,
+  "usage": {
+    "requests": 5,
+    "input_tokens": 54066,
+    "output_tokens": 4432,
+    "estimated_cost_usd": 0.0076226,
+    "latency_seconds": 34.295,
+    "note": "cost = provider-reported tokens x config/pricing.yaml (estimate, not an invoice)"
+  },
+  "warnings": [],
+  "logs": {
+    "predictions": "/home/hoangtrung/hdtrungoi/JD26_AI-Sport/analysis_results/v09044g40000cq65denog65jhcgk22sg_1466b4d1/predictions.jsonl",
+    "usage": "/home/hoangtrung/hdtrungoi/JD26_AI-Sport/analysis_results/v09044g40000cq65denog65jhcgk22sg_1466b4d1/usage.jsonl"
+  },
+  "caveats": "Model output, not ground truth. Benchmark accuracy of this pipeline (13 videos): attempt F1 ~0.96, made/missed ~89%, shooter identity ~90%; per-person winner detection is unreliable."
+}

@@ -1,0 +1,115 @@
+{
+  "schema_version": "1.0.0",
+  "status": "ok",
+  "analyzed_at": "2026-12-23T11:02:51+00:00",
+  "video": {
+    "video_id": "night_shift_basketball_challenge_late_night_hoops_shorts_basketball_-_720p_5c62d912",
+    "source_filename": "night_shift_basketball_challenge_late_night_hoops_shorts_basketball_-_720p.mp4",
+    "source_sha256": "5c62d9120a8a35f01224ea950040882415ba5201af4cd61cfca9974ccb149883",
+    "duration_seconds": 21.4548,
+    "fps": 29.97,
+    "width": 720,
+    "height": 1280,
+    "total_frames": 643,
+    "path": "/home/hoangtrung/AI_Sport/JD26_AI-Sport/videos/Data/night_shift_basketball_challenge_late_night_hoops_shorts_basketball_-_720p.mp4"
+  },
+  "pipeline": {
+    "provider": "gemini",
+    "model": "gemini-3.5-flash-lite",
+    "prompt": "v1.3+verify-v1+link-v1",
+    "stages": [
+      "detect",
+      "verify",
+      "link"
+    ],
+    "frame_interval_seconds": 0.5,
+    "verify": {
+      "pre_seconds": 0.8,
+      "post_seconds": 3.0,
+      "interval_seconds": 0.15,
+      "max_side": 768
+    }
+  },
+  "sport": "basketball",
+  "summary": "[0-15s] A female basketball player shoots multiple jump shots in a indoor gym. [15-21s] A person practicing basketball shots inside an indoor court, successfully making multiple jumpers.",
+  "attempts": [
+    {
+      "n": 1,
+      "release_seconds": 4.287,
+      "shooter_id": "Lperson_1",
+      "shooter_label": "Young person with long brown hair in a ponytail, wearing a grey t-shirt and black shorts, shooting a basketball.",
+      "outcome": "missed",
+      "evidence": "The ball hits below the rim and bounces downward without passing through the hoop.",
+      "confidence": "high",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 2,
+      "release_seconds": 10.294,
+      "shooter_id": "Lperson_1",
+      "shooter_label": "Young person with long brown hair in a ponytail, wearing a grey t-shirt and black shorts, shooting a basketball.",
+      "outcome": "made",
+      "evidence": "The ball is seen passing cleanly through the net and hoop at 11.245s.",
+      "confidence": "high",
+      "first_ground_contact_seconds": 11.712
+    },
+    {
+      "n": 3,
+      "release_seconds": 14.799,
+      "shooter_id": "Lperson_1",
+      "shooter_label": "Young person with long brown hair in a ponytail, wearing a grey t-shirt and black shorts, shooting a basketball.",
+      "outcome": "made",
+      "evidence": "The ball passes cleanly through the net and hoop at t=16.350s.",
+      "confidence": "high",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 4,
+      "release_seconds": 17.735,
+      "shooter_id": "Lperson_1",
+      "shooter_label": "Young person with long brown hair in a ponytail, wearing a grey t-shirt and black shorts, shooting a basketball.",
+      "outcome": "made",
+      "evidence": "The ball passes directly through the net visible in subsequent frames.",
+      "confidence": "high",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 5,
+      "release_seconds": 19.904,
+      "shooter_id": "Lperson_1",
+      "shooter_label": "Young person with long brown hair in a ponytail, wearing a grey t-shirt and black shorts, shooting a basketball.",
+      "outcome": "made",
+      "evidence": "The ball is seen passing through the net and dropping downward through the hoop around 21.021s.",
+      "confidence": "high",
+      "first_ground_contact_seconds": null
+    }
+  ],
+  "outcome_counts": {
+    "missed": 1,
+    "made": 4
+  },
+  "scoreboard": {
+    "Lperson_1": {
+      "label": "Young person with long brown hair in a ponytail, wearing a grey t-shirt and black shorts, shooting a basketball.",
+      "attempts": 5,
+      "made": 4,
+      "missed": 1,
+      "uncertain": 0
+    }
+  },
+  "winner": null,
+  "usage": {
+    "requests": 8,
+    "input_tokens": 201978,
+    "output_tokens": 3388,
+    "estimated_cost_usd": 0.0690634,
+    "latency_seconds": 95.128,
+    "note": "cost = provider-reported tokens x config/pricing.yaml (estimate, not an invoice)"
+  },
+  "warnings": [],
+  "logs": {
+    "predictions": "analysis_results_models/gemini-3.5-flash-lite/night_shift_basketball_challenge_late_night_hoops_shorts_basketball_-_720p_5c62d912/predictions.jsonl",
+    "usage": "analysis_results_models/gemini-3.5-flash-lite/night_shift_basketball_challenge_late_night_hoops_shorts_basketball_-_720p_5c62d912/usage.jsonl"
+  },
+  "caveats": "Model output, not ground truth. Benchmark accuracy of this pipeline (13 videos): attempt F1 ~0.96, made/missed ~89%, shooter identity ~90%; per-person winner detection is unreliable."
+}

@@ -1,0 +1,42 @@
+{
+  "answer": {
+    "is_scoring_attempt": "yes",
+    "last_frame_in_hand_seconds": 0.6,
+    "first_frame_ball_free_seconds": 0.733,
+    "made_missed": "missed",
+    "outcome_seconds": 3.733,
+    "outcome_evidence": "The ball is shown traveling clearly over the rim and missing the target completely (airball/wide).",
+    "rim_contact_seconds": null,
+    "backboard_contact_seconds": null,
+    "first_ground_contact_seconds": null,
+    "ground_contact_status": "not_in_clip",
+    "confidence": "high",
+    "reasoning": "The player performs a clear shooting motion, releasing the ball around 0.6-0.733s. The ball trajectory clearly misses the hoop and backboard entirely, resulting in a missed shot."
+  },
+  "usage": {
+    "input_tokens_total": 29281,
+    "cached_input_tokens": null,
+    "cache_write_tokens": null,
+    "output_tokens_total": 217,
+    "reasoning_tokens": null,
+    "modality_input_tokens": {
+      "IMAGE": 28600,
+      "TEXT": 681
+    },
+    "raw": {
+      "candidates_token_count": 217,
+      "prompt_token_count": 29281,
+      "prompt_tokens_details": [
+        {
+          "modality": "IMAGE",
+          "token_count": 28600
+        },
+        {
+          "modality": "TEXT",
+          "token_count": 681
+        }
+      ],
+      "total_token_count": 29498
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "answer": {
+    "is_scoring_attempt": "yes",
+    "last_frame_in_hand_seconds": 14.715,
+    "first_frame_ball_free_seconds": 14.882,
+    "made_missed": "made",
+    "outcome_seconds": 16.35,
+    "outcome_evidence": "The ball passes cleanly through the net and hoop at t=16.350s.",
+    "rim_contact_seconds": null,
+    "backboard_contact_seconds": null,
+    "first_ground_contact_seconds": null,
+    "ground_contact_status": "not_in_clip",
+    "confidence": "high",
+    "reasoning": "The female player shoots a basketball towards the hoop starting around t=14.715s. The ball leaves her hands by t=14.882s and travels toward the basket, going cleanly through the net at t=16.350s resulting in a made shot."
+  },
+  "usage": {
+    "input_tokens_total": 29303,
+    "cached_input_tokens": null,
+    "cache_write_tokens": null,
+    "output_tokens_total": 240,
+    "reasoning_tokens": null,
+    "modality_input_tokens": {
+      "TEXT": 703,
+      "IMAGE": 28600
+    },
+    "raw": {
+      "candidates_token_count": 240,
+      "prompt_token_count": 29303,
+      "prompt_tokens_details": [
+        {
+          "modality": "TEXT",
+          "token_count": 703
+        },
+        {
+          "modality": "IMAGE",
+          "token_count": 28600
+        }
+      ],
+      "total_token_count": 29543
+    }
+  }
+}

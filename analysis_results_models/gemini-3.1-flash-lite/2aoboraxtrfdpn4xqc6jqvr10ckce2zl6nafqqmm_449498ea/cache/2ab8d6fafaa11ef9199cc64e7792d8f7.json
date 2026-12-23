@@ -1,0 +1,42 @@
+{
+  "answer": {
+    "is_scoring_attempt": "yes",
+    "last_frame_in_hand_seconds": 10.367,
+    "first_frame_ball_free_seconds": 10.5,
+    "made_missed": "missed",
+    "outcome_seconds": 11.4,
+    "outcome_evidence": "The ball is seen in the air and then it clearly does not go through the hoop and proceeds to bounce off to the side.",
+    "rim_contact_seconds": null,
+    "backboard_contact_seconds": null,
+    "first_ground_contact_seconds": 12.0,
+    "ground_contact_status": "observed",
+    "confidence": "high",
+    "reasoning": "The player is seen preparing for a shot and releases the ball at t=10.5s. The trajectory does not lead to a basket and the ball is seen landing on the ground at t=12.0s."
+  },
+  "usage": {
+    "input_tokens_total": 29298,
+    "cached_input_tokens": null,
+    "cache_write_tokens": null,
+    "output_tokens_total": 228,
+    "reasoning_tokens": null,
+    "modality_input_tokens": {
+      "IMAGE": 28600,
+      "TEXT": 698
+    },
+    "raw": {
+      "candidates_token_count": 228,
+      "prompt_token_count": 29298,
+      "prompt_tokens_details": [
+        {
+          "modality": "IMAGE",
+          "token_count": 28600
+        },
+        {
+          "modality": "TEXT",
+          "token_count": 698
+        }
+      ],
+      "total_token_count": 29526
+    }
+  }
+}

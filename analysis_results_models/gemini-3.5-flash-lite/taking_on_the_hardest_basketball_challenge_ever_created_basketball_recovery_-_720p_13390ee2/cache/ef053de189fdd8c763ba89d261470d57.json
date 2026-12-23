@@ -1,0 +1,42 @@
+{
+  "answer": {
+    "is_scoring_attempt": "yes",
+    "last_frame_in_hand_seconds": 34.7,
+    "first_frame_ball_free_seconds": 34.833,
+    "made_missed": "made",
+    "outcome_seconds": 35.3,
+    "outcome_evidence": "The ball passes directly through the net from above.",
+    "rim_contact_seconds": null,
+    "backboard_contact_seconds": 34.833,
+    "first_ground_contact_seconds": null,
+    "ground_contact_status": "not_in_clip",
+    "confidence": "high",
+    "reasoning": "The man in the olive hoodie shoots the basketball upwards at 34.70s, releasing it by 34.83s. The ball hits the backboard and goes cleanly through the hoop, resulting in a made basket."
+  },
+  "usage": {
+    "input_tokens_total": 29305,
+    "cached_input_tokens": null,
+    "cache_write_tokens": null,
+    "output_tokens_total": 219,
+    "reasoning_tokens": null,
+    "modality_input_tokens": {
+      "TEXT": 705,
+      "IMAGE": 28600
+    },
+    "raw": {
+      "candidates_token_count": 219,
+      "prompt_token_count": 29305,
+      "prompt_tokens_details": [
+        {
+          "modality": "TEXT",
+          "token_count": 705
+        },
+        {
+          "modality": "IMAGE",
+          "token_count": 28600
+        }
+      ],
+      "total_token_count": 29524
+    }
+  }
+}

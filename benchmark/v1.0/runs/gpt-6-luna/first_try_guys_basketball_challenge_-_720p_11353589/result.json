@@ -1,0 +1,115 @@
+{
+  "schema_version": "1.0.0",
+  "status": "ok",
+  "analyzed_at": "2026-12-23T11:29:02+00:00",
+  "video": {
+    "video_id": "first_try_guys_basketball_challenge_-_720p_11353589",
+    "source_filename": "first_try_guys_basketball_challenge_-_720p.mp4",
+    "source_sha256": "11353589adb09a046d7ca4aaedaecbb6fdd011a19cf0734bfbeb2d9408279908",
+    "duration_seconds": 36.5667,
+    "fps": 30.0,
+    "width": 720,
+    "height": 1280,
+    "total_frames": 1097,
+    "path": "/var/www/agonup/ai/videos/Data/first_try_guys_basketball_challenge_-_720p.mp4"
+  },
+  "pipeline": {
+    "provider": "openai",
+    "model": "gpt-6-luna",
+    "prompt": "v1.3+verify-v1+link-v1",
+    "stages": [
+      "detect",
+      "verify",
+      "link"
+    ],
+    "frame_interval_seconds": 0.5,
+    "verify": {
+      "pre_seconds": 0.8,
+      "post_seconds": 3.0,
+      "interval_seconds": 0.15,
+      "max_side": 768
+    }
+  },
+  "sport": "basketball",
+  "summary": "[0-15s] A woman performs close-range shots at an outdoor basketball hoop while a second person stands beneath it. The sampled frames show two shot attempts before 15 seconds. [15-30s] A woman and a second player take turns around an outdoor basketball hoop. The woman is visibly shooting from near the free-throw area and later from farther away. [30-37s] A basketball court is visible. A ball is already in flight in the earliest provided frames, and a player retrieves it near the hoop; no shot release at or after 30.00 seconds is visible.",
+  "attempts": [
+    {
+      "n": 1,
+      "release_seconds": 7.133,
+      "shooter_id": "Lperson_1",
+      "shooter_label": "Person with brown hair, a black cropped top, and loose white pants.",
+      "outcome": "made",
+      "evidence": "The ball is visibly below the hoop and net at 8.267 s.",
+      "confidence": "medium",
+      "first_ground_contact_seconds": 9.9
+    },
+    {
+      "n": 2,
+      "release_seconds": 10.934,
+      "shooter_id": "Lperson_1",
+      "shooter_label": "Person with brown hair, a black cropped top, and loose white pants.",
+      "outcome": "made",
+      "evidence": "The ball is visible below the rim and net after descending toward the hoop, consistent with passing through.",
+      "confidence": "medium",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 3,
+      "release_seconds": 15.133,
+      "shooter_id": "Lperson_1",
+      "shooter_label": "Person with brown hair, a black cropped top, and loose white pants.",
+      "outcome": "missed",
+      "evidence": "The ball is clearly to the right of the hoop and moving away without passing through.",
+      "confidence": "medium",
+      "first_ground_contact_seconds": 17.6
+    },
+    {
+      "n": 4,
+      "release_seconds": 20.267,
+      "shooter_id": "Lperson_1",
+      "shooter_label": "Person with brown hair, a black cropped top, and loose white pants.",
+      "outcome": "made",
+      "evidence": "The ball is seen descending through the hoop and net at 21.7 s.",
+      "confidence": "medium",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 5,
+      "release_seconds": 27.367,
+      "shooter_id": "Lperson_1",
+      "shooter_label": "Person with brown hair, a black cropped top, and loose white pants.",
+      "outcome": "missed",
+      "evidence": "The ball descends left of the hoop and is visible on the court left of the basket at 30.5.",
+      "confidence": "medium",
+      "first_ground_contact_seconds": 29.7
+    }
+  ],
+  "outcome_counts": {
+    "made": 3,
+    "missed": 2
+  },
+  "scoreboard": {
+    "Lperson_1": {
+      "label": "Person with brown hair, a black cropped top, and loose white pants.",
+      "attempts": 5,
+      "made": 3,
+      "missed": 2,
+      "uncertain": 0
+    }
+  },
+  "winner": null,
+  "usage": {
+    "requests": 9,
+    "input_tokens": 97826,
+    "output_tokens": 14277,
+    "estimated_cost_usd": 0.01590725,
+    "latency_seconds": 86.393,
+    "note": "cost = provider-reported tokens x config/pricing.yaml (estimate, not an invoice)"
+  },
+  "warnings": [],
+  "logs": {
+    "predictions": "/tmp/agonup_bench/luna_drafts/first_try_guys_basketball_challenge_-_720p_11353589/predictions.jsonl",
+    "usage": "/tmp/agonup_bench/luna_drafts/first_try_guys_basketball_challenge_-_720p_11353589/usage.jsonl"
+  },
+  "caveats": "Model output, not ground truth. Benchmark accuracy of this pipeline (13 videos): attempt F1 ~0.96, made/missed ~89%, shooter identity ~90%; per-person winner detection is unreliable."
+}

@@ -1,0 +1,53 @@
+{
+  "schema_version": "1.0.0",
+  "status": "ok",
+  "analyzed_at": "2026-12-23T10:56:47+00:00",
+  "video": {
+    "video_id": "v24044gl0000d44ar8vog65ie7v4hucg_b1d86e9c",
+    "source_filename": "v24044gl0000d44ar8vog65ie7v4hucg.MP4",
+    "source_sha256": "b1d86e9c51f9d6a899bd6add703e1f661f6121da46f365b5a84ab7d668b8da02",
+    "duration_seconds": 78.6,
+    "fps": 30.0,
+    "width": 576,
+    "height": 1024,
+    "total_frames": 2358,
+    "path": "/home/hoangtrung/AI_Sport/JD26_AI-Sport/videos/v24044gl0000d44ar8vog65ie7v4hucg.MP4"
+  },
+  "pipeline": {
+    "provider": "gemini",
+    "model": "gemini-3.1-flash-lite",
+    "prompt": "v1.3+verify-v1+link-v1",
+    "stages": [
+      "detect",
+      "verify",
+      "link"
+    ],
+    "frame_interval_seconds": 0.5,
+    "verify": {
+      "pre_seconds": 0.8,
+      "post_seconds": 3.0,
+      "interval_seconds": 0.15,
+      "max_side": 768
+    }
+  },
+  "sport": "soccer",
+  "summary": "[0-15s] A group of people wearing orange t-shirts participate in a challenge with different types of balls on a field, where a participant named Ester attempts to kick a ball into a designated area. [15-30s] A group of people wearing orange and white shirts are taking part in a sports challenge involving different balls (soccer, basketball, American football, tennis). The video shows various players performing trick shots or juggling, and results are indicated with green checkmarks or red X's. [30-45s] A group of people wearing Betsson t-shirts are standing in a field. Some of the individuals attempt to kick a ball into the goal, although these attempts are not clearly visible in the provided frames. [45-60s] In this video, participants are practicing trick shots and skills on a field with balls of various types. Several individuals take turns attempting to kick soccer balls, with the focus on skill execution rather than scoring goals. [60-79s] A group of people standing on a soccer field performing a series of trick shots with a small soccer ball.",
+  "attempts": [],
+  "outcome_counts": {},
+  "scoreboard": {},
+  "winner": null,
+  "usage": {
+    "requests": 10,
+    "input_tokens": 360419,
+    "output_tokens": 2693,
+    "estimated_cost_usd": 0.09414425,
+    "latency_seconds": 66.52,
+    "note": "cost = provider-reported tokens x config/pricing.yaml (estimate, not an invoice)"
+  },
+  "warnings": [],
+  "logs": {
+    "predictions": "analysis_results_models/gemini-3.1-flash-lite/v24044gl0000d44ar8vog65ie7v4hucg_b1d86e9c/predictions.jsonl",
+    "usage": "analysis_results_models/gemini-3.1-flash-lite/v24044gl0000d44ar8vog65ie7v4hucg_b1d86e9c/usage.jsonl"
+  },
+  "caveats": "Model output, not ground truth. Benchmark accuracy of this pipeline (13 videos): attempt F1 ~0.96, made/missed ~89%, shooter identity ~90%; per-person winner detection is unreliable."
+}

@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "status": "ok",
-  "analyzed_at": "2026-11-30T07:31:42+00:00",
+  "analyzed_at": "2026-12-23T10:13:29+00:00",
   "video": {
     "video_id": "snaptik.vn_7503560712019643655_235a25fa",
     "source_filename": "snaptik.vn_7503560712019643655.mp4",
@@ -11,7 +11,7 @@
     "width": 576,
     "height": 1048,
     "total_frames": 428,
-    "path": "/home/hoangtrung/hdtrungoi/JD26_AI-Sport/videos/Data/snaptik.vn_7503560712019643655.mp4"
+    "path": "/home/hoangtrung/AI_Sport/JD26_AI-Sport/videos/Data/snaptik.vn_7503560712019643655.mp4"
   },
   "pipeline": {
     "provider": "gemini",
@@ -98,8 +98,8 @@
   },
   "warnings": [],
   "logs": {
-    "predictions": "/home/hoangtrung/hdtrungoi/JD26_AI-Sport/analysis_results_models/gemini-3.5-flash-lite/snaptik.vn_7503560712019643655_235a25fa/predictions.jsonl",
-    "usage": "/home/hoangtrung/hdtrungoi/JD26_AI-Sport/analysis_results_models/gemini-3.5-flash-lite/snaptik.vn_7503560712019643655_235a25fa/usage.jsonl"
+    "predictions": "analysis_results_models/gemini-3.5-flash-lite/snaptik.vn_7503560712019643655_235a25fa/predictions.jsonl",
+    "usage": "analysis_results_models/gemini-3.5-flash-lite/snaptik.vn_7503560712019643655_235a25fa/usage.jsonl"
   },
   "caveats": "Model output, not ground truth. Benchmark accuracy of this pipeline (13 videos): attempt F1 ~0.96, made/missed ~89%, shooter identity ~90%; per-person winner detection is unreliable."
 }

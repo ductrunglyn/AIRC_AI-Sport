@@ -1,0 +1,42 @@
+{
+  "answer": {
+    "is_scoring_attempt": "yes",
+    "last_frame_in_hand_seconds": 57.2,
+    "first_frame_ball_free_seconds": 57.333,
+    "made_missed": "made",
+    "outcome_seconds": 58.533,
+    "outcome_evidence": "The ball passes through the net and hoop downwards.",
+    "rim_contact_seconds": null,
+    "backboard_contact_seconds": null,
+    "first_ground_contact_seconds": null,
+    "ground_contact_status": "not_in_clip",
+    "confidence": "high",
+    "reasoning": "The player in the olive hoodie shoots the basketball upwards at around 57.20s-57.33s. The ball travels towards the hoop and passes cleanly through the net by 58.53s, constituting a made shot."
+  },
+  "usage": {
+    "input_tokens_total": 23750,
+    "cached_input_tokens": null,
+    "cache_write_tokens": null,
+    "output_tokens_total": 219,
+    "reasoning_tokens": null,
+    "modality_input_tokens": {
+      "IMAGE": 23100,
+      "TEXT": 650
+    },
+    "raw": {
+      "candidates_token_count": 219,
+      "prompt_token_count": 23750,
+      "prompt_tokens_details": [
+        {
+          "modality": "IMAGE",
+          "token_count": 23100
+        },
+        {
+          "modality": "TEXT",
+          "token_count": 650
+        }
+      ],
+      "total_token_count": 23969
+    }
+  }
+}

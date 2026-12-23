@@ -1,0 +1,20 @@
+{
+  "schema_version": "1.1.0",
+  "video_id": "first_try_guys_basketball_challenge_-_720p",
+  "source_filename": "First try guys #basketball #challenge - 720p.mp4",
+  "source_sha256": "11353589adb09a046d7ca4aaedaecbb6fdd011a19cf0734bfbeb2d9408279908",
+  "duration_seconds": 36.5667,
+  "fps": 30.0,
+  "width": 720,
+  "height": 1280,
+  "total_frames": 1097,
+  "sport": "unknown",
+  "environment": "unknown",
+  "context": "unknown",
+  "annotation_status": "draft",
+  "annotator": "",
+  "verified_by": null,
+  "verified_at": null,
+  "notes": "",
+  "shots": []
+}

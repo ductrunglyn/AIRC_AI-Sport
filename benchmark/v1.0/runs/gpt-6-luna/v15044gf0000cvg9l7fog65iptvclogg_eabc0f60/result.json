@@ -1,0 +1,146 @@
+{
+  "schema_version": "1.0.0",
+  "status": "ok",
+  "analyzed_at": "2026-11-06T08:36:36+00:00",
+  "video": {
+    "video_id": "v15044gf0000cvg9l7fog65iptvclogg_eabc0f60",
+    "source_filename": "v15044gf0000cvg9l7fog65iptvclogg.MP4",
+    "source_sha256": "eabc0f609d355493796e16352feac490c9ab73a1fcac5442b10765bc841b4a41",
+    "duration_seconds": 48.3,
+    "fps": 30.0,
+    "width": 576,
+    "height": 1024,
+    "total_frames": 1449,
+    "path": "/home/hoangtrung/hdtrungoi/JD26_AI-Sport/videos/v15044gf0000cvg9l7fog65iptvclogg.MP4"
+  },
+  "pipeline": {
+    "provider": "openai",
+    "model": "gpt-6-luna",
+    "prompt": "v1.3+verify-v1+link-v1",
+    "stages": [
+      "detect",
+      "verify",
+      "link"
+    ],
+    "frame_interval_seconds": 0.5,
+    "verify": {
+      "pre_seconds": 0.8,
+      "post_seconds": 3.0,
+      "interval_seconds": 0.15,
+      "max_side": 768
+    }
+  },
+  "sport": "basketball",
+  "summary": "[0-15s] A man shoots at a basketball hoop in a gym, including a close layup and longer shots. A second person is visible retrieving or returning the ball. [15-30s] A man in black takes long-range shots while another man in blue stands near the basket and returns the ball. Three releases occur between 15.00 and 30.00 seconds. [30-48s] A man in black handles the ball near center court, takes a long shot toward the basket, and later runs toward the hoop as another ball is seen airborne. The sampled frames do not clearly show either ball passing through the hoop or landing.",
+  "attempts": [
+    {
+      "n": 1,
+      "release_seconds": 4.334,
+      "shooter_id": "Lperson_1",
+      "shooter_label": "Adult man with short dark hair, wearing a black T-shirt and black shorts, black socks, and black-and-white sneakers.",
+      "outcome": "made",
+      "evidence": "The ball is visible inside the net at 4.867 and below the hoop at 5.000.",
+      "confidence": "medium",
+      "first_ground_contact_seconds": 6.0
+    },
+    {
+      "n": 2,
+      "release_seconds": 7.434,
+      "shooter_id": "Lperson_1",
+      "shooter_label": "Adult man with short dark hair, wearing a black T-shirt and black shorts, black socks, and black-and-white sneakers.",
+      "outcome": "made",
+      "evidence": "At 9.300 s the ball is visible below the rim in the net, after descending through the hoop.",
+      "confidence": "medium",
+      "first_ground_contact_seconds": 10.0
+    },
+    {
+      "n": 3,
+      "release_seconds": 11.284,
+      "shooter_id": "Lperson_1",
+      "shooter_label": "Adult man with short dark hair, wearing a black T-shirt and black shorts, black socks, and black-and-white sneakers.",
+      "outcome": "made",
+      "evidence": "The ball is visibly passing through the hoop and net at 12.7 s.",
+      "confidence": "high",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 4,
+      "release_seconds": 15.133,
+      "shooter_id": "Lperson_1",
+      "shooter_label": "Partially visible adult man in a black T-shirt and black shorts, with black socks and black-and-white sneakers.",
+      "outcome": "uncertain",
+      "evidence": "The ball is seen approaching the basket, but the sampled frames do not clearly show it passing through the hoop or a definite miss.",
+      "confidence": "medium",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 5,
+      "release_seconds": 18.966,
+      "shooter_id": "Lperson_1",
+      "shooter_label": "Adult man with short dark hair, wearing a black T-shirt and black shorts, black socks, and black-and-white sneakers.",
+      "outcome": "made",
+      "evidence": "The ball is visible passing through the hoop and net at 20.233s, then below the rim at 20.400s.",
+      "confidence": "medium",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 6,
+      "release_seconds": 23.617,
+      "shooter_id": "Lperson_1",
+      "shooter_label": "Adult man with short dark hair, wearing a black T-shirt and black shorts, black socks, and black-and-white sneakers.",
+      "outcome": "missed",
+      "evidence": "The ball is clearly to the right of the hoop and continues away without passing through it.",
+      "confidence": "medium",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 7,
+      "release_seconds": 32.617,
+      "shooter_id": "Lperson_1",
+      "shooter_label": "Adult man with short dark hair, wearing a black T-shirt and black shorts, black socks, and black-and-white sneakers.",
+      "outcome": "uncertain",
+      "evidence": "The ball is above and then below the hoop area in successive sampled frames, but it is not clearly seen passing through the rim or visibly missing.",
+      "confidence": "medium",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 8,
+      "release_seconds": 34.867,
+      "shooter_id": "Lperson_1",
+      "shooter_label": "Adult man with short dark hair, wearing a black T-shirt and black shorts.",
+      "outcome": "uncertain",
+      "evidence": "A ball is visible in flight as P1 runs toward the basket and later jumps near the rim, but no contact with the hoop or passage through it is visible.",
+      "confidence": "low",
+      "first_ground_contact_seconds": null
+    }
+  ],
+  "outcome_counts": {
+    "made": 4,
+    "uncertain": 3,
+    "missed": 1
+  },
+  "scoreboard": {
+    "Lperson_1": {
+      "label": "Adult man with short dark hair, wearing a black T-shirt and black shorts, black socks, and black-and-white sneakers.",
+      "attempts": 8,
+      "made": 4,
+      "missed": 1,
+      "uncertain": 3
+    }
+  },
+  "winner": null,
+  "usage": {
+    "requests": 12,
+    "input_tokens": 142326,
+    "output_tokens": 18492,
+    "estimated_cost_usd": 0.0234786,
+    "latency_seconds": 103.527,
+    "note": "cost = provider-reported tokens x config/pricing.yaml (estimate, not an invoice)"
+  },
+  "warnings": [],
+  "logs": {
+    "predictions": "/home/hoangtrung/hdtrungoi/JD26_AI-Sport/analysis_results/v15044gf0000cvg9l7fog65iptvclogg_eabc0f60/predictions.jsonl",
+    "usage": "/home/hoangtrung/hdtrungoi/JD26_AI-Sport/analysis_results/v15044gf0000cvg9l7fog65iptvclogg_eabc0f60/usage.jsonl"
+  },
+  "caveats": "Model output, not ground truth. Benchmark accuracy of this pipeline (13 videos): attempt F1 ~0.96, made/missed ~89%, shooter identity ~90%; per-person winner detection is unreliable."
+}

@@ -1,0 +1,42 @@
+{
+  "answer": {
+    "is_scoring_attempt": "yes",
+    "last_frame_in_hand_seconds": 10.7,
+    "first_frame_ball_free_seconds": 10.867,
+    "made_missed": "missed",
+    "outcome_seconds": 11.3,
+    "outcome_evidence": "The ball hits the side of the rim and bounces away from the basket.",
+    "rim_contact_seconds": 11.167,
+    "backboard_contact_seconds": null,
+    "first_ground_contact_seconds": null,
+    "ground_contact_status": "not_in_clip",
+    "confidence": "high",
+    "reasoning": "The individual with dreads in a black jacket jumps and releases a basketball toward the hoop. The ball hits the rim and bounces off, clearly indicating a missed scoring attempt."
+  },
+  "usage": {
+    "input_tokens_total": 29306,
+    "cached_input_tokens": null,
+    "cache_write_tokens": null,
+    "output_tokens_total": 210,
+    "reasoning_tokens": null,
+    "modality_input_tokens": {
+      "TEXT": 706,
+      "IMAGE": 28600
+    },
+    "raw": {
+      "candidates_token_count": 210,
+      "prompt_token_count": 29306,
+      "prompt_tokens_details": [
+        {
+          "modality": "TEXT",
+          "token_count": 706
+        },
+        {
+          "modality": "IMAGE",
+          "token_count": 28600
+        }
+      ],
+      "total_token_count": 29516
+    }
+  }
+}

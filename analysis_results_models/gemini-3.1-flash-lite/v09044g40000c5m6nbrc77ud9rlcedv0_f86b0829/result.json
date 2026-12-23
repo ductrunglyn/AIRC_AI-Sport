@@ -1,0 +1,185 @@
+{
+  "schema_version": "1.0.0",
+  "status": "ok",
+  "analyzed_at": "2026-12-23T10:49:30+00:00",
+  "video": {
+    "video_id": "v09044g40000c5m6nbrc77ud9rlcedv0_f86b0829",
+    "source_filename": "v09044g40000c5m6nbrc77ud9rlcedv0.MP4",
+    "source_sha256": "f86b0829c5444d72721011b3ad1b11964f672897f49baebba36b8d29f1bdf3e2",
+    "duration_seconds": 37.4333,
+    "fps": 30.0,
+    "width": 576,
+    "height": 1024,
+    "total_frames": 1123,
+    "path": "/home/hoangtrung/AI_Sport/JD26_AI-Sport/videos/v09044g40000c5m6nbrc77ud9rlcedv0.MP4"
+  },
+  "pipeline": {
+    "provider": "gemini",
+    "model": "gemini-3.1-flash-lite",
+    "prompt": "v1.3+verify-v1+link-v1",
+    "stages": [
+      "detect",
+      "verify",
+      "link"
+    ],
+    "frame_interval_seconds": 0.5,
+    "verify": {
+      "pre_seconds": 0.8,
+      "post_seconds": 3.0,
+      "interval_seconds": 0.15,
+      "max_side": 768
+    }
+  },
+  "sport": "basketball",
+  "summary": "[0-15s] A video showing multiple people attempting basketball shots on a portable hoop set up in a public outdoor area. [15-30s] A group of people takes turns shooting a basketball into a portable hoop set up on a public plaza. [30-37s] The video shows a group of people playing basketball on a court. Several basketball shots are taken toward a rim.",
+  "attempts": [
+    {
+      "n": 1,
+      "release_seconds": 1.766,
+      "shooter_id": "Lperson_1",
+      "shooter_label": "Young man with dark curly hair wearing a white t-shirt and tan shorts.",
+      "outcome": "made",
+      "evidence": "The ball is seen passing through the hoop net clearly by frame 4.533s.",
+      "confidence": "high",
+      "first_ground_contact_seconds": 5.5
+    },
+    {
+      "n": 2,
+      "release_seconds": 4.216,
+      "shooter_id": "Lperson_2",
+      "shooter_label": "Woman with long dark hair tied back, wearing a black t-shirt and black pants.",
+      "outcome": "missed",
+      "evidence": "The ball clearly hits the front of the rim and bounces back out instead of passing through the net.",
+      "confidence": "high",
+      "first_ground_contact_seconds": 6.4
+    },
+    {
+      "n": 3,
+      "release_seconds": 6.633,
+      "shooter_id": "Lperson_1",
+      "shooter_label": "Young man with dark curly hair wearing a white t-shirt.",
+      "outcome": "missed",
+      "evidence": "The ball follows a trajectory that passes entirely to the left of the hoop, missing it completely.",
+      "confidence": "medium",
+      "first_ground_contact_seconds": 9.4
+    },
+    {
+      "n": 4,
+      "release_seconds": 10.784,
+      "shooter_id": "Lperson_3",
+      "shooter_label": "Young man with dark hair wearing a black hoodie and dark track pants.",
+      "outcome": "missed",
+      "evidence": "The ball hits the side of the rim and bounces away from the basket.",
+      "confidence": "high",
+      "first_ground_contact_seconds": 12.0
+    },
+    {
+      "n": 5,
+      "release_seconds": 14.133,
+      "shooter_id": "Lperson_4",
+      "shooter_label": "Man with dark hair wearing a dark t-shirt and light-colored cargo pants.",
+      "outcome": "made",
+      "evidence": "The ball is seen falling through the hoop and net.",
+      "confidence": "high",
+      "first_ground_contact_seconds": 15.5
+    },
+    {
+      "n": 6,
+      "release_seconds": 19.416,
+      "shooter_id": "Lperson_5",
+      "shooter_label": "Man with short dark hair, wearing a black long-sleeved shirt and black pants.",
+      "outcome": "made",
+      "evidence": "The ball is seen passing through the net.",
+      "confidence": "high",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 7,
+      "release_seconds": 24.267,
+      "shooter_id": "Lperson_6",
+      "shooter_label": "Man with short light-brown hair and glasses, wearing a light button-up shirt and olive green cargo shorts.",
+      "outcome": "made",
+      "evidence": "The ball passes through the hoop and net",
+      "confidence": "high",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 8,
+      "release_seconds": 27.816,
+      "shooter_id": "Lperson_6",
+      "shooter_label": "Man with short light-brown hair, wearing a light blue button-up shirt and olive green cargo shorts.",
+      "outcome": "made",
+      "evidence": "the ball is seen passing through the net into the rim",
+      "confidence": "high",
+      "first_ground_contact_seconds": null
+    }
+  ],
+  "outcome_counts": {
+    "made": 5,
+    "missed": 3
+  },
+  "scoreboard": {
+    "Lperson_1": {
+      "label": "Young man with dark curly hair wearing a white t-shirt and tan shorts.",
+      "attempts": 2,
+      "made": 1,
+      "missed": 1,
+      "uncertain": 0
+    },
+    "Lperson_2": {
+      "label": "Woman with long dark hair tied back, wearing a black t-shirt and black pants.",
+      "attempts": 1,
+      "made": 0,
+      "missed": 1,
+      "uncertain": 0
+    },
+    "Lperson_3": {
+      "label": "Young man with dark hair wearing a black hoodie and dark track pants.",
+      "attempts": 1,
+      "made": 0,
+      "missed": 1,
+      "uncertain": 0
+    },
+    "Lperson_4": {
+      "label": "Man with dark hair wearing a dark t-shirt and light-colored cargo pants.",
+      "attempts": 1,
+      "made": 1,
+      "missed": 0,
+      "uncertain": 0
+    },
+    "Lperson_5": {
+      "label": "Man with short dark hair, wearing a black long-sleeved shirt and black pants.",
+      "attempts": 1,
+      "made": 1,
+      "missed": 0,
+      "uncertain": 0
+    },
+    "Lperson_6": {
+      "label": "Man with short light-brown hair and glasses, wearing a light button-up shirt and olive green cargo shorts.",
+      "attempts": 2,
+      "made": 2,
+      "missed": 0,
+      "uncertain": 0
+    }
+  },
+  "winner": {
+    "people": [
+      "Lperson_6"
+    ],
+    "made": 2
+  },
+  "usage": {
+    "requests": 12,
+    "input_tokens": 344245,
+    "output_tokens": 5409,
+    "estimated_cost_usd": 0.09417475,
+    "latency_seconds": 29.528,
+    "note": "cost = provider-reported tokens x config/pricing.yaml (estimate, not an invoice)"
+  },
+  "warnings": [],
+  "logs": {
+    "predictions": "analysis_results_models/gemini-3.1-flash-lite/v09044g40000c5m6nbrc77ud9rlcedv0_f86b0829/predictions.jsonl",
+    "usage": "analysis_results_models/gemini-3.1-flash-lite/v09044g40000c5m6nbrc77ud9rlcedv0_f86b0829/usage.jsonl"
+  },
+  "caveats": "Model output, not ground truth. Benchmark accuracy of this pipeline (13 videos): attempt F1 ~0.96, made/missed ~89%, shooter identity ~90%; per-person winner detection is unreliable."
+}

@@ -1,0 +1,42 @@
+{
+  "answer": {
+    "is_scoring_attempt": "yes",
+    "last_frame_in_hand_seconds": 10.667,
+    "first_frame_ball_free_seconds": 10.8,
+    "made_missed": "missed",
+    "outcome_seconds": 11.867,
+    "outcome_evidence": "The ball is caught/saved by the goalkeeper near the goal line, meaning the shot was missed.",
+    "rim_contact_seconds": null,
+    "backboard_contact_seconds": null,
+    "first_ground_contact_seconds": null,
+    "ground_contact_status": "not_in_clip",
+    "confidence": "high",
+    "reasoning": "Adonis takes a penalty kick toward the goal around t=10.67 seconds, and the goalkeeper successfully saves the shot."
+  },
+  "usage": {
+    "input_tokens_total": 29301,
+    "cached_input_tokens": null,
+    "cache_write_tokens": null,
+    "output_tokens_total": 206,
+    "reasoning_tokens": null,
+    "modality_input_tokens": {
+      "IMAGE": 28600,
+      "TEXT": 701
+    },
+    "raw": {
+      "candidates_token_count": 206,
+      "prompt_token_count": 29301,
+      "prompt_tokens_details": [
+        {
+          "modality": "IMAGE",
+          "token_count": 28600
+        },
+        {
+          "modality": "TEXT",
+          "token_count": 701
+        }
+      ],
+      "total_token_count": 29507
+    }
+  }
+}

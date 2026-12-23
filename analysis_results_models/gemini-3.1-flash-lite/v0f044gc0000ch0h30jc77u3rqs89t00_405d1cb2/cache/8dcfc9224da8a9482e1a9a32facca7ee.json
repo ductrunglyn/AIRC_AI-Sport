@@ -1,0 +1,42 @@
+{
+  "answer": {
+    "is_scoring_attempt": "yes",
+    "last_frame_in_hand_seconds": 32.6,
+    "first_frame_ball_free_seconds": 32.733,
+    "made_missed": "made",
+    "outcome_seconds": 33.2,
+    "outcome_evidence": "The ball is seen descending into the net at t=33.200s.",
+    "rim_contact_seconds": null,
+    "backboard_contact_seconds": null,
+    "first_ground_contact_seconds": null,
+    "ground_contact_status": "not_in_clip",
+    "confidence": "high",
+    "reasoning": "Teyvon performs a shooting motion, releasing the ball at t=32.733s. The ball trajectory is clearly aimed towards the hoop, and it is seen passing through the net at the end of the clip."
+  },
+  "usage": {
+    "input_tokens_total": 29304,
+    "cached_input_tokens": null,
+    "cache_write_tokens": null,
+    "output_tokens_total": 220,
+    "reasoning_tokens": null,
+    "modality_input_tokens": {
+      "TEXT": 704,
+      "IMAGE": 28600
+    },
+    "raw": {
+      "candidates_token_count": 220,
+      "prompt_token_count": 29304,
+      "prompt_tokens_details": [
+        {
+          "modality": "TEXT",
+          "token_count": 704
+        },
+        {
+          "modality": "IMAGE",
+          "token_count": 28600
+        }
+      ],
+      "total_token_count": 29524
+    }
+  }
+}

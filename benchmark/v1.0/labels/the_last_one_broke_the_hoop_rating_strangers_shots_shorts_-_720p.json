@@ -1,0 +1,20 @@
+{
+  "schema_version": "1.1.0",
+  "video_id": "the_last_one_broke_the_hoop_rating_strangers_shots_shorts_-_720p",
+  "source_filename": "The last one broke the hoop ! (Rating Strangers shots 🏀) #shorts - 720p.mp4",
+  "source_sha256": "2dbacf95b77cfc7625ff8ac52d30192d8624857dbf1ade459e603cb9ebb52192",
+  "duration_seconds": 31.2333,
+  "fps": 30.0,
+  "width": 720,
+  "height": 1280,
+  "total_frames": 937,
+  "sport": "unknown",
+  "environment": "unknown",
+  "context": "unknown",
+  "annotation_status": "draft",
+  "annotator": "",
+  "verified_by": null,
+  "verified_at": null,
+  "notes": "",
+  "shots": []
+}

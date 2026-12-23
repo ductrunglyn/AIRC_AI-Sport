@@ -1,0 +1,84 @@
+{
+  "schema_version": "1.0.0",
+  "status": "ok",
+  "analyzed_at": "2026-11-30T04:42:44+00:00",
+  "video": {
+    "video_id": "2aoboraxjgp0xlnfqql9phjwowli10nckxesk8mm_439993e4",
+    "source_filename": "2aoboraxjgp0xlnfqql9phjwowli10nckxesk8mm.mp4",
+    "source_sha256": "439993e45865a3f5719d6303e07c9f59ee62a34109e9280243ff8d56d45553d7",
+    "duration_seconds": 7.6076,
+    "fps": 29.97,
+    "width": 576,
+    "height": 1024,
+    "total_frames": 228,
+    "path": "/home/hoangtrung/hdtrungoi/JD26_AI-Sport/videos/Data/2aoboraxjgp0xlnfqql9phjwowli10nckxesk8mm.mp4"
+  },
+  "pipeline": {
+    "provider": "openai",
+    "model": "gpt-6-luna",
+    "prompt": "v1.3+verify-v1+link-v1",
+    "stages": [
+      "detect",
+      "verify",
+      "link"
+    ],
+    "frame_interval_seconds": 0.5,
+    "verify": {
+      "pre_seconds": 0.8,
+      "post_seconds": 3.0,
+      "interval_seconds": 0.15,
+      "max_side": 768
+    }
+  },
+  "sport": "basketball",
+  "summary": "[0-8s] Two players take near-simultaneous shots toward the hoop. Both balls are seen traveling toward and below the basket, but the sampled frames do not clearly show either ball passing through the hoop or its first ground contact.",
+  "attempts": [
+    {
+      "n": 1,
+      "release_seconds": 2.486,
+      "shooter_id": "Lperson_1",
+      "shooter_label": "Slim player in a light-blue sleeveless jersey and shorts, wearing number 3, with short light-colored hair.",
+      "outcome": "made",
+      "evidence": "The left player's shot descends through the hoop and is visible below the rim/net at 4.204 s.",
+      "confidence": "medium",
+      "first_ground_contact_seconds": 4.638
+    },
+    {
+      "n": 2,
+      "release_seconds": 2.486,
+      "shooter_id": "Lperson_1",
+      "shooter_label": "Slim player in a light-blue sleeveless jersey and shorts, wearing number 3, with short light-colored hair.",
+      "outcome": "made",
+      "evidence": "The left player's shot descends through the hoop and is visible below the rim/net at 4.204 s.",
+      "confidence": "medium",
+      "first_ground_contact_seconds": 4.638
+    }
+  ],
+  "outcome_counts": {
+    "made": 2
+  },
+  "scoreboard": {
+    "Lperson_1": {
+      "label": "Slim player in a light-blue sleeveless jersey and shorts, wearing number 3, with short light-colored hair.",
+      "attempts": 2,
+      "made": 2,
+      "missed": 0,
+      "uncertain": 0
+    }
+  },
+  "winner": null,
+  "usage": {
+    "requests": 4,
+    "input_tokens": 31403,
+    "output_tokens": 6071,
+    "estimated_cost_usd": 0.0061758,
+    "latency_seconds": 19.323,
+    "note": "cost = provider-reported tokens x config/pricing.yaml (estimate, not an invoice)"
+  },
+  "warnings": [],
+  "logs": {
+    "predictions": "/home/hoangtrung/hdtrungoi/JD26_AI-Sport/analysis_results/2aoboraxjgp0xlnfqql9phjwowli10nckxesk8mm_439993e4/predictions.jsonl",
+    "usage": "/home/hoangtrung/hdtrungoi/JD26_AI-Sport/analysis_results/2aoboraxjgp0xlnfqql9phjwowli10nckxesk8mm_439993e4/usage.jsonl"
+  },
+  "caveats": "Model output, not ground truth. Benchmark accuracy of this pipeline (13 videos): attempt F1 ~0.96, made/missed ~89%, shooter identity ~90%; per-person winner detection is unreliable."
+}

@@ -1,0 +1,82 @@
+{
+  "answer": {
+    "assignments": [
+      {
+        "attempt": 1,
+        "person_id": "person_1",
+        "description": "Male, short dark hair, wearing a gray sleeveless jersey and blue athletic shorts."
+      },
+      {
+        "attempt": 2,
+        "person_id": "person_1",
+        "description": "Male, short dark hair, wearing a gray sleeveless jersey and blue athletic shorts."
+      },
+      {
+        "attempt": 3,
+        "person_id": "person_1",
+        "description": "Male, short dark hair, wearing a gray sleeveless jersey and blue athletic shorts."
+      },
+      {
+        "attempt": 4,
+        "person_id": "person_1",
+        "description": "Male, short dark hair, wearing a gray sleeveless jersey and blue athletic shorts."
+      },
+      {
+        "attempt": 5,
+        "person_id": "person_1",
+        "description": "Male, short dark hair, wearing a gray sleeveless jersey and blue athletic shorts."
+      },
+      {
+        "attempt": 6,
+        "person_id": "person_1",
+        "description": "Male, short dark hair, wearing a gray sleeveless jersey and blue athletic shorts."
+      },
+      {
+        "attempt": 7,
+        "person_id": "person_1",
+        "description": "Male, short dark hair, wearing a gray sleeveless jersey and blue athletic shorts."
+      },
+      {
+        "attempt": 8,
+        "person_id": "person_1",
+        "description": "Male, short dark hair, wearing a gray sleeveless jersey and blue athletic shorts."
+      },
+      {
+        "attempt": 9,
+        "person_id": "person_1",
+        "description": "Male, short dark hair, wearing a gray sleeveless jersey and blue athletic shorts."
+      },
+      {
+        "attempt": 10,
+        "person_id": "person_1",
+        "description": "Male, short dark hair, wearing a gray sleeveless jersey and blue athletic shorts."
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens_total": 11355,
+    "cached_input_tokens": null,
+    "cache_write_tokens": null,
+    "output_tokens_total": 493,
+    "reasoning_tokens": null,
+    "modality_input_tokens": {
+      "IMAGE": 11000,
+      "TEXT": 355
+    },
+    "raw": {
+      "candidates_token_count": 493,
+      "prompt_token_count": 11355,
+      "prompt_tokens_details": [
+        {
+          "modality": "IMAGE",
+          "token_count": 11000
+        },
+        {
+          "modality": "TEXT",
+          "token_count": 355
+        }
+      ],
+      "total_token_count": 11848
+    }
+  }
+}

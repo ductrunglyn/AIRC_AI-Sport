@@ -1,0 +1,42 @@
+{
+  "answer": {
+    "is_scoring_attempt": "yes",
+    "last_frame_in_hand_seconds": 19.133,
+    "first_frame_ball_free_seconds": 19.3,
+    "made_missed": "made",
+    "outcome_seconds": 20.333,
+    "outcome_evidence": "The ball passes cleanly through the net and hoop.",
+    "rim_contact_seconds": null,
+    "backboard_contact_seconds": null,
+    "first_ground_contact_seconds": null,
+    "ground_contact_status": "not_in_clip",
+    "confidence": "high",
+    "reasoning": "The shooter takes a jump shot at around 18.75s, releasing the ball at 19.133s - 19.300s. The ball travels towards the hoop and cleanly swishes through the net at 20.333s without touching the rim or backboard."
+  },
+  "usage": {
+    "input_tokens_total": 29302,
+    "cached_input_tokens": null,
+    "cache_write_tokens": null,
+    "output_tokens_total": 234,
+    "reasoning_tokens": null,
+    "modality_input_tokens": {
+      "IMAGE": 28600,
+      "TEXT": 702
+    },
+    "raw": {
+      "candidates_token_count": 234,
+      "prompt_token_count": 29302,
+      "prompt_tokens_details": [
+        {
+          "modality": "IMAGE",
+          "token_count": 28600
+        },
+        {
+          "modality": "TEXT",
+          "token_count": 702
+        }
+      ],
+      "total_token_count": 29536
+    }
+  }
+}

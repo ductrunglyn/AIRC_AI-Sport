@@ -1,0 +1,42 @@
+{
+  "answer": {
+    "is_scoring_attempt": "yes",
+    "last_frame_in_hand_seconds": 3.7,
+    "first_frame_ball_free_seconds": 3.833,
+    "made_missed": "made",
+    "outcome_seconds": 4.9,
+    "outcome_evidence": "The ball is seen passing through the net as it falls down, which indicates a successful shot.",
+    "rim_contact_seconds": 4.9,
+    "backboard_contact_seconds": null,
+    "first_ground_contact_seconds": null,
+    "ground_contact_status": "not_in_clip",
+    "confidence": "high",
+    "reasoning": "The player prepares for a shot and releases the ball at t=3.833s. The trajectory shows the ball entering the hoop at t=4.9s, confirming a made basket."
+  },
+  "usage": {
+    "input_tokens_total": 29274,
+    "cached_input_tokens": null,
+    "cache_write_tokens": null,
+    "output_tokens_total": 214,
+    "reasoning_tokens": null,
+    "modality_input_tokens": {
+      "TEXT": 674,
+      "IMAGE": 28600
+    },
+    "raw": {
+      "candidates_token_count": 214,
+      "prompt_token_count": 29274,
+      "prompt_tokens_details": [
+        {
+          "modality": "TEXT",
+          "token_count": 674
+        },
+        {
+          "modality": "IMAGE",
+          "token_count": 28600
+        }
+      ],
+      "total_token_count": 29488
+    }
+  }
+}

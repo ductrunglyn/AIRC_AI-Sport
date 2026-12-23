@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "status": "ok",
-  "analyzed_at": "2026-11-30T07:31:55+00:00",
+  "analyzed_at": "2026-12-23T10:13:28+00:00",
   "video": {
     "video_id": "2aoboraxjjkyywvsnubaz26tvpkm9dt8eogx2qlk_8f3a6112",
     "source_filename": "2aoboraxjjkyywvsnubaz26tvpkm9dt8eogx2qlk.mp4",
@@ -11,7 +11,7 @@
     "width": 480,
     "height": 854,
     "total_frames": 332,
-    "path": "/home/hoangtrung/hdtrungoi/JD26_AI-Sport/videos/Data/2aoboraxjjkyywvsnubaz26tvpkm9dt8eogx2qlk.mp4"
+    "path": "/home/hoangtrung/AI_Sport/JD26_AI-Sport/videos/Data/2aoboraxjjkyywvsnubaz26tvpkm9dt8eogx2qlk.mp4"
   },
   "pipeline": {
     "provider": "gemini",
@@ -90,7 +90,7 @@
     "input_tokens": 125654,
     "output_tokens": 1819,
     "estimated_cost_usd": 0.0422437,
-    "latency_seconds": 6.189,
+    "latency_seconds": 6.188,
     "note": "cost = provider-reported tokens x config/pricing.yaml (estimate, not an invoice)"
   },
   "warnings": [],

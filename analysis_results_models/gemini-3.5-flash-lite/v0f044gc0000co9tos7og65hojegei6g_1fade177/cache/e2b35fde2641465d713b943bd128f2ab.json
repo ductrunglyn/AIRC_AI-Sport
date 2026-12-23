@@ -1,0 +1,42 @@
+{
+  "answer": {
+    "is_scoring_attempt": "yes",
+    "last_frame_in_hand_seconds": 75.7,
+    "first_frame_ball_free_seconds": 75.867,
+    "made_missed": "made",
+    "outcome_seconds": 76.467,
+    "outcome_evidence": "The ball is clearly seen passing through the net downwards at t=76.467s.",
+    "rim_contact_seconds": 76.3,
+    "backboard_contact_seconds": 75.867,
+    "first_ground_contact_seconds": null,
+    "ground_contact_status": "not_in_clip",
+    "confidence": "high",
+    "reasoning": "The player in the black tank top shoots the basketball at t=75.70s, releases it around t=75.87s, hits the backboard then the rim, and successfully scores through the net by t=76.47s."
+  },
+  "usage": {
+    "input_tokens_total": 29306,
+    "cached_input_tokens": null,
+    "cache_write_tokens": null,
+    "output_tokens_total": 243,
+    "reasoning_tokens": null,
+    "modality_input_tokens": {
+      "TEXT": 706,
+      "IMAGE": 28600
+    },
+    "raw": {
+      "candidates_token_count": 243,
+      "prompt_token_count": 29306,
+      "prompt_tokens_details": [
+        {
+          "modality": "TEXT",
+          "token_count": 706
+        },
+        {
+          "modality": "IMAGE",
+          "token_count": 28600
+        }
+      ],
+      "total_token_count": 29549
+    }
+  }
+}

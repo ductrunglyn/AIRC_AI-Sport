@@ -1,0 +1,42 @@
+{
+  "answer": {
+    "is_scoring_attempt": "yes",
+    "last_frame_in_hand_seconds": 67.467,
+    "first_frame_ball_free_seconds": 67.6,
+    "made_missed": "made",
+    "outcome_seconds": 67.9,
+    "outcome_evidence": "The ball is seen crossing the goal line and hitting the back of the net.",
+    "rim_contact_seconds": null,
+    "backboard_contact_seconds": null,
+    "first_ground_contact_seconds": null,
+    "ground_contact_status": "not_in_clip",
+    "confidence": "high",
+    "reasoning": "The player takes a shot at the goal, the ball is released at 67.6s, travels into the goal and hits the net at 67.9s."
+  },
+  "usage": {
+    "input_tokens_total": 29306,
+    "cached_input_tokens": null,
+    "cache_write_tokens": null,
+    "output_tokens_total": 207,
+    "reasoning_tokens": null,
+    "modality_input_tokens": {
+      "IMAGE": 28600,
+      "TEXT": 706
+    },
+    "raw": {
+      "candidates_token_count": 207,
+      "prompt_token_count": 29306,
+      "prompt_tokens_details": [
+        {
+          "modality": "IMAGE",
+          "token_count": 28600
+        },
+        {
+          "modality": "TEXT",
+          "token_count": 706
+        }
+      ],
+      "total_token_count": 29513
+    }
+  }
+}

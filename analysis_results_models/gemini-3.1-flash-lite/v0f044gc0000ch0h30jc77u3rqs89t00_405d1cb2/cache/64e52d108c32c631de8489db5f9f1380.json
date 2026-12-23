@@ -1,0 +1,42 @@
+{
+  "answer": {
+    "is_scoring_attempt": "yes",
+    "last_frame_in_hand_seconds": 11.7,
+    "first_frame_ball_free_seconds": 11.867,
+    "made_missed": "made",
+    "outcome_seconds": 12.9,
+    "outcome_evidence": "the ball clearly passes through the hoop, momentarily obscured by the net as it falls",
+    "rim_contact_seconds": 12.767,
+    "backboard_contact_seconds": null,
+    "first_ground_contact_seconds": 13.967,
+    "ground_contact_status": "observed",
+    "confidence": "high",
+    "reasoning": "Miguel Maria performs a free throw. The ball is released from his hand at 11.867s, makes contact with the rim at 12.767s, and passes through the hoop at 12.9s. The ball is seen on the floor after the shot."
+  },
+  "usage": {
+    "input_tokens_total": 29303,
+    "cached_input_tokens": null,
+    "cache_write_tokens": null,
+    "output_tokens_total": 216,
+    "reasoning_tokens": null,
+    "modality_input_tokens": {
+      "IMAGE": 28600,
+      "TEXT": 703
+    },
+    "raw": {
+      "candidates_token_count": 216,
+      "prompt_token_count": 29303,
+      "prompt_tokens_details": [
+        {
+          "modality": "IMAGE",
+          "token_count": 28600
+        },
+        {
+          "modality": "TEXT",
+          "token_count": 703
+        }
+      ],
+      "total_token_count": 29519
+    }
+  }
+}

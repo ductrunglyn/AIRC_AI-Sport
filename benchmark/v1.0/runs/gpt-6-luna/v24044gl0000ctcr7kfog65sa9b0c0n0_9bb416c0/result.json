@@ -1,0 +1,91 @@
+{
+  "schema_version": "1.0.0",
+  "status": "ok",
+  "analyzed_at": "2026-11-06T08:36:35+00:00",
+  "video": {
+    "video_id": "v24044gl0000ctcr7kfog65sa9b0c0n0_9bb416c0",
+    "source_filename": "v24044gl0000ctcr7kfog65sa9b0c0n0.MP4",
+    "source_sha256": "9bb416c0b12418970075db35e8cf38e2af9369cec68d9bcca7eb6fe614fbf9b0",
+    "duration_seconds": 15.1,
+    "fps": 30.0,
+    "width": 576,
+    "height": 1024,
+    "total_frames": 453,
+    "path": "/home/hoangtrung/hdtrungoi/JD26_AI-Sport/videos/v24044gl0000ctcr7kfog65sa9b0c0n0.MP4"
+  },
+  "pipeline": {
+    "provider": "openai",
+    "model": "gpt-6-luna",
+    "prompt": "v1.3+verify-v1+link-v1",
+    "stages": [
+      "detect",
+      "verify",
+      "link"
+    ],
+    "frame_interval_seconds": 0.5,
+    "verify": {
+      "pre_seconds": 0.8,
+      "post_seconds": 3.0,
+      "interval_seconds": 0.15,
+      "max_side": 768
+    }
+  },
+  "sport": "basketball",
+  "summary": "[0-15s] Two players handle and dribble basketballs, then appear to shoot toward the hoop at about 7 seconds. A ball is seen descending beneath the hoop; the second shot’s path and result are not clearly distinguishable in the sampled frames.",
+  "attempts": [
+    {
+      "n": 1,
+      "release_seconds": 6.784,
+      "shooter_id": "Lperson_1",
+      "shooter_label": "Person on the left, wearing a black shirt, black shorts over white compression shorts, and colorful shoes.",
+      "outcome": "made",
+      "evidence": "The candidate's ball travels toward the hoop and is visible below the rim at 8.2 s.",
+      "confidence": "medium",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 2,
+      "release_seconds": 6.784,
+      "shooter_id": "Lperson_2",
+      "shooter_label": "Person on the right, wearing a black shirt, patterned black shorts over black leggings, and white shoes.",
+      "outcome": "made",
+      "evidence": "The candidate's ball travels toward the hoop and is visible below the rim at 8.2 s.",
+      "confidence": "low",
+      "first_ground_contact_seconds": null
+    }
+  ],
+  "outcome_counts": {
+    "made": 2
+  },
+  "scoreboard": {
+    "Lperson_1": {
+      "label": "Person on the left, wearing a black shirt, black shorts over white compression shorts, and colorful shoes.",
+      "attempts": 1,
+      "made": 1,
+      "missed": 0,
+      "uncertain": 0
+    },
+    "Lperson_2": {
+      "label": "Person on the right, wearing a black shirt, patterned black shorts over black leggings, and white shoes.",
+      "attempts": 1,
+      "made": 1,
+      "missed": 0,
+      "uncertain": 0
+    }
+  },
+  "winner": null,
+  "usage": {
+    "requests": 4,
+    "input_tokens": 35104,
+    "output_tokens": 7090,
+    "estimated_cost_usd": 0.0070554,
+    "latency_seconds": 30.244,
+    "note": "cost = provider-reported tokens x config/pricing.yaml (estimate, not an invoice)"
+  },
+  "warnings": [],
+  "logs": {
+    "predictions": "/home/hoangtrung/hdtrungoi/JD26_AI-Sport/analysis_results/v24044gl0000ctcr7kfog65sa9b0c0n0_9bb416c0/predictions.jsonl",
+    "usage": "/home/hoangtrung/hdtrungoi/JD26_AI-Sport/analysis_results/v24044gl0000ctcr7kfog65sa9b0c0n0_9bb416c0/usage.jsonl"
+  },
+  "caveats": "Model output, not ground truth. Benchmark accuracy of this pipeline (13 videos): attempt F1 ~0.96, made/missed ~89%, shooter identity ~90%; per-person winner detection is unreliable."
+}

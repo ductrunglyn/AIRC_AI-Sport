@@ -1,0 +1,42 @@
+{
+  "answer": {
+    "is_scoring_attempt": "yes",
+    "last_frame_in_hand_seconds": 19.2,
+    "first_frame_ball_free_seconds": 19.333,
+    "made_missed": "made",
+    "outcome_seconds": 19.8,
+    "outcome_evidence": "the ball is seen falling through the net",
+    "rim_contact_seconds": null,
+    "backboard_contact_seconds": null,
+    "first_ground_contact_seconds": null,
+    "ground_contact_status": "not_in_clip",
+    "confidence": "high",
+    "reasoning": "The player P1 performs a jump shot. The ball is clearly released at 19.333s and is seen passing through the net by 19.8s."
+  },
+  "usage": {
+    "input_tokens_total": 29303,
+    "cached_input_tokens": null,
+    "cache_write_tokens": null,
+    "output_tokens_total": 201,
+    "reasoning_tokens": null,
+    "modality_input_tokens": {
+      "TEXT": 703,
+      "IMAGE": 28600
+    },
+    "raw": {
+      "candidates_token_count": 201,
+      "prompt_token_count": 29303,
+      "prompt_tokens_details": [
+        {
+          "modality": "TEXT",
+          "token_count": 703
+        },
+        {
+          "modality": "IMAGE",
+          "token_count": 28600
+        }
+      ],
+      "total_token_count": 29504
+    }
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "answer": {
+    "assignments": [
+      {
+        "attempt": 1,
+        "person_id": "person_1",
+        "description": "Young man with dark curly hair wearing a white t-shirt and tan shorts."
+      },
+      {
+        "attempt": 2,
+        "person_id": "person_2",
+        "description": "Woman with long dark hair tied back, wearing a black t-shirt and black pants."
+      },
+      {
+        "attempt": 3,
+        "person_id": "person_1",
+        "description": "Young man with dark curly hair wearing a white t-shirt."
+      },
+      {
+        "attempt": 4,
+        "person_id": "person_3",
+        "description": "Young man with dark hair wearing a black hoodie and dark track pants."
+      },
+      {
+        "attempt": 5,
+        "person_id": "person_4",
+        "description": "Man with dark hair wearing a dark t-shirt and light-colored cargo pants."
+      },
+      {
+        "attempt": 6,
+        "person_id": "person_5",
+        "description": "Man with short dark hair, wearing a black long-sleeved shirt and black pants."
+      },
+      {
+        "attempt": 7,
+        "person_id": "person_6",
+        "description": "Man with short light-brown hair and glasses, wearing a light button-up shirt and olive green cargo shorts."
+      },
+      {
+        "attempt": 8,
+        "person_id": "person_6",
+        "description": "Man with short light-brown hair, wearing a light blue button-up shirt and olive green cargo shorts."
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens_total": 9099,
+    "cached_input_tokens": null,
+    "cache_write_tokens": null,
+    "output_tokens_total": 409,
+    "reasoning_tokens": null,
+    "modality_input_tokens": {
+      "IMAGE": 8800,
+      "TEXT": 299
+    },
+    "raw": {
+      "candidates_token_count": 409,
+      "prompt_token_count": 9099,
+      "prompt_tokens_details": [
+        {
+          "modality": "IMAGE",
+          "token_count": 8800
+        },
+        {
+          "modality": "TEXT",
+          "token_count": 299
+        }
+      ],
+      "total_token_count": 9508
+    }
+  }
+}

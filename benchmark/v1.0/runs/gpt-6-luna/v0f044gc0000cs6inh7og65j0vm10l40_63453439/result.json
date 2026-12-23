@@ -1,0 +1,53 @@
+{
+  "schema_version": "1.0.0",
+  "status": "ok",
+  "analyzed_at": "2026-11-06T08:36:35+00:00",
+  "video": {
+    "video_id": "v0f044gc0000cs6inh7og65j0vm10l40_63453439",
+    "source_filename": "v0f044gc0000cs6inh7og65j0vm10l40.MP4",
+    "source_sha256": "634534398ac53f149119e1f9a546c4fd10ef246620ad1b85ee1eda8847b0966e",
+    "duration_seconds": 68.0667,
+    "fps": 30.0,
+    "width": 576,
+    "height": 1024,
+    "total_frames": 2042,
+    "path": "/home/hoangtrung/hdtrungoi/JD26_AI-Sport/videos/v0f044gc0000cs6inh7og65j0vm10l40.MP4"
+  },
+  "pipeline": {
+    "provider": "openai",
+    "model": "gpt-6-luna",
+    "prompt": "v1.3+verify-v1+link-v1",
+    "stages": [
+      "detect",
+      "verify",
+      "link"
+    ],
+    "frame_interval_seconds": 0.5,
+    "verify": {
+      "pre_seconds": 0.8,
+      "post_seconds": 3.0,
+      "interval_seconds": 0.15,
+      "max_side": 768
+    }
+  },
+  "sport": "soccer",
+  "summary": "[0-15s] A player repeatedly juggles and controls a soccer ball on a training pitch while others watch. No kick or header aimed at the goal is visible. [15-30s] A player performs keep-ups and ball-control touches on a soccer pitch. No kick or header aimed at the goal is visible in the specified time window. [30-45s] Players perform keep-ups and juggling touches with a football on a training field. No kick or header aimed at the goal is visible in the requested time range. [45-60s] Players on a training field repeatedly juggle and keep the ball in the air with their feet. No kick or header aimed at goal is visible in the requested time range. [60-68s] A player keeps a soccer ball aloft with repeated juggling touches on the field. No kick or header aimed at the goal is visible in the specified time range.",
+  "attempts": [],
+  "outcome_counts": {},
+  "scoreboard": {},
+  "winner": null,
+  "usage": {
+    "requests": 5,
+    "input_tokens": null,
+    "output_tokens": null,
+    "estimated_cost_usd": 0.0078191,
+    "latency_seconds": 23.176,
+    "note": "cost = provider-reported tokens x config/pricing.yaml (estimate, not an invoice)"
+  },
+  "warnings": [],
+  "logs": {
+    "predictions": "/home/hoangtrung/hdtrungoi/JD26_AI-Sport/analysis_results/v0f044gc0000cs6inh7og65j0vm10l40_63453439/predictions.jsonl",
+    "usage": "/home/hoangtrung/hdtrungoi/JD26_AI-Sport/analysis_results/v0f044gc0000cs6inh7og65j0vm10l40_63453439/usage.jsonl"
+  },
+  "caveats": "Model output, not ground truth. Benchmark accuracy of this pipeline (13 videos): attempt F1 ~0.96, made/missed ~89%, shooter identity ~90%; per-person winner detection is unreliable."
+}

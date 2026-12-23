@@ -1,0 +1,42 @@
+{
+  "answer": {
+    "is_scoring_attempt": "yes",
+    "last_frame_in_hand_seconds": 8.342,
+    "first_frame_ball_free_seconds": 8.509,
+    "made_missed": "missed",
+    "outcome_seconds": 9.409,
+    "outcome_evidence": "The ball is seen bouncing off the backboard without entering the hoop.",
+    "rim_contact_seconds": null,
+    "backboard_contact_seconds": 9.409,
+    "first_ground_contact_seconds": 10.911,
+    "ground_contact_status": "observed",
+    "confidence": "high",
+    "reasoning": "The individual in the white shirt and hat performs a clear jump shot. The ball is released around 8.3-8.5s, hits the backboard, and misses the hoop, eventually falling to the ground."
+  },
+  "usage": {
+    "input_tokens_total": 29288,
+    "cached_input_tokens": null,
+    "cache_write_tokens": null,
+    "output_tokens_total": 196,
+    "reasoning_tokens": null,
+    "modality_input_tokens": {
+      "IMAGE": 28600,
+      "TEXT": 688
+    },
+    "raw": {
+      "candidates_token_count": 196,
+      "prompt_token_count": 29288,
+      "prompt_tokens_details": [
+        {
+          "modality": "IMAGE",
+          "token_count": 28600
+        },
+        {
+          "modality": "TEXT",
+          "token_count": 688
+        }
+      ],
+      "total_token_count": 29484
+    }
+  }
+}

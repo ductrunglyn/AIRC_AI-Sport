@@ -1,0 +1,42 @@
+{
+  "answer": {
+    "is_scoring_attempt": "yes",
+    "last_frame_in_hand_seconds": 33.3,
+    "first_frame_ball_free_seconds": 33.433,
+    "made_missed": "made",
+    "outcome_seconds": 34.333,
+    "outcome_evidence": "The ball passes across the goal line into the net at t=34.333s.",
+    "rim_contact_seconds": null,
+    "backboard_contact_seconds": null,
+    "first_ground_contact_seconds": null,
+    "ground_contact_status": "not_in_clip",
+    "confidence": "high",
+    "reasoning": "Player Keko kicks the soccer ball towards the goal at t=33.30s - 33.433s and it cleanly enters the net, resulting in a made goal."
+  },
+  "usage": {
+    "input_tokens_total": 29306,
+    "cached_input_tokens": null,
+    "cache_write_tokens": null,
+    "output_tokens_total": 218,
+    "reasoning_tokens": null,
+    "modality_input_tokens": {
+      "IMAGE": 28600,
+      "TEXT": 706
+    },
+    "raw": {
+      "candidates_token_count": 218,
+      "prompt_token_count": 29306,
+      "prompt_tokens_details": [
+        {
+          "modality": "IMAGE",
+          "token_count": 28600
+        },
+        {
+          "modality": "TEXT",
+          "token_count": 706
+        }
+      ],
+      "total_token_count": 29524
+    }
+  }
+}

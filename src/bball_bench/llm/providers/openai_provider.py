@@ -7,7 +7,7 @@ import os
 from pathlib import Path
 from typing import Any
 
-from ...config import BenchmarkSettings
+from ...config import BenchmarkSettings, effective_effort
 from ..types import FrameInput, ProviderResult, UnsupportedModeError, Usage
 from .common import classify_transport_error, parse_json_output, status_error
 
@@ -23,7 +23,7 @@ class OpenAIProvider:
         self.model = settings.model
         self.detail = os.environ.get("BENCHMARK_OPENAI_IMAGE_DETAIL", "auto")
         # blank = model default; e.g. minimal | low | medium | high for reasoning models
-        self.reasoning_effort = os.environ.get("BENCHMARK_OPENAI_REASONING_EFFORT", "").strip() or None
+        self.reasoning_effort = effective_effort(settings) or None
         self.client = openai.OpenAI(api_key=api_key, max_retries=0, timeout=settings.request_timeout_seconds)
 
     def inference_settings(self) -> dict[str, Any]:

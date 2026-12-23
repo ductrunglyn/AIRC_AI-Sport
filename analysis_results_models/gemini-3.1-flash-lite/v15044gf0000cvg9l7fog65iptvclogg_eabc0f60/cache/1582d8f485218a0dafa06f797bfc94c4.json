@@ -1,0 +1,42 @@
+{
+  "answer": {
+    "is_scoring_attempt": "yes",
+    "last_frame_in_hand_seconds": 7.467,
+    "first_frame_ball_free_seconds": 7.6,
+    "made_missed": "made",
+    "outcome_seconds": 9.267,
+    "outcome_evidence": "The ball passes through the hoop.",
+    "rim_contact_seconds": 9.1,
+    "backboard_contact_seconds": null,
+    "first_ground_contact_seconds": 10.0,
+    "ground_contact_status": "observed",
+    "confidence": "high",
+    "reasoning": "P1 takes a jump shot, releases the ball around 7.6s, the ball hits the rim at 9.1s and passes through the hoop at 9.267s."
+  },
+  "usage": {
+    "input_tokens_total": 29279,
+    "cached_input_tokens": null,
+    "cache_write_tokens": null,
+    "output_tokens_total": 205,
+    "reasoning_tokens": null,
+    "modality_input_tokens": {
+      "TEXT": 679,
+      "IMAGE": 28600
+    },
+    "raw": {
+      "candidates_token_count": 205,
+      "prompt_token_count": 29279,
+      "prompt_tokens_details": [
+        {
+          "modality": "TEXT",
+          "token_count": 679
+        },
+        {
+          "modality": "IMAGE",
+          "token_count": 28600
+        }
+      ],
+      "total_token_count": 29484
+    }
+  }
+}

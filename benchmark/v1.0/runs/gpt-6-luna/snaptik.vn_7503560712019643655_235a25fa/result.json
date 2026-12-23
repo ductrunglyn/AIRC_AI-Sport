@@ -1,0 +1,126 @@
+{
+  "schema_version": "1.0.0",
+  "status": "ok",
+  "analyzed_at": "2026-11-30T04:38:04+00:00",
+  "video": {
+    "video_id": "snaptik.vn_7503560712019643655_235a25fa",
+    "source_filename": "snaptik.vn_7503560712019643655.mp4",
+    "source_sha256": "235a25fa55dc58ff67633493600b235a3c25db939ddea927b4dd044d34bc6d84",
+    "duration_seconds": 14.2667,
+    "fps": 30.0,
+    "width": 576,
+    "height": 1048,
+    "total_frames": 428,
+    "path": "/home/hoangtrung/hdtrungoi/JD26_AI-Sport/videos/Data/snaptik.vn_7503560712019643655.mp4"
+  },
+  "pipeline": {
+    "provider": "openai",
+    "model": "gpt-6-luna",
+    "prompt": "v1.3+verify-v1+link-v1",
+    "stages": [
+      "detect",
+      "verify",
+      "link"
+    ],
+    "frame_interval_seconds": 0.5,
+    "verify": {
+      "pre_seconds": 0.8,
+      "post_seconds": 3.0,
+      "interval_seconds": 0.15,
+      "max_side": 768
+    }
+  },
+  "sport": "basketball",
+  "summary": "[0-14s] Four people take turns shooting from a free-throw area toward the same basket. One shot is visibly made, one visibly misses, and the outcomes of two shots cannot be established from the sampled frames.",
+  "attempts": [
+    {
+      "n": 1,
+      "release_seconds": 3.134,
+      "shooter_id": "Lperson_1",
+      "shooter_label": "Wearing a dark cap, black top and shorts over black leggings, with light-colored shoes.",
+      "outcome": "missed",
+      "evidence": "The ball passes to the left of the rim and continues away from the basket; it does not pass through the hoop.",
+      "confidence": "high",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 2,
+      "release_seconds": 6.984,
+      "shooter_id": "Lperson_2",
+      "shooter_label": "Wearing a black top and long black pants, with dark hair and black-and-white shoes.",
+      "outcome": "missed",
+      "evidence": "The ball drops below the hoop after reaching the rim, and a red X appears under 2.",
+      "confidence": "low",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 3,
+      "release_seconds": 9.216,
+      "shooter_id": "Lperson_3",
+      "shooter_label": "Wearing a black top with an orange back graphic, blue shorts over black leggings, and white shoes.",
+      "outcome": "missed",
+      "evidence": "The ball reaches the rim area and rebounds upward and to the right rather than passing through the hoop.",
+      "confidence": "medium",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 4,
+      "release_seconds": 11.434,
+      "shooter_id": "Lperson_4",
+      "shooter_label": "Wearing a black top and black shorts, bare lower legs, and white shoes.",
+      "outcome": "made",
+      "evidence": "The ball is visible below the rim after passing through the net.",
+      "confidence": "high",
+      "first_ground_contact_seconds": 13.767
+    }
+  ],
+  "outcome_counts": {
+    "missed": 3,
+    "made": 1
+  },
+  "scoreboard": {
+    "Lperson_1": {
+      "label": "Wearing a dark cap, black top and shorts over black leggings, with light-colored shoes.",
+      "attempts": 1,
+      "made": 0,
+      "missed": 1,
+      "uncertain": 0
+    },
+    "Lperson_2": {
+      "label": "Wearing a black top and long black pants, with dark hair and black-and-white shoes.",
+      "attempts": 1,
+      "made": 0,
+      "missed": 1,
+      "uncertain": 0
+    },
+    "Lperson_3": {
+      "label": "Wearing a black top with an orange back graphic, blue shorts over black leggings, and white shoes.",
+      "attempts": 1,
+      "made": 0,
+      "missed": 1,
+      "uncertain": 0
+    },
+    "Lperson_4": {
+      "label": "Wearing a black top and black shorts, bare lower legs, and white shoes.",
+      "attempts": 1,
+      "made": 1,
+      "missed": 0,
+      "uncertain": 0
+    }
+  },
+  "winner": null,
+  "usage": {
+    "requests": 6,
+    "input_tokens": 58082,
+    "output_tokens": 6561,
+    "estimated_cost_usd": 0.0090887,
+    "latency_seconds": 27.417,
+    "note": "cost = provider-reported tokens x config/pricing.yaml (estimate, not an invoice)"
+  },
+  "warnings": [],
+  "logs": {
+    "predictions": "/home/hoangtrung/hdtrungoi/JD26_AI-Sport/analysis_results/snaptik.vn_7503560712019643655_235a25fa/predictions.jsonl",
+    "usage": "/home/hoangtrung/hdtrungoi/JD26_AI-Sport/analysis_results/snaptik.vn_7503560712019643655_235a25fa/usage.jsonl"
+  },
+  "caveats": "Model output, not ground truth. Benchmark accuracy of this pipeline (13 videos): attempt F1 ~0.96, made/missed ~89%, shooter identity ~90%; per-person winner detection is unreliable."
+}

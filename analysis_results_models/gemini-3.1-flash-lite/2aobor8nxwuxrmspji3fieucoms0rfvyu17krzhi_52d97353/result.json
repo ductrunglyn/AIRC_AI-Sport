@@ -1,0 +1,166 @@
+{
+  "schema_version": "1.0.0",
+  "status": "ok",
+  "analyzed_at": "2026-12-23T10:57:19+00:00",
+  "video": {
+    "video_id": "2aobor8nxwuxrmspji3fieucoms0rfvyu17krzhi_52d97353",
+    "source_filename": "2aobor8nxwuxrmspji3fieucoms0rfvyu17krzhi.mp4",
+    "source_sha256": "52d9735385309b65b7effd47c744ff9cfaede34e641941b81262eb8687358ffd",
+    "duration_seconds": 24.6,
+    "fps": 30.0,
+    "width": 576,
+    "height": 1024,
+    "total_frames": 738,
+    "path": "/home/hoangtrung/AI_Sport/JD26_AI-Sport/videos/Data/2aobor8nxwuxrmspji3fieucoms0rfvyu17krzhi.mp4"
+  },
+  "pipeline": {
+    "provider": "gemini",
+    "model": "gemini-3.1-flash-lite",
+    "prompt": "v1.3+verify-v1+link-v1",
+    "stages": [
+      "detect",
+      "verify",
+      "link"
+    ],
+    "frame_interval_seconds": 0.5,
+    "verify": {
+      "pre_seconds": 0.8,
+      "post_seconds": 3.0,
+      "interval_seconds": 0.15,
+      "max_side": 768
+    }
+  },
+  "sport": "basketball",
+  "summary": "[0-15s] A person performs multiple basketball shooting drills, taking several shots toward the basket from different distances. [15-25s] A person performs multiple jump shots in a gymnasium setting.",
+  "attempts": [
+    {
+      "n": 1,
+      "release_seconds": 1.766,
+      "shooter_id": "Lperson_1",
+      "shooter_label": "Male, short dark hair, wearing a gray sleeveless jersey and blue athletic shorts.",
+      "outcome": "made",
+      "evidence": "The ball is seen passing through the net.",
+      "confidence": "high",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 2,
+      "release_seconds": 3.767,
+      "shooter_id": "Lperson_1",
+      "shooter_label": "Male, short dark hair, wearing a gray sleeveless jersey and blue athletic shorts.",
+      "outcome": "made",
+      "evidence": "The ball is seen passing through the net as it falls down, which indicates a successful shot.",
+      "confidence": "high",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 3,
+      "release_seconds": 6.784,
+      "shooter_id": "Lperson_1",
+      "shooter_label": "Male, short dark hair, wearing a gray sleeveless jersey and blue athletic shorts.",
+      "outcome": "made",
+      "evidence": "The ball is seen passing through the net.",
+      "confidence": "high",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 4,
+      "release_seconds": 10.466,
+      "shooter_id": "Lperson_1",
+      "shooter_label": "Male, short dark hair, wearing a gray sleeveless jersey and blue athletic shorts.",
+      "outcome": "missed",
+      "evidence": "The ball is seen missing the basket and continuing to travel beyond the hoop.",
+      "confidence": "high",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 5,
+      "release_seconds": 13.616,
+      "shooter_id": "Lperson_1",
+      "shooter_label": "Male, short dark hair, wearing a gray sleeveless jersey and blue athletic shorts.",
+      "outcome": "made",
+      "evidence": "The ball passes through the hoop, confirming the shot was made.",
+      "confidence": "high",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 6,
+      "release_seconds": 16.267,
+      "shooter_id": "Lperson_1",
+      "shooter_label": "Male, short dark hair, wearing a gray sleeveless jersey and blue athletic shorts.",
+      "outcome": "missed",
+      "evidence": "The ball trajectories away from the hoop without entering it, passing well wide/long of the rim.",
+      "confidence": "high",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 7,
+      "release_seconds": 16.666,
+      "shooter_id": "Lperson_1",
+      "shooter_label": "Male, short dark hair, wearing a gray sleeveless jersey and blue athletic shorts.",
+      "outcome": "missed",
+      "evidence": "the ball is seen falling towards the ground and passing clearly away from the hoop, with no contact at all, it was a miss",
+      "confidence": "medium",
+      "first_ground_contact_seconds": 19.9
+    },
+    {
+      "n": 8,
+      "release_seconds": 17.666,
+      "shooter_id": "Lperson_1",
+      "shooter_label": "Male, short dark hair, wearing a gray sleeveless jersey and blue athletic shorts.",
+      "outcome": "uncertain",
+      "evidence": "The shot is in flight when the video cuts.",
+      "confidence": "medium",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 9,
+      "release_seconds": 19.267,
+      "shooter_id": "Lperson_1",
+      "shooter_label": "Male, short dark hair, wearing a gray sleeveless jersey and blue athletic shorts.",
+      "outcome": "made",
+      "evidence": "the ball is seen falling through the net",
+      "confidence": "medium",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 10,
+      "release_seconds": 20.267,
+      "shooter_id": "Lperson_1",
+      "shooter_label": "Male, short dark hair, wearing a gray sleeveless jersey and blue athletic shorts.",
+      "outcome": "made",
+      "evidence": "The ball is seen in the air and the clip ends just as it is about to enter the hoop, following the trajectory towards it.",
+      "confidence": "medium",
+      "first_ground_contact_seconds": null
+    }
+  ],
+  "outcome_counts": {
+    "made": 6,
+    "missed": 3,
+    "uncertain": 1
+  },
+  "scoreboard": {
+    "Lperson_1": {
+      "label": "Male, short dark hair, wearing a gray sleeveless jersey and blue athletic shorts.",
+      "attempts": 10,
+      "made": 6,
+      "missed": 3,
+      "uncertain": 1
+    }
+  },
+  "winner": null,
+  "usage": {
+    "requests": 13,
+    "input_tokens": 359620,
+    "output_tokens": 5826,
+    "estimated_cost_usd": 0.098644,
+    "latency_seconds": 23.488,
+    "note": "cost = provider-reported tokens x config/pricing.yaml (estimate, not an invoice)"
+  },
+  "warnings": [],
+  "logs": {
+    "predictions": "analysis_results_models/gemini-3.1-flash-lite/2aobor8nxwuxrmspji3fieucoms0rfvyu17krzhi_52d97353/predictions.jsonl",
+    "usage": "analysis_results_models/gemini-3.1-flash-lite/2aobor8nxwuxrmspji3fieucoms0rfvyu17krzhi_52d97353/usage.jsonl"
+  },
+  "caveats": "Model output, not ground truth. Benchmark accuracy of this pipeline (13 videos): attempt F1 ~0.96, made/missed ~89%, shooter identity ~90%; per-person winner detection is unreliable."
+}

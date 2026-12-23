@@ -35,6 +35,7 @@ videos/
 
 # brand-recognition probe outputs (scripts/brand_probe.py)
 brand_results/
+brand_results_models/
 
 # KPI reports and client backoffice documents (specs, security, AWS...) are not part of this project: they are kept
 # outside the repository, in ../KPI/

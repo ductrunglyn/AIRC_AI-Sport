@@ -1,0 +1,42 @@
+{
+  "answer": {
+    "is_scoring_attempt": "yes",
+    "last_frame_in_hand_seconds": 59.833,
+    "first_frame_ball_free_seconds": 60.0,
+    "made_missed": "made",
+    "outcome_seconds": 60.733,
+    "outcome_evidence": "The ball is clearly seen passing through the net.",
+    "rim_contact_seconds": 60.6,
+    "backboard_contact_seconds": null,
+    "first_ground_contact_seconds": null,
+    "ground_contact_status": "not_in_clip",
+    "confidence": "high",
+    "reasoning": "The player performs a set shot at the hoop, releasing the ball at 60.0s. The ball travels toward the basket, hits the rim, and passes through the net."
+  },
+  "usage": {
+    "input_tokens_total": 29302,
+    "cached_input_tokens": null,
+    "cache_write_tokens": null,
+    "output_tokens_total": 208,
+    "reasoning_tokens": null,
+    "modality_input_tokens": {
+      "TEXT": 702,
+      "IMAGE": 28600
+    },
+    "raw": {
+      "candidates_token_count": 208,
+      "prompt_token_count": 29302,
+      "prompt_tokens_details": [
+        {
+          "modality": "TEXT",
+          "token_count": 702
+        },
+        {
+          "modality": "IMAGE",
+          "token_count": 28600
+        }
+      ],
+      "total_token_count": 29510
+    }
+  }
+}

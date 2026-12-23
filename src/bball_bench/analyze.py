@@ -23,7 +23,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any, Callable
 
-from .config import VIDEO_EXTENSIONS, BenchmarkSettings, load_env
+from .config import VIDEO_EXTENSIONS, BenchmarkSettings, effective_effort, load_env
 from .evaluation.matching import anchor
 from .jsonio import read_jsonl, sha256_file, write_json_atomic
 from .llm import runner as runner_mod
@@ -226,8 +226,12 @@ def analyze_video(path: Path, settings: BenchmarkSettings, out_dir: Path, *, int
                   provider_factory: Callable[[BenchmarkSettings], Provider] | None = None,
                   confirm: Callable[[dict[str, Any]], bool] | None = None, dry_run: bool = False,
                   limits: AnalysisLimits | None = None, progress: Callable[[str, dict[str, Any]], None] | None = None,
-                  keep_frames: bool = True) -> dict[str, Any]:
+                  keep_frames: bool = True, detect_effort: str | None = None,
+                  only_between: tuple[float, float] | None = None) -> dict[str, Any]:
     """Run the pipeline on one file and return the readable result (also written to out_dir/result.json).
+
+    detect_effort: another reasoning effort for stage 1 only (the real-time path); None = the settings' own.
+    only_between: keep only attempts released in this part of the file (the real-time path's overlapping chunks).
 
     Raises AnalysisError for invalid input, configuration problems and stage-1 failures.
     """
@@ -252,20 +256,25 @@ def analyze_video(path: Path, settings: BenchmarkSettings, out_dir: Path, *, int
     try:
         # stage 1 (cached per out_dir: re-running the same file and settings does not call the API again)
         report("detect", status="started", requests=plan["videos"][0]["requests"])
-        s1 = run_benchmark([v], settings, RunOptions(mode="segmented_frames", dry_run=False, results_dir=out_dir),
+        s1_settings = settings if detect_effort is None else replace(settings, reasoning_effort=detect_effort)
+        s1 = run_benchmark([v], s1_settings, RunOptions(mode="segmented_frames", dry_run=False, results_dir=out_dir),
                            provider_factory=factory)
-        stage1 = select_stage1(out_dir, settings.provider, settings.model, PROMPT_VERSION, "segmented_frames", interval, 0)
+        effort = effective_effort(s1_settings) if settings.provider == "openai" else ""   # only this effort's result counts
+        stage1 = select_stage1(out_dir, settings.provider, settings.model, PROMPT_VERSION, "segmented_frames", interval, 0,
+                               effort)
         if s1["summary"]["errors"] or v["video_id"] not in stage1:
             raise _stage1_error(out_dir, v["video_id"], s1["run_id"])
         final = stage1[v["video_id"]]
         n_candidates = len(final["prediction"]["shots"])
-        report("detect", status="finished", attempts=n_candidates)
+        report("detect", status="finished", attempts=n_candidates,
+               candidate_seconds=[t for t in map(anchor, final["prediction"]["shots"]) if t is not None])
         stages = ["detect"]
         provider = factory(settings) if (verify or link) else None
         cfg = VerifyConfig()
         if verify:
             report("verify", status="started", attempts=n_candidates)
-            run_verification([v], stage1, provider, cfg, settings.max_retries, results_dir=out_dir, workers=workers)
+            run_verification([v], stage1, provider, cfg, settings.max_retries, results_dir=out_dir, workers=workers,
+                             only_between=only_between)
             ver = _latest(out_dir, lambda r: r["mode"] == "two_stage" and r["prompt_version"] == f"{PROMPT_VERSION}+{VERIFY_VERSION}"
                           and r["sampling"].get("verify_merge") == MERGE_POLICY and r["source_sha256"] == v["source_sha256"])
             if ver is None:

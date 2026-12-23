@@ -1,0 +1,137 @@
+{
+  "schema_version": "1.0.0",
+  "status": "ok",
+  "analyzed_at": "2026-12-23T10:08:20+00:00",
+  "video": {
+    "video_id": "v0f044gc0000co9tos7og65hojegei6g_1fade177",
+    "source_filename": "v0f044gc0000co9tos7og65hojegei6g.MP4",
+    "source_sha256": "1fade17704953847987d7556275e3f20ebe9088d9791faf8128908c3341768a9",
+    "duration_seconds": 93.7333,
+    "fps": 30.0,
+    "width": 576,
+    "height": 1024,
+    "total_frames": 2812,
+    "path": "/home/hoangtrung/AI_Sport/JD26_AI-Sport/videos/v0f044gc0000co9tos7og65hojegei6g.MP4"
+  },
+  "pipeline": {
+    "provider": "gemini",
+    "model": "gemini-3.5-flash-lite",
+    "prompt": "v1.3+verify-v1+link-v1",
+    "stages": [
+      "detect",
+      "verify",
+      "link"
+    ],
+    "frame_interval_seconds": 0.5,
+    "verify": {
+      "pre_seconds": 0.8,
+      "post_seconds": 3.0,
+      "interval_seconds": 0.15,
+      "max_side": 768
+    }
+  },
+  "sport": "basketball",
+  "summary": "[0-15s] A basketball player takes a shot towards the hoop on an outdoor court around t=8.5 seconds, while other clips show dribbling and dialogue. [15-30s] A streetball 1v1 gameplay where a player in a black tank top takes a jump shot around t=28.0 seconds and scores. [30-45s] Two players play street basketball, featuring one jump shot attempt within the target time range. [45-60s] Two players play basketball on an outdoor court. One player shoots a jump shot around 48.5 seconds and makes it. [60-75s] Two players are playing basketball on an outdoor court. One player shoots towards the hoop near the end of the clip. [75-94s] Two players play street basketball, shooting at the hoop with various attempts between t=75s and t=89s.",
+  "attempts": [
+    {
+      "n": 1,
+      "release_seconds": 8.434,
+      "shooter_id": "Lperson_1",
+      "shooter_label": "Young male wearing a black t-shirt and grey sweatpants",
+      "outcome": "made",
+      "evidence": "The ball is shown going through the net/hoop in the frame at 8.667 seconds.",
+      "confidence": "high",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 2,
+      "release_seconds": 27.966,
+      "shooter_id": "Lperson_2",
+      "shooter_label": "Male with long hair tied back wearing a black sleeveless tank top, black shorts, and black leggings underneath",
+      "outcome": "made",
+      "evidence": "The ball passes completely through the net from above at t=28.933s.",
+      "confidence": "high",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 3,
+      "release_seconds": 38.267,
+      "shooter_id": "Lperson_1",
+      "shooter_label": "Young male wearing a black t-shirt and grey sweatpants",
+      "outcome": "made",
+      "evidence": "The ball passes cleanly through the net and hoop around t=39.100s.",
+      "confidence": "high",
+      "first_ground_contact_seconds": 41.033
+    },
+    {
+      "n": 4,
+      "release_seconds": 48.267,
+      "shooter_id": "Lperson_2",
+      "shooter_label": "Male with long hair tied back wearing a black sleeveless tank top, black shorts, and black leggings underneath",
+      "outcome": "made",
+      "evidence": "The ball passes through the net and hoop cleanly.",
+      "confidence": "high",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 5,
+      "release_seconds": 75.784,
+      "shooter_id": "Lperson_2",
+      "shooter_label": "Male with long hair tied back wearing a black sleeveless tank top, black shorts, and black leggings underneath",
+      "outcome": "made",
+      "evidence": "The ball is clearly seen passing through the net downwards at t=76.467s.",
+      "confidence": "high",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 6,
+      "release_seconds": 88.784,
+      "shooter_id": "Lperson_2",
+      "shooter_label": "Male with long hair tied back wearing a black sleeveless tank top, black shorts, and black leggings underneath",
+      "outcome": "uncertain",
+      "evidence": "The video ends immediately after the ball leaves the shooter's hand.",
+      "confidence": "high",
+      "first_ground_contact_seconds": null
+    }
+  ],
+  "outcome_counts": {
+    "made": 5,
+    "uncertain": 1
+  },
+  "scoreboard": {
+    "Lperson_1": {
+      "label": "Young male wearing a black t-shirt and grey sweatpants",
+      "attempts": 2,
+      "made": 2,
+      "missed": 0,
+      "uncertain": 0
+    },
+    "Lperson_2": {
+      "label": "Male with long hair tied back wearing a black sleeveless tank top, black shorts, and black leggings underneath",
+      "attempts": 4,
+      "made": 3,
+      "missed": 0,
+      "uncertain": 1
+    }
+  },
+  "winner": {
+    "people": [
+      "Lperson_2"
+    ],
+    "made": 3
+  },
+  "usage": {
+    "requests": 15,
+    "input_tokens": 497301,
+    "output_tokens": 5289,
+    "estimated_cost_usd": 0.1624128,
+    "latency_seconds": 147.058,
+    "note": "cost = provider-reported tokens x config/pricing.yaml (estimate, not an invoice)"
+  },
+  "warnings": [],
+  "logs": {
+    "predictions": "analysis_results_models/gemini-3.5-flash-lite/v0f044gc0000co9tos7og65hojegei6g_1fade177/predictions.jsonl",
+    "usage": "analysis_results_models/gemini-3.5-flash-lite/v0f044gc0000co9tos7og65hojegei6g_1fade177/usage.jsonl"
+  },
+  "caveats": "Model output, not ground truth. Benchmark accuracy of this pipeline (13 videos): attempt F1 ~0.96, made/missed ~89%, shooter identity ~90%; per-person winner detection is unreliable."
+}

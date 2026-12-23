@@ -1,0 +1,53 @@
+{
+  "schema_version": "1.0.0",
+  "status": "ok",
+  "analyzed_at": "2026-12-23T10:09:02+00:00",
+  "video": {
+    "video_id": "v0f044gc0000cs6inh7og65j0vm10l40_63453439",
+    "source_filename": "v0f044gc0000cs6inh7og65j0vm10l40.MP4",
+    "source_sha256": "634534398ac53f149119e1f9a546c4fd10ef246620ad1b85ee1eda8847b0966e",
+    "duration_seconds": 68.0667,
+    "fps": 30.0,
+    "width": 576,
+    "height": 1024,
+    "total_frames": 2042,
+    "path": "/home/hoangtrung/AI_Sport/JD26_AI-Sport/videos/v0f044gc0000cs6inh7og65j0vm10l40.MP4"
+  },
+  "pipeline": {
+    "provider": "gemini",
+    "model": "gemini-3.5-flash-lite",
+    "prompt": "v1.3+verify-v1+link-v1",
+    "stages": [
+      "detect",
+      "verify",
+      "link"
+    ],
+    "frame_interval_seconds": 0.5,
+    "verify": {
+      "pre_seconds": 0.8,
+      "post_seconds": 3.0,
+      "interval_seconds": 0.15,
+      "max_side": 768
+    }
+  },
+  "sport": "soccer",
+  "summary": "[0-15s] Players are juggling and handling a soccer ball on a training pitch, but no shots on goal are attempted. [15-30s] Soccer players are juggling/doing keep-ups on a training pitch, which does not constitute scoring attempts. [30-45s] Soccer players are juggling a ball during training and casual practice. [45-60s] Soccer players are juggling and practicing ball control on a training pitch. [60-68s] A person is juggling a soccer ball on a field with mini goals in the background, performing keep-ups without taking any scoring attempts.",
+  "attempts": [],
+  "outcome_counts": {},
+  "scoreboard": {},
+  "winner": null,
+  "usage": {
+    "requests": 5,
+    "input_tokens": null,
+    "output_tokens": null,
+    "estimated_cost_usd": 0.05751,
+    "latency_seconds": 41.228,
+    "note": "cost = provider-reported tokens x config/pricing.yaml (estimate, not an invoice)"
+  },
+  "warnings": [],
+  "logs": {
+    "predictions": "analysis_results_models/gemini-3.5-flash-lite/v0f044gc0000cs6inh7og65j0vm10l40_63453439/predictions.jsonl",
+    "usage": "analysis_results_models/gemini-3.5-flash-lite/v0f044gc0000cs6inh7og65j0vm10l40_63453439/usage.jsonl"
+  },
+  "caveats": "Model output, not ground truth. Benchmark accuracy of this pipeline (13 videos): attempt F1 ~0.96, made/missed ~89%, shooter identity ~90%; per-person winner detection is unreliable."
+}

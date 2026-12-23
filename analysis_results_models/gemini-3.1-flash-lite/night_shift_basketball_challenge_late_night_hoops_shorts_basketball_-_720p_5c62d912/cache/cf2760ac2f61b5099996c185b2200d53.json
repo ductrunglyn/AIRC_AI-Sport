@@ -1,0 +1,42 @@
+{
+  "answer": {
+    "is_scoring_attempt": "yes",
+    "last_frame_in_hand_seconds": 20.087,
+    "first_frame_ball_free_seconds": 20.254,
+    "made_missed": "missed",
+    "outcome_seconds": 21.288,
+    "outcome_evidence": "The ball clearly misses the rim and backboard, moving past the hoop area without entering it.",
+    "rim_contact_seconds": null,
+    "backboard_contact_seconds": null,
+    "first_ground_contact_seconds": null,
+    "ground_contact_status": "not_in_clip",
+    "confidence": "high",
+    "reasoning": "The player executes a shooting motion, releasing the ball at 20.254s. The ball trajectory is clearly visible passing by the hoop without touching the rim or backboard, resulting in a missed shot."
+  },
+  "usage": {
+    "input_tokens_total": 11528,
+    "cached_input_tokens": null,
+    "cache_write_tokens": null,
+    "output_tokens_total": 222,
+    "reasoning_tokens": null,
+    "modality_input_tokens": {
+      "IMAGE": 11000,
+      "TEXT": 528
+    },
+    "raw": {
+      "candidates_token_count": 222,
+      "prompt_token_count": 11528,
+      "prompt_tokens_details": [
+        {
+          "modality": "IMAGE",
+          "token_count": 11000
+        },
+        {
+          "modality": "TEXT",
+          "token_count": 528
+        }
+      ],
+      "total_token_count": 11750
+    }
+  }
+}

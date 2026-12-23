@@ -1,0 +1,42 @@
+{
+  "answer": {
+    "is_scoring_attempt": "yes",
+    "last_frame_in_hand_seconds": 19.6,
+    "first_frame_ball_free_seconds": 19.733,
+    "made_missed": "made",
+    "outcome_seconds": 21.1,
+    "outcome_evidence": "The ball passes through the net and comes down behind the backboard at 21.100s.",
+    "rim_contact_seconds": 20.333,
+    "backboard_contact_seconds": 20.5,
+    "first_ground_contact_seconds": null,
+    "ground_contact_status": "not_in_clip",
+    "confidence": "high",
+    "reasoning": "The player in the black long-sleeve shirt shoots the basketball at around 19.6s. The ball goes up, hits the backboard and rim, passes through the net (made), and drops out of the frame."
+  },
+  "usage": {
+    "input_tokens_total": 29309,
+    "cached_input_tokens": null,
+    "cache_write_tokens": null,
+    "output_tokens_total": 236,
+    "reasoning_tokens": null,
+    "modality_input_tokens": {
+      "IMAGE": 28600,
+      "TEXT": 709
+    },
+    "raw": {
+      "candidates_token_count": 236,
+      "prompt_token_count": 29309,
+      "prompt_tokens_details": [
+        {
+          "modality": "IMAGE",
+          "token_count": 28600
+        },
+        {
+          "modality": "TEXT",
+          "token_count": 709
+        }
+      ],
+      "total_token_count": 29545
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "answer": {
+    "is_scoring_attempt": "yes",
+    "last_frame_in_hand_seconds": 4.133,
+    "first_frame_ball_free_seconds": 4.3,
+    "made_missed": "missed",
+    "outcome_seconds": 4.6,
+    "outcome_evidence": "The ball clearly hits the front of the rim and bounces back out instead of passing through the net.",
+    "rim_contact_seconds": 4.6,
+    "backboard_contact_seconds": null,
+    "first_ground_contact_seconds": 6.4,
+    "ground_contact_status": "observed",
+    "confidence": "high",
+    "reasoning": "The individual (woman in black shirt) takes a jump shot at a portable hoop. The ball is released around 4.133s-4.3s and clearly hits the front of the rim at 4.6s, causing it to rebound away from the hoop, indicating a miss. The ball is eventually seen bouncing on the ground at 6.4s."
+  },
+  "usage": {
+    "input_tokens_total": 29276,
+    "cached_input_tokens": null,
+    "cache_write_tokens": null,
+    "output_tokens_total": 252,
+    "reasoning_tokens": null,
+    "modality_input_tokens": {
+      "TEXT": 676,
+      "IMAGE": 28600
+    },
+    "raw": {
+      "candidates_token_count": 252,
+      "prompt_token_count": 29276,
+      "prompt_tokens_details": [
+        {
+          "modality": "TEXT",
+          "token_count": 676
+        },
+        {
+          "modality": "IMAGE",
+          "token_count": 28600
+        }
+      ],
+      "total_token_count": 29528
+    }
+  }
+}

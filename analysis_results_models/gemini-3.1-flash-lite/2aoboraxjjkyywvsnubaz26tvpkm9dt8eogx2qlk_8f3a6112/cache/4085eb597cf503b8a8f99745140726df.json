@@ -1,0 +1,52 @@
+{
+  "answer": {
+    "assignments": [
+      {
+        "attempt": 1,
+        "person_id": "person_1",
+        "description": "Young man with dark hair, wearing a black t-shirt, light-colored shorts with red/black trim, and bright pink sneakers."
+      },
+      {
+        "attempt": 2,
+        "person_id": "person_1",
+        "description": "Young man with dark hair, wearing a black t-shirt, light-colored shorts with red/black trim, and bright pink sneakers."
+      },
+      {
+        "attempt": 3,
+        "person_id": "person_1",
+        "description": "Young man with dark hair, wearing a black t-shirt, light-colored shorts with red/black trim, and bright pink sneakers."
+      },
+      {
+        "attempt": 4,
+        "person_id": "person_2",
+        "description": "Young man with short dark hair, wearing a black t-shirt and black shorts, seen from behind."
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens_total": 4589,
+    "cached_input_tokens": null,
+    "cache_write_tokens": null,
+    "output_tokens_total": 245,
+    "reasoning_tokens": null,
+    "modality_input_tokens": {
+      "IMAGE": 4400,
+      "TEXT": 189
+    },
+    "raw": {
+      "candidates_token_count": 245,
+      "prompt_token_count": 4589,
+      "prompt_tokens_details": [
+        {
+          "modality": "IMAGE",
+          "token_count": 4400
+        },
+        {
+          "modality": "TEXT",
+          "token_count": 189
+        }
+      ],
+      "total_token_count": 4834
+    }
+  }
+}

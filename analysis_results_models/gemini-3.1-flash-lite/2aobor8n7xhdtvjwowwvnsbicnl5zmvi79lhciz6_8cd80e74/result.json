@@ -1,0 +1,165 @@
+{
+  "schema_version": "1.0.0",
+  "status": "ok",
+  "analyzed_at": "2026-12-23T10:57:10+00:00",
+  "video": {
+    "video_id": "2aobor8n7xhdtvjwowwvnsbicnl5zmvi79lhciz6_8cd80e74",
+    "source_filename": "2aobor8n7xhdtvjwowwvnsbicnl5zmvi79lhciz6.mp4",
+    "source_sha256": "8cd80e74c68d1028b8929da3c1c137883463a36cce23153b755e395e3982c2e5",
+    "duration_seconds": 25.8667,
+    "fps": 30.0,
+    "width": 576,
+    "height": 1024,
+    "total_frames": 776,
+    "path": "/home/hoangtrung/AI_Sport/JD26_AI-Sport/videos/Data/2aobor8n7xhdtvjwowwvnsbicnl5zmvi79lhciz6.mp4"
+  },
+  "pipeline": {
+    "provider": "gemini",
+    "model": "gemini-3.1-flash-lite",
+    "prompt": "v1.3+verify-v1+link-v1",
+    "stages": [
+      "detect",
+      "verify",
+      "link"
+    ],
+    "frame_interval_seconds": 0.5,
+    "verify": {
+      "pre_seconds": 0.8,
+      "post_seconds": 3.0,
+      "interval_seconds": 0.15,
+      "max_side": 768
+    }
+  },
+  "sport": "basketball",
+  "summary": "[0-15s] Two individuals are practicing basketball shooting on an indoor court, with one person acting as a coach and the other as the shooter. The shooter takes several shots while receiving feedback on their form. [15-26s] Two basketball players are practicing jump shots in an indoor basketball court. One player is shooting while the other observes.",
+  "attempts": [
+    {
+      "n": 1,
+      "release_seconds": 1.133,
+      "shooter_id": "Lperson_A",
+      "shooter_label": "Shooter in blue t-shirt and black shorts",
+      "outcome": "missed",
+      "evidence": "The video shows the ball being thrown towards the hoop, but it does not pass through the hoop, and the screen text '触底过长' suggests the attempt was unsuccessful (too long).",
+      "confidence": "high",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 2,
+      "release_seconds": 2.767,
+      "shooter_id": "Lperson_A",
+      "shooter_label": "Shooter in blue t-shirt and black shorts",
+      "outcome": "missed",
+      "evidence": "The ball reaches the peak of its trajectory and begins to descend while passing clearly to the left of the hoop.",
+      "confidence": "high",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 3,
+      "release_seconds": 3.466,
+      "shooter_id": "Lperson_A",
+      "shooter_label": "Shooter in blue t-shirt and black shorts",
+      "outcome": "missed",
+      "evidence": "The ball trajectory shows it traveling wide of the hoop and landing on the floor without passing through the net.",
+      "confidence": "high",
+      "first_ground_contact_seconds": 4.767
+    },
+    {
+      "n": 4,
+      "release_seconds": 4.633,
+      "shooter_id": "Lperson_A",
+      "shooter_label": "Shooter in blue t-shirt and black shorts",
+      "outcome": "missed",
+      "evidence": "The ball is seen trajectory missing the rim, passing to the right of the hoop at t=5.467s.",
+      "confidence": "high",
+      "first_ground_contact_seconds": 6.8
+    },
+    {
+      "n": 5,
+      "release_seconds": 11.384,
+      "shooter_id": "Lperson_A",
+      "shooter_label": "Shooter in blue t-shirt and black shorts",
+      "outcome": "made",
+      "evidence": "The ball is seen passing through the net.",
+      "confidence": "high",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 6,
+      "release_seconds": 12.25,
+      "shooter_id": "Lperson_A",
+      "shooter_label": "Shooter in blue t-shirt and black shorts",
+      "outcome": "made",
+      "evidence": "The ball is seen passing through the net hoop by frame 15.200s.",
+      "confidence": "high",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 7,
+      "release_seconds": 14.25,
+      "shooter_id": "Lperson_A",
+      "shooter_label": "Shooter in blue t-shirt and black shorts",
+      "outcome": "made",
+      "evidence": "Text overlay shows green checkmark indicating a good/made shot.",
+      "confidence": "high",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 8,
+      "release_seconds": 15.5,
+      "shooter_id": "Lperson_A",
+      "shooter_label": "Shooter in blue t-shirt and black shorts",
+      "outcome": "made",
+      "evidence": "the ball is seen falling through the net after the shot",
+      "confidence": "high",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 9,
+      "release_seconds": 17.367,
+      "shooter_id": "Lperson_A",
+      "shooter_label": "Shooter in blue t-shirt and black shorts",
+      "outcome": "missed",
+      "evidence": "The ball trajectory is high and misses the hoop, clearly passing to the side of the rim.",
+      "confidence": "high",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 10,
+      "release_seconds": 20.117,
+      "shooter_id": "Lperson_A",
+      "shooter_label": "Shooter in blue t-shirt and black shorts",
+      "outcome": "made",
+      "evidence": "The ball is seen passing through the net after the arc of the shot.",
+      "confidence": "high",
+      "first_ground_contact_seconds": null
+    }
+  ],
+  "outcome_counts": {
+    "missed": 5,
+    "made": 5
+  },
+  "scoreboard": {
+    "Lperson_A": {
+      "label": "Shooter in blue t-shirt and black shorts",
+      "attempts": 10,
+      "made": 5,
+      "missed": 5,
+      "uncertain": 0
+    }
+  },
+  "winner": null,
+  "usage": {
+    "requests": 13,
+    "input_tokens": 366271,
+    "output_tokens": 5767,
+    "estimated_cost_usd": 0.10021825,
+    "latency_seconds": 40.999,
+    "note": "cost = provider-reported tokens x config/pricing.yaml (estimate, not an invoice)"
+  },
+  "warnings": [],
+  "logs": {
+    "predictions": "analysis_results_models/gemini-3.1-flash-lite/2aobor8n7xhdtvjwowwvnsbicnl5zmvi79lhciz6_8cd80e74/predictions.jsonl",
+    "usage": "analysis_results_models/gemini-3.1-flash-lite/2aobor8n7xhdtvjwowwvnsbicnl5zmvi79lhciz6_8cd80e74/usage.jsonl"
+  },
+  "caveats": "Model output, not ground truth. Benchmark accuracy of this pipeline (13 videos): attempt F1 ~0.96, made/missed ~89%, shooter identity ~90%; per-person winner detection is unreliable."
+}

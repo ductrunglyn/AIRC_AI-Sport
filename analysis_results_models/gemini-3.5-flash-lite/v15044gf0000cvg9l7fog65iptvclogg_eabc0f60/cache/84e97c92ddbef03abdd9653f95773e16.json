@@ -1,0 +1,72 @@
+{
+  "answer": {
+    "assignments": [
+      {
+        "attempt": 1,
+        "person_id": "p1",
+        "description": "Man with dark hair wearing a black t-shirt, black shorts, and black-and-white sneakers shooting a basketball."
+      },
+      {
+        "attempt": 2,
+        "person_id": "p1",
+        "description": "Man with dark hair wearing a black t-shirt, black shorts, and black-and-white sneakers shooting a basketball."
+      },
+      {
+        "attempt": 3,
+        "person_id": "p1",
+        "description": "Man with dark hair wearing a black t-shirt, black shorts, and black-and-white sneakers shooting a basketball."
+      },
+      {
+        "attempt": 4,
+        "person_id": "p1",
+        "description": "Man with dark hair wearing a black t-shirt, black shorts, and black-and-white sneakers shooting a basketball."
+      },
+      {
+        "attempt": 5,
+        "person_id": "p1",
+        "description": "Man with dark hair wearing a black t-shirt, black shorts, and black-and-white sneakers shooting a basketball."
+      },
+      {
+        "attempt": 6,
+        "person_id": "p1",
+        "description": "Man with dark hair wearing a black t-shirt, black shorts, and black-and-white sneakers shooting a basketball."
+      },
+      {
+        "attempt": 7,
+        "person_id": "p1",
+        "description": "Man with dark hair wearing a black t-shirt, black shorts, and black-and-white sneakers shooting a basketball."
+      },
+      {
+        "attempt": 8,
+        "person_id": "p1",
+        "description": "Man with dark hair wearing a black t-shirt, black shorts, and black-and-white sneakers shooting a basketball."
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens_total": 9101,
+    "cached_input_tokens": null,
+    "cache_write_tokens": null,
+    "output_tokens_total": 460,
+    "reasoning_tokens": null,
+    "modality_input_tokens": {
+      "IMAGE": 8800,
+      "TEXT": 301
+    },
+    "raw": {
+      "candidates_token_count": 460,
+      "prompt_token_count": 9101,
+      "prompt_tokens_details": [
+        {
+          "modality": "IMAGE",
+          "token_count": 8800
+        },
+        {
+          "modality": "TEXT",
+          "token_count": 301
+        }
+      ],
+      "total_token_count": 9561
+    }
+  }
+}

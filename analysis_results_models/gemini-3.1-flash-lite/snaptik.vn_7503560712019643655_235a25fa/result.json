@@ -1,0 +1,105 @@
+{
+  "schema_version": "1.0.0",
+  "status": "ok",
+  "analyzed_at": "2026-12-23T10:57:30+00:00",
+  "video": {
+    "video_id": "snaptik.vn_7503560712019643655_235a25fa",
+    "source_filename": "snaptik.vn_7503560712019643655.mp4",
+    "source_sha256": "235a25fa55dc58ff67633493600b235a3c25db939ddea927b4dd044d34bc6d84",
+    "duration_seconds": 14.2667,
+    "fps": 30.0,
+    "width": 576,
+    "height": 1048,
+    "total_frames": 428,
+    "path": "/home/hoangtrung/AI_Sport/JD26_AI-Sport/videos/Data/snaptik.vn_7503560712019643655.mp4"
+  },
+  "pipeline": {
+    "provider": "gemini",
+    "model": "gemini-3.1-flash-lite",
+    "prompt": "v1.3+verify-v1+link-v1",
+    "stages": [
+      "detect",
+      "verify",
+      "link"
+    ],
+    "frame_interval_seconds": 0.5,
+    "verify": {
+      "pre_seconds": 0.8,
+      "post_seconds": 3.0,
+      "interval_seconds": 0.15,
+      "max_side": 768
+    }
+  },
+  "sport": "basketball",
+  "summary": "[0-14s] A person attempts four basketball free throw shots in a single-chance challenge, with the first three resulting in misses and the final one being successful.",
+  "attempts": [
+    {
+      "n": 1,
+      "release_seconds": 3.333,
+      "shooter_id": "Lp1",
+      "shooter_label": "Person wearing a dark t-shirt, dark shorts over leggings, and a backwards cap.",
+      "outcome": "missed",
+      "evidence": "The ball clearly misses the hoop and descends without going through.",
+      "confidence": "high",
+      "first_ground_contact_seconds": 5.0
+    },
+    {
+      "n": 2,
+      "release_seconds": 7.184,
+      "shooter_id": "Lp1",
+      "shooter_label": "Person wearing a dark t-shirt, dark shorts over leggings, and a backwards cap.",
+      "outcome": "made",
+      "evidence": "The ball is seen passing through the net by the end of the clip.",
+      "confidence": "high",
+      "first_ground_contact_seconds": 10.0
+    },
+    {
+      "n": 3,
+      "release_seconds": 11.683,
+      "shooter_id": "Lp1",
+      "shooter_label": "Person wearing a dark t-shirt, dark shorts over leggings, and a backwards cap.",
+      "outcome": "made",
+      "evidence": "The ball passes through the net and enters the hoop area.",
+      "confidence": "high",
+      "first_ground_contact_seconds": 13.567
+    },
+    {
+      "n": 4,
+      "release_seconds": 13.133,
+      "shooter_id": "Lp1",
+      "shooter_label": "Person wearing a dark t-shirt, dark shorts over leggings, and a backwards cap.",
+      "outcome": "missed",
+      "evidence": "The ball hits the backboard and clearly bounces away from the rim without entering it.",
+      "confidence": "high",
+      "first_ground_contact_seconds": null
+    }
+  ],
+  "outcome_counts": {
+    "missed": 2,
+    "made": 2
+  },
+  "scoreboard": {
+    "Lp1": {
+      "label": "Person wearing a dark t-shirt, dark shorts over leggings, and a backwards cap.",
+      "attempts": 4,
+      "made": 2,
+      "missed": 2,
+      "uncertain": 0
+    }
+  },
+  "winner": null,
+  "usage": {
+    "requests": 6,
+    "input_tokens": 131491,
+    "output_tokens": 2148,
+    "estimated_cost_usd": 0.03609475,
+    "latency_seconds": 10.592,
+    "note": "cost = provider-reported tokens x config/pricing.yaml (estimate, not an invoice)"
+  },
+  "warnings": [],
+  "logs": {
+    "predictions": "analysis_results_models/gemini-3.1-flash-lite/snaptik.vn_7503560712019643655_235a25fa/predictions.jsonl",
+    "usage": "analysis_results_models/gemini-3.1-flash-lite/snaptik.vn_7503560712019643655_235a25fa/usage.jsonl"
+  },
+  "caveats": "Model output, not ground truth. Benchmark accuracy of this pipeline (13 videos): attempt F1 ~0.96, made/missed ~89%, shooter identity ~90%; per-person winner detection is unreliable."
+}

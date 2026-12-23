@@ -1,0 +1,42 @@
+{
+  "answer": {
+    "is_scoring_attempt": "yes",
+    "last_frame_in_hand_seconds": 31.698,
+    "first_frame_ball_free_seconds": 31.832,
+    "made_missed": "made",
+    "outcome_seconds": 32.599,
+    "outcome_evidence": "The ball is seen passing through the hoop.",
+    "rim_contact_seconds": 32.432,
+    "backboard_contact_seconds": null,
+    "first_ground_contact_seconds": 33.2,
+    "ground_contact_status": "observed",
+    "confidence": "high",
+    "reasoning": "P1 performs a shooting motion starting around 31.398s, releases the ball at 31.832s, and the ball goes through the hoop by 32.599s."
+  },
+  "usage": {
+    "input_tokens_total": 29303,
+    "cached_input_tokens": null,
+    "cache_write_tokens": null,
+    "output_tokens_total": 220,
+    "reasoning_tokens": null,
+    "modality_input_tokens": {
+      "IMAGE": 28600,
+      "TEXT": 703
+    },
+    "raw": {
+      "candidates_token_count": 220,
+      "prompt_token_count": 29303,
+      "prompt_tokens_details": [
+        {
+          "modality": "IMAGE",
+          "token_count": 28600
+        },
+        {
+          "modality": "TEXT",
+          "token_count": 703
+        }
+      ],
+      "total_token_count": 29523
+    }
+  }
+}

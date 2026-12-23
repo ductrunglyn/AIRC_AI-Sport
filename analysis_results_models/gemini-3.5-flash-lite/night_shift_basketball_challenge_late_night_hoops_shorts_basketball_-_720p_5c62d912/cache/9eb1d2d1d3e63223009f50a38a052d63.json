@@ -1,0 +1,42 @@
+{
+  "answer": {
+    "is_scoring_attempt": "yes",
+    "last_frame_in_hand_seconds": 10.21,
+    "first_frame_ball_free_seconds": 10.377,
+    "made_missed": "made",
+    "outcome_seconds": 11.245,
+    "outcome_evidence": "The ball is seen passing cleanly through the net and hoop at 11.245s.",
+    "rim_contact_seconds": null,
+    "backboard_contact_seconds": null,
+    "first_ground_contact_seconds": 11.712,
+    "ground_contact_status": "observed",
+    "confidence": "high",
+    "reasoning": "The female player performs a jump shot, releasing the ball around 10.21s-10.37s. The ball travels toward the basket, goes directly through the hoop (made) at 11.245s, and bounces on the court floor starting around 11.712s."
+  },
+  "usage": {
+    "input_tokens_total": 29298,
+    "cached_input_tokens": null,
+    "cache_write_tokens": null,
+    "output_tokens_total": 249,
+    "reasoning_tokens": null,
+    "modality_input_tokens": {
+      "IMAGE": 28600,
+      "TEXT": 698
+    },
+    "raw": {
+      "candidates_token_count": 249,
+      "prompt_token_count": 29298,
+      "prompt_tokens_details": [
+        {
+          "modality": "IMAGE",
+          "token_count": 28600
+        },
+        {
+          "modality": "TEXT",
+          "token_count": 698
+        }
+      ],
+      "total_token_count": 29547
+    }
+  }
+}

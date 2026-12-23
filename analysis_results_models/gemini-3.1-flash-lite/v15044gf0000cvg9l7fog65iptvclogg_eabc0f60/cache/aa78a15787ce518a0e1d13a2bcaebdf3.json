@@ -1,0 +1,466 @@
+{
+  "prediction_record": {
+    "status": "ok",
+    "prediction": {
+      "video_summary": "[0-15s] A person is practicing basketball shots including layups, free throws, three-pointers, and long-range shots. [15-30s] A man practices basketball shots on an indoor court. [30-48s] A man practices basketball shooting in an indoor arena, making a dunk at one point.",
+      "sport": "basketball",
+      "attempt_count": 13,
+      "shots": [
+        {
+          "event_id": "seg0_00_1",
+          "shooter_id": "P1",
+          "shooter_label": "P1",
+          "attempt_start_seconds": 4.0,
+          "release_seconds": 4.5,
+          "release_basis": "nearest_frame_estimate",
+          "last_frame_in_hand_seconds": 4.0,
+          "first_frame_ball_free_seconds": 5.0,
+          "rim_contact_seconds": 5.0,
+          "backboard_contact_seconds": null,
+          "made_missed": "made",
+          "outcome_evidence": "ball seen passing through the net",
+          "first_ground_contact_seconds": null,
+          "ground_contact_status": "not_in_clip",
+          "shooting_zone": "other",
+          "evidence_timestamps_seconds": [
+            4.0,
+            4.5,
+            5.0,
+            5.5
+          ],
+          "confidence": "high",
+          "reasoning": "The shooter jumps toward the basket for a layup, releasing the ball, which then enters the hoop.",
+          "release_seconds_model": 4.5,
+          "release_to_ground_seconds": null,
+          "segment_index": 0
+        },
+        {
+          "event_id": "seg0_01_2",
+          "shooter_id": "P1",
+          "shooter_label": "P1",
+          "attempt_start_seconds": 7.0,
+          "release_seconds": 7.5,
+          "release_basis": "nearest_frame_estimate",
+          "last_frame_in_hand_seconds": 7.0,
+          "first_frame_ball_free_seconds": 8.0,
+          "rim_contact_seconds": 8.5,
+          "backboard_contact_seconds": null,
+          "made_missed": "made",
+          "outcome_evidence": "ball goes through the net",
+          "first_ground_contact_seconds": null,
+          "ground_contact_status": "not_in_clip",
+          "shooting_zone": "free_throw",
+          "evidence_timestamps_seconds": [
+            7.0,
+            7.5,
+            8.0,
+            8.5
+          ],
+          "confidence": "high",
+          "reasoning": "The shooter takes a free-throw style shot which successfully goes through the hoop.",
+          "release_seconds_model": 7.5,
+          "release_to_ground_seconds": null,
+          "segment_index": 0
+        },
+        {
+          "event_id": "seg0_02_3",
+          "shooter_id": "P1",
+          "shooter_label": "P1",
+          "attempt_start_seconds": 9.0,
+          "release_seconds": 9.5,
+          "release_basis": "nearest_frame_estimate",
+          "last_frame_in_hand_seconds": 9.0,
+          "first_frame_ball_free_seconds": 10.0,
+          "rim_contact_seconds": 10.0,
+          "backboard_contact_seconds": null,
+          "made_missed": "missed",
+          "outcome_evidence": "ball hits the rim and bounces out",
+          "first_ground_contact_seconds": 10.0,
+          "ground_contact_status": "observed",
+          "shooting_zone": "three_point",
+          "evidence_timestamps_seconds": [
+            9.0,
+            9.5,
+            10.0,
+            10.5
+          ],
+          "confidence": "high",
+          "reasoning": "The shooter attempts a three-pointer, but it hits the rim and misses.",
+          "release_seconds_model": 9.5,
+          "release_to_ground_seconds": 0.5,
+          "segment_index": 0
+        },
+        {
+          "event_id": "seg0_03_4",
+          "shooter_id": "P1",
+          "shooter_label": "P1",
+          "attempt_start_seconds": 11.0,
+          "release_seconds": 11.5,
+          "release_basis": "nearest_frame_estimate",
+          "last_frame_in_hand_seconds": 11.0,
+          "first_frame_ball_free_seconds": 12.0,
+          "rim_contact_seconds": 12.5,
+          "backboard_contact_seconds": null,
+          "made_missed": "made",
+          "outcome_evidence": "ball passes through the net",
+          "first_ground_contact_seconds": null,
+          "ground_contact_status": "not_in_clip",
+          "shooting_zone": "three_point",
+          "evidence_timestamps_seconds": [
+            11.0,
+            11.5,
+            12.0,
+            12.5
+          ],
+          "confidence": "high",
+          "reasoning": "The shooter takes another three-point shot which is successful.",
+          "release_seconds_model": 11.5,
+          "release_to_ground_seconds": null,
+          "segment_index": 0
+        },
+        {
+          "event_id": "seg0_04_5",
+          "shooter_id": "P1",
+          "shooter_label": "P1",
+          "attempt_start_seconds": 15.0,
+          "release_seconds": 15.25,
+          "release_basis": "nearest_frame_estimate",
+          "last_frame_in_hand_seconds": 15.0,
+          "first_frame_ball_free_seconds": 15.5,
+          "rim_contact_seconds": 16.5,
+          "backboard_contact_seconds": null,
+          "made_missed": "made",
+          "outcome_evidence": "ball swishes through the net",
+          "first_ground_contact_seconds": null,
+          "ground_contact_status": "not_in_clip",
+          "shooting_zone": "logo_range",
+          "evidence_timestamps_seconds": [
+            15.0,
+            15.5,
+            16.0,
+            16.5
+          ],
+          "confidence": "high",
+          "reasoning": "The shooter takes a deep shot from far back, which goes through the hoop.",
+          "release_seconds_model": 15.5,
+          "release_to_ground_seconds": null,
+          "segment_index": 0
+        },
+        {
+          "event_id": "seg1_01_2",
+          "shooter_id": "P1",
+          "shooter_label": "man in black",
+          "attempt_start_seconds": 18.0,
+          "release_seconds": 18.75,
+          "release_basis": "seen_in_frame",
+          "last_frame_in_hand_seconds": 18.5,
+          "first_frame_ball_free_seconds": 19.0,
+          "rim_contact_seconds": 20.0,
+          "backboard_contact_seconds": null,
+          "made_missed": "made",
+          "outcome_evidence": "the ball passes through the hoop at 20.0s",
+          "first_ground_contact_seconds": 21.0,
+          "ground_contact_status": "observed",
+          "shooting_zone": "other",
+          "evidence_timestamps_seconds": [
+            18.5,
+            19.0,
+            20.0,
+            21.0
+          ],
+          "confidence": "high",
+          "reasoning": "The man performs another shot, releasing it at 18.5s. It travels toward the rim, hits, and passes through.",
+          "release_seconds_model": 18.5,
+          "release_to_ground_seconds": 2.25,
+          "segment_index": 1
+        },
+        {
+          "event_id": "seg1_02_3",
+          "shooter_id": "P1",
+          "shooter_label": "man in black",
+          "attempt_start_seconds": 22.5,
+          "release_seconds": 23.25,
+          "release_basis": "seen_in_frame",
+          "last_frame_in_hand_seconds": 23.0,
+          "first_frame_ball_free_seconds": 23.5,
+          "rim_contact_seconds": 24.5,
+          "backboard_contact_seconds": null,
+          "made_missed": "made",
+          "outcome_evidence": "the ball passes through the hoop at 24.5s",
+          "first_ground_contact_seconds": 25.5,
+          "ground_contact_status": "observed",
+          "shooting_zone": "other",
+          "evidence_timestamps_seconds": [
+            23.0,
+            23.5,
+            24.5,
+            25.5
+          ],
+          "confidence": "high",
+          "reasoning": "The man shoots the ball at 23.0s. It enters the hoop at 24.5s.",
+          "release_seconds_model": 23.0,
+          "release_to_ground_seconds": 2.25,
+          "segment_index": 1
+        },
+        {
+          "event_id": "seg1_03_4",
+          "shooter_id": "P1",
+          "shooter_label": "man in black",
+          "attempt_start_seconds": 26.5,
+          "release_seconds": 27.25,
+          "release_basis": "seen_in_frame",
+          "last_frame_in_hand_seconds": 27.0,
+          "first_frame_ball_free_seconds": 27.5,
+          "rim_contact_seconds": 28.5,
+          "backboard_contact_seconds": null,
+          "made_missed": "made",
+          "outcome_evidence": "the ball passes through the hoop at 28.5s",
+          "first_ground_contact_seconds": 29.5,
+          "ground_contact_status": "observed",
+          "shooting_zone": "other",
+          "evidence_timestamps_seconds": [
+            27.0,
+            27.5,
+            28.5,
+            29.5
+          ],
+          "confidence": "high",
+          "reasoning": "The man takes another shot at 27.0s, which results in a successful make.",
+          "release_seconds_model": 27.0,
+          "release_to_ground_seconds": 2.25,
+          "segment_index": 1
+        },
+        {
+          "event_id": "seg1_04_5",
+          "shooter_id": "P1",
+          "shooter_label": "man in black",
+          "attempt_start_seconds": 28.5,
+          "release_seconds": 29.25,
+          "release_basis": "seen_in_frame",
+          "last_frame_in_hand_seconds": 29.0,
+          "first_frame_ball_free_seconds": 29.5,
+          "rim_contact_seconds": 30.0,
+          "backboard_contact_seconds": null,
+          "made_missed": "made",
+          "outcome_evidence": "the ball passes through the hoop at 30.0s",
+          "first_ground_contact_seconds": 31.0,
+          "ground_contact_status": "observed",
+          "shooting_zone": "other",
+          "evidence_timestamps_seconds": [
+            29.0,
+            29.5,
+            30.0,
+            31.0
+          ],
+          "confidence": "high",
+          "reasoning": "The man shoots the ball at 29.0s and it goes into the basket at 30.0s.",
+          "release_seconds_model": 29.0,
+          "release_to_ground_seconds": 1.75,
+          "segment_index": 1
+        },
+        {
+          "event_id": "seg2_00_shot_1",
+          "shooter_id": "P1",
+          "shooter_label": "man in black t-shirt",
+          "attempt_start_seconds": 36.5,
+          "release_seconds": 36.75,
+          "release_basis": "nearest_frame_estimate",
+          "last_frame_in_hand_seconds": 36.5,
+          "first_frame_ball_free_seconds": 37.0,
+          "rim_contact_seconds": 37.0,
+          "backboard_contact_seconds": null,
+          "made_missed": "made",
+          "outcome_evidence": "The ball is seen going through the hoop while the shooter is in the air for a dunk.",
+          "first_ground_contact_seconds": 37.5,
+          "ground_contact_status": "observed",
+          "shooting_zone": "other",
+          "evidence_timestamps_seconds": [
+            36.5,
+            37.0,
+            37.5
+          ],
+          "confidence": "high",
+          "reasoning": "The player is seen performing a dunk at the hoop, which is a successful scoring attempt.",
+          "release_seconds_model": 36.5,
+          "release_to_ground_seconds": 0.75,
+          "segment_index": 2
+        },
+        {
+          "event_id": "seg2_01_shot_2",
+          "shooter_id": "P2",
+          "shooter_label": "man in grey t-shirt",
+          "attempt_start_seconds": 43.5,
+          "release_seconds": 43.75,
+          "release_basis": "nearest_frame_estimate",
+          "last_frame_in_hand_seconds": 43.5,
+          "first_frame_ball_free_seconds": 44.0,
+          "rim_contact_seconds": null,
+          "backboard_contact_seconds": null,
+          "made_missed": "uncertain",
+          "outcome_evidence": "The ball is released toward the hoop, but the clip ends before we see it reach the rim.",
+          "first_ground_contact_seconds": null,
+          "ground_contact_status": "not_in_clip",
+          "shooting_zone": "other",
+          "evidence_timestamps_seconds": [
+            43.5,
+            44.0
+          ],
+          "confidence": "medium",
+          "reasoning": "The player takes a shot at the basket, but the video cuts off while the ball is in flight.",
+          "release_seconds_model": 43.5,
+          "release_to_ground_seconds": null,
+          "segment_index": 2
+        }
+      ]
+    },
+    "schema_errors": [],
+    "raw_text": null,
+    "request_id": null,
+    "request_ids": [
+      "ep4ra-6MJfe91e8PpdTK0QQ",
+      "iZ4ra9PmItu1vr0PqJmFkAY",
+      "kZ4ra8eLI5CXosUP09TC0Aw"
+    ],
+    "merge": {
+      "dropped_outside_core": 1,
+      "dropped_duplicates": 1
+    },
+    "model_version": "gemini-3.1-flash-lite",
+    "finish_reason": "STOP"
+  },
+  "usage_record": {
+    "status": "ok",
+    "model_version": "gemini-3.1-flash-lite",
+    "requests": 3,
+    "requests_completed": 3,
+    "request_ids": [
+      "ep4ra-6MJfe91e8PpdTK0QQ",
+      "iZ4ra9PmItu1vr0PqJmFkAY",
+      "kZ4ra8eLI5CXosUP09TC0Aw"
+    ],
+    "request_id": null,
+    "latency_seconds": 38.726,
+    "attempts": 5,
+    "retry_count": 2,
+    "attempt_errors": [
+      {
+        "attempt": 1,
+        "status_code": 429,
+        "request_id": null,
+        "retryable": true,
+        "completion_unknown": false,
+        "message": "Gemini API error: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 250000, model: gemini-3.1-flash-lite, description: Gener"
+      },
+      {
+        "attempt": 2,
+        "status_code": 429,
+        "request_id": null,
+        "retryable": true,
+        "completion_unknown": false,
+        "message": "Gemini API error: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 250000, model: gemini-3.1-flash-lite, description: Gener"
+      }
+    ],
+    "possible_duplicate_charge": false,
+    "usage": {
+      "input_tokens_total": 124104,
+      "cached_input_tokens": null,
+      "cache_write_tokens": null,
+      "output_tokens_total": 3863,
+      "reasoning_tokens": null,
+      "modality_input_tokens": {
+        "TEXT": 4204,
+        "IMAGE": 119900
+      },
+      "raw": {
+        "per_request": [
+          {
+            "candidates_token_count": 1451,
+            "prompt_token_count": 39872,
+            "prompt_tokens_details": [
+              {
+                "modality": "TEXT",
+                "token_count": 1372
+              },
+              {
+                "modality": "IMAGE",
+                "token_count": 38500
+              }
+            ],
+            "total_token_count": 41323
+          },
+          {
+            "candidates_token_count": 1776,
+            "prompt_token_count": 44338,
+            "prompt_tokens_details": [
+              {
+                "modality": "IMAGE",
+                "token_count": 42900
+              },
+              {
+                "modality": "TEXT",
+                "token_count": 1438
+              }
+            ],
+            "total_token_count": 46114
+          },
+          {
+            "candidates_token_count": 636,
+            "prompt_token_count": 39894,
+            "prompt_tokens_details": [
+              {
+                "modality": "TEXT",
+                "token_count": 1394
+              },
+              {
+                "modality": "IMAGE",
+                "token_count": 38500
+              }
+            ],
+            "total_token_count": 40530
+          }
+        ]
+      }
+    },
+    "usage_source": "provider_reported",
+    "cost": {
+      "status": "estimated_from_provider_usage",
+      "input_cost_usd": 0.031026,
+      "output_cost_usd": 0.0057945,
+      "total_cost_usd": 0.0368205,
+      "pricing_entry_id": "gemini-3.1-flash-lite@2026-10",
+      "notes": [
+        "sum of 3 per-request estimates; not an invoice"
+      ]
+    },
+    "segments": [
+      {
+        "index": 0,
+        "core_start": 0.0,
+        "core_end": 15.0,
+        "context_start": 0.0,
+        "context_end": 17.0,
+        "n_frames": 35,
+        "request_id": "ep4ra-6MJfe91e8PpdTK0QQ"
+      },
+      {
+        "index": 1,
+        "core_start": 15.0,
+        "core_end": 30.0,
+        "context_start": 13.0,
+        "context_end": 32.0,
+        "n_frames": 39,
+        "request_id": "iZ4ra9PmItu1vr0PqJmFkAY"
+      },
+      {
+        "index": 2,
+        "core_start": 30.0,
+        "core_end": 48.3,
+        "context_start": 28.0,
+        "context_end": 48.3,
+        "n_frames": 35,
+        "request_id": "kZ4ra8eLI5CXosUP09TC0Aw"
+      }
+    ],
+    "missing_usage_fields": []
+  }
+}

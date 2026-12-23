@@ -1,0 +1,42 @@
+{
+  "answer": {
+    "is_scoring_attempt": "yes",
+    "last_frame_in_hand_seconds": 6.6,
+    "first_frame_ball_free_seconds": 6.767,
+    "made_missed": "missed",
+    "outcome_seconds": 8.1,
+    "outcome_evidence": "The ball is seen trajectory-wise passing the hoop without going through it, then it is visible on the court below after the attempt.",
+    "rim_contact_seconds": null,
+    "backboard_contact_seconds": null,
+    "first_ground_contact_seconds": 8.567,
+    "ground_contact_status": "observed",
+    "confidence": "high",
+    "reasoning": "The player executes a jump shot towards the hoop. The ball misses the hoop completely (airball) and is then seen being retrieved on the ground by the other player."
+  },
+  "usage": {
+    "input_tokens_total": 29277,
+    "cached_input_tokens": null,
+    "cache_write_tokens": null,
+    "output_tokens_total": 214,
+    "reasoning_tokens": null,
+    "modality_input_tokens": {
+      "IMAGE": 28600,
+      "TEXT": 677
+    },
+    "raw": {
+      "candidates_token_count": 214,
+      "prompt_token_count": 29277,
+      "prompt_tokens_details": [
+        {
+          "modality": "IMAGE",
+          "token_count": 28600
+        },
+        {
+          "modality": "TEXT",
+          "token_count": 677
+        }
+      ],
+      "total_token_count": 29491
+    }
+  }
+}

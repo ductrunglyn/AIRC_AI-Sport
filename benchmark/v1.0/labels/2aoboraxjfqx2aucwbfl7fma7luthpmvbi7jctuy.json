@@ -1,0 +1,89 @@
+{
+  "schema_version": "1.1.0",
+  "video_id": "2aoboraxjfqx2aucwbfl7fma7luthpmvbi7jctuy",
+  "source_filename": "2aOboRAXjfqx2aUCwBfL7Fma7LuTHPMvBI7jcTuy.mp4",
+  "source_sha256": "c3f9d031b52fbde14a64d27401d6d92be924e94ba934d794ae4fa13839c3a6ea",
+  "duration_seconds": 28.4,
+  "fps": 30.0,
+  "width": 576,
+  "height": 1024,
+  "total_frames": 852,
+  "sport": "basketball",
+  "environment": "indoor",
+  "context": "shooting_challenge",
+  "annotation_status": "verified",
+  "annotator": "hoanganh",
+  "verified_by": "hoanganh",
+  "verified_at": "2026-11-05T15:50:01+00:00",
+  "notes": "",
+  "shots": [
+    {
+      "shot_id": "S01",
+      "shooter_id": "P1",
+      "shooter_label": "unknown",
+      "attempt_start_seconds": null,
+      "release_seconds": 4.6,
+      "rim_contact_seconds": null,
+      "backboard_contact_seconds": null,
+      "other_contacts": [],
+      "made_missed": "missed",
+      "outcome_evidence": "ball seen bouncing off rim/backboard and not going in (at 5.93s)",
+      "first_ground_contact_seconds": 7.133,
+      "release_to_ground_seconds": 2.533,
+      "ground_contact_status": "observed",
+      "shooting_zone": "unknown",
+      "body_movement_notes": "",
+      "evidence_timestamps_seconds": [
+        5.933,
+        7.133
+      ],
+      "confidence": "medium",
+      "notes": ""
+    },
+    {
+      "shot_id": "S02",
+      "shooter_id": "P2",
+      "shooter_label": "unknown",
+      "attempt_start_seconds": null,
+      "release_seconds": 12.133,
+      "rim_contact_seconds": null,
+      "backboard_contact_seconds": null,
+      "other_contacts": [],
+      "made_missed": "made",
+      "outcome_evidence": "ball seen passing through the hoop (at 13.27s)",
+      "first_ground_contact_seconds": 13.9,
+      "release_to_ground_seconds": 1.767,
+      "ground_contact_status": "observed",
+      "shooting_zone": "unknown",
+      "body_movement_notes": "",
+      "evidence_timestamps_seconds": [
+        13.267,
+        13.9
+      ],
+      "confidence": "medium",
+      "notes": ""
+    },
+    {
+      "shot_id": "S03",
+      "shooter_id": "P1",
+      "shooter_label": "unknown",
+      "attempt_start_seconds": null,
+      "release_seconds": 20.133,
+      "rim_contact_seconds": null,
+      "backboard_contact_seconds": null,
+      "other_contacts": [],
+      "made_missed": "made",
+      "outcome_evidence": "ball seen passing through the hoop (at 21.67s)",
+      "first_ground_contact_seconds": null,
+      "release_to_ground_seconds": null,
+      "ground_contact_status": "not_in_clip",
+      "shooting_zone": "unknown",
+      "body_movement_notes": "",
+      "evidence_timestamps_seconds": [
+        21.667
+      ],
+      "confidence": "medium",
+      "notes": ""
+    }
+  ]
+}

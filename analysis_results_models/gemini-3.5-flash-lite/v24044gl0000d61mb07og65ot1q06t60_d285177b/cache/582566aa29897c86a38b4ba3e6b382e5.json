@@ -1,0 +1,42 @@
+{
+  "answer": {
+    "is_scoring_attempt": "yes",
+    "last_frame_in_hand_seconds": 3.7,
+    "first_frame_ball_free_seconds": 3.833,
+    "made_missed": "uncertain",
+    "outcome_seconds": null,
+    "outcome_evidence": "The video cuts to a different clip at 6.400s showing a different player and attempt, so the outcome of Stefan's shot is not shown in the clip.",
+    "rim_contact_seconds": null,
+    "backboard_contact_seconds": null,
+    "first_ground_contact_seconds": null,
+    "ground_contact_status": "not_in_clip",
+    "confidence": "high",
+    "reasoning": "Stefan takes a shot towards the goal at around 3.70s - 3.83s, but the clip cuts away before the ball reaches the goal or ground."
+  },
+  "usage": {
+    "input_tokens_total": 29276,
+    "cached_input_tokens": null,
+    "cache_write_tokens": null,
+    "output_tokens_total": 222,
+    "reasoning_tokens": null,
+    "modality_input_tokens": {
+      "TEXT": 676,
+      "IMAGE": 28600
+    },
+    "raw": {
+      "candidates_token_count": 222,
+      "prompt_token_count": 29276,
+      "prompt_tokens_details": [
+        {
+          "modality": "TEXT",
+          "token_count": 676
+        },
+        {
+          "modality": "IMAGE",
+          "token_count": 28600
+        }
+      ],
+      "total_token_count": 29498
+    }
+  }
+}

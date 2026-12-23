@@ -1,0 +1,42 @@
+{
+  "answer": {
+    "is_scoring_attempt": "yes",
+    "last_frame_in_hand_seconds": 6.567,
+    "first_frame_ball_free_seconds": 6.7,
+    "made_missed": "missed",
+    "outcome_seconds": 8.5,
+    "outcome_evidence": "The ball lands on the ground behind the hoop, missing the basket entirely.",
+    "rim_contact_seconds": null,
+    "backboard_contact_seconds": null,
+    "first_ground_contact_seconds": 8.5,
+    "ground_contact_status": "observed",
+    "confidence": "high",
+    "reasoning": "The player performs a jump shot motion, releasing the ball at 6.7s. The trajectory clearly shows the ball missing the hoop and landing on the ground behind the basket."
+  },
+  "usage": {
+    "input_tokens_total": 24841,
+    "cached_input_tokens": null,
+    "cache_write_tokens": null,
+    "output_tokens_total": 202,
+    "reasoning_tokens": null,
+    "modality_input_tokens": {
+      "IMAGE": 24200,
+      "TEXT": 641
+    },
+    "raw": {
+      "candidates_token_count": 202,
+      "prompt_token_count": 24841,
+      "prompt_tokens_details": [
+        {
+          "modality": "IMAGE",
+          "token_count": 24200
+        },
+        {
+          "modality": "TEXT",
+          "token_count": 641
+        }
+      ],
+      "total_token_count": 25043
+    }
+  }
+}

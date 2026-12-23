@@ -1,0 +1,324 @@
+{
+  "schema_version": "1.0.0",
+  "status": "ok",
+  "analyzed_at": "2026-11-06T08:36:35+00:00",
+  "video": {
+    "video_id": "v0f044gc0000ch0h30jc77u3rqs89t00_405d1cb2",
+    "source_filename": "v0f044gc0000ch0h30jc77u3rqs89t00.MP4",
+    "source_sha256": "405d1cb2bec63b16e31fecf971abe1d5c9a132e69eb02d80f7d17fa9d7b5a414",
+    "duration_seconds": 90.1,
+    "fps": 30.0,
+    "width": 576,
+    "height": 1024,
+    "total_frames": 2703,
+    "path": "/home/hoangtrung/hdtrungoi/JD26_AI-Sport/videos/v0f044gc0000ch0h30jc77u3rqs89t00.MP4"
+  },
+  "pipeline": {
+    "provider": "openai",
+    "model": "gpt-6-luna",
+    "prompt": "v1.3+verify-v1+link-v1",
+    "stages": [
+      "detect",
+      "verify",
+      "link"
+    ],
+    "frame_interval_seconds": 0.5,
+    "verify": {
+      "pre_seconds": 0.8,
+      "post_seconds": 3.0,
+      "interval_seconds": 0.15,
+      "max_side": 768
+    }
+  },
+  "sport": "basketball",
+  "summary": "[0-15s] Two players take free throws toward the same basket. One player makes two visible attempts and the other makes one; the first two attempts shown miss, and the third attempt is visibly made. [15-30s] Two players take turns shooting free throws and shots from the top of the key, followed by a three-point attempt. Several shots are visibly made; one top-of-key shot appears to miss. [30-45s] Players take repeated three-point and logo-range shots at a basketball hoop. The frames show several ball flights and outcomes, with some releases falling between sampled frames. [45-60s] Players take long-range shots toward a basketball hoop during a shooting challenge. Three releases are visible between 45 and 60 seconds; the final shot's outcome is unclear. [60-75s] Two players take turns shooting at a basketball hoop. The frames show several shots in flight, but some outcomes and ball landings are not visible. [75-90s] A basketball shooting drill is visible, with a blue-uniformed player taking two shots from outside the key. The frames show the balls reaching the basket area, then cut to a close-up.",
+  "attempts": [
+    {
+      "n": 1,
+      "release_seconds": 4.784,
+      "shooter_id": "Lperson_1",
+      "shooter_label": "Dark-skinned, muscular player with close-cropped hair, navy uniform, and black shoes with white stripes.",
+      "outcome": "missed",
+      "evidence": "The ball rebounds away to the left of the hoop and is clearly outside the goal area by 6.8 s.",
+      "confidence": "medium",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 2,
+      "release_seconds": 8.616,
+      "shooter_id": "Lperson_1",
+      "shooter_label": "Dark-skinned, muscular player with close-cropped hair, navy uniform, and black shoes with white stripes.",
+      "outcome": "made",
+      "evidence": "The ball is visible passing through the hoop and net.",
+      "confidence": "medium",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 3,
+      "release_seconds": 11.784,
+      "shooter_id": "Lperson_2",
+      "shooter_label": "Lighter-skinned, lean player with short brown hair, navy uniform, and light-colored shoes.",
+      "outcome": "missed",
+      "evidence": "The ball is below and to the left of the hoop, falling away rather than passing through.",
+      "confidence": "high",
+      "first_ground_contact_seconds": 13.967
+    },
+    {
+      "n": 4,
+      "release_seconds": 15.133,
+      "shooter_id": "Lperson_2",
+      "shooter_label": "Lighter-skinned, lean player with short brown hair, navy uniform, and light-colored shoes.",
+      "outcome": "made",
+      "evidence": "The ball is visibly passing down through the hoop and net at 16.267s.",
+      "confidence": "medium",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 5,
+      "release_seconds": 17.767,
+      "shooter_id": "Lperson_1",
+      "shooter_label": "Dark-skinned, muscular player with close-cropped hair, navy uniform, and black shoes with white stripes.",
+      "outcome": "made",
+      "evidence": "The ball is visibly passing through the hoop/net at 19.033 s.",
+      "confidence": "low",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 6,
+      "release_seconds": 20.267,
+      "shooter_id": "Lperson_1",
+      "shooter_label": "Dark-skinned, muscular player with close-cropped hair, navy uniform, and black shoes with white stripes.",
+      "outcome": "missed",
+      "evidence": "The ball is below and left of the hoop after coming down from the backboard area; it does not pass through the hoop.",
+      "confidence": "medium",
+      "first_ground_contact_seconds": 22.0
+    },
+    {
+      "n": 7,
+      "release_seconds": 22.716,
+      "shooter_id": "Lperson_2",
+      "shooter_label": "Lighter-skinned, lean player with short brown hair, navy uniform, and light-colored shoes.",
+      "outcome": "made",
+      "evidence": "The ball is visibly passing through the hoop and net at 24.000 s.",
+      "confidence": "medium",
+      "first_ground_contact_seconds": 24.733
+    },
+    {
+      "n": 8,
+      "release_seconds": 25.583,
+      "shooter_id": "Lperson_2",
+      "shooter_label": "Lighter-skinned, lean player with short brown hair, navy uniform, and light-colored shoes.",
+      "outcome": "made",
+      "evidence": "The ball is seen passing down through the hoop and net.",
+      "confidence": "medium",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 9,
+      "release_seconds": 28.466,
+      "shooter_id": "Lperson_1",
+      "shooter_label": "Dark-skinned, muscular player with close-cropped hair, navy uniform, and black shoes with white stripes.",
+      "outcome": "made",
+      "evidence": "The ball is visibly below the rim and net after passing through the hoop at 29.9 s.",
+      "confidence": "medium",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 10,
+      "release_seconds": 32.683,
+      "shooter_id": "Lperson_1",
+      "shooter_label": "Dark-skinned, muscular player with close-cropped hair, navy uniform, and black shoes with white stripes.",
+      "outcome": "missed",
+      "evidence": "The ball comes away to the left of the hoop and continues away rather than passing through the net.",
+      "confidence": "high",
+      "first_ground_contact_seconds": 35.0
+    },
+    {
+      "n": 11,
+      "release_seconds": 35.466,
+      "shooter_id": "Lperson_2",
+      "shooter_label": "Lighter-skinned, lean player with short brown hair, navy uniform, and light-colored shoes.",
+      "outcome": "made",
+      "evidence": "The ball is visibly passing down through the hoop and net at 36.733 s.",
+      "confidence": "medium",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 12,
+      "release_seconds": 38.133,
+      "shooter_id": "Lperson_2",
+      "shooter_label": "Lighter-skinned, lean player with short brown hair, navy uniform, and light-colored shoes.",
+      "outcome": "made",
+      "evidence": "The ball is visibly below the hoop after passing through the net.",
+      "confidence": "medium",
+      "first_ground_contact_seconds": 40.0
+    },
+    {
+      "n": 13,
+      "release_seconds": 42.517,
+      "shooter_id": "Lperson_1",
+      "shooter_label": "Dark-skinned, muscular player with close-cropped hair, navy uniform, and black shoes with white stripes.",
+      "outcome": "missed",
+      "evidence": "The ball is visibly left of the hoop and moving away after passing the basket without going through.",
+      "confidence": "low",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 14,
+      "release_seconds": 45.267,
+      "shooter_id": "Lperson_2",
+      "shooter_label": "Lighter-skinned, lean player with short brown hair, navy uniform, and light-colored shoes.",
+      "outcome": "missed",
+      "evidence": "The ball travels past the right side of the hoop and continues away; the on-screen score graphic also adds a red X.",
+      "confidence": "medium",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 15,
+      "release_seconds": 48.767,
+      "shooter_id": "Lperson_2",
+      "shooter_label": "Lighter-skinned, lean player with short brown hair, navy uniform, and light-colored shoes.",
+      "outcome": "missed",
+      "evidence": "The ball is visibly left of the hoop and continues farther left; it does not pass through the basket.",
+      "confidence": "medium",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 16,
+      "release_seconds": 52.133,
+      "shooter_id": "Lperson_2",
+      "shooter_label": "Lighter-skinned, lean player with short brown hair, navy uniform, and light-colored shoes.",
+      "outcome": "missed",
+      "evidence": "The ball is seen falling to the right of the hoop, not passing through it.",
+      "confidence": "low",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 17,
+      "release_seconds": 63.267,
+      "shooter_id": "Lperson_3",
+      "shooter_label": "Player with short dark hair, navy uniform, and white shoes with colored accents.",
+      "outcome": "made",
+      "evidence": "The shot ball is visible below the hoop after descending through the rim and net.",
+      "confidence": "medium",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 18,
+      "release_seconds": 65.284,
+      "shooter_id": "Lperson_3",
+      "shooter_label": "Player with short dark hair, navy uniform, and white shoes with colored accents.",
+      "outcome": "made",
+      "evidence": "The background shooter's ball is visible beneath the rim after descending through the basket.",
+      "confidence": "low",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 19,
+      "release_seconds": 65.784,
+      "shooter_id": "Lperson_3",
+      "shooter_label": "Player with short dark hair, navy uniform, and white shoes with colored accents.",
+      "outcome": "made",
+      "evidence": "The foreground shooter's ball travels toward the hoop and is visible below the rim afterward, consistent with passing through the basket.",
+      "confidence": "low",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 20,
+      "release_seconds": 68.834,
+      "shooter_id": "Lperson_3",
+      "shooter_label": "Player with short dark hair, navy uniform, and white shoes with colored accents.",
+      "outcome": "made",
+      "evidence": "The ball is visible below the hoop after passing through the net.",
+      "confidence": "medium",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 21,
+      "release_seconds": 71.284,
+      "shooter_id": "Lperson_3",
+      "shooter_label": "Player with short dark hair, navy uniform, and white shoes with colored accents.",
+      "outcome": "made",
+      "evidence": "The ball is visibly going through the hoop/net at 72.7 s.",
+      "confidence": "medium",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 22,
+      "release_seconds": 73.834,
+      "shooter_id": "Lperson_3",
+      "shooter_label": "Player with short dark hair, navy uniform, and white shoes with colored accents.",
+      "outcome": "made",
+      "evidence": "The ball is visible in the hoop/net area at 75.100 and below the rim at 75.267.",
+      "confidence": "medium",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 23,
+      "release_seconds": 76.483,
+      "shooter_id": "Lperson_3",
+      "shooter_label": "Player with short dark hair, navy uniform, and white shoes with colored accents.",
+      "outcome": "made",
+      "evidence": "The ball reaches the hoop and is visible at the rim/net, then is seen below the hoop; the scoreboard also adds a green check for MAX.",
+      "confidence": "medium",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 24,
+      "release_seconds": 79.434,
+      "shooter_id": "Lperson_3",
+      "shooter_label": "Player with short dark hair, navy uniform, and white shoes with colored accents.",
+      "outcome": "made",
+      "evidence": "The ball is seen passing through the hoop, and the scoreboard tally increases.",
+      "confidence": "medium",
+      "first_ground_contact_seconds": 81.3
+    }
+  ],
+  "outcome_counts": {
+    "missed": 8,
+    "made": 16
+  },
+  "scoreboard": {
+    "Lperson_1": {
+      "label": "Dark-skinned, muscular player with close-cropped hair, navy uniform, and black shoes with white stripes.",
+      "attempts": 7,
+      "made": 3,
+      "missed": 4,
+      "uncertain": 0
+    },
+    "Lperson_2": {
+      "label": "Lighter-skinned, lean player with short brown hair, navy uniform, and light-colored shoes.",
+      "attempts": 9,
+      "made": 5,
+      "missed": 4,
+      "uncertain": 0
+    },
+    "Lperson_3": {
+      "label": "Player with short dark hair, navy uniform, and white shoes with colored accents.",
+      "attempts": 8,
+      "made": 8,
+      "missed": 0,
+      "uncertain": 0
+    }
+  },
+  "winner": {
+    "people": [
+      "Lperson_3"
+    ],
+    "made": 8
+  },
+  "usage": {
+    "requests": 31,
+    "input_tokens": 378934,
+    "output_tokens": 44910,
+    "estimated_cost_usd": 0.0603484,
+    "latency_seconds": 199.325,
+    "note": "cost = provider-reported tokens x config/pricing.yaml (estimate, not an invoice)"
+  },
+  "warnings": [],
+  "logs": {
+    "predictions": "/home/hoangtrung/hdtrungoi/JD26_AI-Sport/analysis_results/v0f044gc0000ch0h30jc77u3rqs89t00_405d1cb2/predictions.jsonl",
+    "usage": "/home/hoangtrung/hdtrungoi/JD26_AI-Sport/analysis_results/v0f044gc0000ch0h30jc77u3rqs89t00_405d1cb2/usage.jsonl"
+  },
+  "caveats": "Model output, not ground truth. Benchmark accuracy of this pipeline (13 videos): attempt F1 ~0.96, made/missed ~89%, shooter identity ~90%; per-person winner detection is unreliable."
+}

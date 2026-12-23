@@ -1,0 +1,42 @@
+{
+  "answer": {
+    "is_scoring_attempt": "yes",
+    "last_frame_in_hand_seconds": 24.333,
+    "first_frame_ball_free_seconds": 24.5,
+    "made_missed": "made",
+    "outcome_seconds": 24.933,
+    "outcome_evidence": "The ball is seen clearly entering the goal past the goalkeeper's outstretched hands at t=24.933s.",
+    "rim_contact_seconds": null,
+    "backboard_contact_seconds": null,
+    "first_ground_contact_seconds": null,
+    "ground_contact_status": "not_in_clip",
+    "confidence": "high",
+    "reasoning": "Adonis (player in white) shoots the ball at t=24.333-24.500s towards the goal. The ball travels upward and past the goalkeeper into the net by t=24.933s, resulting in a made shot."
+  },
+  "usage": {
+    "input_tokens_total": 29311,
+    "cached_input_tokens": null,
+    "cache_write_tokens": null,
+    "output_tokens_total": 243,
+    "reasoning_tokens": null,
+    "modality_input_tokens": {
+      "IMAGE": 28600,
+      "TEXT": 711
+    },
+    "raw": {
+      "candidates_token_count": 243,
+      "prompt_token_count": 29311,
+      "prompt_tokens_details": [
+        {
+          "modality": "IMAGE",
+          "token_count": 28600
+        },
+        {
+          "modality": "TEXT",
+          "token_count": 711
+        }
+      ],
+      "total_token_count": 29554
+    }
+  }
+}

@@ -142,14 +142,14 @@ def merge_verification(shot: dict[str, Any], v: dict[str, Any] | None) -> tuple[
 
 
 def select_stage1(results_dir: Path, provider: str, model: str, prompt: str, mode: str, interval: float,
-                  repeat: int) -> dict[str, dict[str, Any]]:
-    """Latest successful stage-1 prediction per video for one configuration."""
+                  repeat: int, reasoning_effort: str | None = None) -> dict[str, dict[str, Any]]:
+    """Latest successful stage-1 prediction per video for one configuration (reasoning effort included)."""
     out: dict[str, dict[str, Any]] = {}
     for r in read_jsonl(results_dir / "predictions.jsonl"):
         if (r["provider"] == provider and r["model"] == model and r["prompt_version"] == prompt and r["mode"] == mode
                 and r.get("status") == "ok" and abs(r["sampling"].get("interval_seconds", -1) - interval) < 1e-6
                 and (r.get("inference_settings") or {}).get("repeat", 0) == repeat
-                and not (r.get("inference_settings") or {}).get("reasoning_effort")):
+                and ((r.get("inference_settings") or {}).get("reasoning_effort") or None) == (reasoning_effort or None)):
             cur = out.get(r["video_id"])
             if cur is None or r["created_at"] >= cur["created_at"]:
                 out[r["video_id"]] = r
@@ -158,7 +158,9 @@ def select_stage1(results_dir: Path, provider: str, model: str, prompt: str, mod
 
 def run_verification(videos: list[dict[str, Any]], stage1: dict[str, dict[str, Any]], provider: Provider,
                      cfg: VerifyConfig, max_retries: int, results_dir: Path = RESULTS_DIR, workers: int = 4,
-                     use_cache: bool = True) -> dict[str, Any]:
+                     use_cache: bool = True, only_between: tuple[float, float] | None = None) -> dict[str, Any]:
+    """only_between: verify only attempts in this part of the video (seconds) and drop the others, for a caller that
+    analyses overlapping windows and gets those attempts from the neighbouring window."""
     run_id = datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%SZ") + "-ver-" + stable_hash(time.time(), 4)
     price_entry = find_entry(load_pricing(), provider.name, provider.model)
     cache = ResponseCache(results_dir / "cache")
@@ -170,12 +172,14 @@ def run_verification(videos: list[dict[str, Any]], stage1: dict[str, dict[str, A
         if src is None:
             continue
         pred = src["prediction"]
-        jobs = []
-        for i, shot in enumerate(pred["shots"]):
+        jobs = [(i, shot) for i, shot in enumerate(pred["shots"])
+                if only_between is None or anchor(shot) is None or only_between[0] <= anchor(shot) <= only_between[1]]
+
+        def prepare(shot, v=v, pred=pred, src=src):
+            """The frames, task and cache key of one attempt; decoded by its own worker, so the first is sent soonest."""
             t = anchor(shot)
             if t is None:
-                jobs.append((i, shot, None, None, None))
-                continue
+                return None, None, None
             frames_rec = extract_window(PROJECT_ROOT / v["relative_path"], v["video_id"], VERIFY_FRAMES_DIR, v["fps"],
                                         v["total_frames"], t - cfg.pre_seconds, t + cfg.post_seconds,
                                         cfg.interval_seconds, cfg.max_side)
@@ -186,10 +190,11 @@ def run_verification(videos: list[dict[str, Any]], stage1: dict[str, dict[str, A
                                "sport": pred.get("sport"), "inference": provider.inference_settings(),
                                # independent repeats must not share stage-2 answers
                                "repeat": (src.get("inference_settings") or {}).get("repeat", 0)}, 32)
-            jobs.append((i, shot, frames, task, key))
+            return frames, task, key
 
         def work(job):
-            i, shot, frames, task, key = job
+            i, shot = job
+            frames, task, key = prepare(shot)
             if frames is None:
                 return i, None, None, 0, False, None
             cached = cache.get(key) if use_cache else None
@@ -213,7 +218,7 @@ def run_verification(videos: list[dict[str, Any]], stage1: dict[str, dict[str, A
         stage2_latency = round(time.monotonic() - t_start, 3)
 
         merged, actions, usages, n_frames, errors = [], [], [], 0, []
-        for (i, ans, usage, nf, hit, err), (_, shot, *_rest) in zip(results, jobs):
+        for (i, ans, usage, nf, hit, err), (_, shot) in zip(results, jobs):
             n_frames += nf
             if usage is not None and not hit:
                 usages.append(usage)
@@ -256,7 +261,7 @@ def run_verification(videos: list[dict[str, Any]], stage1: dict[str, dict[str, A
                                                          "verification_actions": actions, "verification_errors": errors,
                                                          "cache_hit": False})
         append_jsonl(results_dir / "usage.jsonl", {
-            **base, "status": "ok", "requests": (s1_usage_rec or {}).get("requests", 1) + sum(1 for j in jobs if j[2]),
+            **base, "status": "ok", "requests": (s1_usage_rec or {}).get("requests", 1) + sum(1 for r in results if r[3]),
             "submitted_frames": add((s1_usage_rec or {}).get("submitted_frames"), n_frames),
             "duration_seconds": v["duration_seconds"], "original_total_frames": v["total_frames"],
             "latency_seconds": round(((s1_usage_rec or {}).get("latency_seconds") or 0) + stage2_latency, 3),

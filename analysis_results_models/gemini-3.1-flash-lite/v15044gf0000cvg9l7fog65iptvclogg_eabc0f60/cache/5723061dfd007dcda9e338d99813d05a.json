@@ -1,0 +1,42 @@
+{
+  "answer": {
+    "is_scoring_attempt": "yes",
+    "last_frame_in_hand_seconds": 11.267,
+    "first_frame_ball_free_seconds": 11.4,
+    "made_missed": "made",
+    "outcome_seconds": 12.3,
+    "outcome_evidence": "the ball is seen passing through the rim",
+    "rim_contact_seconds": 12.167,
+    "backboard_contact_seconds": null,
+    "first_ground_contact_seconds": null,
+    "ground_contact_status": "not_in_clip",
+    "confidence": "high",
+    "reasoning": "The player P1 performs a jump shot, releasing the ball at 11.4 seconds. The ball reaches the rim at 12.167 seconds, makes contact, and passes through the hoop by 12.3 seconds."
+  },
+  "usage": {
+    "input_tokens_total": 29292,
+    "cached_input_tokens": null,
+    "cache_write_tokens": null,
+    "output_tokens_total": 195,
+    "reasoning_tokens": null,
+    "modality_input_tokens": {
+      "TEXT": 692,
+      "IMAGE": 28600
+    },
+    "raw": {
+      "candidates_token_count": 195,
+      "prompt_token_count": 29292,
+      "prompt_tokens_details": [
+        {
+          "modality": "TEXT",
+          "token_count": 692
+        },
+        {
+          "modality": "IMAGE",
+          "token_count": 28600
+        }
+      ],
+      "total_token_count": 29487
+    }
+  }
+}

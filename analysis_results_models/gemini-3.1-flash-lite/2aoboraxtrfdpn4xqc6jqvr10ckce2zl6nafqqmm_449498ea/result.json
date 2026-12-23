@@ -1,0 +1,125 @@
+{
+  "schema_version": "1.0.0",
+  "status": "ok",
+  "analyzed_at": "2026-12-23T10:57:29+00:00",
+  "video": {
+    "video_id": "2aoboraxtrfdpn4xqc6jqvr10ckce2zl6nafqqmm_449498ea",
+    "source_filename": "2aoboraxtrfdpn4xqc6jqvr10ckce2zl6nafqqmm.mp4",
+    "source_sha256": "449498ea555b4c7423ca3ef28df805bc906216de6167347008610e3e5d065c00",
+    "duration_seconds": 23.0333,
+    "fps": 30.0,
+    "width": 854,
+    "height": 480,
+    "total_frames": 691,
+    "path": "/home/hoangtrung/AI_Sport/JD26_AI-Sport/videos/Data/2aoboraxtrfdpn4xqc6jqvr10ckce2zl6nafqqmm.mp4"
+  },
+  "pipeline": {
+    "provider": "gemini",
+    "model": "gemini-3.1-flash-lite",
+    "prompt": "v1.3+verify-v1+link-v1",
+    "stages": [
+      "detect",
+      "verify",
+      "link"
+    ],
+    "frame_interval_seconds": 0.5,
+    "verify": {
+      "pre_seconds": 0.8,
+      "post_seconds": 3.0,
+      "interval_seconds": 0.15,
+      "max_side": 768
+    }
+  },
+  "sport": "basketball",
+  "summary": "[0-15s] A basketball player is practicing shooting drills, repeatedly throwing balls toward a hoop in an indoor court. [15-23s] A person practicing basketball shots in a gym.",
+  "attempts": [
+    {
+      "n": 1,
+      "release_seconds": 2.25,
+      "shooter_id": "Lperson_1",
+      "shooter_label": "Young woman with blonde hair in a ponytail, wearing a grey t-shirt and dark shorts.",
+      "outcome": "missed",
+      "evidence": "The ball is seen missing the hoop and hitting the floor/area behind the basket.",
+      "confidence": "high",
+      "first_ground_contact_seconds": 5.2
+    },
+    {
+      "n": 2,
+      "release_seconds": 3.567,
+      "shooter_id": "Lperson_1",
+      "shooter_label": "Young woman with blonde hair in a ponytail, wearing a grey t-shirt and dark shorts.",
+      "outcome": "made",
+      "evidence": "The ball is seen entering the basket and falling through the net.",
+      "confidence": "high",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 3,
+      "release_seconds": 4.284,
+      "shooter_id": "Lperson_1",
+      "shooter_label": "Young woman with blonde hair in a ponytail, wearing a grey t-shirt and dark shorts.",
+      "outcome": "missed",
+      "evidence": "The ball is seen missing the hoop and hitting the court behind it.",
+      "confidence": "high",
+      "first_ground_contact_seconds": 4.8
+    },
+    {
+      "n": 4,
+      "release_seconds": 10.434,
+      "shooter_id": "Lperson_1",
+      "shooter_label": "Young woman with blonde hair in a ponytail, wearing a grey t-shirt and dark shorts.",
+      "outcome": "missed",
+      "evidence": "The ball is seen in the air and then it clearly does not go through the hoop and proceeds to bounce off to the side.",
+      "confidence": "high",
+      "first_ground_contact_seconds": 12.0
+    },
+    {
+      "n": 5,
+      "release_seconds": 16.267,
+      "shooter_id": "Lperson_1",
+      "shooter_label": "Young woman with blonde hair in a ponytail, wearing a grey t-shirt and dark shorts.",
+      "outcome": "made",
+      "evidence": "The ball is seen passing through the hoop.",
+      "confidence": "high",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 6,
+      "release_seconds": 18.267,
+      "shooter_id": "Lperson_1",
+      "shooter_label": "Young woman with blonde hair in a ponytail, wearing a grey t-shirt and dark shorts.",
+      "outcome": "made",
+      "evidence": "The ball is seen traveling towards the basket and passing through the net.",
+      "confidence": "high",
+      "first_ground_contact_seconds": null
+    }
+  ],
+  "outcome_counts": {
+    "missed": 3,
+    "made": 3
+  },
+  "scoreboard": {
+    "Lperson_1": {
+      "label": "Young woman with blonde hair in a ponytail, wearing a grey t-shirt and dark shorts.",
+      "attempts": 6,
+      "made": 3,
+      "missed": 3,
+      "uncertain": 0
+    }
+  },
+  "winner": null,
+  "usage": {
+    "requests": 9,
+    "input_tokens": 240119,
+    "output_tokens": 3316,
+    "estimated_cost_usd": 0.06500375,
+    "latency_seconds": 18.286,
+    "note": "cost = provider-reported tokens x config/pricing.yaml (estimate, not an invoice)"
+  },
+  "warnings": [],
+  "logs": {
+    "predictions": "analysis_results_models/gemini-3.1-flash-lite/2aoboraxtrfdpn4xqc6jqvr10ckce2zl6nafqqmm_449498ea/predictions.jsonl",
+    "usage": "analysis_results_models/gemini-3.1-flash-lite/2aoboraxtrfdpn4xqc6jqvr10ckce2zl6nafqqmm_449498ea/usage.jsonl"
+  },
+  "caveats": "Model output, not ground truth. Benchmark accuracy of this pipeline (13 videos): attempt F1 ~0.96, made/missed ~89%, shooter identity ~90%; per-person winner detection is unreliable."
+}

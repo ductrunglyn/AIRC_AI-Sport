@@ -1,0 +1,42 @@
+{
+  "answer": {
+    "is_scoring_attempt": "yes",
+    "last_frame_in_hand_seconds": 9.2,
+    "first_frame_ball_free_seconds": 9.367,
+    "made_missed": "made",
+    "outcome_seconds": 10.4,
+    "outcome_evidence": "The ball is seen going through the hoop and passing out of the net.",
+    "rim_contact_seconds": 10.267,
+    "backboard_contact_seconds": null,
+    "first_ground_contact_seconds": null,
+    "ground_contact_status": "not_in_clip",
+    "confidence": "high",
+    "reasoning": "The player executes a jump shot, releasing the ball at 9.367s, and it subsequently enters the hoop at 10.4s."
+  },
+  "usage": {
+    "input_tokens_total": 29289,
+    "cached_input_tokens": null,
+    "cache_write_tokens": null,
+    "output_tokens_total": 180,
+    "reasoning_tokens": null,
+    "modality_input_tokens": {
+      "IMAGE": 28600,
+      "TEXT": 689
+    },
+    "raw": {
+      "candidates_token_count": 180,
+      "prompt_token_count": 29289,
+      "prompt_tokens_details": [
+        {
+          "modality": "IMAGE",
+          "token_count": 28600
+        },
+        {
+          "modality": "TEXT",
+          "token_count": 689
+        }
+      ],
+      "total_token_count": 29469
+    }
+  }
+}

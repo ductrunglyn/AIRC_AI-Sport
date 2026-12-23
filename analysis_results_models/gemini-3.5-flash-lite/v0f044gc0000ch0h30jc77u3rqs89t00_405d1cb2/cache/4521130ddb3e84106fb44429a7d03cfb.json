@@ -1,0 +1,42 @@
+{
+  "answer": {
+    "is_scoring_attempt": "yes",
+    "last_frame_in_hand_seconds": 23.2,
+    "first_frame_ball_free_seconds": 23.333,
+    "made_missed": "uncertain",
+    "outcome_seconds": null,
+    "outcome_evidence": "",
+    "rim_contact_seconds": null,
+    "backboard_contact_seconds": null,
+    "first_ground_contact_seconds": null,
+    "ground_contact_status": "not_in_clip",
+    "confidence": "high",
+    "reasoning": "The player in the blue jersey shoots the basketball at t=23.20s, releasing it by t=23.333s. The ball travels toward the basket, but the clip ends before the outcome or any rim/backboard contact is visible."
+  },
+  "usage": {
+    "input_tokens_total": 29305,
+    "cached_input_tokens": null,
+    "cache_write_tokens": null,
+    "output_tokens_total": 206,
+    "reasoning_tokens": null,
+    "modality_input_tokens": {
+      "IMAGE": 28600,
+      "TEXT": 705
+    },
+    "raw": {
+      "candidates_token_count": 206,
+      "prompt_token_count": 29305,
+      "prompt_tokens_details": [
+        {
+          "modality": "IMAGE",
+          "token_count": 28600
+        },
+        {
+          "modality": "TEXT",
+          "token_count": 705
+        }
+      ],
+      "total_token_count": 29511
+    }
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "schema_version": "1.0.0",
+  "status": "ok",
+  "analyzed_at": "2026-12-23T10:57:19+00:00",
+  "video": {
+    "video_id": "2aoboraxjjkyywvsnubaz26tvpkm9dt8eogx2qlk_8f3a6112",
+    "source_filename": "2aoboraxjjkyywvsnubaz26tvpkm9dt8eogx2qlk.mp4",
+    "source_sha256": "8f3a61125f04d1e85fc1fd529c3f75abcd09c2b3abbe90f36c80855c3caecc13",
+    "duration_seconds": 16.5667,
+    "fps": 20.0402,
+    "width": 480,
+    "height": 854,
+    "total_frames": 332,
+    "path": "/home/hoangtrung/AI_Sport/JD26_AI-Sport/videos/Data/2aoboraxjjkyywvsnubaz26tvpkm9dt8eogx2qlk.mp4"
+  },
+  "pipeline": {
+    "provider": "gemini",
+    "model": "gemini-3.1-flash-lite",
+    "prompt": "v1.3+verify-v1+link-v1",
+    "stages": [
+      "detect",
+      "verify",
+      "link"
+    ],
+    "frame_interval_seconds": 0.5,
+    "verify": {
+      "pre_seconds": 0.8,
+      "post_seconds": 3.0,
+      "interval_seconds": 0.15,
+      "max_side": 768
+    }
+  },
+  "sport": "basketball",
+  "summary": "[0-17s] The video shows a person in a black t-shirt and white shorts participating in a basketball shooting drill. The person takes multiple shots towards a basketball hoop.",
+  "attempts": [
+    {
+      "n": 1,
+      "release_seconds": 3.742,
+      "shooter_id": "Lperson_1",
+      "shooter_label": "Young man with dark hair, wearing a black t-shirt, light-colored shorts with red/black trim, and bright pink sneakers.",
+      "outcome": "missed",
+      "evidence": "The ball is seen in the air and fails to pass through the hoop, missing it completely.",
+      "confidence": "high",
+      "first_ground_contact_seconds": 3.992
+    },
+    {
+      "n": 2,
+      "release_seconds": 5.239,
+      "shooter_id": "Lperson_1",
+      "shooter_label": "Young man with dark hair, wearing a black t-shirt, light-colored shorts with red/black trim, and bright pink sneakers.",
+      "outcome": "missed",
+      "evidence": "the ball clearly misses the hoop, passing well to the left of the rim without touching it or the backboard",
+      "confidence": "high",
+      "first_ground_contact_seconds": 5.489
+    },
+    {
+      "n": 3,
+      "release_seconds": 6.462,
+      "shooter_id": "Lperson_1",
+      "shooter_label": "Young man with dark hair, wearing a black t-shirt, light-colored shorts with red/black trim, and bright pink sneakers.",
+      "outcome": "missed",
+      "evidence": "The ball is seen to arc towards the rim and then hit the floor, failing to pass through the hoop.",
+      "confidence": "high",
+      "first_ground_contact_seconds": 8.184
+    },
+    {
+      "n": 4,
+      "release_seconds": 9.755,
+      "shooter_id": "Lperson_2",
+      "shooter_label": "Young man with short dark hair, wearing a black t-shirt and black shorts, seen from behind.",
+      "outcome": "made",
+      "evidence": "The ball is seen passing through the net.",
+      "confidence": "high",
+      "first_ground_contact_seconds": 10.579
+    }
+  ],
+  "outcome_counts": {
+    "missed": 3,
+    "made": 1
+  },
+  "scoreboard": {
+    "Lperson_1": {
+      "label": "Young man with dark hair, wearing a black t-shirt, light-colored shorts with red/black trim, and bright pink sneakers.",
+      "attempts": 3,
+      "made": 0,
+      "missed": 3,
+      "uncertain": 0
+    },
+    "Lperson_2": {
+      "label": "Young man with short dark hair, wearing a black t-shirt and black shorts, seen from behind.",
+      "attempts": 1,
+      "made": 1,
+      "missed": 0,
+      "uncertain": 0
+    }
+  },
+  "winner": null,
+  "usage": {
+    "requests": 7,
+    "input_tokens": 185293,
+    "output_tokens": 2750,
+    "estimated_cost_usd": 0.05044825,
+    "latency_seconds": 10.806,
+    "note": "cost = provider-reported tokens x config/pricing.yaml (estimate, not an invoice)"
+  },
+  "warnings": [],
+  "logs": {
+    "predictions": "analysis_results_models/gemini-3.1-flash-lite/2aoboraxjjkyywvsnubaz26tvpkm9dt8eogx2qlk_8f3a6112/predictions.jsonl",
+    "usage": "analysis_results_models/gemini-3.1-flash-lite/2aoboraxjjkyywvsnubaz26tvpkm9dt8eogx2qlk_8f3a6112/usage.jsonl"
+  },
+  "caveats": "Model output, not ground truth. Benchmark accuracy of this pipeline (13 videos): attempt F1 ~0.96, made/missed ~89%, shooter identity ~90%; per-person winner detection is unreliable."
+}

@@ -1,0 +1,42 @@
+{
+  "answer": {
+    "is_scoring_attempt": "yes",
+    "last_frame_in_hand_seconds": 31.331,
+    "first_frame_ball_free_seconds": 31.498,
+    "made_missed": "made",
+    "outcome_seconds": 32.533,
+    "outcome_evidence": "The ball passes cleanly through the net and hoop.",
+    "rim_contact_seconds": null,
+    "backboard_contact_seconds": null,
+    "first_ground_contact_seconds": null,
+    "ground_contact_status": "not_in_clip",
+    "confidence": "high",
+    "reasoning": "The player in the light grey shirt shoots a basketball at t=31.498s. The ball travels upward and goes directly through the hoop at t=32.533s with no rim or backboard contact."
+  },
+  "usage": {
+    "input_tokens_total": 29306,
+    "cached_input_tokens": null,
+    "cache_write_tokens": null,
+    "output_tokens_total": 217,
+    "reasoning_tokens": null,
+    "modality_input_tokens": {
+      "IMAGE": 28600,
+      "TEXT": 706
+    },
+    "raw": {
+      "candidates_token_count": 217,
+      "prompt_token_count": 29306,
+      "prompt_tokens_details": [
+        {
+          "modality": "IMAGE",
+          "token_count": 28600
+        },
+        {
+          "modality": "TEXT",
+          "token_count": 706
+        }
+      ],
+      "total_token_count": 29523
+    }
+  }
+}

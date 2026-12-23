@@ -1,0 +1,42 @@
+{
+  "answer": {
+    "is_scoring_attempt": "yes",
+    "last_frame_in_hand_seconds": 47.447,
+    "first_frame_ball_free_seconds": 47.614,
+    "made_missed": "missed",
+    "outcome_seconds": 48.215,
+    "outcome_evidence": "The ball trajectory shows it hitting the rim and bouncing away, missing the hoop entirely.",
+    "rim_contact_seconds": 48.048,
+    "backboard_contact_seconds": null,
+    "first_ground_contact_seconds": 48.815,
+    "ground_contact_status": "observed",
+    "confidence": "high",
+    "reasoning": "The player performs a clear shooting motion, releasing the ball at 47.447s. The trajectory confirms it is an attempt at the goal (rim). The ball impacts the rim at 48.048s and rebounds away, clearly missing the shot, before hitting the ground at 48.815s."
+  },
+  "usage": {
+    "input_tokens_total": 29303,
+    "cached_input_tokens": null,
+    "cache_write_tokens": null,
+    "output_tokens_total": 255,
+    "reasoning_tokens": null,
+    "modality_input_tokens": {
+      "IMAGE": 28600,
+      "TEXT": 703
+    },
+    "raw": {
+      "candidates_token_count": 255,
+      "prompt_token_count": 29303,
+      "prompt_tokens_details": [
+        {
+          "modality": "IMAGE",
+          "token_count": 28600
+        },
+        {
+          "modality": "TEXT",
+          "token_count": 703
+        }
+      ],
+      "total_token_count": 29558
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "answer": {
+    "is_scoring_attempt": "yes",
+    "last_frame_in_hand_seconds": 20.4,
+    "first_frame_ball_free_seconds": 20.533,
+    "made_missed": "missed",
+    "outcome_seconds": 21.733,
+    "outcome_evidence": "The ball is clearly seen bouncing off the side of the rim and away from the net without going in.",
+    "rim_contact_seconds": 21.6,
+    "backboard_contact_seconds": null,
+    "first_ground_contact_seconds": null,
+    "ground_contact_status": "not_in_clip",
+    "confidence": "high",
+    "reasoning": "The player is seen jumping and shooting the basketball towards the rim. The ball hits the rim at 21.600s and bounces away, indicating a missed shot."
+  },
+  "usage": {
+    "input_tokens_total": 29308,
+    "cached_input_tokens": null,
+    "cache_write_tokens": null,
+    "output_tokens_total": 218,
+    "reasoning_tokens": null,
+    "modality_input_tokens": {
+      "TEXT": 708,
+      "IMAGE": 28600
+    },
+    "raw": {
+      "candidates_token_count": 218,
+      "prompt_token_count": 29308,
+      "prompt_tokens_details": [
+        {
+          "modality": "TEXT",
+          "token_count": 708
+        },
+        {
+          "modality": "IMAGE",
+          "token_count": 28600
+        }
+      ],
+      "total_token_count": 29526
+    }
+  }
+}

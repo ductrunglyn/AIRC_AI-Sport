@@ -1,0 +1,42 @@
+{
+  "answer": {
+    "is_scoring_attempt": "yes",
+    "last_frame_in_hand_seconds": 2.267,
+    "first_frame_ball_free_seconds": 2.4,
+    "made_missed": "made",
+    "outcome_seconds": 5.7,
+    "outcome_evidence": "The man in the black t-shirt slams the ball into the hoop.",
+    "rim_contact_seconds": 5.567,
+    "backboard_contact_seconds": null,
+    "first_ground_contact_seconds": null,
+    "ground_contact_status": "not_in_clip",
+    "confidence": "high",
+    "reasoning": "The man in the white tank top releases the ball towards the hoop, but a different player in a black t-shirt jumps and slams the ball into the hoop at the end of the clip, which counts as the scoring attempt in this sequence."
+  },
+  "usage": {
+    "input_tokens_total": 29277,
+    "cached_input_tokens": null,
+    "cache_write_tokens": null,
+    "output_tokens_total": 220,
+    "reasoning_tokens": null,
+    "modality_input_tokens": {
+      "TEXT": 677,
+      "IMAGE": 28600
+    },
+    "raw": {
+      "candidates_token_count": 220,
+      "prompt_token_count": 29277,
+      "prompt_tokens_details": [
+        {
+          "modality": "TEXT",
+          "token_count": 677
+        },
+        {
+          "modality": "IMAGE",
+          "token_count": 28600
+        }
+      ],
+      "total_token_count": 29497
+    }
+  }
+}

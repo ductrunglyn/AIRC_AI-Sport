@@ -1,0 +1,42 @@
+{
+  "answer": {
+    "is_scoring_attempt": "yes",
+    "last_frame_in_hand_seconds": 4.2,
+    "first_frame_ball_free_seconds": 4.367,
+    "made_missed": "missed",
+    "outcome_seconds": 4.8,
+    "outcome_evidence": "The ball is seen missing the hoop and hitting the court behind it.",
+    "rim_contact_seconds": null,
+    "backboard_contact_seconds": null,
+    "first_ground_contact_seconds": 4.8,
+    "ground_contact_status": "observed",
+    "confidence": "high",
+    "reasoning": "The player performs a shooting motion, releases the ball around 4.2s, and it misses the hoop, clearly landing on the ground at approximately 4.8s."
+  },
+  "usage": {
+    "input_tokens_total": 29274,
+    "cached_input_tokens": null,
+    "cache_write_tokens": null,
+    "output_tokens_total": 201,
+    "reasoning_tokens": null,
+    "modality_input_tokens": {
+      "TEXT": 674,
+      "IMAGE": 28600
+    },
+    "raw": {
+      "candidates_token_count": 201,
+      "prompt_token_count": 29274,
+      "prompt_tokens_details": [
+        {
+          "modality": "TEXT",
+          "token_count": 674
+        },
+        {
+          "modality": "IMAGE",
+          "token_count": 28600
+        }
+      ],
+      "total_token_count": 29475
+    }
+  }
+}

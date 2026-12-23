@@ -1,0 +1,127 @@
+{
+  "answer": {
+    "assignments": [
+      {
+        "attempt": 1,
+        "person_id": "person_1",
+        "description": "Black male basketball player wearing a dark blue sleeveless jersey and matching shorts with light blue side panels, white socks, and black sneakers."
+      },
+      {
+        "attempt": 2,
+        "person_id": "person_2",
+        "description": "White male basketball player with short dark hair, wearing a dark blue sleeveless jersey and matching shorts with light blue panels, white socks, and white sneakers."
+      },
+      {
+        "attempt": 3,
+        "person_id": "person_2",
+        "description": "White male basketball player with short dark hair, wearing a dark blue sleeveless jersey and matching shorts with light blue panels, white socks, and white sneakers."
+      },
+      {
+        "attempt": 4,
+        "person_id": "person_1",
+        "description": "Black male basketball player wearing a dark blue sleeveless jersey and matching shorts with light blue side panels, white socks, and black sneakers."
+      },
+      {
+        "attempt": 5,
+        "person_id": "person_2",
+        "description": "White male basketball player with short dark hair, wearing a dark blue sleeveless jersey and matching shorts with light blue panels, white socks, and white sneakers."
+      },
+      {
+        "attempt": 6,
+        "person_id": "person_1",
+        "description": "Black male basketball player wearing a dark blue sleeveless jersey and matching shorts with light blue side panels, white socks, and black sneakers."
+      },
+      {
+        "attempt": 7,
+        "person_id": "person_1",
+        "description": "Black male basketball player wearing a dark blue sleeveless jersey and matching shorts with light blue side panels, white socks, and black sneakers."
+      },
+      {
+        "attempt": 8,
+        "person_id": "person_2",
+        "description": "White male basketball player with short dark hair, wearing a dark blue sleeveless jersey and matching shorts with light blue panels, white socks, and white sneakers."
+      },
+      {
+        "attempt": 9,
+        "person_id": "person_1",
+        "description": "Black male basketball player wearing a dark blue sleeveless jersey and matching shorts with light blue side panels, white socks, and black sneakers."
+      },
+      {
+        "attempt": 10,
+        "person_id": "person_1",
+        "description": "Black male basketball player wearing a dark blue sleeveless jersey and matching shorts with light blue side panels, white socks, and black sneakers."
+      },
+      {
+        "attempt": 11,
+        "person_id": "person_2",
+        "description": "White male basketball player with short dark hair, wearing a dark blue sleeveless jersey and matching shorts with light blue panels, white socks, and white sneakers."
+      },
+      {
+        "attempt": 12,
+        "person_id": "person_2",
+        "description": "White male basketball player with short dark hair, wearing a dark blue sleeveless jersey and matching shorts with light blue panels, white socks, and white sneakers."
+      },
+      {
+        "attempt": 13,
+        "person_id": "person_3",
+        "description": "White male basketball player with short dark hair, wearing a dark blue sleeveless jersey and shorts, white socks, and colorful sneakers."
+      },
+      {
+        "attempt": 14,
+        "person_id": "person_3",
+        "description": "White male basketball player with short dark hair, wearing a dark blue sleeveless jersey and shorts, white socks, and colorful sneakers."
+      },
+      {
+        "attempt": 15,
+        "person_id": "person_3",
+        "description": "White male basketball player with short dark hair, wearing a dark blue sleeveless jersey and shorts, white socks, and colorful sneakers."
+      },
+      {
+        "attempt": 16,
+        "person_id": "person_3",
+        "description": "White male basketball player with short dark hair, wearing a dark blue sleeveless jersey and shorts, white socks, and colorful sneakers."
+      },
+      {
+        "attempt": 17,
+        "person_id": "person_3",
+        "description": "White male basketball player with short dark hair, wearing a dark blue sleeveless jersey and shorts, white socks, and colorful sneakers."
+      },
+      {
+        "attempt": 18,
+        "person_id": "person_3",
+        "description": "White male basketball player with short dark hair, wearing a dark blue sleeveless jersey and shorts, white socks, and colorful sneakers."
+      },
+      {
+        "attempt": 19,
+        "person_id": "person_3",
+        "description": "White male basketball player with short dark hair, wearing a dark blue sleeveless jersey and shorts, white socks, and colorful sneakers."
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens_total": 21520,
+    "cached_input_tokens": null,
+    "cache_write_tokens": null,
+    "output_tokens_total": 1141,
+    "reasoning_tokens": null,
+    "modality_input_tokens": {
+      "IMAGE": 20900,
+      "TEXT": 620
+    },
+    "raw": {
+      "candidates_token_count": 1141,
+      "prompt_token_count": 21520,
+      "prompt_tokens_details": [
+        {
+          "modality": "IMAGE",
+          "token_count": 20900
+        },
+        {
+          "modality": "TEXT",
+          "token_count": 620
+        }
+      ],
+      "total_token_count": 22661
+    }
+  }
+}

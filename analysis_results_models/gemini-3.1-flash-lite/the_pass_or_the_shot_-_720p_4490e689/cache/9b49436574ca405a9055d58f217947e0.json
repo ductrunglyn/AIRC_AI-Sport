@@ -1,0 +1,52 @@
+{
+  "answer": {
+    "assignments": [
+      {
+        "attempt": 1,
+        "person_id": "p1",
+        "description": "Person in a white tank top and patterned shorts, making a jump shot."
+      },
+      {
+        "attempt": 2,
+        "person_id": "p2",
+        "description": "Person in a plain black t-shirt and dark pants, jumping to dunk a basketball."
+      },
+      {
+        "attempt": 3,
+        "person_id": "p3",
+        "description": "Person in a white t-shirt and patterned basketball shorts, dribbling/shooting."
+      },
+      {
+        "attempt": 4,
+        "person_id": "p4",
+        "description": "Person in a black t-shirt and white shorts, preparing to shoot a basketball."
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens_total": 4593,
+    "cached_input_tokens": null,
+    "cache_write_tokens": null,
+    "output_tokens_total": 203,
+    "reasoning_tokens": null,
+    "modality_input_tokens": {
+      "TEXT": 193,
+      "IMAGE": 4400
+    },
+    "raw": {
+      "candidates_token_count": 203,
+      "prompt_token_count": 4593,
+      "prompt_tokens_details": [
+        {
+          "modality": "TEXT",
+          "token_count": 193
+        },
+        {
+          "modality": "IMAGE",
+          "token_count": 4400
+        }
+      ],
+      "total_token_count": 4796
+    }
+  }
+}

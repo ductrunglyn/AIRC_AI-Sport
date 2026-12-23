@@ -1,0 +1,91 @@
+{
+  "schema_version": "1.0.0",
+  "status": "ok",
+  "analyzed_at": "2026-12-23T10:56:47+00:00",
+  "video": {
+    "video_id": "v24044gl0000ctcr7kfog65sa9b0c0n0_9bb416c0",
+    "source_filename": "v24044gl0000ctcr7kfog65sa9b0c0n0.MP4",
+    "source_sha256": "9bb416c0b12418970075db35e8cf38e2af9369cec68d9bcca7eb6fe614fbf9b0",
+    "duration_seconds": 15.1,
+    "fps": 30.0,
+    "width": 576,
+    "height": 1024,
+    "total_frames": 453,
+    "path": "/home/hoangtrung/AI_Sport/JD26_AI-Sport/videos/v24044gl0000ctcr7kfog65sa9b0c0n0.MP4"
+  },
+  "pipeline": {
+    "provider": "gemini",
+    "model": "gemini-3.1-flash-lite",
+    "prompt": "v1.3+verify-v1+link-v1",
+    "stages": [
+      "detect",
+      "verify",
+      "link"
+    ],
+    "frame_interval_seconds": 0.5,
+    "verify": {
+      "pre_seconds": 0.8,
+      "post_seconds": 3.0,
+      "interval_seconds": 0.15,
+      "max_side": 768
+    }
+  },
+  "sport": "basketball",
+  "summary": "[0-15s] Two individuals in a gym perform a basketball shooting drill. Multiple shots are taken, with the camera focused on the ball trajectories towards the hoop.",
+  "attempts": [
+    {
+      "n": 1,
+      "release_seconds": 6.934,
+      "shooter_id": "Lperson_1",
+      "shooter_label": "Person on the left, wearing a black t-shirt, black shorts, and a white leg sleeve on their right leg.",
+      "outcome": "missed",
+      "evidence": "the ball is clearly seen hitting the front of the rim and bouncing away, failing to go through the hoop.",
+      "confidence": "high",
+      "first_ground_contact_seconds": 8.5
+    },
+    {
+      "n": 2,
+      "release_seconds": 6.934,
+      "shooter_id": "Lperson_2",
+      "shooter_label": "Person on the right, wearing a black t-shirt, patterned black shorts, and full-length black tights.",
+      "outcome": "missed",
+      "evidence": "the ball is clearly seen hitting the front of the rim and bouncing away, failing to go through the hoop.",
+      "confidence": "high",
+      "first_ground_contact_seconds": 8.5
+    }
+  ],
+  "outcome_counts": {
+    "missed": 2
+  },
+  "scoreboard": {
+    "Lperson_1": {
+      "label": "Person on the left, wearing a black t-shirt, black shorts, and a white leg sleeve on their right leg.",
+      "attempts": 1,
+      "made": 0,
+      "missed": 1,
+      "uncertain": 0
+    },
+    "Lperson_2": {
+      "label": "Person on the right, wearing a black t-shirt, patterned black shorts, and full-length black tights.",
+      "attempts": 1,
+      "made": 0,
+      "missed": 1,
+      "uncertain": 0
+    }
+  },
+  "winner": null,
+  "usage": {
+    "requests": 4,
+    "input_tokens": 89649,
+    "output_tokens": 1228,
+    "estimated_cost_usd": 0.02425425,
+    "latency_seconds": 9.778,
+    "note": "cost = provider-reported tokens x config/pricing.yaml (estimate, not an invoice)"
+  },
+  "warnings": [],
+  "logs": {
+    "predictions": "analysis_results_models/gemini-3.1-flash-lite/v24044gl0000ctcr7kfog65sa9b0c0n0_9bb416c0/predictions.jsonl",
+    "usage": "analysis_results_models/gemini-3.1-flash-lite/v24044gl0000ctcr7kfog65sa9b0c0n0_9bb416c0/usage.jsonl"
+  },
+  "caveats": "Model output, not ground truth. Benchmark accuracy of this pipeline (13 videos): attempt F1 ~0.96, made/missed ~89%, shooter identity ~90%; per-person winner detection is unreliable."
+}

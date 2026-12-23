@@ -1,0 +1,91 @@
+{
+  "schema_version": "1.0.0",
+  "status": "ok",
+  "analyzed_at": "2026-12-23T10:59:12+00:00",
+  "video": {
+    "video_id": "the_pass_or_the_shot_-_720p_4490e689",
+    "source_filename": "the_pass_or_the_shot_-_720p.mp4",
+    "source_sha256": "4490e6898d34a56d3ac18e673302489961a6608f2025141133d21a21fa2873ad",
+    "duration_seconds": 27.9333,
+    "fps": 30.0,
+    "width": 720,
+    "height": 1280,
+    "total_frames": 838,
+    "path": "/home/hoangtrung/AI_Sport/JD26_AI-Sport/videos/Data/the_pass_or_the_shot_-_720p.mp4"
+  },
+  "pipeline": {
+    "provider": "gemini",
+    "model": "gemini-3.5-flash-lite",
+    "prompt": "v1.3+verify-v1+link-v1",
+    "stages": [
+      "detect",
+      "verify",
+      "link"
+    ],
+    "frame_interval_seconds": 0.5,
+    "verify": {
+      "pre_seconds": 0.8,
+      "post_seconds": 3.0,
+      "interval_seconds": 0.15,
+      "max_side": 768
+    }
+  },
+  "sport": "basketball",
+  "summary": "[0-15s] Players are shooting and playing basketball outdoors on a court at dusk. [15-28s] Players on an outdoor basketball court take shots at the hoop.",
+  "attempts": [
+    {
+      "n": 1,
+      "release_seconds": 2.267,
+      "shooter_id": "Lperson_1",
+      "shooter_label": "Person in a white tank top and patterned dark shorts shooting the basketball",
+      "outcome": "made",
+      "evidence": "The ball passes through the net and hoop around t=5.200s.",
+      "confidence": "high",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 2,
+      "release_seconds": 17.267,
+      "shooter_id": "Lperson_2",
+      "shooter_label": "Person with curly hair wearing a maroon t-shirt and dark shorts",
+      "outcome": "made",
+      "evidence": "The ball passes down cleanly through the net after touching the rim.",
+      "confidence": "high",
+      "first_ground_contact_seconds": null
+    }
+  ],
+  "outcome_counts": {
+    "made": 2
+  },
+  "scoreboard": {
+    "Lperson_1": {
+      "label": "Person in a white tank top and patterned dark shorts shooting the basketball",
+      "attempts": 1,
+      "made": 1,
+      "missed": 0,
+      "uncertain": 0
+    },
+    "Lperson_2": {
+      "label": "Person with curly hair wearing a maroon t-shirt and dark shorts",
+      "attempts": 1,
+      "made": 1,
+      "missed": 0,
+      "uncertain": 0
+    }
+  },
+  "winner": null,
+  "usage": {
+    "requests": 7,
+    "input_tokens": 193751,
+    "output_tokens": 2264,
+    "estimated_cost_usd": 0.0637853,
+    "latency_seconds": 34.414,
+    "note": "cost = provider-reported tokens x config/pricing.yaml (estimate, not an invoice)"
+  },
+  "warnings": [],
+  "logs": {
+    "predictions": "analysis_results_models/gemini-3.5-flash-lite/the_pass_or_the_shot_-_720p_4490e689/predictions.jsonl",
+    "usage": "analysis_results_models/gemini-3.5-flash-lite/the_pass_or_the_shot_-_720p_4490e689/usage.jsonl"
+  },
+  "caveats": "Model output, not ground truth. Benchmark accuracy of this pipeline (13 videos): attempt F1 ~0.96, made/missed ~89%, shooter identity ~90%; per-person winner detection is unreliable."
+}

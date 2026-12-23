@@ -1,0 +1,67 @@
+{
+  "schema_version": "1.1.0",
+  "video_id": "2aoboraxjjkyywvsnubaz26tvpkm9dt8eogx2qlk",
+  "source_filename": "2aOboRAXjjKyyWvSNUBAz26TVpkm9Dt8eOGx2qlk.mp4",
+  "source_sha256": "8f3a61125f04d1e85fc1fd529c3f75abcd09c2b3abbe90f36c80855c3caecc13",
+  "duration_seconds": 16.5667,
+  "fps": 20.0402,
+  "width": 480,
+  "height": 854,
+  "total_frames": 332,
+  "sport": "basketball",
+  "environment": "indoor",
+  "context": "shooting_challenge",
+  "annotation_status": "verified",
+  "annotator": "hoanganh",
+  "verified_by": "hoanganh",
+  "verified_at": "2026-11-05T15:58:00+00:00",
+  "notes": "",
+  "shots": [
+    {
+      "shot_id": "S01",
+      "shooter_id": "P1",
+      "shooter_label": "unknown",
+      "attempt_start_seconds": null,
+      "release_seconds": 6.138,
+      "rim_contact_seconds": null,
+      "backboard_contact_seconds": null,
+      "other_contacts": [],
+      "made_missed": "made",
+      "outcome_evidence": "ball seen passing through the hoop (at 7.43s)",
+      "first_ground_contact_seconds": 8.483,
+      "release_to_ground_seconds": 2.345,
+      "ground_contact_status": "observed",
+      "shooting_zone": "unknown",
+      "body_movement_notes": "",
+      "evidence_timestamps_seconds": [
+        7.435,
+        8.483
+      ],
+      "confidence": "medium",
+      "notes": ""
+    },
+    {
+      "shot_id": "S02",
+      "shooter_id": "P2",
+      "shooter_label": "unknown",
+      "attempt_start_seconds": null,
+      "release_seconds": 8.832,
+      "rim_contact_seconds": null,
+      "backboard_contact_seconds": null,
+      "other_contacts": [],
+      "made_missed": "made",
+      "outcome_evidence": "ball seen passing through the hoop (at 10.18s)",
+      "first_ground_contact_seconds": 11.128,
+      "release_to_ground_seconds": 2.296,
+      "ground_contact_status": "observed",
+      "shooting_zone": "unknown",
+      "body_movement_notes": "",
+      "evidence_timestamps_seconds": [
+        10.18,
+        11.128
+      ],
+      "confidence": "medium",
+      "notes": ""
+    }
+  ]
+}

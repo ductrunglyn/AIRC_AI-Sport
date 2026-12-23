@@ -1,0 +1,42 @@
+{
+  "answer": {
+    "is_scoring_attempt": "yes",
+    "last_frame_in_hand_seconds": 19.82,
+    "first_frame_ball_free_seconds": 19.987,
+    "made_missed": "made",
+    "outcome_seconds": 21.021,
+    "outcome_evidence": "The ball is seen passing through the net and dropping downward through the hoop around 21.021s.",
+    "rim_contact_seconds": 20.888,
+    "backboard_contact_seconds": null,
+    "first_ground_contact_seconds": null,
+    "ground_contact_status": "not_in_clip",
+    "confidence": "high",
+    "reasoning": "The female shooter in grey shirt performs a jump shot at around 19.74s, releasing the ball between 19.820s and 19.987s. The ball travels toward the basket, touches the rim at 20.888s, and cleanly passes through the net at 21.021s."
+  },
+  "usage": {
+    "input_tokens_total": 19307,
+    "cached_input_tokens": null,
+    "cache_write_tokens": null,
+    "output_tokens_total": 265,
+    "reasoning_tokens": null,
+    "modality_input_tokens": {
+      "IMAGE": 18700,
+      "TEXT": 607
+    },
+    "raw": {
+      "candidates_token_count": 265,
+      "prompt_token_count": 19307,
+      "prompt_tokens_details": [
+        {
+          "modality": "IMAGE",
+          "token_count": 18700
+        },
+        {
+          "modality": "TEXT",
+          "token_count": 607
+        }
+      ],
+      "total_token_count": 19572
+    }
+  }
+}

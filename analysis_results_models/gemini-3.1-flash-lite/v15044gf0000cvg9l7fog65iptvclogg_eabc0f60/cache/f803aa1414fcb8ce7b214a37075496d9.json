@@ -1,0 +1,42 @@
+{
+  "answer": {
+    "is_scoring_attempt": "no",
+    "last_frame_in_hand_seconds": null,
+    "first_frame_ball_free_seconds": null,
+    "made_missed": "uncertain",
+    "outcome_seconds": null,
+    "outcome_evidence": "The player is seen holding and dribbling the ball, but at no point does he perform a shooting motion towards the basket. He is simply maneuvering with the ball throughout the provided sequence.",
+    "rim_contact_seconds": null,
+    "backboard_contact_seconds": null,
+    "first_ground_contact_seconds": null,
+    "ground_contact_status": "not_in_clip",
+    "confidence": "high",
+    "reasoning": "The individual is only dribbling and holding the basketball. There is no release motion, upward throw, or aim towards the hoop that would constitute a scoring attempt."
+  },
+  "usage": {
+    "input_tokens_total": 29304,
+    "cached_input_tokens": null,
+    "cache_write_tokens": null,
+    "output_tokens_total": 183,
+    "reasoning_tokens": null,
+    "modality_input_tokens": {
+      "IMAGE": 28600,
+      "TEXT": 704
+    },
+    "raw": {
+      "candidates_token_count": 183,
+      "prompt_token_count": 29304,
+      "prompt_tokens_details": [
+        {
+          "modality": "IMAGE",
+          "token_count": 28600
+        },
+        {
+          "modality": "TEXT",
+          "token_count": 704
+        }
+      ],
+      "total_token_count": 29487
+    }
+  }
+}

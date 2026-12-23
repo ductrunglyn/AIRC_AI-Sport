@@ -1,0 +1,177 @@
+{
+  "schema_version": "1.0.0",
+  "status": "ok",
+  "analyzed_at": "2026-12-23T10:05:46+00:00",
+  "video": {
+    "video_id": "v0f044gc0000cidhbcbc77u2orus7psg_5235aa5d",
+    "source_filename": "v0f044gc0000cidhbcbc77u2orus7psg.MP4",
+    "source_sha256": "5235aa5d30e6eae201636601ccb48956c828613b3799dd49851654984ea274bd",
+    "duration_seconds": 83.2333,
+    "fps": 30.0,
+    "width": 576,
+    "height": 1024,
+    "total_frames": 2497,
+    "path": "/home/hoangtrung/AI_Sport/JD26_AI-Sport/videos/v0f044gc0000cidhbcbc77u2orus7psg.MP4"
+  },
+  "pipeline": {
+    "provider": "gemini",
+    "model": "gemini-3.5-flash-lite",
+    "prompt": "v1.3+verify-v1+link-v1",
+    "stages": [
+      "detect",
+      "verify",
+      "link"
+    ],
+    "frame_interval_seconds": 0.5,
+    "verify": {
+      "pre_seconds": 0.8,
+      "post_seconds": 3.0,
+      "interval_seconds": 0.15,
+      "max_side": 768
+    }
+  },
+  "sport": "soccer",
+  "summary": "[0-15s] Soccer players take shots on goal from a distance during a challenge video. [15-30s] Two soccer players take alternating penalty shots against a goalkeeper in a challenge. [30-45s] Two soccer players named Keko and Adonis participate in a shooting challenge with increasing number of touches, taking shots at a goal guarded by a goalkeeper. [45-60s] Two soccer players taking turns taking shots on goal from outside the penalty box. [60-75s] Two players (Keko and Adonis) participate in a football challenge where they take penalty shots or touch-based attempts toward a goal while a goalkeeper defends. [75-83s] A soccer player named Keko juggles the ball and takes a shot on goal towards a goalkeeper.",
+  "attempts": [
+    {
+      "n": 1,
+      "release_seconds": 10.733,
+      "shooter_id": "Lperson_1",
+      "shooter_label": "Person wearing a white t-shirt and black pants, kicking the ball",
+      "outcome": "missed",
+      "evidence": "The ball is caught/saved by the goalkeeper near the goal line, meaning the shot was missed.",
+      "confidence": "high",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 2,
+      "release_seconds": 18.166,
+      "shooter_id": "Lperson_2",
+      "shooter_label": "Person wearing a red full-body kit with braids, kicking the ball",
+      "outcome": "made",
+      "evidence": "The ball is seen inside the goal net as the goalkeeper dives past it.",
+      "confidence": "high",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 3,
+      "release_seconds": 22.0,
+      "shooter_id": "Lperson_2",
+      "shooter_label": "Person wearing a red full-body kit with braids, kicking the ball",
+      "outcome": "made",
+      "evidence": "The ball is seen clearly entering the goal past the goalkeeper's outstretched hands at t=24.933s.",
+      "confidence": "high",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 4,
+      "release_seconds": 24.517,
+      "shooter_id": "Lperson_1",
+      "shooter_label": "Person wearing a white t-shirt and black pants, kicking the ball",
+      "outcome": "missed",
+      "evidence": "The goalkeeper dives and catches or punches/parries the shot away at t=25.033 s, preventing it from entering the goal.",
+      "confidence": "high",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 5,
+      "release_seconds": 33.367,
+      "shooter_id": "Lperson_2",
+      "shooter_label": "Person wearing a red full-body kit with braids, kicking the ball",
+      "outcome": "made",
+      "evidence": "The ball passes across the goal line into the net at t=34.333s.",
+      "confidence": "high",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 6,
+      "release_seconds": 41.517,
+      "shooter_id": "Lperson_1",
+      "shooter_label": "Person wearing a white t-shirt and black pants, kicking the ball",
+      "outcome": "made",
+      "evidence": "The ball is seen inside the goal area near the net at t=42.933s.",
+      "confidence": "high",
+      "first_ground_contact_seconds": 43.1
+    },
+    {
+      "n": 7,
+      "release_seconds": 50.166,
+      "shooter_id": "Lperson_2",
+      "shooter_label": "Person wearing a red full-body kit with braids, kicking the ball",
+      "outcome": "made",
+      "evidence": "The ball passes completely past the goalkeeper into the net at t=50.833s.",
+      "confidence": "high",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 8,
+      "release_seconds": 56.5,
+      "shooter_id": "Lperson_1",
+      "shooter_label": "Person wearing a white t-shirt and black pants, kicking the ball",
+      "outcome": "missed",
+      "evidence": "The ball travels towards the goal but misses wide to the left, hitting the outside netting/posts area.",
+      "confidence": "medium",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 9,
+      "release_seconds": 58.166,
+      "shooter_id": "Lperson_1",
+      "shooter_label": "Person wearing a white t-shirt and black pants, kicking the ball",
+      "outcome": "made",
+      "evidence": "The ball is seen crossing the goal line into the back of the net at t=58.700s.",
+      "confidence": "high",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 10,
+      "release_seconds": 76.883,
+      "shooter_id": "Lperson_1",
+      "shooter_label": "Person wearing a white t-shirt and black pants, kicking the ball",
+      "outcome": "made",
+      "evidence": "The ball is seen crossing the goal line and into the net past the goalkeeper at t=77.400s.",
+      "confidence": "high",
+      "first_ground_contact_seconds": null
+    }
+  ],
+  "outcome_counts": {
+    "missed": 3,
+    "made": 7
+  },
+  "scoreboard": {
+    "Lperson_1": {
+      "label": "Person wearing a white t-shirt and black pants, kicking the ball",
+      "attempts": 6,
+      "made": 3,
+      "missed": 3,
+      "uncertain": 0
+    },
+    "Lperson_2": {
+      "label": "Person wearing a red full-body kit with braids, kicking the ball",
+      "attempts": 4,
+      "made": 4,
+      "missed": 0,
+      "uncertain": 0
+    }
+  },
+  "winner": {
+    "people": [
+      "Lperson_2"
+    ],
+    "made": 4
+  },
+  "usage": {
+    "requests": 18,
+    "input_tokens": 539723,
+    "output_tokens": 7157,
+    "estimated_cost_usd": 0.1798094,
+    "latency_seconds": 199.757,
+    "note": "cost = provider-reported tokens x config/pricing.yaml (estimate, not an invoice)"
+  },
+  "warnings": [],
+  "logs": {
+    "predictions": "analysis_results_models/gemini-3.5-flash-lite/v0f044gc0000cidhbcbc77u2orus7psg_5235aa5d/predictions.jsonl",
+    "usage": "analysis_results_models/gemini-3.5-flash-lite/v0f044gc0000cidhbcbc77u2orus7psg_5235aa5d/usage.jsonl"
+  },
+  "caveats": "Model output, not ground truth. Benchmark accuracy of this pipeline (13 videos): attempt F1 ~0.96, made/missed ~89%, shooter identity ~90%; per-person winner detection is unreliable."
+}

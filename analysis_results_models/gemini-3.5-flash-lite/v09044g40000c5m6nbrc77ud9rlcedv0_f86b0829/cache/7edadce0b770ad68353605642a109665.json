@@ -1,0 +1,57 @@
+{
+  "answer": {
+    "assignments": [
+      {
+        "attempt": 1,
+        "person_id": "person_1",
+        "description": "A person wearing a black t-shirt and dark pants with a black bag."
+      },
+      {
+        "attempt": 2,
+        "person_id": "person_2",
+        "description": "A person in a black jacket and dark pants jumping up to the hoop."
+      },
+      {
+        "attempt": 3,
+        "person_id": "person_2",
+        "description": "A person in a black jacket and dark pants near the hoop."
+      },
+      {
+        "attempt": 4,
+        "person_id": "person_3",
+        "description": "A person wearing a white t-shirt and shorts facing the camera and shooting the basketball."
+      },
+      {
+        "attempt": 5,
+        "person_id": "person_4",
+        "description": "A person wearing a light blue button-down shirt and olive green cargo shorts."
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens_total": 5722,
+    "cached_input_tokens": null,
+    "cache_write_tokens": null,
+    "output_tokens_total": 250,
+    "reasoning_tokens": null,
+    "modality_input_tokens": {
+      "IMAGE": 5500,
+      "TEXT": 222
+    },
+    "raw": {
+      "candidates_token_count": 250,
+      "prompt_token_count": 5722,
+      "prompt_tokens_details": [
+        {
+          "modality": "IMAGE",
+          "token_count": 5500
+        },
+        {
+          "modality": "TEXT",
+          "token_count": 222
+        }
+      ],
+      "total_token_count": 5972
+    }
+  }
+}

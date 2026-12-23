@@ -1,0 +1,42 @@
+{
+  "answer": {
+    "is_scoring_attempt": "yes",
+    "last_frame_in_hand_seconds": 41.5,
+    "first_frame_ball_free_seconds": 41.633,
+    "made_missed": "missed",
+    "outcome_seconds": 42.533,
+    "outcome_evidence": "The ball is seen rolling on the ground well wide of the goal and clearly away from the net.",
+    "rim_contact_seconds": null,
+    "backboard_contact_seconds": null,
+    "first_ground_contact_seconds": 42.233,
+    "ground_contact_status": "observed",
+    "confidence": "high",
+    "reasoning": "Adonis takes a shot on goal around 41.500s. The ball travels toward the goal but misses wide, eventually coming to a stop on the ground."
+  },
+  "usage": {
+    "input_tokens_total": 29306,
+    "cached_input_tokens": null,
+    "cache_write_tokens": null,
+    "output_tokens_total": 217,
+    "reasoning_tokens": null,
+    "modality_input_tokens": {
+      "IMAGE": 28600,
+      "TEXT": 706
+    },
+    "raw": {
+      "candidates_token_count": 217,
+      "prompt_token_count": 29306,
+      "prompt_tokens_details": [
+        {
+          "modality": "IMAGE",
+          "token_count": 28600
+        },
+        {
+          "modality": "TEXT",
+          "token_count": 706
+        }
+      ],
+      "total_token_count": 29523
+    }
+  }
+}

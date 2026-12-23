@@ -1,0 +1,43 @@
+# Split v2 (2026-12-23): tuning and test never share a source. `source` is the account shown in the video; every
+# account filmed its own venue and players, so one source = one match/session group. Rules:
+#   - tuning: the videos the prompts were tuned on in October 2026, plus any other video of the same source;
+#   - test: everything else. Its videos were never used to choose a prompt, a model or a setting.
+# Changed from split.yaml: d9urcu (skillscrewfc) moved from holdout to tuning, because d44ar8 of the same source is there.
+# The client's "last one broke the hoop" is the same series (same makers and graphics) as c5m6nb, so it is in tuning too.
+# Customers: "original" = clips collected by the team, "agonup" = clips sent by the client.
+version: 2
+tuning:
+  v09044g40000c5m6nbrc77ud9rlcedv0: {source: rating-strangers-series, customer: original}      # posted by hypebeast
+  v0f044gc0000ch0h30jc77u3rqs89t00: {source: fcporto, customer: original}
+  v0f044gc0000ci5g55rc77u58d6e9evg: {source: wazcoach, customer: original}
+  v0f044gc0000cs6inh7og65j0vm10l40: {source: acmilan, customer: original}
+  v15044gf0000cvg9l7fog65iptvclogg: {source: themakeshiftproject, customer: original}
+  v24044gl0000ctcr7kfog65sa9b0c0n0: {source: ekonom.ballers, customer: original}
+  v24044gl0000d44ar8vog65ie7v4hucg: {source: skillscrewfc, customer: original}
+  v24044gl0000d4afq9nog65rl2dka06g: {source: dfbarbershop7, customer: original}
+  v24044gl0000d61mb07og65ot1q06t60: {source: stefanilic98_, customer: original}
+  v26044gc0000d9urcu7og65oufpig7h0: {source: skillscrewfc, customer: original}
+  the_last_one_broke_the_hoop_rating_strangers_shots_shorts_-_720p: {source: rating-strangers-series, customer: agonup}
+test:
+  v09044g40000cq65denog65jhcgk22sg: {source: deportes.tok, customer: original}
+  v0f044gc0000cidhbcbc77u2orus7psg: {source: stargripper44, customer: original}
+  v0f044gc0000co9tos7og65hojegei6g: {source: therealstreetball, customer: original}
+  2aobor8n7xhdtvjwowwvnsbicnl5zmvi79lhciz6: {source: uden7878, customer: agonup}
+  2aobor8nxwrsrur35acftf9sfozp3tgkbaqq9vkw: {source: bongrovuikhong, customer: agonup}
+  2aobor8nxwuxrmspji3fieucoms0rfvyu17krzhi: {source: stepback86429, customer: agonup}
+  2aoboraxgep6xbem1xry24xadkfy9uigjqqkmaza: {source: selfmade_basketball, customer: agonup}
+  2aoboraxjfqx2aucwbfl7fma7luthpmvbi7jctuy: {source: itsdylannovak, customer: agonup}
+  2aoboraxjgp0xlnfqql9phjwowli10nckxesk8mm: {source: arompza3, customer: agonup}
+  2aoboraxjjkyywvsnubaz26tvpkm9dt8eogx2qlk: {source: kokakhoa, customer: agonup}
+  2aoboraxjjorns8zd2i5yohz5xpvm5penms9fyma: {source: 6ixcertified, customer: agonup}
+  2aoboraxtrfdpn4xqc6jqvadqi9zkuyhq0uqmayq: {source: simonssaysjax, customer: agonup}
+  2aoboraxtrfdpn4xqc6jqvr10ckce2zl6nafqqmm: {source: billyclapperbasketball, customer: agonup}
+  2aoboraxtriftfvu8t17i7i31fhvy957pwajnfvy: {source: matheusrovari, customer: agonup}
+  2aoboraxtu7mcehlabti8rhnjirhcrkt0qskedx2: {source: sporthub.oficial, customer: agonup}
+  basketball_shooting_challenge_easy_medium_and_impossible_-_720p: {source: bsu-red-cap, customer: agonup}
+  first_try_guys_basketball_challenge_-_720p: {source: first-try-guys, customer: agonup}
+  kyrie_irving_crossing_up_the_usa_team_-_720p: {source: hoopmixtape, customer: agonup}
+  night_shift_basketball_challenge_late_night_hoops_shorts_basketball_-_720p: {source: night-shift, customer: agonup}
+  snaptik.vn_7503560712019643655: {source: one-chance-free-throw, customer: agonup}
+  taking_on_the_hardest_basketball_challenge_ever_created_basketball_recovery_-_720p: {source: hardest-challenge, customer: agonup}
+  the_pass_or_the_shot_-_720p: {source: ant1ipromo, customer: agonup}

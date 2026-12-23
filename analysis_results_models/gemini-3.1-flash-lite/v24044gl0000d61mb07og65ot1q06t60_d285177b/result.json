@@ -1,0 +1,135 @@
+{
+  "schema_version": "1.0.0",
+  "status": "ok",
+  "analyzed_at": "2026-12-23T10:56:47+00:00",
+  "video": {
+    "video_id": "v24044gl0000d61mb07og65ot1q06t60_d285177b",
+    "source_filename": "v24044gl0000d61mb07og65ot1q06t60.MP4",
+    "source_sha256": "d285177b948b17c2be55bd83f321cb149c7e8674ad888e13b00855035d4b605f",
+    "duration_seconds": 31.6,
+    "fps": 30.0,
+    "width": 576,
+    "height": 1024,
+    "total_frames": 948,
+    "path": "/home/hoangtrung/AI_Sport/JD26_AI-Sport/videos/v24044gl0000d61mb07og65ot1q06t60.MP4"
+  },
+  "pipeline": {
+    "provider": "gemini",
+    "model": "gemini-3.1-flash-lite",
+    "prompt": "v1.3+verify-v1+link-v1",
+    "stages": [
+      "detect",
+      "verify",
+      "link"
+    ],
+    "frame_interval_seconds": 0.5,
+    "verify": {
+      "pre_seconds": 0.8,
+      "post_seconds": 3.0,
+      "interval_seconds": 0.15,
+      "max_side": 768
+    }
+  },
+  "sport": "soccer",
+  "summary": "[0-15s] Various players perform soccer shots on a goal with a goalkeeper. [15-32s] A compilation of different individuals performing soccer shooting drills at a goal.",
+  "attempts": [
+    {
+      "n": 1,
+      "release_seconds": 4.066,
+      "shooter_id": "Lperson_1",
+      "shooter_label": "Person wearing an all-black long-sleeved outfit and shorts, kicking with their right foot.",
+      "outcome": "made",
+      "evidence": "The ball is seen in motion towards the goal and then disappears behind the goalkeeper's net, implying a goal.",
+      "confidence": "high",
+      "first_ground_contact_seconds": 5.067
+    },
+    {
+      "n": 2,
+      "release_seconds": 8.784,
+      "shooter_id": "Lperson_2",
+      "shooter_label": "Person with short light-colored hair, wearing a long-sleeved black top and black shorts, kicking with their right foot.",
+      "outcome": "made",
+      "evidence": "The ball is seen inside the goal net.",
+      "confidence": "high",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 3,
+      "release_seconds": 15.434,
+      "shooter_id": "Lperson_3",
+      "shooter_label": "Person wearing a dark grey/black windbreaker jacket and dark pants, kicking with their right foot.",
+      "outcome": "made",
+      "evidence": "The ball is seen crossing the goal line into the net.",
+      "confidence": "high",
+      "first_ground_contact_seconds": 16.7
+    },
+    {
+      "n": 4,
+      "release_seconds": 20.25,
+      "shooter_id": "Lperson_4",
+      "shooter_label": "Person with short dark hair, wearing a white Real Madrid jersey with the number 7, and black shorts, seen from behind.",
+      "outcome": "made",
+      "evidence": "The ball is seen in motion after the strike by the player (t=22.600s), traveling towards the goal, and is finally seen passing into the net of the goal by t=23.200s.",
+      "confidence": "high",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 5,
+      "release_seconds": 22.566,
+      "shooter_id": "Lperson_4",
+      "shooter_label": "Same person as in attempt 4, wearing the same white Real Madrid number 7 jersey and black shorts, kicking with their rig",
+      "outcome": "made",
+      "evidence": "the ball is seen entering the net",
+      "confidence": "high",
+      "first_ground_contact_seconds": null
+    }
+  ],
+  "outcome_counts": {
+    "made": 5
+  },
+  "scoreboard": {
+    "Lperson_1": {
+      "label": "Person wearing an all-black long-sleeved outfit and shorts, kicking with their right foot.",
+      "attempts": 1,
+      "made": 1,
+      "missed": 0,
+      "uncertain": 0
+    },
+    "Lperson_2": {
+      "label": "Person with short light-colored hair, wearing a long-sleeved black top and black shorts, kicking with their right foot.",
+      "attempts": 1,
+      "made": 1,
+      "missed": 0,
+      "uncertain": 0
+    },
+    "Lperson_3": {
+      "label": "Person wearing a dark grey/black windbreaker jacket and dark pants, kicking with their right foot.",
+      "attempts": 1,
+      "made": 1,
+      "missed": 0,
+      "uncertain": 0
+    },
+    "Lperson_4": {
+      "label": "Person with short dark hair, wearing a white Real Madrid jersey with the number 7, and black shorts, seen from behind.",
+      "attempts": 2,
+      "made": 2,
+      "missed": 0,
+      "uncertain": 0
+    }
+  },
+  "winner": null,
+  "usage": {
+    "requests": 9,
+    "input_tokens": 250190,
+    "output_tokens": 3415,
+    "estimated_cost_usd": 0.06767,
+    "latency_seconds": 29.493,
+    "note": "cost = provider-reported tokens x config/pricing.yaml (estimate, not an invoice)"
+  },
+  "warnings": [],
+  "logs": {
+    "predictions": "analysis_results_models/gemini-3.1-flash-lite/v24044gl0000d61mb07og65ot1q06t60_d285177b/predictions.jsonl",
+    "usage": "analysis_results_models/gemini-3.1-flash-lite/v24044gl0000d61mb07og65ot1q06t60_d285177b/usage.jsonl"
+  },
+  "caveats": "Model output, not ground truth. Benchmark accuracy of this pipeline (13 videos): attempt F1 ~0.96, made/missed ~89%, shooter identity ~90%; per-person winner detection is unreliable."
+}

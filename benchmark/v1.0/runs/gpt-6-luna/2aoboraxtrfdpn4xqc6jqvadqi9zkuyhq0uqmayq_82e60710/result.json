@@ -1,0 +1,115 @@
+{
+  "schema_version": "1.0.0",
+  "status": "ok",
+  "analyzed_at": "2026-11-30T04:38:04+00:00",
+  "video": {
+    "video_id": "2aoboraxtrfdpn4xqc6jqvadqi9zkuyhq0uqmayq_82e60710",
+    "source_filename": "2aoboraxtrfdpn4xqc6jqvadqi9zkuyhq0uqmayq.mp4",
+    "source_sha256": "82e607100ae078b8318b0caa21bf3a23cbba21ff89fb5cf9ba2475accdd7374c",
+    "duration_seconds": 28.8,
+    "fps": 30.0,
+    "width": 576,
+    "height": 1024,
+    "total_frames": 864,
+    "path": "/home/hoangtrung/hdtrungoi/JD26_AI-Sport/videos/Data/2aoboraxtrfdpn4xqc6jqvadqi9zkuyhq0uqmayq.mp4"
+  },
+  "pipeline": {
+    "provider": "openai",
+    "model": "gpt-6-luna",
+    "prompt": "v1.3+verify-v1+link-v1",
+    "stages": [
+      "detect",
+      "verify",
+      "link"
+    ],
+    "frame_interval_seconds": 0.5,
+    "verify": {
+      "pre_seconds": 0.8,
+      "post_seconds": 3.0,
+      "interval_seconds": 0.15,
+      "max_side": 768
+    }
+  },
+  "sport": "basketball",
+  "summary": "[0-15s] A player performs basketball shooting demonstrations in front of a hoop, changing jerseys between attempts. Three distinct shots are visible: one clearly misses, one has an uncertain outcome, and one is seen going through the net. [15-29s] A basketball shooting montage shows a player in a Clippers jersey taking a shot, followed by a player in a Warriors jersey taking a shot. An earlier shot by the Jokic-jersey player was released before the requested time range.",
+  "attempts": [
+    {
+      "n": 1,
+      "release_seconds": 2.917,
+      "shooter_id": "Lperson_1",
+      "shooter_label": "Short-haired shooter in a navy-and-yellow basketball jersey, gray shorts, and white compression leggings.",
+      "outcome": "made",
+      "evidence": "The ball is visible below the rim in the net, passing through the hoop.",
+      "confidence": "medium",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 2,
+      "release_seconds": 8.133,
+      "shooter_id": "Lperson_1",
+      "shooter_label": "Same short-haired shooter, wearing a green basketball jersey with gray shorts and white compression leggings.",
+      "outcome": "made",
+      "evidence": "The ball is visible below the rim after entering the hoop.",
+      "confidence": "low",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 3,
+      "release_seconds": 13.616,
+      "shooter_id": "Lperson_1",
+      "shooter_label": "Same shooter in a white-and-red jersey and gray shorts.",
+      "outcome": "made",
+      "evidence": "The ball is visible below the hoop after passing through the net.",
+      "confidence": "high",
+      "first_ground_contact_seconds": 15.5
+    },
+    {
+      "n": 4,
+      "release_seconds": 19.416,
+      "shooter_id": "Lperson_1",
+      "shooter_label": "Same short-haired shooter in a white jersey with red trim and gray shorts.",
+      "outcome": "missed",
+      "evidence": "The ball is below and left of the rim at 20.833 s, moving away from the hoop after reaching the rim area.",
+      "confidence": "medium",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 5,
+      "release_seconds": 23.617,
+      "shooter_id": "Lperson_1",
+      "shooter_label": "Same shooter in a navy-and-yellow jersey, gray shorts, and a white compression legging.",
+      "outcome": "made",
+      "evidence": "The ball is visible below the rim at 25.200 s after approaching the hoop, consistent with passing through.",
+      "confidence": "medium",
+      "first_ground_contact_seconds": 28.5
+    }
+  ],
+  "outcome_counts": {
+    "made": 4,
+    "missed": 1
+  },
+  "scoreboard": {
+    "Lperson_1": {
+      "label": "Short-haired shooter in a navy-and-yellow basketball jersey, gray shorts, and white compression leggings.",
+      "attempts": 5,
+      "made": 4,
+      "missed": 1,
+      "uncertain": 0
+    }
+  },
+  "winner": null,
+  "usage": {
+    "requests": 8,
+    "input_tokens": 88732,
+    "output_tokens": 7365,
+    "estimated_cost_usd": 0.0125557,
+    "latency_seconds": 34.599,
+    "note": "cost = provider-reported tokens x config/pricing.yaml (estimate, not an invoice)"
+  },
+  "warnings": [],
+  "logs": {
+    "predictions": "/home/hoangtrung/hdtrungoi/JD26_AI-Sport/analysis_results/2aoboraxtrfdpn4xqc6jqvadqi9zkuyhq0uqmayq_82e60710/predictions.jsonl",
+    "usage": "/home/hoangtrung/hdtrungoi/JD26_AI-Sport/analysis_results/2aoboraxtrfdpn4xqc6jqvadqi9zkuyhq0uqmayq_82e60710/usage.jsonl"
+  },
+  "caveats": "Model output, not ground truth. Benchmark accuracy of this pipeline (13 videos): attempt F1 ~0.96, made/missed ~89%, shooter identity ~90%; per-person winner detection is unreliable."
+}

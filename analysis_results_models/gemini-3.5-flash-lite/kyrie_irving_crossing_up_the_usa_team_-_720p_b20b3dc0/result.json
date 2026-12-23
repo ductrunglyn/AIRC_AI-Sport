@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "status": "ok",
-  "analyzed_at": "2026-11-30T07:31:42+00:00",
+  "analyzed_at": "2026-12-23T10:13:29+00:00",
   "video": {
     "video_id": "kyrie_irving_crossing_up_the_usa_team_-_720p_b20b3dc0",
     "source_filename": "kyrie_irving_crossing_up_the_usa_team_-_720p.mp4",
@@ -11,7 +11,7 @@
     "width": 720,
     "height": 1280,
     "total_frames": 523,
-    "path": "/home/hoangtrung/hdtrungoi/JD26_AI-Sport/videos/Data/kyrie_irving_crossing_up_the_usa_team_-_720p.mp4"
+    "path": "/home/hoangtrung/AI_Sport/JD26_AI-Sport/videos/Data/kyrie_irving_crossing_up_the_usa_team_-_720p.mp4"
   },
   "pipeline": {
     "provider": "gemini",
@@ -80,13 +80,13 @@
     "input_tokens": 100804,
     "output_tokens": 1320,
     "estimated_cost_usd": 0.0335412,
-    "latency_seconds": 5.38,
+    "latency_seconds": 5.379,
     "note": "cost = provider-reported tokens x config/pricing.yaml (estimate, not an invoice)"
   },
   "warnings": [],
   "logs": {
-    "predictions": "/home/hoangtrung/hdtrungoi/JD26_AI-Sport/analysis_results_models/gemini-3.5-flash-lite/kyrie_irving_crossing_up_the_usa_team_-_720p_b20b3dc0/predictions.jsonl",
-    "usage": "/home/hoangtrung/hdtrungoi/JD26_AI-Sport/analysis_results_models/gemini-3.5-flash-lite/kyrie_irving_crossing_up_the_usa_team_-_720p_b20b3dc0/usage.jsonl"
+    "predictions": "analysis_results_models/gemini-3.5-flash-lite/kyrie_irving_crossing_up_the_usa_team_-_720p_b20b3dc0/predictions.jsonl",
+    "usage": "analysis_results_models/gemini-3.5-flash-lite/kyrie_irving_crossing_up_the_usa_team_-_720p_b20b3dc0/usage.jsonl"
   },
   "caveats": "Model output, not ground truth. Benchmark accuracy of this pipeline (13 videos): attempt F1 ~0.96, made/missed ~89%, shooter identity ~90%; per-person winner detection is unreliable."
 }

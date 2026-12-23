@@ -1,0 +1,42 @@
+{
+  "answer": {
+    "is_scoring_attempt": "yes",
+    "last_frame_in_hand_seconds": 36.833,
+    "first_frame_ball_free_seconds": 37.0,
+    "made_missed": "made",
+    "outcome_seconds": 37.133,
+    "outcome_evidence": "the ball is seen passing through the net hoop",
+    "rim_contact_seconds": 37.0,
+    "backboard_contact_seconds": null,
+    "first_ground_contact_seconds": 37.733,
+    "ground_contact_status": "observed",
+    "confidence": "high",
+    "reasoning": "the man in the black t-shirt performs a jump shot, releasing the ball at 37.000s; the ball hits the rim and then passes through the hoop, confirming a made attempt."
+  },
+  "usage": {
+    "input_tokens_total": 29307,
+    "cached_input_tokens": null,
+    "cache_write_tokens": null,
+    "output_tokens_total": 215,
+    "reasoning_tokens": null,
+    "modality_input_tokens": {
+      "TEXT": 707,
+      "IMAGE": 28600
+    },
+    "raw": {
+      "candidates_token_count": 215,
+      "prompt_token_count": 29307,
+      "prompt_tokens_details": [
+        {
+          "modality": "TEXT",
+          "token_count": 707
+        },
+        {
+          "modality": "IMAGE",
+          "token_count": 28600
+        }
+      ],
+      "total_token_count": 29522
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "answer": {
+    "is_scoring_attempt": "yes",
+    "last_frame_in_hand_seconds": 48.2,
+    "first_frame_ball_free_seconds": 48.333,
+    "made_missed": "made",
+    "outcome_seconds": 49.833,
+    "outcome_evidence": "The ball is seen passing through the net at t=49.833s.",
+    "rim_contact_seconds": 49.667,
+    "backboard_contact_seconds": null,
+    "first_ground_contact_seconds": 50.133,
+    "ground_contact_status": "observed",
+    "confidence": "high",
+    "reasoning": "The player in the black tank top performs a shooting motion, releases the ball, and it successfully enters the hoop."
+  },
+  "usage": {
+    "input_tokens_total": 29306,
+    "cached_input_tokens": null,
+    "cache_write_tokens": null,
+    "output_tokens_total": 206,
+    "reasoning_tokens": null,
+    "modality_input_tokens": {
+      "IMAGE": 28600,
+      "TEXT": 706
+    },
+    "raw": {
+      "candidates_token_count": 206,
+      "prompt_token_count": 29306,
+      "prompt_tokens_details": [
+        {
+          "modality": "IMAGE",
+          "token_count": 28600
+        },
+        {
+          "modality": "TEXT",
+          "token_count": 706
+        }
+      ],
+      "total_token_count": 29512
+    }
+  }
+}

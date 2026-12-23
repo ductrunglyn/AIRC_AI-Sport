@@ -1,0 +1,74 @@
+{
+  "schema_version": "1.0.0",
+  "status": "ok",
+  "analyzed_at": "2026-11-06T08:36:36+00:00",
+  "video": {
+    "video_id": "v24044gl0000d44ar8vog65ie7v4hucg_b1d86e9c",
+    "source_filename": "v24044gl0000d44ar8vog65ie7v4hucg.MP4",
+    "source_sha256": "b1d86e9c51f9d6a899bd6add703e1f661f6121da46f365b5a84ab7d668b8da02",
+    "duration_seconds": 78.6,
+    "fps": 30.0,
+    "width": 576,
+    "height": 1024,
+    "total_frames": 2358,
+    "path": "/home/hoangtrung/hdtrungoi/JD26_AI-Sport/videos/v24044gl0000d44ar8vog65ie7v4hucg.MP4"
+  },
+  "pipeline": {
+    "provider": "openai",
+    "model": "gpt-6-luna",
+    "prompt": "v1.3+verify-v1+link-v1",
+    "stages": [
+      "detect",
+      "verify",
+      "link"
+    ],
+    "frame_interval_seconds": 0.5,
+    "verify": {
+      "pre_seconds": 0.8,
+      "post_seconds": 3.0,
+      "interval_seconds": 0.15,
+      "max_side": 768
+    }
+  },
+  "sport": "soccer",
+  "summary": "[0-15s] A woman in a white shirt kicks balls during a soccer-style challenge while others watch. No goal or goal line is visible in the sampled frames. [15-30s] Several people handle and kick different balls on a grassy court; no hoop or goal is visible. The frames show ball touches and ground-level movement, but no clearly observable scoring attempt. [30-45s] People take turns with soccer balls in a challenge on a grass field. Two kicks by the man in an orange shirt and white shorts are visible, but no goal or clear shot outcome is shown. [45-60s] A group takes turns handling and kicking different balls on a grassy field. The visible touches appear to be control or trick attempts; no kick or header aimed at a goal is shown. [60-79s] Several people stand on a soccer pitch and interact with different balls near their feet. No kick or header aimed at a goal is visible in the provided frames.",
+  "attempts": [
+    {
+      "n": 1,
+      "release_seconds": 43.666,
+      "shooter_id": "P1",
+      "shooter_label": "Man in orange shirt and white shorts",
+      "outcome": "uncertain",
+      "evidence": "The ball is beside the player's foot at 43.5 and is no longer visible at 44.0; no goal or clear miss is shown.",
+      "confidence": "low",
+      "first_ground_contact_seconds": null
+    }
+  ],
+  "outcome_counts": {
+    "uncertain": 1
+  },
+  "scoreboard": {
+    "P1": {
+      "label": "Man in orange shirt and white shorts",
+      "attempts": 1,
+      "made": 0,
+      "missed": 0,
+      "uncertain": 1
+    }
+  },
+  "winner": null,
+  "usage": {
+    "requests": 9,
+    "input_tokens": 128786,
+    "output_tokens": 12772,
+    "estimated_cost_usd": 0.0192646,
+    "latency_seconds": 110.884,
+    "note": "cost = provider-reported tokens x config/pricing.yaml (estimate, not an invoice)"
+  },
+  "warnings": [],
+  "logs": {
+    "predictions": "/home/hoangtrung/hdtrungoi/JD26_AI-Sport/analysis_results/v24044gl0000d44ar8vog65ie7v4hucg_b1d86e9c/predictions.jsonl",
+    "usage": "/home/hoangtrung/hdtrungoi/JD26_AI-Sport/analysis_results/v24044gl0000d44ar8vog65ie7v4hucg_b1d86e9c/usage.jsonl"
+  },
+  "caveats": "Model output, not ground truth. Benchmark accuracy of this pipeline (13 videos): attempt F1 ~0.96, made/missed ~89%, shooter identity ~90%; per-person winner detection is unreliable."
+}

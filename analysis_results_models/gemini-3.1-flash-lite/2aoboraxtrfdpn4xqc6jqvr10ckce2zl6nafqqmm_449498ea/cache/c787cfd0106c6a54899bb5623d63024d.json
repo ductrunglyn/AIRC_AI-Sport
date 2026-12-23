@@ -1,0 +1,62 @@
+{
+  "answer": {
+    "assignments": [
+      {
+        "attempt": 1,
+        "person_id": "person_1",
+        "description": "Young woman with blonde hair in a ponytail, wearing a grey t-shirt and dark shorts."
+      },
+      {
+        "attempt": 2,
+        "person_id": "person_1",
+        "description": "Young woman with blonde hair in a ponytail, wearing a grey t-shirt and dark shorts."
+      },
+      {
+        "attempt": 3,
+        "person_id": "person_1",
+        "description": "Young woman with blonde hair in a ponytail, wearing a grey t-shirt and dark shorts."
+      },
+      {
+        "attempt": 4,
+        "person_id": "person_1",
+        "description": "Young woman with blonde hair in a ponytail, wearing a grey t-shirt and dark shorts."
+      },
+      {
+        "attempt": 5,
+        "person_id": "person_1",
+        "description": "Young woman with blonde hair in a ponytail, wearing a grey t-shirt and dark shorts."
+      },
+      {
+        "attempt": 6,
+        "person_id": "person_1",
+        "description": "Young woman with blonde hair in a ponytail, wearing a grey t-shirt and dark shorts."
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens_total": 6845,
+    "cached_input_tokens": null,
+    "cache_write_tokens": null,
+    "output_tokens_total": 318,
+    "reasoning_tokens": null,
+    "modality_input_tokens": {
+      "IMAGE": 6600,
+      "TEXT": 245
+    },
+    "raw": {
+      "candidates_token_count": 318,
+      "prompt_token_count": 6845,
+      "prompt_tokens_details": [
+        {
+          "modality": "IMAGE",
+          "token_count": 6600
+        },
+        {
+          "modality": "TEXT",
+          "token_count": 245
+        }
+      ],
+      "total_token_count": 7163
+    }
+  }
+}

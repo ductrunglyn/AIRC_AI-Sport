@@ -1,0 +1,136 @@
+{
+  "schema_version": "1.0.0",
+  "status": "ok",
+  "analyzed_at": "2026-11-06T08:36:36+00:00",
+  "video": {
+    "video_id": "v24044gl0000d61mb07og65ot1q06t60_d285177b",
+    "source_filename": "v24044gl0000d61mb07og65ot1q06t60.MP4",
+    "source_sha256": "d285177b948b17c2be55bd83f321cb149c7e8674ad888e13b00855035d4b605f",
+    "duration_seconds": 31.6,
+    "fps": 30.0,
+    "width": 576,
+    "height": 1024,
+    "total_frames": 948,
+    "path": "/home/hoangtrung/hdtrungoi/JD26_AI-Sport/videos/v24044gl0000d61mb07og65ot1q06t60.MP4"
+  },
+  "pipeline": {
+    "provider": "openai",
+    "model": "gpt-6-luna",
+    "prompt": "v1.3+verify-v1+link-v1",
+    "stages": [
+      "detect",
+      "verify",
+      "link"
+    ],
+    "frame_interval_seconds": 0.5,
+    "verify": {
+      "pre_seconds": 0.8,
+      "post_seconds": 3.0,
+      "interval_seconds": 0.15,
+      "max_side": 768
+    }
+  },
+  "sport": "soccer",
+  "summary": "[0-15s] Several players take turns around a soccer goal. The visible footage includes shots toward goal and separate ball-control touches. [15-32s] A woman takes a shot toward a soccer goal, followed by a man in a white number 7 shirt taking another shot. The frames show the first ball in the goal area, but do not clearly show the second shot's outcome.",
+  "attempts": [
+    {
+      "n": 1,
+      "release_seconds": 4.016,
+      "shooter_id": "Lperson_1",
+      "shooter_label": "Slim person with short dark hair, wearing a black top and black shorts with white socks.",
+      "outcome": "made",
+      "evidence": "The ball is visible on the ground inside the goal mouth by 5.6 s, indicating it crossed the goal line.",
+      "confidence": "medium",
+      "first_ground_contact_seconds": 5.6
+    },
+    {
+      "n": 2,
+      "release_seconds": 6.5,
+      "shooter_id": "Lperson_2",
+      "shooter_label": "Stockier person with short gray hair, wearing a black long-sleeve top and black shorts with white socks.",
+      "outcome": "uncertain",
+      "evidence": "The ball is airborne in the goal area, but the frame does not establish that it crossed the goal line.",
+      "confidence": "low",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 3,
+      "release_seconds": 8.584,
+      "shooter_id": "Lperson_2",
+      "shooter_label": "Stockier person with short gray hair, wearing a black long-sleeve top and black shorts with white socks.",
+      "outcome": "uncertain",
+      "evidence": "The player kicks toward goal and the goalkeeper dives, but the ball's result is not visible.",
+      "confidence": "medium",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 4,
+      "release_seconds": 15.434,
+      "shooter_id": "Lperson_3",
+      "shooter_label": "Person in a dark gray hooded jacket and black pants, with dark hair.",
+      "outcome": "made",
+      "evidence": "The ball is visible inside the left side of the goal at 15.8 s.",
+      "confidence": "medium",
+      "first_ground_contact_seconds": 17.0
+    },
+    {
+      "n": 5,
+      "release_seconds": 22.617,
+      "shooter_id": "Lperson_4",
+      "shooter_label": "Person with short dark hair, wearing a white shirt and black shorts.",
+      "outcome": "made",
+      "evidence": "The ball is visible inside the goal mouth near its upper-right area after the kick.",
+      "confidence": "medium",
+      "first_ground_contact_seconds": null
+    }
+  ],
+  "outcome_counts": {
+    "made": 3,
+    "uncertain": 2
+  },
+  "scoreboard": {
+    "Lperson_1": {
+      "label": "Slim person with short dark hair, wearing a black top and black shorts with white socks.",
+      "attempts": 1,
+      "made": 1,
+      "missed": 0,
+      "uncertain": 0
+    },
+    "Lperson_2": {
+      "label": "Stockier person with short gray hair, wearing a black long-sleeve top and black shorts with white socks.",
+      "attempts": 2,
+      "made": 0,
+      "missed": 0,
+      "uncertain": 2
+    },
+    "Lperson_3": {
+      "label": "Person in a dark gray hooded jacket and black pants, with dark hair.",
+      "attempts": 1,
+      "made": 1,
+      "missed": 0,
+      "uncertain": 0
+    },
+    "Lperson_4": {
+      "label": "Person with short dark hair, wearing a white shirt and black shorts.",
+      "attempts": 1,
+      "made": 1,
+      "missed": 0,
+      "uncertain": 0
+    }
+  },
+  "winner": null,
+  "usage": {
+    "requests": 8,
+    "input_tokens": 85858,
+    "output_tokens": 11477,
+    "estimated_cost_usd": 0.0143243,
+    "latency_seconds": 69.24,
+    "note": "cost = provider-reported tokens x config/pricing.yaml (estimate, not an invoice)"
+  },
+  "warnings": [],
+  "logs": {
+    "predictions": "/home/hoangtrung/hdtrungoi/JD26_AI-Sport/analysis_results/v24044gl0000d61mb07og65ot1q06t60_d285177b/predictions.jsonl",
+    "usage": "/home/hoangtrung/hdtrungoi/JD26_AI-Sport/analysis_results/v24044gl0000d61mb07og65ot1q06t60_d285177b/usage.jsonl"
+  },
+  "caveats": "Model output, not ground truth. Benchmark accuracy of this pipeline (13 videos): attempt F1 ~0.96, made/missed ~89%, shooter identity ~90%; per-person winner detection is unreliable."
+}

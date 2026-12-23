@@ -1,0 +1,42 @@
+{
+  "answer": {
+    "is_scoring_attempt": "yes",
+    "last_frame_in_hand_seconds": 28.333,
+    "first_frame_ball_free_seconds": 28.5,
+    "made_missed": "made",
+    "outcome_seconds": 29.833,
+    "outcome_evidence": "The ball is seen passing through the hoop net at 29.833 s.",
+    "rim_contact_seconds": 29.833,
+    "backboard_contact_seconds": null,
+    "first_ground_contact_seconds": null,
+    "ground_contact_status": "not_in_clip",
+    "confidence": "high",
+    "reasoning": "The player behind the 3-point line shoots the basketball at 28.333 s, releases it by 28.500 s, and the ball goes cleanly through the hoop at 29.833 s."
+  },
+  "usage": {
+    "input_tokens_total": 29308,
+    "cached_input_tokens": null,
+    "cache_write_tokens": null,
+    "output_tokens_total": 233,
+    "reasoning_tokens": null,
+    "modality_input_tokens": {
+      "IMAGE": 28600,
+      "TEXT": 708
+    },
+    "raw": {
+      "candidates_token_count": 233,
+      "prompt_token_count": 29308,
+      "prompt_tokens_details": [
+        {
+          "modality": "IMAGE",
+          "token_count": 28600
+        },
+        {
+          "modality": "TEXT",
+          "token_count": 708
+        }
+      ],
+      "total_token_count": 29541
+    }
+  }
+}

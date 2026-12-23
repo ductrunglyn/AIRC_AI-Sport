@@ -1,0 +1,42 @@
+{
+  "answer": {
+    "is_scoring_attempt": "yes",
+    "last_frame_in_hand_seconds": 48.7,
+    "first_frame_ball_free_seconds": 48.833,
+    "made_missed": "missed",
+    "outcome_seconds": 50.8,
+    "outcome_evidence": "The ball hits the back of the rim and bounces off, clearly not passing through the hoop.",
+    "rim_contact_seconds": 50.2,
+    "backboard_contact_seconds": null,
+    "first_ground_contact_seconds": null,
+    "ground_contact_status": "not_in_clip",
+    "confidence": "high",
+    "reasoning": "The player executes a jump shot from the logo area. The ball is released at 48.7s and travels towards the hoop, where it makes clear rim contact at 50.2s and misses the basket at 50.8s."
+  },
+  "usage": {
+    "input_tokens_total": 29304,
+    "cached_input_tokens": null,
+    "cache_write_tokens": null,
+    "output_tokens_total": 231,
+    "reasoning_tokens": null,
+    "modality_input_tokens": {
+      "TEXT": 704,
+      "IMAGE": 28600
+    },
+    "raw": {
+      "candidates_token_count": 231,
+      "prompt_token_count": 29304,
+      "prompt_tokens_details": [
+        {
+          "modality": "TEXT",
+          "token_count": 704
+        },
+        {
+          "modality": "IMAGE",
+          "token_count": 28600
+        }
+      ],
+      "total_token_count": 29535
+    }
+  }
+}

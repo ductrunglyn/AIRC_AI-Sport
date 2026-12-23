@@ -1,0 +1,130 @@
+{
+  "schema_version": "1.0.0",
+  "status": "ok",
+  "analyzed_at": "2026-11-30T04:42:45+00:00",
+  "video": {
+    "video_id": "2aoboraxgep6xbem1xry24xadkfy9uigjqqkmaza_c21f2595",
+    "source_filename": "2aoboraxgep6xbem1xry24xadkfy9uigjqqkmaza.mp4",
+    "source_sha256": "c21f259529d39691d36d4bbac11a0190cbccc351355173451df5aa67201c0e3c",
+    "duration_seconds": 38.0667,
+    "fps": 30.0,
+    "width": 576,
+    "height": 1024,
+    "total_frames": 1142,
+    "path": "/home/hoangtrung/hdtrungoi/JD26_AI-Sport/videos/Data/2aoboraxgep6xbem1xry24xadkfy9uigjqqkmaza.mp4"
+  },
+  "pipeline": {
+    "provider": "openai",
+    "model": "gpt-6-luna",
+    "prompt": "v1.3+verify-v1+link-v1",
+    "stages": [
+      "detect",
+      "verify",
+      "link"
+    ],
+    "frame_interval_seconds": 0.5,
+    "verify": {
+      "pre_seconds": 0.8,
+      "post_seconds": 3.0,
+      "interval_seconds": 0.15,
+      "max_side": 768
+    }
+  },
+  "sport": "basketball",
+  "summary": "[0-15s] Players perform a basketball shooting challenge in a gym. Two shots are released toward the hoop within the requested time window. [15-30s] Players take turns shooting basketballs toward a hoop in a gym. Two shot releases are visible between 15 and 30 seconds; neither shot’s result or landing is shown clearly. [30-38s] A player in a red jersey takes a shot toward the hoop. The ball is seen going through the net.",
+  "attempts": [
+    {
+      "n": 1,
+      "release_seconds": 7.633,
+      "shooter_id": "Lperson_1",
+      "shooter_label": "Young shooter wearing a red sleeveless jersey and black shorts.",
+      "outcome": "missed",
+      "evidence": "The shot descends to the left of and below the rim without passing through it.",
+      "confidence": "medium",
+      "first_ground_contact_seconds": 9.5
+    },
+    {
+      "n": 2,
+      "release_seconds": 13.133,
+      "shooter_id": "Lperson_2",
+      "shooter_label": "Young shooter with wavy hair, wearing a light sleeveless top over a black shirt and pink shorts.",
+      "outcome": "uncertain",
+      "evidence": "The ball is airborne at 13.5 s and appears above the rim at 14.5 s, but no frame shows it passing through or missing the hoop.",
+      "confidence": "medium",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 3,
+      "release_seconds": 18.916,
+      "shooter_id": "Lperson_3",
+      "shooter_label": "Shooter in a black sleeveless top and dark shorts.",
+      "outcome": "missed",
+      "evidence": "The ball passes to the right of the hoop without going through; no rim or backboard contact is visible.",
+      "confidence": "medium",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 4,
+      "release_seconds": 24.916,
+      "shooter_id": "Lperson_3",
+      "shooter_label": "Shooter in a black sleeveless top, with short dark hair.",
+      "outcome": "missed",
+      "evidence": "The ball travels past the right side of the backboard and hoop rather than through the basket.",
+      "confidence": "medium",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 5,
+      "release_seconds": 30.116,
+      "shooter_id": "Lperson_3",
+      "shooter_label": "Only part of the shooter is visible at the left edge; appears consistent with the black-sleeveless-top shooter.",
+      "outcome": "made",
+      "evidence": "The ball is visibly below the rim after passing through the net at 32.733 s.",
+      "confidence": "medium",
+      "first_ground_contact_seconds": null
+    }
+  ],
+  "outcome_counts": {
+    "missed": 3,
+    "uncertain": 1,
+    "made": 1
+  },
+  "scoreboard": {
+    "Lperson_1": {
+      "label": "Young shooter wearing a red sleeveless jersey and black shorts.",
+      "attempts": 1,
+      "made": 0,
+      "missed": 1,
+      "uncertain": 0
+    },
+    "Lperson_2": {
+      "label": "Young shooter with wavy hair, wearing a light sleeveless top over a black shirt and pink shorts.",
+      "attempts": 1,
+      "made": 0,
+      "missed": 0,
+      "uncertain": 1
+    },
+    "Lperson_3": {
+      "label": "Shooter in a black sleeveless top and dark shorts.",
+      "attempts": 3,
+      "made": 1,
+      "missed": 2,
+      "uncertain": 0
+    }
+  },
+  "winner": null,
+  "usage": {
+    "requests": 9,
+    "input_tokens": 97420,
+    "output_tokens": 9799,
+    "estimated_cost_usd": 0.0146415,
+    "latency_seconds": 43.924,
+    "note": "cost = provider-reported tokens x config/pricing.yaml (estimate, not an invoice)"
+  },
+  "warnings": [],
+  "logs": {
+    "predictions": "/home/hoangtrung/hdtrungoi/JD26_AI-Sport/analysis_results/2aoboraxgep6xbem1xry24xadkfy9uigjqqkmaza_c21f2595/predictions.jsonl",
+    "usage": "/home/hoangtrung/hdtrungoi/JD26_AI-Sport/analysis_results/2aoboraxgep6xbem1xry24xadkfy9uigjqqkmaza_c21f2595/usage.jsonl"
+  },
+  "caveats": "Model output, not ground truth. Benchmark accuracy of this pipeline (13 videos): attempt F1 ~0.96, made/missed ~89%, shooter identity ~90%; per-person winner detection is unreliable."
+}

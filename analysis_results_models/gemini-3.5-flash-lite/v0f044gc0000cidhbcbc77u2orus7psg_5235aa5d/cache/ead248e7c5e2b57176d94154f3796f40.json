@@ -1,0 +1,42 @@
+{
+  "answer": {
+    "is_scoring_attempt": "yes",
+    "last_frame_in_hand_seconds": 24.433,
+    "first_frame_ball_free_seconds": 24.6,
+    "made_missed": "missed",
+    "outcome_seconds": 25.033,
+    "outcome_evidence": "The goalkeeper dives and catches or punches/parries the shot away at t=25.033 s, preventing it from entering the goal.",
+    "rim_contact_seconds": null,
+    "backboard_contact_seconds": null,
+    "first_ground_contact_seconds": null,
+    "ground_contact_status": "not_in_clip",
+    "confidence": "high",
+    "reasoning": "Adonis takes a shot towards the goal at t=24.433 s. The goalkeeper successfully makes a save at t=25.033 s, resulting in a missed scoring attempt."
+  },
+  "usage": {
+    "input_tokens_total": 29311,
+    "cached_input_tokens": null,
+    "cache_write_tokens": null,
+    "output_tokens_total": 233,
+    "reasoning_tokens": null,
+    "modality_input_tokens": {
+      "TEXT": 711,
+      "IMAGE": 28600
+    },
+    "raw": {
+      "candidates_token_count": 233,
+      "prompt_token_count": 29311,
+      "prompt_tokens_details": [
+        {
+          "modality": "TEXT",
+          "token_count": 711
+        },
+        {
+          "modality": "IMAGE",
+          "token_count": 28600
+        }
+      ],
+      "total_token_count": 29544
+    }
+  }
+}

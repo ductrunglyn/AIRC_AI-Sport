@@ -1,0 +1,53 @@
+{
+  "schema_version": "1.0.0",
+  "status": "ok",
+  "analyzed_at": "2026-12-23T10:13:27+00:00",
+  "video": {
+    "video_id": "v26044gc0000d9urcu7og65oufpig7h0_3d1bd5b9",
+    "source_filename": "v26044gc0000d9urcu7og65oufpig7h0.MP4",
+    "source_sha256": "3d1bd5b97e6744fe8cf28e29ae20415ea3aaa5275e0e56f54062b5ebdbcfa13a",
+    "duration_seconds": 21.6667,
+    "fps": 30.0,
+    "width": 576,
+    "height": 1024,
+    "total_frames": 650,
+    "path": "/home/hoangtrung/AI_Sport/JD26_AI-Sport/videos/v26044gc0000d9urcu7og65oufpig7h0.MP4"
+  },
+  "pipeline": {
+    "provider": "gemini",
+    "model": "gemini-3.5-flash-lite",
+    "prompt": "v1.3+verify-v1+link-v1",
+    "stages": [
+      "detect",
+      "verify",
+      "link"
+    ],
+    "frame_interval_seconds": 0.5,
+    "verify": {
+      "pre_seconds": 0.8,
+      "post_seconds": 3.0,
+      "interval_seconds": 0.15,
+      "max_side": 768
+    }
+  },
+  "sport": "soccer",
+  "summary": "[0-15s] Three players are juggling a soccer ball on a field, performing various touches including head, heel, knee, foot, and shoulder. [15-22s] People are playing soccer skills challenge on a field, celebrating successfully completed touches.",
+  "attempts": [],
+  "outcome_counts": {},
+  "scoreboard": {},
+  "winner": null,
+  "usage": {
+    "requests": 2,
+    "input_tokens": null,
+    "output_tokens": null,
+    "estimated_cost_usd": 0.0165414,
+    "latency_seconds": 22.212,
+    "note": "cost = provider-reported tokens x config/pricing.yaml (estimate, not an invoice)"
+  },
+  "warnings": [],
+  "logs": {
+    "predictions": "analysis_results_models/gemini-3.5-flash-lite/v26044gc0000d9urcu7og65oufpig7h0_3d1bd5b9/predictions.jsonl",
+    "usage": "analysis_results_models/gemini-3.5-flash-lite/v26044gc0000d9urcu7og65oufpig7h0_3d1bd5b9/usage.jsonl"
+  },
+  "caveats": "Model output, not ground truth. Benchmark accuracy of this pipeline (13 videos): attempt F1 ~0.96, made/missed ~89%, shooter identity ~90%; per-person winner detection is unreliable."
+}

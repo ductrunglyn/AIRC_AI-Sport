@@ -1,0 +1,42 @@
+{
+  "answer": {
+    "is_scoring_attempt": "yes",
+    "last_frame_in_hand_seconds": 15.215,
+    "first_frame_ball_free_seconds": 15.349,
+    "made_missed": "made",
+    "outcome_seconds": 16.25,
+    "outcome_evidence": "The ball is seen falling into the hoop.",
+    "rim_contact_seconds": 16.25,
+    "backboard_contact_seconds": null,
+    "first_ground_contact_seconds": 16.717,
+    "ground_contact_status": "observed",
+    "confidence": "high",
+    "reasoning": "The person in the white shirt releases the basketball at t=15.215s. The ball travels towards the hoop, makes contact with the rim at t=16.250s, and then drops through it. The ball is clearly observed on the floor after the shot."
+  },
+  "usage": {
+    "input_tokens_total": 29307,
+    "cached_input_tokens": null,
+    "cache_write_tokens": null,
+    "output_tokens_total": 234,
+    "reasoning_tokens": null,
+    "modality_input_tokens": {
+      "IMAGE": 28600,
+      "TEXT": 707
+    },
+    "raw": {
+      "candidates_token_count": 234,
+      "prompt_token_count": 29307,
+      "prompt_tokens_details": [
+        {
+          "modality": "IMAGE",
+          "token_count": 28600
+        },
+        {
+          "modality": "TEXT",
+          "token_count": 707
+        }
+      ],
+      "total_token_count": 29541
+    }
+  }
+}

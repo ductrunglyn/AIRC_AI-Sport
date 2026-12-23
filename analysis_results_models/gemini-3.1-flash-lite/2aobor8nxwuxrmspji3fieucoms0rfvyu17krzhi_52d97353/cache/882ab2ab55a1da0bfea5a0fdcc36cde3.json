@@ -1,0 +1,387 @@
+{
+  "prediction_record": {
+    "status": "ok",
+    "prediction": {
+      "video_summary": "[0-15s] A person performs multiple basketball shooting drills, taking several shots toward the basket from different distances. [15-25s] A person performs multiple jump shots in a gymnasium setting.",
+      "sport": "basketball",
+      "attempt_count": 12,
+      "shots": [
+        {
+          "event_id": "seg0_00_shot_1",
+          "shooter_id": "P1",
+          "shooter_label": "P1",
+          "attempt_start_seconds": 1.0,
+          "release_seconds": 1.75,
+          "release_basis": "nearest_frame_estimate",
+          "last_frame_in_hand_seconds": 1.5,
+          "first_frame_ball_free_seconds": 2.0,
+          "rim_contact_seconds": 2.5,
+          "backboard_contact_seconds": null,
+          "made_missed": "made",
+          "outcome_evidence": "The ball passes through the hoop, confirming the shot was made.",
+          "first_ground_contact_seconds": null,
+          "ground_contact_status": "not_in_clip",
+          "shooting_zone": "free_throw",
+          "evidence_timestamps_seconds": [
+            1.5,
+            2.0,
+            2.5
+          ],
+          "confidence": "high",
+          "reasoning": "The player takes a free throw shot which is made.",
+          "release_seconds_model": 1.5,
+          "release_to_ground_seconds": null,
+          "segment_index": 0
+        },
+        {
+          "event_id": "seg0_01_shot_2",
+          "shooter_id": "P1",
+          "shooter_label": "P1",
+          "attempt_start_seconds": 3.0,
+          "release_seconds": 3.75,
+          "release_basis": "nearest_frame_estimate",
+          "last_frame_in_hand_seconds": 3.5,
+          "first_frame_ball_free_seconds": 4.0,
+          "rim_contact_seconds": 4.5,
+          "backboard_contact_seconds": null,
+          "made_missed": "made",
+          "outcome_evidence": "The ball passes through the hoop, confirming the shot was made.",
+          "first_ground_contact_seconds": null,
+          "ground_contact_status": "not_in_clip",
+          "shooting_zone": "free_throw",
+          "evidence_timestamps_seconds": [
+            3.5,
+            4.0,
+            4.5,
+            5.0
+          ],
+          "confidence": "high",
+          "reasoning": "The player takes another free throw shot which is made.",
+          "release_seconds_model": 3.5,
+          "release_to_ground_seconds": null,
+          "segment_index": 0
+        },
+        {
+          "event_id": "seg0_02_shot_3",
+          "shooter_id": "P1",
+          "shooter_label": "P1",
+          "attempt_start_seconds": 6.0,
+          "release_seconds": 6.75,
+          "release_basis": "nearest_frame_estimate",
+          "last_frame_in_hand_seconds": 6.5,
+          "first_frame_ball_free_seconds": 7.0,
+          "rim_contact_seconds": 8.0,
+          "backboard_contact_seconds": null,
+          "made_missed": "made",
+          "outcome_evidence": "The ball passes through the hoop, confirming the shot was made.",
+          "first_ground_contact_seconds": null,
+          "ground_contact_status": "not_in_clip",
+          "shooting_zone": "three_point",
+          "evidence_timestamps_seconds": [
+            6.5,
+            7.0,
+            7.5,
+            8.0
+          ],
+          "confidence": "high",
+          "reasoning": "The player takes a three-point shot which is made.",
+          "release_seconds_model": 6.5,
+          "release_to_ground_seconds": null,
+          "segment_index": 0
+        },
+        {
+          "event_id": "seg0_03_shot_4",
+          "shooter_id": "P1",
+          "shooter_label": "P1",
+          "attempt_start_seconds": 10.0,
+          "release_seconds": 10.75,
+          "release_basis": "nearest_frame_estimate",
+          "last_frame_in_hand_seconds": 10.5,
+          "first_frame_ball_free_seconds": 11.0,
+          "rim_contact_seconds": 12.0,
+          "backboard_contact_seconds": null,
+          "made_missed": "made",
+          "outcome_evidence": "The ball passes through the hoop, confirming the shot was made.",
+          "first_ground_contact_seconds": null,
+          "ground_contact_status": "not_in_clip",
+          "shooting_zone": "three_point",
+          "evidence_timestamps_seconds": [
+            10.5,
+            11.0,
+            11.5,
+            12.0
+          ],
+          "confidence": "high",
+          "reasoning": "The player takes another three-point shot which is made.",
+          "release_seconds_model": 10.5,
+          "release_to_ground_seconds": null,
+          "segment_index": 0
+        },
+        {
+          "event_id": "seg0_04_shot_5",
+          "shooter_id": "P1",
+          "shooter_label": "P1",
+          "attempt_start_seconds": 13.0,
+          "release_seconds": 13.75,
+          "release_basis": "nearest_frame_estimate",
+          "last_frame_in_hand_seconds": 13.5,
+          "first_frame_ball_free_seconds": 14.0,
+          "rim_contact_seconds": null,
+          "backboard_contact_seconds": null,
+          "made_missed": "made",
+          "outcome_evidence": "The ball passes through the hoop, confirming the shot was made.",
+          "first_ground_contact_seconds": null,
+          "ground_contact_status": "not_in_clip",
+          "shooting_zone": "logo_range",
+          "evidence_timestamps_seconds": [
+            13.5,
+            14.0,
+            15.0
+          ],
+          "confidence": "high",
+          "reasoning": "The player takes a long-range logo shot which is made.",
+          "release_seconds_model": 13.5,
+          "release_to_ground_seconds": null,
+          "segment_index": 0
+        },
+        {
+          "event_id": "seg1_01_2",
+          "shooter_id": "P1",
+          "shooter_label": "P1",
+          "attempt_start_seconds": 15.0,
+          "release_seconds": 16.25,
+          "release_basis": "seen_in_frame",
+          "last_frame_in_hand_seconds": 16.0,
+          "first_frame_ball_free_seconds": 16.5,
+          "rim_contact_seconds": null,
+          "backboard_contact_seconds": null,
+          "made_missed": "uncertain",
+          "outcome_evidence": "The shot is in flight when the video cuts.",
+          "first_ground_contact_seconds": null,
+          "ground_contact_status": "not_in_clip",
+          "shooting_zone": "other",
+          "evidence_timestamps_seconds": [
+            15.0,
+            16.0,
+            16.5
+          ],
+          "confidence": "high",
+          "reasoning": "The player executes a jump shot.",
+          "release_seconds_model": 16.0,
+          "release_to_ground_seconds": null,
+          "segment_index": 1
+        },
+        {
+          "event_id": "seg1_02_3",
+          "shooter_id": "P1",
+          "shooter_label": "P1",
+          "attempt_start_seconds": 17.0,
+          "release_seconds": 17.25,
+          "release_basis": "nearest_frame_estimate",
+          "last_frame_in_hand_seconds": 17.0,
+          "first_frame_ball_free_seconds": 17.5,
+          "rim_contact_seconds": null,
+          "backboard_contact_seconds": null,
+          "made_missed": "uncertain",
+          "outcome_evidence": "The shot is in flight when the video cuts.",
+          "first_ground_contact_seconds": null,
+          "ground_contact_status": "not_in_clip",
+          "shooting_zone": "other",
+          "evidence_timestamps_seconds": [
+            17.0,
+            17.5
+          ],
+          "confidence": "medium",
+          "reasoning": "The player releases the ball in a shooting motion.",
+          "release_seconds_model": 17.0,
+          "release_to_ground_seconds": null,
+          "segment_index": 1
+        },
+        {
+          "event_id": "seg1_03_4",
+          "shooter_id": "P1",
+          "shooter_label": "P1",
+          "attempt_start_seconds": 18.0,
+          "release_seconds": 18.25,
+          "release_basis": "nearest_frame_estimate",
+          "last_frame_in_hand_seconds": 18.0,
+          "first_frame_ball_free_seconds": 18.5,
+          "rim_contact_seconds": null,
+          "backboard_contact_seconds": null,
+          "made_missed": "uncertain",
+          "outcome_evidence": "The shot is in flight when the video cuts.",
+          "first_ground_contact_seconds": null,
+          "ground_contact_status": "not_in_clip",
+          "shooting_zone": "other",
+          "evidence_timestamps_seconds": [
+            18.0,
+            18.5
+          ],
+          "confidence": "medium",
+          "reasoning": "The player is shown releasing the ball.",
+          "release_seconds_model": 18.0,
+          "release_to_ground_seconds": null,
+          "segment_index": 1
+        },
+        {
+          "event_id": "seg1_04_5",
+          "shooter_id": "P1",
+          "shooter_label": "P1",
+          "attempt_start_seconds": 19.0,
+          "release_seconds": 19.25,
+          "release_basis": "nearest_frame_estimate",
+          "last_frame_in_hand_seconds": 19.0,
+          "first_frame_ball_free_seconds": 19.5,
+          "rim_contact_seconds": null,
+          "backboard_contact_seconds": null,
+          "made_missed": "uncertain",
+          "outcome_evidence": "The shot is in flight when the video cuts.",
+          "first_ground_contact_seconds": null,
+          "ground_contact_status": "not_in_clip",
+          "shooting_zone": "other",
+          "evidence_timestamps_seconds": [
+            19.0,
+            19.5
+          ],
+          "confidence": "medium",
+          "reasoning": "The player is shown releasing the ball.",
+          "release_seconds_model": 19.0,
+          "release_to_ground_seconds": null,
+          "segment_index": 1
+        },
+        {
+          "event_id": "seg1_05_6",
+          "shooter_id": "P1",
+          "shooter_label": "P1",
+          "attempt_start_seconds": 20.0,
+          "release_seconds": 20.25,
+          "release_basis": "nearest_frame_estimate",
+          "last_frame_in_hand_seconds": 20.0,
+          "first_frame_ball_free_seconds": 20.5,
+          "rim_contact_seconds": null,
+          "backboard_contact_seconds": null,
+          "made_missed": "uncertain",
+          "outcome_evidence": "The shot is in flight when the video cuts.",
+          "first_ground_contact_seconds": null,
+          "ground_contact_status": "not_in_clip",
+          "shooting_zone": "other",
+          "evidence_timestamps_seconds": [
+            20.0,
+            20.5
+          ],
+          "confidence": "medium",
+          "reasoning": "The player is shown releasing the ball.",
+          "release_seconds_model": 20.0,
+          "release_to_ground_seconds": null,
+          "segment_index": 1
+        }
+      ]
+    },
+    "schema_errors": [],
+    "raw_text": null,
+    "request_id": null,
+    "request_ids": [
+      "BZkra4iPHdmWosUPzPad8QE",
+      "Epkra77nG6bk1e8P-OCr4As"
+    ],
+    "merge": {
+      "dropped_outside_core": 2,
+      "dropped_duplicates": 0
+    },
+    "model_version": "gemini-3.1-flash-lite",
+    "finish_reason": "STOP"
+  },
+  "usage_record": {
+    "status": "ok",
+    "model_version": "gemini-3.1-flash-lite",
+    "requests": 2,
+    "requests_completed": 2,
+    "request_ids": [
+      "BZkra4iPHdmWosUPzPad8QE",
+      "Epkra77nG6bk1e8P-OCr4As"
+    ],
+    "request_id": null,
+    "latency_seconds": 18.614,
+    "attempts": 2,
+    "retry_count": 0,
+    "attempt_errors": [],
+    "possible_duplicate_charge": false,
+    "usage": {
+      "input_tokens_total": 55324,
+      "cached_input_tokens": null,
+      "cache_write_tokens": null,
+      "output_tokens_total": 3346,
+      "reasoning_tokens": null,
+      "modality_input_tokens": {
+        "TEXT": 2524,
+        "IMAGE": 52800
+      },
+      "raw": {
+        "per_request": [
+          {
+            "candidates_token_count": 1728,
+            "prompt_token_count": 36539,
+            "prompt_tokens_details": [
+              {
+                "modality": "TEXT",
+                "token_count": 1339
+              },
+              {
+                "modality": "IMAGE",
+                "token_count": 35200
+              }
+            ],
+            "total_token_count": 38267
+          },
+          {
+            "candidates_token_count": 1618,
+            "prompt_token_count": 18785,
+            "prompt_tokens_details": [
+              {
+                "modality": "TEXT",
+                "token_count": 1185
+              },
+              {
+                "modality": "IMAGE",
+                "token_count": 17600
+              }
+            ],
+            "total_token_count": 20403
+          }
+        ]
+      }
+    },
+    "usage_source": "provider_reported",
+    "cost": {
+      "status": "estimated_from_provider_usage",
+      "input_cost_usd": 0.013831,
+      "output_cost_usd": 0.005019,
+      "total_cost_usd": 0.01885,
+      "pricing_entry_id": "gemini-3.1-flash-lite@2026-10",
+      "notes": [
+        "sum of 2 per-request estimates; not an invoice"
+      ]
+    },
+    "segments": [
+      {
+        "index": 0,
+        "core_start": 0.0,
+        "core_end": 15.0,
+        "context_start": 0.0,
+        "context_end": 17.0,
+        "n_frames": 32,
+        "request_id": "BZkra4iPHdmWosUPzPad8QE"
+      },
+      {
+        "index": 1,
+        "core_start": 15.0,
+        "core_end": 24.6,
+        "context_start": 13.0,
+        "context_end": 24.6,
+        "n_frames": 16,
+        "request_id": "Epkra77nG6bk1e8P-OCr4As"
+      }
+    ],
+    "missing_usage_fields": []
+  }
+}

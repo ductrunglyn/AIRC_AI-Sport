@@ -1,0 +1,42 @@
+{
+  "answer": {
+    "is_scoring_attempt": "yes",
+    "last_frame_in_hand_seconds": 3.133,
+    "first_frame_ball_free_seconds": 3.3,
+    "made_missed": "made",
+    "outcome_seconds": 4.5,
+    "outcome_evidence": "The ball passes through the net in the frame at 4.500s.",
+    "rim_contact_seconds": 4.333,
+    "backboard_contact_seconds": null,
+    "first_ground_contact_seconds": null,
+    "ground_contact_status": "not_in_clip",
+    "confidence": "high",
+    "reasoning": "The player is engaged in a shooting challenge. The ball is clearly released at 3.3s and passes through the hoop at 4.5s after making contact with the rim."
+  },
+  "usage": {
+    "input_tokens_total": 29274,
+    "cached_input_tokens": null,
+    "cache_write_tokens": null,
+    "output_tokens_total": 186,
+    "reasoning_tokens": null,
+    "modality_input_tokens": {
+      "IMAGE": 28600,
+      "TEXT": 674
+    },
+    "raw": {
+      "candidates_token_count": 186,
+      "prompt_token_count": 29274,
+      "prompt_tokens_details": [
+        {
+          "modality": "IMAGE",
+          "token_count": 28600
+        },
+        {
+          "modality": "TEXT",
+          "token_count": 674
+        }
+      ],
+      "total_token_count": 29460
+    }
+  }
+}

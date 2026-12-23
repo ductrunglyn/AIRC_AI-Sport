@@ -1,0 +1,136 @@
+{
+  "schema_version": "1.0.0",
+  "status": "ok",
+  "analyzed_at": "2026-11-06T08:36:35+00:00",
+  "video": {
+    "video_id": "v09044g40000c5m6nbrc77ud9rlcedv0_f86b0829",
+    "source_filename": "v09044g40000c5m6nbrc77ud9rlcedv0.MP4",
+    "source_sha256": "f86b0829c5444d72721011b3ad1b11964f672897f49baebba36b8d29f1bdf3e2",
+    "duration_seconds": 37.4333,
+    "fps": 30.0,
+    "width": 576,
+    "height": 1024,
+    "total_frames": 1123,
+    "path": "/home/hoangtrung/hdtrungoi/JD26_AI-Sport/videos/v09044g40000c5m6nbrc77ud9rlcedv0.MP4"
+  },
+  "pipeline": {
+    "provider": "openai",
+    "model": "gpt-6-luna",
+    "prompt": "v1.3+verify-v1+link-v1",
+    "stages": [
+      "detect",
+      "verify",
+      "link"
+    ],
+    "frame_interval_seconds": 0.5,
+    "verify": {
+      "pre_seconds": 0.8,
+      "post_seconds": 3.0,
+      "interval_seconds": 0.15,
+      "max_side": 768
+    }
+  },
+  "sport": "basketball",
+  "summary": "[0-15s] People take turns attempting shots at a portable basketball hoop in a pedestrian plaza. A woman’s shot and a close-range attempt by a man in a dark jacket visibly miss; a later shot by a man in a striped shirt has an unclear outcome. [15-30s] People take turns throwing a basketball toward a portable hoop in a plaza. One close attempt visibly rebounds off the top of the backboard, and a later shot passes through the hoop. [30-37s] A group celebrates around a small basketball hoop; a ball is visible among the crowd. No basketball shot release is visible at or after 30.00 seconds.",
+  "attempts": [
+    {
+      "n": 1,
+      "release_seconds": 4.133,
+      "shooter_id": "Lperson_1",
+      "shooter_label": "Person with long dark hair in a ponytail, wearing a black short-sleeve top and dark pants.",
+      "outcome": "missed",
+      "evidence": "The ball is visibly descending to the right of and below the hoop, outside the basket.",
+      "confidence": "medium",
+      "first_ground_contact_seconds": 6.0
+    },
+    {
+      "n": 2,
+      "release_seconds": 10.616,
+      "shooter_id": "Lperson_2",
+      "shooter_label": "Tall, slim person with dark curly hair, wearing a black hoodie, black track pants with white stripes, and white sneakers",
+      "outcome": "missed",
+      "evidence": "The ball is clearly traveling well to the right of the hoop.",
+      "confidence": "medium",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 3,
+      "release_seconds": 13.934,
+      "shooter_id": "Lperson_3",
+      "shooter_label": "Person with short gray hair, wearing a dark striped shirt and white pants, carrying a red-and-blue bag.",
+      "outcome": "missed",
+      "evidence": "The shot travels past the right side of the rim and is seen below the hoop, where a player collects it; it is not seen passing through the hoop.",
+      "confidence": "low",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 4,
+      "release_seconds": 19.767,
+      "shooter_id": "Lperson_1",
+      "shooter_label": "Person in a dark top and black pants, with long dark hair tied back.",
+      "outcome": "missed",
+      "evidence": "The ball strikes the top of the backboard and caroms off to the side rather than passing through the hoop.",
+      "confidence": "medium",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 5,
+      "release_seconds": 27.617,
+      "shooter_id": "Lperson_4",
+      "shooter_label": "Person with light brown hair, wearing a pale blue shirt and olive shorts.",
+      "outcome": "made",
+      "evidence": "The ball is visible passing down through the hoop and net.",
+      "confidence": "high",
+      "first_ground_contact_seconds": null
+    }
+  ],
+  "outcome_counts": {
+    "missed": 4,
+    "made": 1
+  },
+  "scoreboard": {
+    "Lperson_1": {
+      "label": "Person with long dark hair in a ponytail, wearing a black short-sleeve top and dark pants.",
+      "attempts": 2,
+      "made": 0,
+      "missed": 2,
+      "uncertain": 0
+    },
+    "Lperson_2": {
+      "label": "Tall, slim person with dark curly hair, wearing a black hoodie, black track pants with white stripes, and white sneakers",
+      "attempts": 1,
+      "made": 0,
+      "missed": 1,
+      "uncertain": 0
+    },
+    "Lperson_3": {
+      "label": "Person with short gray hair, wearing a dark striped shirt and white pants, carrying a red-and-blue bag.",
+      "attempts": 1,
+      "made": 0,
+      "missed": 1,
+      "uncertain": 0
+    },
+    "Lperson_4": {
+      "label": "Person with light brown hair, wearing a pale blue shirt and olive shorts.",
+      "attempts": 1,
+      "made": 1,
+      "missed": 0,
+      "uncertain": 0
+    }
+  },
+  "winner": null,
+  "usage": {
+    "requests": 10,
+    "input_tokens": 109920,
+    "output_tokens": 13791,
+    "estimated_cost_usd": 0.0178875,
+    "latency_seconds": 89.733,
+    "note": "cost = provider-reported tokens x config/pricing.yaml (estimate, not an invoice)"
+  },
+  "warnings": [],
+  "logs": {
+    "predictions": "/home/hoangtrung/hdtrungoi/JD26_AI-Sport/analysis_results/v09044g40000c5m6nbrc77ud9rlcedv0_f86b0829/predictions.jsonl",
+    "usage": "/home/hoangtrung/hdtrungoi/JD26_AI-Sport/analysis_results/v09044g40000c5m6nbrc77ud9rlcedv0_f86b0829/usage.jsonl"
+  },
+  "caveats": "Model output, not ground truth. Benchmark accuracy of this pipeline (13 videos): attempt F1 ~0.96, made/missed ~89%, shooter identity ~90%; per-person winner detection is unreliable."
+}

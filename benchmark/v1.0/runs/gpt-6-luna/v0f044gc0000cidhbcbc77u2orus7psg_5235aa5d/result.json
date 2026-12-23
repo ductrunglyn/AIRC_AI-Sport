@@ -1,0 +1,177 @@
+{
+  "schema_version": "1.0.0",
+  "status": "ok",
+  "analyzed_at": "2026-11-06T08:36:35+00:00",
+  "video": {
+    "video_id": "v0f044gc0000cidhbcbc77u2orus7psg_5235aa5d",
+    "source_filename": "v0f044gc0000cidhbcbc77u2orus7psg.MP4",
+    "source_sha256": "5235aa5d30e6eae201636601ccb48956c828613b3799dd49851654984ea274bd",
+    "duration_seconds": 83.2333,
+    "fps": 30.0,
+    "width": 576,
+    "height": 1024,
+    "total_frames": 2497,
+    "path": "/home/hoangtrung/hdtrungoi/JD26_AI-Sport/videos/v0f044gc0000cidhbcbc77u2orus7psg.MP4"
+  },
+  "pipeline": {
+    "provider": "openai",
+    "model": "gpt-6-luna",
+    "prompt": "v1.3+verify-v1+link-v1",
+    "stages": [
+      "detect",
+      "verify",
+      "link"
+    ],
+    "frame_interval_seconds": 0.5,
+    "verify": {
+      "pre_seconds": 0.8,
+      "post_seconds": 3.0,
+      "interval_seconds": 0.15,
+      "max_side": 768
+    }
+  },
+  "sport": "soccer",
+  "summary": "[0-15s] A one-on-one soccer challenge is shown, with players taking turns shooting toward a goal defended by the other player. Several ball flights are visible, but some releases and outcomes are not directly shown. [15-30s] A soccer shooting drill is visible, with players taking turns shooting toward a goal defended by a goalkeeper. Several balls and player actions are visible in the sampled frames. [30-45s] On an outdoor soccer pitch, a red-shirted player takes a shot toward goal, followed later by a white-shirted player. The red player's shot goes wide left; the white player's shot appears to enter the goal. [45-60s] A soccer penalty-style challenge is visible, with a red-shirted player and a white-shirted player each taking a shot toward the goal. Both shots appear to miss; the other ball touches shown are control or setup rather than scoring attempts. [60-75s] On an outdoor soccer pitch, a red-clad player controls the ball and shoots toward the goal. A goalkeeper is in front of the goal; a white-clad player later handles the ball near the foreground. [75-83s] A player in white juggles the ball, then takes a shot toward the goal defended by a player in red. The ball is visible inside the goal area after the kick.",
+  "attempts": [
+    {
+      "n": 1,
+      "release_seconds": 0.0,
+      "shooter_id": "Lperson_1",
+      "shooter_label": "Person in a red soccer kit with braided hair, white socks, and a tattoo on the lower leg.",
+      "outcome": "missed",
+      "evidence": "The ball travels above the goal area and then drops and bounces in the foreground rather than crossing into the goal.",
+      "confidence": "medium",
+      "first_ground_contact_seconds": 2.7
+    },
+    {
+      "n": 2,
+      "release_seconds": 10.784,
+      "shooter_id": "Lperson_2",
+      "shooter_label": "Person with short dark hair wearing a white shirt, black pants, and white socks.",
+      "outcome": "missed",
+      "evidence": "The ball is visibly above and to the left of the goal at 12.067 s, having gone over the goal rather than into it.",
+      "confidence": "medium",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 3,
+      "release_seconds": 18.117,
+      "shooter_id": "Lperson_1",
+      "shooter_label": "Person in a red soccer kit with braided hair, white socks, and a tattoo on the lower leg.",
+      "outcome": "missed",
+      "evidence": "The shot travels toward the left side of the goal, then appears to reverse direction near the left post, consistent with a rebound rather than crossing into the goal.",
+      "confidence": "medium",
+      "first_ground_contact_seconds": 19.833
+    },
+    {
+      "n": 4,
+      "release_seconds": 24.316,
+      "shooter_id": "Lperson_2",
+      "shooter_label": "Person with short dark hair wearing a white shirt, black pants, and white socks.",
+      "outcome": "missed",
+      "evidence": "The goalkeeper dives and the ball is visible on the turf in front of goal at 26.5 seconds, rather than crossing into the goal.",
+      "confidence": "medium",
+      "first_ground_contact_seconds": 25.9
+    },
+    {
+      "n": 5,
+      "release_seconds": 33.517,
+      "shooter_id": "Lperson_1",
+      "shooter_label": "Person in a red soccer kit with braided hair, white socks, and a tattoo on the lower leg.",
+      "outcome": "missed",
+      "evidence": "The ball is visibly left of the goal’s left upright as it passes the goal mouth, confirming a wide miss.",
+      "confidence": "medium",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 6,
+      "release_seconds": 41.517,
+      "shooter_id": "Lperson_2",
+      "shooter_label": "Person with short dark hair wearing a white shirt, black pants, and white socks.",
+      "outcome": "made",
+      "evidence": "The orange ball is visible inside the goal mouth near the ground at 42.5 s, after traveling toward goal.",
+      "confidence": "medium",
+      "first_ground_contact_seconds": 42.8
+    },
+    {
+      "n": 7,
+      "release_seconds": 50.2,
+      "shooter_id": "Lperson_1",
+      "shooter_label": "Person in a red soccer kit with braided hair, white socks, and a tattoo on the lower leg.",
+      "outcome": "made",
+      "evidence": "The shot travels into the left side of the goal; the ball is then visible inside the goal near the ground while the goalkeeper is down.",
+      "confidence": "medium",
+      "first_ground_contact_seconds": 51.233
+    },
+    {
+      "n": 8,
+      "release_seconds": 58.067,
+      "shooter_id": "Lperson_2",
+      "shooter_label": "Person with short dark hair wearing a white shirt, black pants, and white socks.",
+      "outcome": "missed",
+      "evidence": "The ball is visibly outside the left side of the goal, wide of the left post.",
+      "confidence": "medium",
+      "first_ground_contact_seconds": 59.633
+    },
+    {
+      "n": 9,
+      "release_seconds": 67.517,
+      "shooter_id": "Lperson_1",
+      "shooter_label": "Person in a red soccer kit with braided hair, white socks, and a tattoo on the lower leg.",
+      "outcome": "made",
+      "evidence": "The ball is visible inside the left side of the goal, below the crossbar and beyond the goal line.",
+      "confidence": "medium",
+      "first_ground_contact_seconds": 69.5
+    },
+    {
+      "n": 10,
+      "release_seconds": 77.067,
+      "shooter_id": "Lperson_2",
+      "shooter_label": "Person with short dark hair wearing a white shirt, black pants, and white socks.",
+      "outcome": "missed",
+      "evidence": "The ball is visibly above the goal’s crossbar by 77.667 s, continuing high and left of the goal in later frames.",
+      "confidence": "medium",
+      "first_ground_contact_seconds": 78.0
+    }
+  ],
+  "outcome_counts": {
+    "missed": 7,
+    "made": 3
+  },
+  "scoreboard": {
+    "Lperson_1": {
+      "label": "Person in a red soccer kit with braided hair, white socks, and a tattoo on the lower leg.",
+      "attempts": 5,
+      "made": 2,
+      "missed": 3,
+      "uncertain": 0
+    },
+    "Lperson_2": {
+      "label": "Person with short dark hair wearing a white shirt, black pants, and white socks.",
+      "attempts": 5,
+      "made": 1,
+      "missed": 4,
+      "uncertain": 0
+    }
+  },
+  "winner": {
+    "people": [
+      "Lperson_1"
+    ],
+    "made": 2
+  },
+  "usage": {
+    "requests": 19,
+    "input_tokens": 219278,
+    "output_tokens": 33276,
+    "estimated_cost_usd": 0.0385658,
+    "latency_seconds": 189.109,
+    "note": "cost = provider-reported tokens x config/pricing.yaml (estimate, not an invoice)"
+  },
+  "warnings": [],
+  "logs": {
+    "predictions": "/home/hoangtrung/hdtrungoi/JD26_AI-Sport/analysis_results/v0f044gc0000cidhbcbc77u2orus7psg_5235aa5d/predictions.jsonl",
+    "usage": "/home/hoangtrung/hdtrungoi/JD26_AI-Sport/analysis_results/v0f044gc0000cidhbcbc77u2orus7psg_5235aa5d/usage.jsonl"
+  },
+  "caveats": "Model output, not ground truth. Benchmark accuracy of this pipeline (13 videos): attempt F1 ~0.96, made/missed ~89%, shooter identity ~90%; per-person winner detection is unreliable."
+}

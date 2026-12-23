@@ -1,0 +1,47 @@
+{
+  "answer": {
+    "assignments": [
+      {
+        "attempt": 1,
+        "person_id": "p1",
+        "description": "Young person with dark hair wearing a black t-shirt, sitting on a white chair and shooting a basketball."
+      },
+      {
+        "attempt": 2,
+        "person_id": "p1",
+        "description": "Young person with dark hair wearing a black t-shirt and light-colored shorts, jumping to shoot a basketball."
+      },
+      {
+        "attempt": 3,
+        "person_id": "p1",
+        "description": "Young person with dark hair wearing a black t-shirt and shorts, sitting on a bench with arms raised after shooting."
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens_total": 3470,
+    "cached_input_tokens": null,
+    "cache_write_tokens": null,
+    "output_tokens_total": 174,
+    "reasoning_tokens": null,
+    "modality_input_tokens": {
+      "TEXT": 170,
+      "IMAGE": 3300
+    },
+    "raw": {
+      "candidates_token_count": 174,
+      "prompt_token_count": 3470,
+      "prompt_tokens_details": [
+        {
+          "modality": "TEXT",
+          "token_count": 170
+        },
+        {
+          "modality": "IMAGE",
+          "token_count": 3300
+        }
+      ],
+      "total_token_count": 3644
+    }
+  }
+}

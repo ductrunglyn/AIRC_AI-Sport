@@ -1,0 +1,42 @@
+{
+  "answer": {
+    "is_scoring_attempt": "yes",
+    "last_frame_in_hand_seconds": 15.367,
+    "first_frame_ball_free_seconds": 15.5,
+    "made_missed": "missed",
+    "outcome_seconds": 17.3,
+    "outcome_evidence": "The ball is seen trajectory towards the hoop and fails to pass through, clearly missing and bouncing away from the rim.",
+    "rim_contact_seconds": 17.133,
+    "backboard_contact_seconds": null,
+    "first_ground_contact_seconds": 17.6,
+    "ground_contact_status": "observed",
+    "confidence": "high",
+    "reasoning": "The player in the black jersey performs a shooting motion, releasing the ball at 15.5s. The ball travels towards the hoop, makes contact with the rim at 17.133s and misses the shot, subsequently hitting the ground at 17.6s."
+  },
+  "usage": {
+    "input_tokens_total": 29305,
+    "cached_input_tokens": null,
+    "cache_write_tokens": null,
+    "output_tokens_total": 244,
+    "reasoning_tokens": null,
+    "modality_input_tokens": {
+      "TEXT": 705,
+      "IMAGE": 28600
+    },
+    "raw": {
+      "candidates_token_count": 244,
+      "prompt_token_count": 29305,
+      "prompt_tokens_details": [
+        {
+          "modality": "TEXT",
+          "token_count": 705
+        },
+        {
+          "modality": "IMAGE",
+          "token_count": 28600
+        }
+      ],
+      "total_token_count": 29549
+    }
+  }
+}

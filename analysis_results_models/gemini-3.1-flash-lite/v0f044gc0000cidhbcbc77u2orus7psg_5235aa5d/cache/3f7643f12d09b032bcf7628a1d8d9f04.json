@@ -1,0 +1,87 @@
+{
+  "answer": {
+    "assignments": [
+      {
+        "attempt": 1,
+        "person_id": "person_1",
+        "description": "Person wearing a red shirt and red shorts with a cross tattoo on their right calf."
+      },
+      {
+        "attempt": 2,
+        "person_id": "person_2",
+        "description": "Person wearing a white shirt and black trousers."
+      },
+      {
+        "attempt": 3,
+        "person_id": "person_1",
+        "description": "Person wearing a red shirt and red shorts with a cross tattoo on their right calf."
+      },
+      {
+        "attempt": 4,
+        "person_id": "person_1",
+        "description": "Person wearing a red shirt and red shorts with a cross tattoo on their right calf."
+      },
+      {
+        "attempt": 5,
+        "person_id": "person_2",
+        "description": "Person wearing a white shirt and black trousers."
+      },
+      {
+        "attempt": 6,
+        "person_id": "person_2",
+        "description": "Person wearing a white shirt and black trousers."
+      },
+      {
+        "attempt": 7,
+        "person_id": "person_1",
+        "description": "Person wearing a red shirt and red shorts with a cross tattoo on their right calf."
+      },
+      {
+        "attempt": 8,
+        "person_id": "person_2",
+        "description": "Person wearing a white shirt and black trousers."
+      },
+      {
+        "attempt": 9,
+        "person_id": "person_2",
+        "description": "Person wearing a white shirt and black trousers."
+      },
+      {
+        "attempt": 10,
+        "person_id": "person_1",
+        "description": "Person wearing a red shirt and red shorts with a cross tattoo on their right calf."
+      },
+      {
+        "attempt": 11,
+        "person_id": "person_2",
+        "description": "Person wearing a white shirt and black trousers."
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens_total": 12488,
+    "cached_input_tokens": null,
+    "cache_write_tokens": null,
+    "output_tokens_total": 505,
+    "reasoning_tokens": null,
+    "modality_input_tokens": {
+      "IMAGE": 12100,
+      "TEXT": 388
+    },
+    "raw": {
+      "candidates_token_count": 505,
+      "prompt_token_count": 12488,
+      "prompt_tokens_details": [
+        {
+          "modality": "IMAGE",
+          "token_count": 12100
+        },
+        {
+          "modality": "TEXT",
+          "token_count": 388
+        }
+      ],
+      "total_token_count": 12993
+    }
+  }
+}

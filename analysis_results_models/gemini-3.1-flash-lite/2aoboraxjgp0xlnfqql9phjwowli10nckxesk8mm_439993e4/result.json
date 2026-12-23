@@ -1,0 +1,74 @@
+{
+  "schema_version": "1.0.0",
+  "status": "ok",
+  "analyzed_at": "2026-12-23T10:57:19+00:00",
+  "video": {
+    "video_id": "2aoboraxjgp0xlnfqql9phjwowli10nckxesk8mm_439993e4",
+    "source_filename": "2aoboraxjgp0xlnfqql9phjwowli10nckxesk8mm.mp4",
+    "source_sha256": "439993e45865a3f5719d6303e07c9f59ee62a34109e9280243ff8d56d45553d7",
+    "duration_seconds": 7.6076,
+    "fps": 29.97,
+    "width": 576,
+    "height": 1024,
+    "total_frames": 228,
+    "path": "/home/hoangtrung/AI_Sport/JD26_AI-Sport/videos/Data/2aoboraxjgp0xlnfqql9phjwowli10nckxesk8mm.mp4"
+  },
+  "pipeline": {
+    "provider": "gemini",
+    "model": "gemini-3.1-flash-lite",
+    "prompt": "v1.3+verify-v1+link-v1",
+    "stages": [
+      "detect",
+      "verify",
+      "link"
+    ],
+    "frame_interval_seconds": 0.5,
+    "verify": {
+      "pre_seconds": 0.8,
+      "post_seconds": 3.0,
+      "interval_seconds": 0.15,
+      "max_side": 768
+    }
+  },
+  "sport": "basketball",
+  "summary": "[0-8s] Two basketball players are performing shooting drills. They are taking turns shooting at the hoop from the court.",
+  "attempts": [
+    {
+      "n": 1,
+      "release_seconds": 2.787,
+      "shooter_id": "P1",
+      "shooter_label": "left player",
+      "outcome": "missed",
+      "evidence": "the ball clearly misses the rim and passes to the right side of the hoop",
+      "confidence": "high",
+      "first_ground_contact_seconds": null
+    }
+  ],
+  "outcome_counts": {
+    "missed": 1
+  },
+  "scoreboard": {
+    "P1": {
+      "label": "left player",
+      "attempts": 1,
+      "made": 0,
+      "missed": 1,
+      "uncertain": 0
+    }
+  },
+  "winner": null,
+  "usage": {
+    "requests": 2,
+    "input_tokens": 48038,
+    "output_tokens": 513,
+    "estimated_cost_usd": 0.012779,
+    "latency_seconds": 5.571,
+    "note": "cost = provider-reported tokens x config/pricing.yaml (estimate, not an invoice)"
+  },
+  "warnings": [],
+  "logs": {
+    "predictions": "analysis_results_models/gemini-3.1-flash-lite/2aoboraxjgp0xlnfqql9phjwowli10nckxesk8mm_439993e4/predictions.jsonl",
+    "usage": "analysis_results_models/gemini-3.1-flash-lite/2aoboraxjgp0xlnfqql9phjwowli10nckxesk8mm_439993e4/usage.jsonl"
+  },
+  "caveats": "Model output, not ground truth. Benchmark accuracy of this pipeline (13 videos): attempt F1 ~0.96, made/missed ~89%, shooter identity ~90%; per-person winner detection is unreliable."
+}

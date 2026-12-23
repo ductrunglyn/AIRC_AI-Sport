@@ -1,0 +1,84 @@
+{
+  "schema_version": "1.0.0",
+  "status": "ok",
+  "analyzed_at": "2026-12-23T11:03:46+00:00",
+  "video": {
+    "video_id": "first_try_guys_basketball_challenge_-_720p_11353589",
+    "source_filename": "first_try_guys_basketball_challenge_-_720p.mp4",
+    "source_sha256": "11353589adb09a046d7ca4aaedaecbb6fdd011a19cf0734bfbeb2d9408279908",
+    "duration_seconds": 36.5667,
+    "fps": 30.0,
+    "width": 720,
+    "height": 1280,
+    "total_frames": 1097,
+    "path": "/home/hoangtrung/AI_Sport/JD26_AI-Sport/videos/Data/first_try_guys_basketball_challenge_-_720p.mp4"
+  },
+  "pipeline": {
+    "provider": "gemini",
+    "model": "gemini-3.5-flash-lite",
+    "prompt": "v1.3+verify-v1+link-v1",
+    "stages": [
+      "detect",
+      "verify",
+      "link"
+    ],
+    "frame_interval_seconds": 0.5,
+    "verify": {
+      "pre_seconds": 0.8,
+      "post_seconds": 3.0,
+      "interval_seconds": 0.15,
+      "max_side": 768
+    }
+  },
+  "sport": "basketball",
+  "summary": "[0-15s] A girl shoots a basketball at an outdoor hoop on a court. [15-30s] A basketball shooting drill featuring a player taking multiple shots from different ranges on an outdoor court. [30-37s] The video shows a girl talking to the camera on an outdoor basketball court while a person in the background bounces a basketball between t=28.00 and t=36.57 s. No shot attempts are taken during this clip.",
+  "attempts": [
+    {
+      "n": 1,
+      "release_seconds": 15.034,
+      "shooter_id": "Lperson_0",
+      "shooter_label": "person with dark hair, black short sleeve crop top, and white sweatpants jumping to shoot a basketball",
+      "outcome": "made",
+      "evidence": "The ball passes completely through the hoop and net.",
+      "confidence": "high",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 2,
+      "release_seconds": 27.466,
+      "shooter_id": "Lperson_0",
+      "shooter_label": "person with dark hair, black short sleeve crop top, and white sweatpants jumping to shoot a basketball",
+      "outcome": "made",
+      "evidence": "The ball passes directly through the hoop at t=28.733 s.",
+      "confidence": "high",
+      "first_ground_contact_seconds": 29.333
+    }
+  ],
+  "outcome_counts": {
+    "made": 2
+  },
+  "scoreboard": {
+    "Lperson_0": {
+      "label": "person with dark hair, black short sleeve crop top, and white sweatpants jumping to shoot a basketball",
+      "attempts": 2,
+      "made": 2,
+      "missed": 0,
+      "uncertain": 0
+    }
+  },
+  "winner": null,
+  "usage": {
+    "requests": 6,
+    "input_tokens": 159509,
+    "output_tokens": 1737,
+    "estimated_cost_usd": 0.0521952,
+    "latency_seconds": 52.546,
+    "note": "cost = provider-reported tokens x config/pricing.yaml (estimate, not an invoice)"
+  },
+  "warnings": [],
+  "logs": {
+    "predictions": "analysis_results_models/gemini-3.5-flash-lite/first_try_guys_basketball_challenge_-_720p_11353589/predictions.jsonl",
+    "usage": "analysis_results_models/gemini-3.5-flash-lite/first_try_guys_basketball_challenge_-_720p_11353589/usage.jsonl"
+  },
+  "caveats": "Model output, not ground truth. Benchmark accuracy of this pipeline (13 videos): attempt F1 ~0.96, made/missed ~89%, shooter identity ~90%; per-person winner detection is unreliable."
+}

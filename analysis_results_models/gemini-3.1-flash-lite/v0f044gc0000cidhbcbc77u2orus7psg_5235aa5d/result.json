@@ -1,0 +1,188 @@
+{
+  "schema_version": "1.0.0",
+  "status": "ok",
+  "analyzed_at": "2026-12-23T10:56:45+00:00",
+  "video": {
+    "video_id": "v0f044gc0000cidhbcbc77u2orus7psg_5235aa5d",
+    "source_filename": "v0f044gc0000cidhbcbc77u2orus7psg.MP4",
+    "source_sha256": "5235aa5d30e6eae201636601ccb48956c828613b3799dd49851654984ea274bd",
+    "duration_seconds": 83.2333,
+    "fps": 30.0,
+    "width": 576,
+    "height": 1024,
+    "total_frames": 2497,
+    "path": "/home/hoangtrung/AI_Sport/JD26_AI-Sport/videos/v0f044gc0000cidhbcbc77u2orus7psg.MP4"
+  },
+  "pipeline": {
+    "provider": "gemini",
+    "model": "gemini-3.1-flash-lite",
+    "prompt": "v1.3+verify-v1+link-v1",
+    "stages": [
+      "detect",
+      "verify",
+      "link"
+    ],
+    "frame_interval_seconds": 0.5,
+    "verify": {
+      "pre_seconds": 0.8,
+      "post_seconds": 3.0,
+      "interval_seconds": 0.15,
+      "max_side": 768
+    }
+  },
+  "sport": "soccer",
+  "summary": "[0-15s] The video displays a soccer drill where two players, Keko and Adonis, are shooting at a goal guarded by a goalkeeper. [15-30s] A video of a soccer training session with a player (Keko) shooting at the goal and a goalkeeper attempting to save the shots. [30-45s] A video of a soccer penalty challenge where the players Keko and Adonis take turns shooting at a goal. [45-60s] The video shows a soccer challenge between two players named Keko and Adonis, performing multiple attempts at shooting on goal. [60-75s] Two soccer players are taking turns shooting penalties against a goalkeeper in a challenge format. [75-83s] A person is practicing soccer skills, including juggling and taking shots on a goalkeeper.",
+  "attempts": [
+    {
+      "n": 1,
+      "release_seconds": 3.716,
+      "shooter_id": "Lperson_1",
+      "shooter_label": "Person wearing a red shirt and red shorts with a cross tattoo on their right calf.",
+      "outcome": "made",
+      "evidence": "The ball is seen crossing the goal line and entering the goal net.",
+      "confidence": "high",
+      "first_ground_contact_seconds": 5.467
+    },
+    {
+      "n": 2,
+      "release_seconds": 10.733,
+      "shooter_id": "Lperson_2",
+      "shooter_label": "Person wearing a white shirt and black trousers.",
+      "outcome": "made",
+      "evidence": "The ball is seen crossing the goal line into the back of the net, behind the goalkeeper who has already collapsed.",
+      "confidence": "high",
+      "first_ground_contact_seconds": 12.0
+    },
+    {
+      "n": 3,
+      "release_seconds": 18.117,
+      "shooter_id": "Lperson_1",
+      "shooter_label": "Person wearing a red shirt and red shorts with a cross tattoo on their right calf.",
+      "outcome": "made",
+      "evidence": "The ball is seen crossing the goal line and being caught by the goalkeeper at 19.833 seconds.",
+      "confidence": "high",
+      "first_ground_contact_seconds": 16.0
+    },
+    {
+      "n": 4,
+      "release_seconds": 22.0,
+      "shooter_id": "Lperson_1",
+      "shooter_label": "Person wearing a red shirt and red shorts with a cross tattoo on their right calf.",
+      "outcome": "missed",
+      "evidence": "The goalkeeper dives and catches/saves the ball before it can enter the goal.",
+      "confidence": "high",
+      "first_ground_contact_seconds": 23.0
+    },
+    {
+      "n": 5,
+      "release_seconds": 24.416,
+      "shooter_id": "Lperson_2",
+      "shooter_label": "Person wearing a white shirt and black trousers.",
+      "outcome": "made",
+      "evidence": "The ball is clearly seen entering the goal after being struck by the player, before the keeper dives to save it.",
+      "confidence": "high",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 6,
+      "release_seconds": 41.567,
+      "shooter_id": "Lperson_2",
+      "shooter_label": "Person wearing a white shirt and black trousers.",
+      "outcome": "missed",
+      "evidence": "The ball is seen rolling on the ground well wide of the goal and clearly away from the net.",
+      "confidence": "high",
+      "first_ground_contact_seconds": 42.233
+    },
+    {
+      "n": 7,
+      "release_seconds": 50.166,
+      "shooter_id": "Lperson_1",
+      "shooter_label": "Person wearing a red shirt and red shorts with a cross tattoo on their right calf.",
+      "outcome": "made",
+      "evidence": "The ball is seen crossing the goal line and then being retrieved by the shooter.",
+      "confidence": "high",
+      "first_ground_contact_seconds": 51.3
+    },
+    {
+      "n": 8,
+      "release_seconds": 58.166,
+      "shooter_id": "Lperson_2",
+      "shooter_label": "Person wearing a white shirt and black trousers.",
+      "outcome": "missed",
+      "evidence": "The ball is shown missing the goal target on the left side of the screen as the player reacts.",
+      "confidence": "high",
+      "first_ground_contact_seconds": 58.833
+    },
+    {
+      "n": 9,
+      "release_seconds": 59.267,
+      "shooter_id": "Lperson_2",
+      "shooter_label": "Person wearing a white shirt and black trousers.",
+      "outcome": "made",
+      "evidence": "The ball is seen crossing the goal line into the net.",
+      "confidence": "high",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 10,
+      "release_seconds": 67.534,
+      "shooter_id": "Lperson_1",
+      "shooter_label": "Person wearing a red shirt and red shorts with a cross tattoo on their right calf.",
+      "outcome": "made",
+      "evidence": "The ball is seen crossing the goal line and hitting the back of the net.",
+      "confidence": "medium",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 11,
+      "release_seconds": 76.784,
+      "shooter_id": "Lperson_2",
+      "shooter_label": "Person wearing a white shirt and black trousers.",
+      "outcome": "made",
+      "evidence": "The ball is seen crossing the goal line into the goal at t=77.767s.",
+      "confidence": "high",
+      "first_ground_contact_seconds": null
+    }
+  ],
+  "outcome_counts": {
+    "made": 8,
+    "missed": 3
+  },
+  "scoreboard": {
+    "Lperson_1": {
+      "label": "Person wearing a red shirt and red shorts with a cross tattoo on their right calf.",
+      "attempts": 5,
+      "made": 4,
+      "missed": 1,
+      "uncertain": 0
+    },
+    "Lperson_2": {
+      "label": "Person wearing a white shirt and black trousers.",
+      "attempts": 6,
+      "made": 4,
+      "missed": 2,
+      "uncertain": 0
+    }
+  },
+  "winner": {
+    "people": [
+      "Lperson_1",
+      "Lperson_2"
+    ],
+    "made": 4
+  },
+  "usage": {
+    "requests": 19,
+    "input_tokens": 570153,
+    "output_tokens": 8150,
+    "estimated_cost_usd": 0.15476325,
+    "latency_seconds": 47.573,
+    "note": "cost = provider-reported tokens x config/pricing.yaml (estimate, not an invoice)"
+  },
+  "warnings": [],
+  "logs": {
+    "predictions": "analysis_results_models/gemini-3.1-flash-lite/v0f044gc0000cidhbcbc77u2orus7psg_5235aa5d/predictions.jsonl",
+    "usage": "analysis_results_models/gemini-3.1-flash-lite/v0f044gc0000cidhbcbc77u2orus7psg_5235aa5d/usage.jsonl"
+  },
+  "caveats": "Model output, not ground truth. Benchmark accuracy of this pipeline (13 videos): attempt F1 ~0.96, made/missed ~89%, shooter identity ~90%; per-person winner detection is unreliable."
+}

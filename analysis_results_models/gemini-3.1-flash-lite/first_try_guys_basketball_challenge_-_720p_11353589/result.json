@@ -1,0 +1,155 @@
+{
+  "schema_version": "1.0.0",
+  "status": "ok",
+  "analyzed_at": "2026-12-23T11:25:39+00:00",
+  "video": {
+    "video_id": "first_try_guys_basketball_challenge_-_720p_11353589",
+    "source_filename": "first_try_guys_basketball_challenge_-_720p.mp4",
+    "source_sha256": "11353589adb09a046d7ca4aaedaecbb6fdd011a19cf0734bfbeb2d9408279908",
+    "duration_seconds": 36.5667,
+    "fps": 30.0,
+    "width": 720,
+    "height": 1280,
+    "total_frames": 1097,
+    "path": "/home/hoangtrung/AI_Sport/JD26_AI-Sport/videos/Data/first_try_guys_basketball_challenge_-_720p.mp4"
+  },
+  "pipeline": {
+    "provider": "gemini",
+    "model": "gemini-3.1-flash-lite",
+    "prompt": "v1.3+verify-v1+link-v1",
+    "stages": [
+      "detect",
+      "verify",
+      "link"
+    ],
+    "frame_interval_seconds": 0.5,
+    "verify": {
+      "pre_seconds": 0.8,
+      "post_seconds": 3.0,
+      "interval_seconds": 0.15,
+      "max_side": 768
+    }
+  },
+  "sport": "basketball",
+  "summary": "[0-15s] A person in a black top and white pants practices shooting basketballs on an outdoor court. Several shots are shown in rapid succession. [15-30s] Two people are practicing shooting basketballs on an outdoor court. The video shows multiple sequential shot attempts. [30-37s] A video of a person attempting a basketball shot in an outdoor court. The footage captures the end of the shot attempt.",
+  "attempts": [
+    {
+      "n": 1,
+      "release_seconds": 7.284,
+      "shooter_id": "Lperson_1",
+      "shooter_label": "Young woman with long dark hair, wearing a black crop top and white sweatpants.",
+      "outcome": "missed",
+      "evidence": "The ball is seen bouncing off the rim and then travelling downwards towards the ground after the attempt.",
+      "confidence": "high",
+      "first_ground_contact_seconds": 9.9
+    },
+    {
+      "n": 2,
+      "release_seconds": 9.284,
+      "shooter_id": "Lperson_1",
+      "shooter_label": "Young woman with long dark hair, wearing a black crop top and white sweatpants.",
+      "outcome": "made",
+      "evidence": "The ball is seen going through the hoop and passing out of the net.",
+      "confidence": "high",
+      "first_ground_contact_seconds": 10.7
+    },
+    {
+      "n": 3,
+      "release_seconds": 11.284,
+      "shooter_id": "Lperson_1",
+      "shooter_label": "Young woman with long dark hair, wearing a black crop top and white sweatpants.",
+      "outcome": "missed",
+      "evidence": "The ball hits the front of the rim and bounces away from the basket.",
+      "confidence": "high",
+      "first_ground_contact_seconds": 12.7
+    },
+    {
+      "n": 4,
+      "release_seconds": 13.25,
+      "shooter_id": "Lperson_1",
+      "shooter_label": "Young woman with long dark hair, wearing a black crop top and white sweatpants.",
+      "outcome": "made",
+      "evidence": "The ball is seen descending into and passing through the net.",
+      "confidence": "high",
+      "first_ground_contact_seconds": 14.7
+    },
+    {
+      "n": 5,
+      "release_seconds": 15.133,
+      "shooter_id": "Lperson_1",
+      "shooter_label": "Young woman with long dark hair, wearing a black crop top and white sweatpants.",
+      "outcome": "missed",
+      "evidence": "The ball hits the back of the rim and bounces outward, clearly failing to enter the hoop.",
+      "confidence": "high",
+      "first_ground_contact_seconds": 17.3
+    },
+    {
+      "n": 6,
+      "release_seconds": 20.466,
+      "shooter_id": "Lperson_1",
+      "shooter_label": "Young woman with long dark hair, wearing a black crop top and white sweatpants.",
+      "outcome": "missed",
+      "evidence": "The ball is clearly seen bouncing off the side of the rim and away from the net without going in.",
+      "confidence": "high",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 7,
+      "release_seconds": 23.617,
+      "shooter_id": "Lperson_1",
+      "shooter_label": "Young woman with long dark hair, wearing a black crop top and white sweatpants.",
+      "outcome": "missed",
+      "evidence": "The ball is seen missing the hoop entirely and falling to the side of the court, never entering the rim.",
+      "confidence": "high",
+      "first_ground_contact_seconds": 24.6
+    },
+    {
+      "n": 8,
+      "release_seconds": 27.416,
+      "shooter_id": "Lperson_1",
+      "shooter_label": "Young woman with long dark hair, wearing a black crop top and white sweatpants.",
+      "outcome": "made",
+      "evidence": "The ball is seen going through the hoop and the shooter celebrates immediately after.",
+      "confidence": "high",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 9,
+      "release_seconds": 28.117,
+      "shooter_id": "Lperson_1",
+      "shooter_label": "Young woman with long dark hair, wearing a black crop top and white sweatpants.",
+      "outcome": "missed",
+      "evidence": "The ball misses the hoop and bounces on the ground.",
+      "confidence": "medium",
+      "first_ground_contact_seconds": 31.033
+    }
+  ],
+  "outcome_counts": {
+    "missed": 6,
+    "made": 3
+  },
+  "scoreboard": {
+    "Lperson_1": {
+      "label": "Young woman with long dark hair, wearing a black crop top and white sweatpants.",
+      "attempts": 9,
+      "made": 3,
+      "missed": 6,
+      "uncertain": 0
+    }
+  },
+  "winner": null,
+  "usage": {
+    "requests": 13,
+    "input_tokens": 372482,
+    "output_tokens": 5300,
+    "estimated_cost_usd": 0.1010705,
+    "latency_seconds": 57.188,
+    "note": "cost = provider-reported tokens x config/pricing.yaml (estimate, not an invoice)"
+  },
+  "warnings": [],
+  "logs": {
+    "predictions": "analysis_results_models/gemini-3.1-flash-lite/first_try_guys_basketball_challenge_-_720p_11353589/predictions.jsonl",
+    "usage": "analysis_results_models/gemini-3.1-flash-lite/first_try_guys_basketball_challenge_-_720p_11353589/usage.jsonl"
+  },
+  "caveats": "Model output, not ground truth. Benchmark accuracy of this pipeline (13 videos): attempt F1 ~0.96, made/missed ~89%, shooter identity ~90%; per-person winner detection is unreliable."
+}

@@ -1,0 +1,20 @@
+{
+  "schema_version": "1.1.0",
+  "video_id": "v0f044gc0000cs6inh7og65j0vm10l40",
+  "source_filename": "v0f044gc0000cs6inh7og65j0vm10l40.MP4",
+  "source_sha256": "634534398ac53f149119e1f9a546c4fd10ef246620ad1b85ee1eda8847b0966e",
+  "duration_seconds": 68.0667,
+  "fps": 30.0,
+  "width": 576,
+  "height": 1024,
+  "total_frames": 2042,
+  "sport": "soccer",
+  "environment": "outdoor",
+  "context": "skill_challenge",
+  "annotation_status": "verified",
+  "annotator": "hoanganh",
+  "verified_by": "hoanganh",
+  "verified_at": "2026-10-20T03:31:33+00:00",
+  "notes": "Thử thách tâng bóng, không có cú dứt điểm",
+  "shots": []
+}

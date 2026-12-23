@@ -1,0 +1,94 @@
+{
+  "schema_version": "1.0.0",
+  "status": "ok",
+  "analyzed_at": "2026-12-23T10:49:30+00:00",
+  "video": {
+    "video_id": "v09044g40000cq65denog65jhcgk22sg_1466b4d1",
+    "source_filename": "v09044g40000cq65denog65jhcgk22sg.MP4",
+    "source_sha256": "1466b4d1872cfdf794b6bbc54bb2c77833b579f332b7b837f9468a212a793436",
+    "duration_seconds": 32.2,
+    "fps": 30.0,
+    "width": 576,
+    "height": 1024,
+    "total_frames": 966,
+    "path": "/home/hoangtrung/AI_Sport/JD26_AI-Sport/videos/v09044g40000cq65denog65jhcgk22sg.MP4"
+  },
+  "pipeline": {
+    "provider": "gemini",
+    "model": "gemini-3.1-flash-lite",
+    "prompt": "v1.3+verify-v1+link-v1",
+    "stages": [
+      "detect",
+      "verify",
+      "link"
+    ],
+    "frame_interval_seconds": 0.5,
+    "verify": {
+      "pre_seconds": 0.8,
+      "post_seconds": 3.0,
+      "interval_seconds": 0.15,
+      "max_side": 768
+    }
+  },
+  "sport": "basketball",
+  "summary": "[0-15s] A child is participating in a basketball skills challenge, involving dribbling around cones and then taking a shot at a basket. [15-32s] A child participant in a basketball skills challenge shoots several times at a hoop in an indoor gym.",
+  "attempts": [
+    {
+      "n": 1,
+      "release_seconds": 14.616,
+      "shooter_id": "Lp1",
+      "shooter_label": "Young person with dark hair wearing a black t-shirt, sitting on a white chair and shooting a basketball.",
+      "outcome": "made",
+      "evidence": "The ball is seen going through the hoop and exiting at the bottom.",
+      "confidence": "high",
+      "first_ground_contact_seconds": 16.5
+    },
+    {
+      "n": 2,
+      "release_seconds": 25.566,
+      "shooter_id": "Lp1",
+      "shooter_label": "Young person with dark hair wearing a black t-shirt and light-colored shorts, jumping to shoot a basketball.",
+      "outcome": "made",
+      "evidence": "the ball is seen falling through the net",
+      "confidence": "high",
+      "first_ground_contact_seconds": 27.433
+    },
+    {
+      "n": 3,
+      "release_seconds": 27.767,
+      "shooter_id": "Lp1",
+      "shooter_label": "Young person with dark hair wearing a black t-shirt and shorts, sitting on a bench with arms raised after shooting.",
+      "outcome": "made",
+      "evidence": "The ball is seen passing through the net as the player celebrates, following the trajectory towards the hoop.",
+      "confidence": "medium",
+      "first_ground_contact_seconds": null
+    }
+  ],
+  "outcome_counts": {
+    "made": 3
+  },
+  "scoreboard": {
+    "Lp1": {
+      "label": "Young person with dark hair wearing a black t-shirt, sitting on a white chair and shooting a basketball.",
+      "attempts": 3,
+      "made": 3,
+      "missed": 0,
+      "uncertain": 0
+    }
+  },
+  "winner": null,
+  "usage": {
+    "requests": 7,
+    "input_tokens": 198228,
+    "output_tokens": 2592,
+    "estimated_cost_usd": 0.053445,
+    "latency_seconds": 57.023,
+    "note": "cost = provider-reported tokens x config/pricing.yaml (estimate, not an invoice)"
+  },
+  "warnings": [],
+  "logs": {
+    "predictions": "analysis_results_models/gemini-3.1-flash-lite/v09044g40000cq65denog65jhcgk22sg_1466b4d1/predictions.jsonl",
+    "usage": "analysis_results_models/gemini-3.1-flash-lite/v09044g40000cq65denog65jhcgk22sg_1466b4d1/usage.jsonl"
+  },
+  "caveats": "Model output, not ground truth. Benchmark accuracy of this pipeline (13 videos): attempt F1 ~0.96, made/missed ~89%, shooter identity ~90%; per-person winner detection is unreliable."
+}

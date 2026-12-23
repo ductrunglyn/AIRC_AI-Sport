@@ -1,0 +1,136 @@
+{
+  "schema_version": "1.0.0",
+  "status": "ok",
+  "analyzed_at": "2026-12-23T10:57:30+00:00",
+  "video": {
+    "video_id": "2aoboraxtu7mcehlabti8rhnjirhcrkt0qskedx2_31e948b2",
+    "source_filename": "2aoboraxtu7mcehlabti8rhnjirhcrkt0qskedx2.mp4",
+    "source_sha256": "31e948b2fce30033a9414feeaaae9a31178082e8f86c1203d39d953e47c40178",
+    "duration_seconds": 22.9,
+    "fps": 30.0,
+    "width": 480,
+    "height": 854,
+    "total_frames": 687,
+    "path": "/home/hoangtrung/AI_Sport/JD26_AI-Sport/videos/Data/2aoboraxtu7mcehlabti8rhnjirhcrkt0qskedx2.mp4"
+  },
+  "pipeline": {
+    "provider": "gemini",
+    "model": "gemini-3.1-flash-lite",
+    "prompt": "v1.3+verify-v1+link-v1",
+    "stages": [
+      "detect",
+      "verify",
+      "link"
+    ],
+    "frame_interval_seconds": 0.5,
+    "verify": {
+      "pre_seconds": 0.8,
+      "post_seconds": 3.0,
+      "interval_seconds": 0.15,
+      "max_side": 768
+    }
+  },
+  "sport": "basketball",
+  "summary": "[0-15s] The video shows a montage of a basketball player performing various shooting drills in different gymnasiums and on an outdoor court. [15-23s] A person is on a basketball court practicing shooting, throwing a basketball toward the hoop.",
+  "attempts": [
+    {
+      "n": 1,
+      "release_seconds": 0.516,
+      "shooter_id": "Lperson_A",
+      "shooter_label": "Person wearing a grey hoodie and blue shorts, shooting basketball in a large indoor arena",
+      "outcome": "missed",
+      "evidence": "the ball is seen falling without entering the hoop or making any contact with the rim or backboard in the later frames",
+      "confidence": "high",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 2,
+      "release_seconds": 2.75,
+      "shooter_id": "Lperson_A",
+      "shooter_label": "Person wearing a grey hoodie and blue shorts, shooting basketball in a large indoor arena",
+      "outcome": "made",
+      "evidence": "The ball is seen falling through the hoop in the final frames of the clip.",
+      "confidence": "high",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 3,
+      "release_seconds": 5.334,
+      "shooter_id": "Lperson_A",
+      "shooter_label": "Person wearing a grey hoodie and blue shorts, shooting basketball on an outdoor court",
+      "outcome": "made",
+      "evidence": "The ball is clearly shown passing through the hoop.",
+      "confidence": "high",
+      "first_ground_contact_seconds": 8.1
+    },
+    {
+      "n": 4,
+      "release_seconds": 6.75,
+      "shooter_id": "Lperson_A",
+      "shooter_label": "Person wearing a grey hoodie and blue shorts, shooting basketball on an outdoor court",
+      "outcome": "uncertain",
+      "evidence": "The ball is mid-air as the clip ends.",
+      "confidence": "high",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 5,
+      "release_seconds": 7.75,
+      "shooter_id": "Lperson_A",
+      "shooter_label": "Person wearing a grey hoodie and blue shorts, shooting basketball on an outdoor court",
+      "outcome": "missed",
+      "evidence": "The ball misses the rim and backboard completely, falling to the ground in the background.",
+      "confidence": "high",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 6,
+      "release_seconds": 9.983,
+      "shooter_id": "Lperson_A",
+      "shooter_label": "Person wearing a grey hoodie and blue shorts, shooting basketball in a large indoor arena",
+      "outcome": "made",
+      "evidence": "The ball passes through the hoop, as seen in the frames starting from 12.167s to 12.300s.",
+      "confidence": "high",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 7,
+      "release_seconds": 18.367,
+      "shooter_id": "Lperson_A",
+      "shooter_label": "Person wearing a dark top and blue shorts, shooting basketball in a large indoor arena",
+      "outcome": "made",
+      "evidence": "The ball is seen descending into the hoop.",
+      "confidence": "high",
+      "first_ground_contact_seconds": null
+    }
+  ],
+  "outcome_counts": {
+    "missed": 2,
+    "made": 4,
+    "uncertain": 1
+  },
+  "scoreboard": {
+    "Lperson_A": {
+      "label": "Person wearing a grey hoodie and blue shorts, shooting basketball in a large indoor arena",
+      "attempts": 7,
+      "made": 4,
+      "missed": 2,
+      "uncertain": 1
+    }
+  },
+  "winner": null,
+  "usage": {
+    "requests": 10,
+    "input_tokens": 233835,
+    "output_tokens": 3787,
+    "estimated_cost_usd": 0.06413925,
+    "latency_seconds": 10.631,
+    "note": "cost = provider-reported tokens x config/pricing.yaml (estimate, not an invoice)"
+  },
+  "warnings": [],
+  "logs": {
+    "predictions": "analysis_results_models/gemini-3.1-flash-lite/2aoboraxtu7mcehlabti8rhnjirhcrkt0qskedx2_31e948b2/predictions.jsonl",
+    "usage": "analysis_results_models/gemini-3.1-flash-lite/2aoboraxtu7mcehlabti8rhnjirhcrkt0qskedx2_31e948b2/usage.jsonl"
+  },
+  "caveats": "Model output, not ground truth. Benchmark accuracy of this pipeline (13 videos): attempt F1 ~0.96, made/missed ~89%, shooter identity ~90%; per-person winner detection is unreliable."
+}

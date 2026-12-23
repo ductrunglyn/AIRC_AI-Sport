@@ -34,6 +34,18 @@ baseline. The prompt was tuned on the original videos; the client videos were no
 partly hand-picked samples, so the figures are indicative only. Results of the AgonUp service (modules, per-player
 scores, rules, real-time latency) are in [docs/agonup/DICH_VU_AI.md](docs/agonup/DICH_VU_AI.md) (Vietnamese).
 
+**Benchmark v1.0 (23/12/2026)**, 33 videos with every configuration, 28 of them labelled and scored
+([benchmark/v1.0](benchmark/v1.0/README.md)):
+
+| Configuration | F1 | Made/missed | Cost per video |
+|---|---|---|---|
+| gpt-6-luna, 3 stages | 0.935 | 89 % | $0.015 |
+| gpt-6-luna, real-time path as deployed for AgonUp | 0.968 | 92 % | $0.017 |
+| gemini-3.5-flash-lite, 3 stages | 0.844 | 65 % | $0.074 |
+| gemini-3.1-flash-lite, 3 stages | 0.771 | 62 % | $0.081 |
+
+gpt-5-mini, compared in November on 9 videos, has been withdrawn by OpenAI.
+
 ## Data
 
 | Set | Videos | Labels |
@@ -76,12 +88,15 @@ counter, with the weights at `weights/yolo11m.pt`. Exact versions of the origina
 ### Shot pipeline and benchmark
 
 ```bash
-python -m pytest                                    # 116 tests, offline, no API cost
+python -m pytest                                    # offline, no API cost
 python scripts/validate_annotations.py              # 33 files: 28 verified, 5 draft
 
 python scripts/eval_analyze.py --dry-run            # plan and cost estimate, no API call
 python scripts/eval_analyze.py --yes --videos <video_id>   # try one video first
 python scripts/eval_analyze.py --yes                # all verified videos (cached videos cost nothing)
+
+python scripts/build_benchmark.py --version 1.0 --check     # videos and labels are still those of v1.0
+python scripts/build_benchmark.py --version 1.1 --realtime benchmark/v1.0/runs/realtime_aws_2026-12-23.json   # after new labels
 
 python scripts/analyze_video.py path/to/video.mp4 --dry-run
 python scripts/analyze_video.py path/to/video.mp4 --yes
@@ -139,12 +154,13 @@ python scripts/agonup_demo.py              # http://localhost:8791/
 
 An English page in the AgonUp backoffice style (dark, gold accent). Pick or upload a video, choose the challenge
 type and rules, and press Analyze. The page shows a processing screen while the service works ahead of playback
-(video cut into chunks of 8 s then 15 s, 6 analysed in parallel), then plays the video with a live scoreboard
+(video cut at keyframes into chunks of up to 9.5 s then 12.5 s, 8 analysed in parallel), then plays the video with a live scoreboard
 (points go up at each made shot or touch), an event track, rule verdicts and the four modules. A video already
 analysed is replayed from the cache at no cost.
 
-Measured start delay for shooting videos: median 41 s, at most 95 s (24 videos). Each API request takes about 25 s,
-so the 10 s target is not met yet. Juggling runs on the local GPU and starts after about 4 s.
+Measured start delay for shooting videos on the client's test server: median 22 s, at most 29 s (33 videos, 23/12/2026; before:
+48 s and 108 s on 20 of them). The two answers of the model for the first segment take about that long, so the 10 s target is
+not met. Juggling runs on the local GPU and starts after about 4 s.
 
 To share the demo outside the machine, run it in public mode behind a tunnel:
 
@@ -188,7 +204,8 @@ JD26_AI-Sport/
 │   └── juggling/      juggling counter and its labelling server
 ├── scripts/           command-line entry points, agonup_demo.html (demo page), juggle_label.html
 ├── tests/             unit tests (external APIs mocked; MySQL tests opt-in)
-├── config/            pricing.yaml, split.yaml
+├── benchmark/         versioned benchmark: frozen dataset and labels, results, comparison table
+├── config/            pricing.yaml, split.yaml (October), split_v2.yaml (by source; the benchmark's)
 ├── docs/agonup/       AI service report and the skill score / rules proposal (Vietnamese)
 ├── ground_truth/schemas/
 ├── pyproject.toml  requirements.lock.txt  .env.example
@@ -220,7 +237,7 @@ Costs are estimates from provider-reported tokens and `config/pricing.yaml`, not
 - Small samples (28 verified videos, mostly basketball), partly hand-picked: no statistical significance.
 - Football made/missed accuracy is still well below basketball, so football scores and count rules return Unknown.
 - The juggling counter has not been measured against human labels yet.
-- Real-time scoring of shooting videos needs a start delay of about 40–95 s, not the 10 s target.
+- Real-time scoring of shooting videos needs a start delay of about 22 s (at most 29 s), not the 10 s target.
 - The AgonUp worker reads videos from S3 (`--s3-bucket`, AWS credential chain) or a local folder. For a backoffice
   that stores S3 objects under its local `root` path, pass that path as `--s3-prefix`.
 - Timestamps assume a constant frame rate; 1 fps sampling bounds timing precision to roughly 0.3–0.5 s.

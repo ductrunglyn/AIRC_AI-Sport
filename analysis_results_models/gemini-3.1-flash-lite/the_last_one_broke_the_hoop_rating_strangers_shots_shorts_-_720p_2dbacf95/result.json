@@ -1,0 +1,53 @@
+{
+  "schema_version": "1.0.0",
+  "status": "ok",
+  "analyzed_at": "2026-12-23T11:01:25+00:00",
+  "video": {
+    "video_id": "the_last_one_broke_the_hoop_rating_strangers_shots_shorts_-_720p_2dbacf95",
+    "source_filename": "the_last_one_broke_the_hoop_rating_strangers_shots_shorts_-_720p.mp4",
+    "source_sha256": "2dbacf95b77cfc7625ff8ac52d30192d8624857dbf1ade459e603cb9ebb52192",
+    "duration_seconds": 31.2333,
+    "fps": 30.0,
+    "width": 720,
+    "height": 1280,
+    "total_frames": 937,
+    "path": "/home/hoangtrung/AI_Sport/JD26_AI-Sport/videos/Data/the_last_one_broke_the_hoop_rating_strangers_shots_shorts_-_720p.mp4"
+  },
+  "pipeline": {
+    "provider": "gemini",
+    "model": "gemini-3.1-flash-lite",
+    "prompt": "v1.3+verify-v1+link-v1",
+    "stages": [
+      "detect",
+      "verify",
+      "link"
+    ],
+    "frame_interval_seconds": 0.5,
+    "verify": {
+      "pre_seconds": 0.8,
+      "post_seconds": 3.0,
+      "interval_seconds": 0.15,
+      "max_side": 768
+    }
+  },
+  "sport": "other",
+  "summary": "[0-15s] The provided video content does not contain any visual frames for analysis. As there are no frames to evaluate, no scoring attempts can be identified. [15-31s] The video shows a person performing parkour or tricking maneuvers, including front flips and jumps off walls, but no scoring attempts are visible.",
+  "attempts": [],
+  "outcome_counts": {},
+  "scoreboard": {},
+  "winner": null,
+  "usage": {
+    "requests": 2,
+    "input_tokens": null,
+    "output_tokens": null,
+    "estimated_cost_usd": 0.0006775,
+    "latency_seconds": 2.794,
+    "note": "cost = provider-reported tokens x config/pricing.yaml (estimate, not an invoice)"
+  },
+  "warnings": [],
+  "logs": {
+    "predictions": "analysis_results_models/gemini-3.1-flash-lite/the_last_one_broke_the_hoop_rating_strangers_shots_shorts_-_720p_2dbacf95/predictions.jsonl",
+    "usage": "analysis_results_models/gemini-3.1-flash-lite/the_last_one_broke_the_hoop_rating_strangers_shots_shorts_-_720p_2dbacf95/usage.jsonl"
+  },
+  "caveats": "Model output, not ground truth. Benchmark accuracy of this pipeline (13 videos): attempt F1 ~0.96, made/missed ~89%, shooter identity ~90%; per-person winner detection is unreliable."
+}

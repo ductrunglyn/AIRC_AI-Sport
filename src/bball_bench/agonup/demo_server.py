@@ -320,8 +320,8 @@ def make_handler(page: Path, catalog: Catalog, uploads: Path, runner: Runner, jo
                 if public and sum(not j.done for j in list(jobs.values())) >= public.max_running:
                     self._json(HTTPStatus.TOO_MANY_REQUESTS, {"error": "the server is busy with other videos, try again in a few minutes"})
                     return
-                parallel = body.get("parallel", 6)
-                parallel = parallel if isinstance(parallel, int) and 1 <= parallel <= 12 else 6
+                parallel = body.get("parallel", 8)
+                parallel = parallel if isinstance(parallel, int) and 1 <= parallel <= 12 else 8
                 job = Job(uuid.uuid4().hex[:12], v["path"], kind, parse_rules(body.get("rules")), parallel=parallel)
                 jobs[job.id] = job
                 runner.start(job)

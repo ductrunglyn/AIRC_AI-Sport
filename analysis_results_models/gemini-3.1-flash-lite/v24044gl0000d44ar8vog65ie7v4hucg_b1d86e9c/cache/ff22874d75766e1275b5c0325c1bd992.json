@@ -1,0 +1,42 @@
+{
+  "answer": {
+    "is_scoring_attempt": "no",
+    "last_frame_in_hand_seconds": null,
+    "first_frame_ball_free_seconds": null,
+    "made_missed": "uncertain",
+    "outcome_seconds": null,
+    "outcome_evidence": "The video shows a group of people standing on a field and juggling a soccer ball as a casual activity, not attempting to score a goal.",
+    "rim_contact_seconds": null,
+    "backboard_contact_seconds": null,
+    "first_ground_contact_seconds": 58.2,
+    "ground_contact_status": "observed",
+    "confidence": "high",
+    "reasoning": "The provided clips show players in a training-like setup juggling a soccer ball on a field. This is not a scoring attempt but rather a skill-related activity or drill."
+  },
+  "usage": {
+    "input_tokens_total": 29305,
+    "cached_input_tokens": null,
+    "cache_write_tokens": null,
+    "output_tokens_total": 177,
+    "reasoning_tokens": null,
+    "modality_input_tokens": {
+      "IMAGE": 28600,
+      "TEXT": 705
+    },
+    "raw": {
+      "candidates_token_count": 177,
+      "prompt_token_count": 29305,
+      "prompt_tokens_details": [
+        {
+          "modality": "IMAGE",
+          "token_count": 28600
+        },
+        {
+          "modality": "TEXT",
+          "token_count": 705
+        }
+      ],
+      "total_token_count": 29482
+    }
+  }
+}

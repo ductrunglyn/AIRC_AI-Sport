@@ -1,0 +1,53 @@
+{
+  "schema_version": "1.0.0",
+  "status": "ok",
+  "analyzed_at": "2026-11-06T08:36:36+00:00",
+  "video": {
+    "video_id": "v26044gc0000d9urcu7og65oufpig7h0_3d1bd5b9",
+    "source_filename": "v26044gc0000d9urcu7og65oufpig7h0.MP4",
+    "source_sha256": "3d1bd5b97e6744fe8cf28e29ae20415ea3aaa5275e0e56f54062b5ebdbcfa13a",
+    "duration_seconds": 21.6667,
+    "fps": 30.0,
+    "width": 576,
+    "height": 1024,
+    "total_frames": 650,
+    "path": "/home/hoangtrung/hdtrungoi/JD26_AI-Sport/videos/v26044gc0000d9urcu7og65oufpig7h0.MP4"
+  },
+  "pipeline": {
+    "provider": "openai",
+    "model": "gpt-6-luna",
+    "prompt": "v1.3+verify-v1+link-v1",
+    "stages": [
+      "detect",
+      "verify",
+      "link"
+    ],
+    "frame_interval_seconds": 0.5,
+    "verify": {
+      "pre_seconds": 0.8,
+      "post_seconds": 3.0,
+      "interval_seconds": 0.15,
+      "max_side": 768
+    }
+  },
+  "sport": "soccer",
+  "summary": "[0-15s] Three people juggle and pass a soccer ball to one another on a field. No kick or header aimed at a goal is visible. [15-22s] People are on a soccer field with a soccer ball; one person falls while the others celebrate and help her up. No goal-directed shot is visible from 15.00 seconds onward.",
+  "attempts": [],
+  "outcome_counts": {},
+  "scoreboard": {},
+  "winner": null,
+  "usage": {
+    "requests": 2,
+    "input_tokens": null,
+    "output_tokens": null,
+    "estimated_cost_usd": 0.0023633,
+    "latency_seconds": 9.592,
+    "note": "cost = provider-reported tokens x config/pricing.yaml (estimate, not an invoice)"
+  },
+  "warnings": [],
+  "logs": {
+    "predictions": "/home/hoangtrung/hdtrungoi/JD26_AI-Sport/analysis_results/v26044gc0000d9urcu7og65oufpig7h0_3d1bd5b9/predictions.jsonl",
+    "usage": "/home/hoangtrung/hdtrungoi/JD26_AI-Sport/analysis_results/v26044gc0000d9urcu7og65oufpig7h0_3d1bd5b9/usage.jsonl"
+  },
+  "caveats": "Model output, not ground truth. Benchmark accuracy of this pipeline (13 videos): attempt F1 ~0.96, made/missed ~89%, shooter identity ~90%; per-person winner detection is unreliable."
+}

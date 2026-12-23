@@ -1,0 +1,138 @@
+{
+  "schema_version": "1.0.0",
+  "status": "ok",
+  "analyzed_at": "2026-11-06T08:36:35+00:00",
+  "video": {
+    "video_id": "v0f044gc0000co9tos7og65hojegei6g_1fade177",
+    "source_filename": "v0f044gc0000co9tos7og65hojegei6g.MP4",
+    "source_sha256": "1fade17704953847987d7556275e3f20ebe9088d9791faf8128908c3341768a9",
+    "duration_seconds": 93.7333,
+    "fps": 30.0,
+    "width": 576,
+    "height": 1024,
+    "total_frames": 2812,
+    "path": "/home/hoangtrung/hdtrungoi/JD26_AI-Sport/videos/v0f044gc0000co9tos7og65hojegei6g.MP4"
+  },
+  "pipeline": {
+    "provider": "openai",
+    "model": "gpt-6-luna",
+    "prompt": "v1.3+verify-v1+link-v1",
+    "stages": [
+      "detect",
+      "verify",
+      "link"
+    ],
+    "frame_interval_seconds": 0.5,
+    "verify": {
+      "pre_seconds": 0.8,
+      "post_seconds": 3.0,
+      "interval_seconds": 0.15,
+      "max_side": 768
+    }
+  },
+  "sport": "basketball",
+  "summary": "[0-15s] Two players handle and dribble a basketball during a one-on-one sequence. One player then visibly shoots; the ball's arrival and outcome are not shown. [15-30s] Two players handle and dribble a basketball during a one-on-one sequence. One player then shoots, and the ball is seen going through the hoop. [30-45s] Two players play one-on-one on an outdoor basketball court. The black-shirted player in gray pants takes a close-range shot that appears to go through the hoop. [45-60s] Two players engage in one-on-one play on an outdoor basketball court. One shot is released by the player in the black shirt and light gray pants and is seen going through the hoop. [60-75s] Two players perform one-on-one dribbling and feints on a basketball court. A drive toward the hoop begins near the end, but the visible shot release occurs after 75 seconds. [75-94s] Two players play one-on-one on an outdoor basketball court, with close drives toward the hoop and ball-handling between them.",
+  "attempts": [
+    {
+      "n": 1,
+      "release_seconds": 8.284,
+      "shooter_id": "Lperson_1",
+      "shooter_label": "Young man in a black T-shirt and loose light-gray sweatpants.",
+      "outcome": "uncertain",
+      "evidence": "The ball is visibly airborne at 8.5 seconds, but its path to the hoop and any result are not shown.",
+      "confidence": "medium",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 2,
+      "release_seconds": 27.716,
+      "shooter_id": "Lperson_1",
+      "shooter_label": "Young man in a black T-shirt and loose light-gray sweatpants, partially visible at the right.",
+      "outcome": "made",
+      "evidence": "The ball is visible below the hoop after passing through the net at 29.000 s.",
+      "confidence": "medium",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 3,
+      "release_seconds": 37.767,
+      "shooter_id": "Lperson_1",
+      "shooter_label": "Young man in a black T-shirt and loose light-gray sweatpants.",
+      "outcome": "made",
+      "evidence": "The ball is shown entering the net beneath the rim, and the score overlay changes to 2–0.",
+      "confidence": "medium",
+      "first_ground_contact_seconds": 41.0
+    },
+    {
+      "n": 4,
+      "release_seconds": 48.367,
+      "shooter_id": "Lperson_1",
+      "shooter_label": "Young man in a black T-shirt and loose light-gray sweatpants, partly cropped at the left.",
+      "outcome": "made",
+      "evidence": "The ball is visibly passing through and below the net at 49.8–49.933 seconds.",
+      "confidence": "medium",
+      "first_ground_contact_seconds": 50.4
+    },
+    {
+      "n": 5,
+      "release_seconds": 75.683,
+      "shooter_id": "Lperson_2",
+      "shooter_label": "Young man with tied-back hair, wearing a black sleeveless top, black shorts over leggings, and dark shoes.",
+      "outcome": "made",
+      "evidence": "The ball is visible passing through the hoop/net and then below the rim.",
+      "confidence": "medium",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 6,
+      "release_seconds": 81.784,
+      "shooter_id": "Lperson_2",
+      "shooter_label": "Young man with tied-back hair, wearing a black sleeveless top, black shorts over leggings, and dark shoes.",
+      "outcome": "missed",
+      "evidence": "The ball is beside and left of the hoop rather than passing through it.",
+      "confidence": "low",
+      "first_ground_contact_seconds": null
+    }
+  ],
+  "outcome_counts": {
+    "uncertain": 1,
+    "made": 4,
+    "missed": 1
+  },
+  "scoreboard": {
+    "Lperson_1": {
+      "label": "Young man in a black T-shirt and loose light-gray sweatpants.",
+      "attempts": 4,
+      "made": 3,
+      "missed": 0,
+      "uncertain": 1
+    },
+    "Lperson_2": {
+      "label": "Young man with tied-back hair, wearing a black sleeveless top, black shorts over leggings, and dark shoes.",
+      "attempts": 2,
+      "made": 1,
+      "missed": 1,
+      "uncertain": 0
+    }
+  },
+  "winner": {
+    "people": [
+      "Lperson_1"
+    ],
+    "made": 3
+  },
+  "usage": {
+    "requests": 13,
+    "input_tokens": 170525,
+    "output_tokens": 13106,
+    "estimated_cost_usd": 0.0236055,
+    "latency_seconds": 100.152,
+    "note": "cost = provider-reported tokens x config/pricing.yaml (estimate, not an invoice)"
+  },
+  "warnings": [],
+  "logs": {
+    "predictions": "/home/hoangtrung/hdtrungoi/JD26_AI-Sport/analysis_results/v0f044gc0000co9tos7og65hojegei6g_1fade177/predictions.jsonl",
+    "usage": "/home/hoangtrung/hdtrungoi/JD26_AI-Sport/analysis_results/v0f044gc0000co9tos7og65hojegei6g_1fade177/usage.jsonl"
+  },
+  "caveats": "Model output, not ground truth. Benchmark accuracy of this pipeline (13 videos): attempt F1 ~0.96, made/missed ~89%, shooter identity ~90%; per-person winner detection is unreliable."
+}

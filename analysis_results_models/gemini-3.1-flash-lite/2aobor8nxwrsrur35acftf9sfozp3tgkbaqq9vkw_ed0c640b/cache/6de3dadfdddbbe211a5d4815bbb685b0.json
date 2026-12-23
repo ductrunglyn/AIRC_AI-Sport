@@ -1,0 +1,42 @@
+{
+  "answer": {
+    "is_scoring_attempt": "yes",
+    "last_frame_in_hand_seconds": 2.7,
+    "first_frame_ball_free_seconds": 2.833,
+    "made_missed": "missed",
+    "outcome_seconds": 3.133,
+    "outcome_evidence": "The ball is seen bouncing off the rim and away from the basket after the jump shot.",
+    "rim_contact_seconds": 3.0,
+    "backboard_contact_seconds": null,
+    "first_ground_contact_seconds": null,
+    "ground_contact_status": "not_in_clip",
+    "confidence": "high",
+    "reasoning": "Player #85 in black jersey performs a jump shot. The ball leaves the hands at 2.7s and hits the rim at 3.0s, clearly missing the basket."
+  },
+  "usage": {
+    "input_tokens_total": 24839,
+    "cached_input_tokens": null,
+    "cache_write_tokens": null,
+    "output_tokens_total": 214,
+    "reasoning_tokens": null,
+    "modality_input_tokens": {
+      "TEXT": 639,
+      "IMAGE": 24200
+    },
+    "raw": {
+      "candidates_token_count": 214,
+      "prompt_token_count": 24839,
+      "prompt_tokens_details": [
+        {
+          "modality": "TEXT",
+          "token_count": 639
+        },
+        {
+          "modality": "IMAGE",
+          "token_count": 24200
+        }
+      ],
+      "total_token_count": 25053
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "answer": {
+    "is_scoring_attempt": "yes",
+    "last_frame_in_hand_seconds": 6.567,
+    "first_frame_ball_free_seconds": 6.7,
+    "made_missed": "missed",
+    "outcome_seconds": 7.3,
+    "outcome_evidence": "The ball follows a trajectory that passes entirely to the left of the hoop, missing it completely.",
+    "rim_contact_seconds": null,
+    "backboard_contact_seconds": null,
+    "first_ground_contact_seconds": 9.4,
+    "ground_contact_status": "observed",
+    "confidence": "high",
+    "reasoning": "The person with curly hair in a white t-shirt takes a clear jump shot. The ball is released at 6.7 seconds and it is observed that it misses the hoop, travelling wide to the left, before finally being dribbled by the shooter again at 9.4 seconds."
+  },
+  "usage": {
+    "input_tokens_total": 29281,
+    "cached_input_tokens": null,
+    "cache_write_tokens": null,
+    "output_tokens_total": 229,
+    "reasoning_tokens": null,
+    "modality_input_tokens": {
+      "TEXT": 681,
+      "IMAGE": 28600
+    },
+    "raw": {
+      "candidates_token_count": 229,
+      "prompt_token_count": 29281,
+      "prompt_tokens_details": [
+        {
+          "modality": "TEXT",
+          "token_count": 681
+        },
+        {
+          "modality": "IMAGE",
+          "token_count": 28600
+        }
+      ],
+      "total_token_count": 29510
+    }
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "answer": {
+    "assignments": [
+      {
+        "attempt": 1,
+        "person_id": "p1",
+        "description": "Person wearing a white t-shirt, athletic build."
+      },
+      {
+        "attempt": 2,
+        "person_id": "p1",
+        "description": "Person wearing a white t-shirt, short brown hair, athletic build."
+      },
+      {
+        "attempt": 3,
+        "person_id": "p1",
+        "description": "Person wearing a white t-shirt, light-colored shorts, seen from behind/side."
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens_total": 3468,
+    "cached_input_tokens": null,
+    "cache_write_tokens": null,
+    "output_tokens_total": 150,
+    "reasoning_tokens": null,
+    "modality_input_tokens": {
+      "IMAGE": 3300,
+      "TEXT": 168
+    },
+    "raw": {
+      "candidates_token_count": 150,
+      "prompt_token_count": 3468,
+      "prompt_tokens_details": [
+        {
+          "modality": "IMAGE",
+          "token_count": 3300
+        },
+        {
+          "modality": "TEXT",
+          "token_count": 168
+        }
+      ],
+      "total_token_count": 3618
+    }
+  }
+}

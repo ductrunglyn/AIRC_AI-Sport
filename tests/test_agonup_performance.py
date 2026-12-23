@@ -2,11 +2,20 @@
 
 from __future__ import annotations
 
+import shutil
+import subprocess
+from pathlib import Path
+
+import pytest
+
+from bball_bench.agonup import realtime
 from bball_bench.agonup.demo_server import parse_rules
 from bball_bench.agonup.performance import (
     Rule, at_least, at_most, check_rules, person_names, score_juggling, score_shots, summarize_verdicts,
 )
-from bball_bench.agonup.realtime import plan_chunks, required_buffer
+from bball_bench.agonup.realtime import cut_chunk, plan_chunks, predicted_start, required_buffer, safe_until, simulate_playback
+from bball_bench.video.discovery import probe_video
+from bball_bench.video.frames import keyframe_times, wide_gamut
 
 
 def shots(*spec):
@@ -83,12 +92,97 @@ def test_plan_chunks_tile_the_video_with_context():
     assert all(a.core_end == b.core_start for a, b in zip(plans, plans[1:]))
     assert all(p.win_start == max(0, p.core_start - 1) and p.win_end == min(90, p.core_end + 4) for p in plans)
     assert [p.core_end for p in plan_chunks(10.0)] == [10.0]       # no 2-second leftover chunk
+    for d in (5.0, 17.3, 33.0, 60.0, 94.0, 180.0):
+        assert all(p.win_end - p.win_start <= 17.51 for p in plan_chunks(d))      # one detection request each
+
+
+def test_plan_chunks_open_on_keyframes():
+    keys = [0.0, 8.333, 13.0, 20.1, 28.433, 36.766]
+    plans = plan_chunks(42.0, keys)
+    assert [p.win_start for p in plans] == [0.0, 8.333, 20.1, 28.433, 36.766]
+    assert plans[-1].core_end == 42.0 and all(a.core_end == b.core_start for a, b in zip(plans, plans[1:]))
+    assert all(p.win_end - p.win_start <= 17.51 for p in plans)
+    assert plan_chunks(42.0, [0.0]) == plan_chunks(42.0)           # one keyframe only: same as without
 
 
 def test_required_buffer():
     # frontier reaches 8 s after 40 s of work, 23 s after 50 s, the end (30 s) after 55 s
     assert required_buffer([(40, 8), (50, 23), (55, 30)], 30) == 42.0   # playback must not pass 8 s before 50 s
     assert required_buffer([(5, 30)], 30) == 5.0
+
+
+@pytest.mark.skipif(not shutil.which("ffmpeg"), reason="ffmpeg not installed")
+def test_cut_chunk_keeps_the_frames_of_the_window(tmp_path: Path):
+    import cv2
+    import numpy as np
+
+    video = tmp_path / "v.mp4"
+    subprocess.run(["ffmpeg", "-v", "error", "-f", "lavfi", "-i", "testsrc2=size=160x120:rate=20:duration=6", "-c:v", "libx264",
+                    "-g", "25", "-pix_fmt", "yuv420p", str(video)], check=True)
+    keys = keyframe_times(video)
+    assert keys[:3] == [0.0, 1.25, 2.5]
+
+    def frames(p: Path) -> list:
+        cap, out = cv2.VideoCapture(str(p)), []
+        while (got := cap.read())[0]:
+            out.append(got[1].astype(int))
+        return out
+
+    src = frames(video)
+    for k, (start, end, at_key) in enumerate(((0.0, 2.0, False), (2.5, 4.5, True), (1.0, 3.0, False))):
+        cut_chunk(video, tmp_path / f"{k}.mp4", start, end, at_key)
+        got = frames(tmp_path / f"{k}.mp4")
+        assert abs(len(got) - 40) <= 3
+        err = [float(np.abs(got[0] - src[i]).mean()) for i in range(len(src))]
+        assert int(np.argmin(err)) == round(start * 20)             # its first frame is the window's first frame
+
+
+@pytest.mark.skipif(not shutil.which("ffmpeg"), reason="ffmpeg not installed")
+def test_wide_gamut_videos_are_cut_as_ordinary_colour(tmp_path: Path):
+    """An iPhone's Display P3 tag makes OpenCV 5 convert every frame 20 times slower."""
+    video = tmp_path / "p3.mp4"
+    subprocess.run(["ffmpeg", "-v", "error", "-f", "lavfi", "-i", "testsrc2=size=160x120:rate=20:duration=5", "-c:v", "libx264", "-g", "25",
+                    "-pix_fmt", "yuv420p", "-bsf:v", "h264_metadata=colour_primaries=12", str(video)], check=True)
+    assert wide_gamut(video)
+    for k, (start, at_key) in enumerate(((0.0, False), (1.25, True), (1.0, False))):
+        cut_chunk(video, tmp_path / f"{k}.mp4", start, start + 2, at_key, retag=True)
+        assert not wide_gamut(tmp_path / f"{k}.mp4") and probe_video(tmp_path / f"{k}.mp4")["readable"]
+
+
+def test_safe_until_stops_one_second_before_the_first_unverified_attempt():
+    first, second = plan_chunks(30.0)[:2]                              # cores 0-8 (clip from 0) and 8-23 (clip from 7)
+    assert safe_until(first, []) == 8.0                                # nothing found: the whole core can be played
+    assert safe_until(first, [5.5, 7.0]) == 4.5                        # verification can move a release by up to 1 s
+    assert safe_until(first, [0.4]) == 0.0
+    assert safe_until(first, [11.0]) == 8.0                            # it belongs to the next chunk
+    assert safe_until(second, [0.0, 10.0]) == 8.0                      # 7.0 s is within reach of this core
+    assert safe_until(second, [6.0]) == 12.0
+
+
+def test_predicted_start_waits_only_for_what_playback_would_reach(monkeypatch):
+    monkeypatch.setattr(realtime, "DETECT_SECONDS", 10.0)
+    monkeypatch.setattr(realtime, "VERIFY_SECONDS", 10.0)
+    plans = [realtime.ChunkPlan(0, 0, 8, 0, 12), realtime.ChunkPlan(1, 8, 23, 7, 27), realtime.ChunkPlan(2, 23, 30, 22, 30)]
+    started = {0: 1.0, 1: 1.0, 2: 1.0}
+    # detection done at 11 s: chunk 0 is playable to 5 s; all chunks expected at 21 s
+    assert predicted_start(plans, set(), {0: 5.0}, started, {0: 11.0}, 11.0, 6, margin=0.0) == 16.0
+    assert predicted_start(plans, set(), {}, started, {}, 11.0, 6, margin=0.0) == 21.0      # nothing playable yet
+    assert predicted_start(plans, {0, 1}, {}, started, {}, 22.0, 6, margin=0.0) == 22.0     # 23 s ahead already
+    # detected late: verified at 25 s, so playback (8 s behind it) starts at 17 s
+    assert predicted_start(plans, {0}, {}, started, {1: 15.0}, 15.0, 6, margin=0.0) == 17.0
+    # two at a time: the third chunk starts when one of the first two ends (21 s), so it is ready at 41 s
+    assert predicted_start(plans, set(), {0: 8.0}, {0: 1.0, 1: 1.0}, {0: 11.0}, 11.0, 2, margin=0.0) == 18.0
+
+
+def test_simulate_playback_start_and_pauses():
+    ev = [{"type": "frontier", "wall": 11.0, "seconds": 5.0, "start_at": 15.0},
+          {"type": "frontier", "wall": 19.0, "seconds": 23.0, "start_at": 19.0},
+          {"type": "frontier", "wall": 24.0, "seconds": 30.0}, {"type": "done", "wall": 40.0}]
+    assert simulate_playback(ev, 30.0) == {"start": 15.0, "pauses": 0, "paused_seconds": 0.0}
+    ev[1]["wall"] = 26.0                                               # late: playback stops at 5 s (20 s) until 26 s
+    ev[2]["wall"] = 28.0
+    assert simulate_playback(ev, 30.0) == {"start": 15.0, "pauses": 1, "paused_seconds": 6.0}
+    assert simulate_playback([{"type": "frontier", "wall": 9.0, "seconds": 30.0}], 30.0)["start"] == 9.0
 
 
 def test_parse_rules_drops_unknown_templates_and_bad_params():

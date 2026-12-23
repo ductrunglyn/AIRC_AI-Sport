@@ -1,0 +1,42 @@
+{
+  "answer": {
+    "is_scoring_attempt": "yes",
+    "last_frame_in_hand_seconds": 1.7,
+    "first_frame_ball_free_seconds": 1.833,
+    "made_missed": "made",
+    "outcome_seconds": 4.533,
+    "outcome_evidence": "The ball is seen passing through the hoop net clearly by frame 4.533s.",
+    "rim_contact_seconds": 4.4,
+    "backboard_contact_seconds": null,
+    "first_ground_contact_seconds": null,
+    "ground_contact_status": "not_in_clip",
+    "confidence": "high",
+    "reasoning": "The shooter with curly hair releases the ball at 1.7s-1.833s. The ball travels towards the hoop and passes through it, with clear rim contact observed at 4.4s, resulting in a successful basket."
+  },
+  "usage": {
+    "input_tokens_total": 29281,
+    "cached_input_tokens": null,
+    "cache_write_tokens": null,
+    "output_tokens_total": 227,
+    "reasoning_tokens": null,
+    "modality_input_tokens": {
+      "TEXT": 681,
+      "IMAGE": 28600
+    },
+    "raw": {
+      "candidates_token_count": 227,
+      "prompt_token_count": 29281,
+      "prompt_tokens_details": [
+        {
+          "modality": "TEXT",
+          "token_count": 681
+        },
+        {
+          "modality": "IMAGE",
+          "token_count": 28600
+        }
+      ],
+      "total_token_count": 29508
+    }
+  }
+}

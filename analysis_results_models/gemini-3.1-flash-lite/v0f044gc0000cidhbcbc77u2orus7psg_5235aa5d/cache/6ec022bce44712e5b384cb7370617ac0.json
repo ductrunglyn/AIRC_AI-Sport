@@ -1,0 +1,42 @@
+{
+  "answer": {
+    "is_scoring_attempt": "yes",
+    "last_frame_in_hand_seconds": 59.2,
+    "first_frame_ball_free_seconds": 59.333,
+    "made_missed": "made",
+    "outcome_seconds": 59.933,
+    "outcome_evidence": "The ball is seen crossing the goal line into the net.",
+    "rim_contact_seconds": null,
+    "backboard_contact_seconds": null,
+    "first_ground_contact_seconds": null,
+    "ground_contact_status": "not_in_clip",
+    "confidence": "high",
+    "reasoning": "Adonis kicks the ball toward the goal. The ball trajectory shows it entering the goal. The player and the celebration follow the goal."
+  },
+  "usage": {
+    "input_tokens_total": 29310,
+    "cached_input_tokens": null,
+    "cache_write_tokens": null,
+    "output_tokens_total": 169,
+    "reasoning_tokens": null,
+    "modality_input_tokens": {
+      "TEXT": 710,
+      "IMAGE": 28600
+    },
+    "raw": {
+      "candidates_token_count": 169,
+      "prompt_token_count": 29310,
+      "prompt_tokens_details": [
+        {
+          "modality": "TEXT",
+          "token_count": 710
+        },
+        {
+          "modality": "IMAGE",
+          "token_count": 28600
+        }
+      ],
+      "total_token_count": 29479
+    }
+  }
+}

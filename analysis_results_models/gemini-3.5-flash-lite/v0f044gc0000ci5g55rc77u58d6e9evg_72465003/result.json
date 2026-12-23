@@ -1,0 +1,288 @@
+{
+  "schema_version": "1.0.0",
+  "status": "ok",
+  "analyzed_at": "2026-12-23T10:02:22+00:00",
+  "video": {
+    "video_id": "v0f044gc0000ci5g55rc77u58d6e9evg_72465003",
+    "source_filename": "v0f044gc0000ci5g55rc77u58d6e9evg.MP4",
+    "source_sha256": "7246500374b2854a5ce020ea2058f5f3022085584f3e8057358a4b4251774897",
+    "duration_seconds": 82.5492,
+    "fps": 29.97,
+    "width": 576,
+    "height": 1024,
+    "total_frames": 2474,
+    "path": "/home/hoangtrung/AI_Sport/JD26_AI-Sport/videos/v0f044gc0000ci5g55rc77u58d6e9evg.MP4"
+  },
+  "pipeline": {
+    "provider": "gemini",
+    "model": "gemini-3.5-flash-lite",
+    "prompt": "v1.3+verify-v1+link-v1",
+    "stages": [
+      "detect",
+      "verify",
+      "link"
+    ],
+    "frame_interval_seconds": 0.5,
+    "verify": {
+      "pre_seconds": 0.8,
+      "post_seconds": 3.0,
+      "interval_seconds": 0.15,
+      "max_side": 768
+    }
+  },
+  "sport": "basketball",
+  "summary": "[0-15s] A basketball shooting drill is shown with multiple jump shots taken from the three-point line. [15-30s] A basketball shooting drill inside an indoor gymnasium with a player taking multiple jump shots. [30-45s] Players take basketball shots in an indoor gym with a basketball hoop mounted above a soccer goal. [45-60s] A person in a Curry jersey takes multiple basketball shots in an indoor gym. [60-75s] A basketball player takes multiple jump shots towards a hoop in an indoor court between t=60.00s and 75.00s. [75-83s] A basketball shooting drill in an indoor gym where players shoot at the hoop.",
+  "attempts": [
+    {
+      "n": 1,
+      "release_seconds": 2.119,
+      "shooter_id": "Lperson_1",
+      "shooter_label": "Person wearing a white t-shirt, black shorts, white cap, and white socks with tan sneakers.",
+      "outcome": "made",
+      "evidence": "The ball passes directly through the hoop and net at t=3.403s.",
+      "confidence": "high",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 2,
+      "release_seconds": 5.272,
+      "shooter_id": "Lperson_1",
+      "shooter_label": "Person wearing a white t-shirt, black shorts, white cap, and white socks with tan sneakers.",
+      "outcome": "made",
+      "evidence": "The ball passes clean through the net/hoop around t=6.406s.",
+      "confidence": "high",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 3,
+      "release_seconds": 8.275,
+      "shooter_id": "Lperson_1",
+      "shooter_label": "Person wearing a white t-shirt, black shorts, white cap, and white socks with tan sneakers.",
+      "outcome": "made",
+      "evidence": "The ball passes completely through the hoop and net.",
+      "confidence": "high",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 4,
+      "release_seconds": 11.645,
+      "shooter_id": "Lperson_1",
+      "shooter_label": "Person wearing a white t-shirt, black shorts, white cap, and white socks with tan sneakers.",
+      "outcome": "missed",
+      "evidence": "The basketball bounces off the front of the rim and falls away.",
+      "confidence": "high",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 5,
+      "release_seconds": 15.282,
+      "shooter_id": "Lperson_1",
+      "shooter_label": "Person wearing a white t-shirt, black shorts, white cap, and white socks with tan sneakers.",
+      "outcome": "made",
+      "evidence": "The ball passes cleanly through the hoop and net.",
+      "confidence": "high",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 6,
+      "release_seconds": 18.252,
+      "shooter_id": "Lperson_1",
+      "shooter_label": "Person wearing a white t-shirt, black shorts, white cap, and white socks with tan sneakers.",
+      "outcome": "uncertain",
+      "evidence": "Ball travels upwards toward the hoop but outcome is outside visible frames.",
+      "confidence": "high",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 7,
+      "release_seconds": 21.255,
+      "shooter_id": "Lperson_1",
+      "shooter_label": "Person wearing a white t-shirt, black shorts, white cap, and white socks with tan sneakers.",
+      "outcome": "made",
+      "evidence": "The ball passes cleanly through the hoop and net at t=22.523 s.",
+      "confidence": "high",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 8,
+      "release_seconds": 24.708,
+      "shooter_id": "Lperson_1",
+      "shooter_label": "Person wearing a white t-shirt, black shorts, white cap, and white socks with tan sneakers.",
+      "outcome": "made",
+      "evidence": "The ball is seen passing cleanly through the hoop net downwards.",
+      "confidence": "high",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 9,
+      "release_seconds": 28.261,
+      "shooter_id": "Lperson_1",
+      "shooter_label": "Person wearing a white t-shirt, black shorts, white cap, and white socks with tan sneakers.",
+      "outcome": "made",
+      "evidence": "The ball passes cleanly through the hoop net from above.",
+      "confidence": "high",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 10,
+      "release_seconds": 31.415,
+      "shooter_id": "Lperson_1",
+      "shooter_label": "Person wearing a white t-shirt, black shorts, white cap, and white socks with tan sneakers.",
+      "outcome": "made",
+      "evidence": "The ball passes cleanly through the net and hoop.",
+      "confidence": "high",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 11,
+      "release_seconds": 34.785,
+      "shooter_id": "Lperson_1",
+      "shooter_label": "Person wearing a white t-shirt, black shorts, white cap, and white socks with tan sneakers.",
+      "outcome": "made",
+      "evidence": "The ball passes through the hoop and net at 36.036 s.",
+      "confidence": "high",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 12,
+      "release_seconds": 44.778,
+      "shooter_id": "Lperson_2",
+      "shooter_label": "Person wearing a Golden State Curry #30 jersey, black sleeves, black shorts, and light blue sneakers.",
+      "outcome": "made",
+      "evidence": "The ball goes through the net after contacting the rim at 46.013s.",
+      "confidence": "high",
+      "first_ground_contact_seconds": 46.513
+    },
+    {
+      "n": 13,
+      "release_seconds": 47.431,
+      "shooter_id": "Lperson_2",
+      "shooter_label": "Person wearing a Golden State Curry #30 jersey, black sleeves, black shorts, and light blue sneakers.",
+      "outcome": "made",
+      "evidence": "The ball passes through the net in subsequent frames.",
+      "confidence": "high",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 14,
+      "release_seconds": 50.2,
+      "shooter_id": "Lperson_2",
+      "shooter_label": "Person wearing a Golden State Curry #30 jersey, black sleeves, black shorts, and light blue sneakers.",
+      "outcome": "made",
+      "evidence": "Ball travels towards and through the hoop.",
+      "confidence": "high",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 15,
+      "release_seconds": 52.752,
+      "shooter_id": "Lperson_2",
+      "shooter_label": "Person wearing a Golden State Curry #30 jersey, black sleeves, black shorts, and light blue sneakers.",
+      "outcome": "made",
+      "evidence": "Ball goes through the net.",
+      "confidence": "high",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 16,
+      "release_seconds": 58.275,
+      "shooter_id": "Lperson_2",
+      "shooter_label": "Person wearing a Golden State Curry #30 jersey, black sleeves, black shorts, and light blue sneakers.",
+      "outcome": "made",
+      "evidence": "The ball is seen passing downward directly through the basketball hoop net.",
+      "confidence": "high",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 17,
+      "release_seconds": 60.327,
+      "shooter_id": "Lperson_2",
+      "shooter_label": "Person wearing a Golden State Curry #30 jersey, black sleeves, black shorts, and light blue sneakers.",
+      "outcome": "missed",
+      "evidence": "The ball hits the net/structure of the goal below the basketball hoop instead of going through the hoop.",
+      "confidence": "high",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 18,
+      "release_seconds": 63.913,
+      "shooter_id": "Lperson_2",
+      "shooter_label": "Person wearing a Golden State Curry #30 jersey, black sleeves, black shorts, and light blue sneakers.",
+      "outcome": "made",
+      "evidence": "The ball passes completely through the hoop and net.",
+      "confidence": "high",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 19,
+      "release_seconds": 66.767,
+      "shooter_id": "Lperson_2",
+      "shooter_label": "Person wearing a Golden State Curry #30 jersey, black sleeves, black shorts, and light blue sneakers.",
+      "outcome": "made",
+      "evidence": "The ball travels through the hoop cleanly after contacting the rim.",
+      "confidence": "high",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 20,
+      "release_seconds": 72.123,
+      "shooter_id": "Lperson_2",
+      "shooter_label": "Person wearing a Golden State Curry #30 jersey, black sleeves, black shorts, and light blue sneakers.",
+      "outcome": "missed",
+      "evidence": "The ball hits the front rim and bounces away.",
+      "confidence": "high",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 21,
+      "release_seconds": 74.925,
+      "shooter_id": "Lperson_2",
+      "shooter_label": "Person wearing a Golden State Curry #30 jersey, black sleeves, black shorts, and light blue sneakers.",
+      "outcome": "missed",
+      "evidence": "The ball misses the rim and falls short/wide, landing on the floor near the right side without going through the hoop.",
+      "confidence": "high",
+      "first_ground_contact_seconds": 76.51
+    }
+  ],
+  "outcome_counts": {
+    "made": 16,
+    "missed": 4,
+    "uncertain": 1
+  },
+  "scoreboard": {
+    "Lperson_1": {
+      "label": "Person wearing a white t-shirt, black shorts, white cap, and white socks with tan sneakers.",
+      "attempts": 11,
+      "made": 9,
+      "missed": 1,
+      "uncertain": 1
+    },
+    "Lperson_2": {
+      "label": "Person wearing a Golden State Curry #30 jersey, black sleeves, black shorts, and light blue sneakers.",
+      "attempts": 10,
+      "made": 7,
+      "missed": 3,
+      "uncertain": 0
+    }
+  },
+  "winner": {
+    "people": [
+      "Lperson_1"
+    ],
+    "made": 9
+  },
+  "usage": {
+    "requests": 28,
+    "input_tokens": 865175,
+    "output_tokens": 13469,
+    "estimated_cost_usd": 0.293225,
+    "latency_seconds": 294.938,
+    "note": "cost = provider-reported tokens x config/pricing.yaml (estimate, not an invoice)"
+  },
+  "warnings": [],
+  "logs": {
+    "predictions": "analysis_results_models/gemini-3.5-flash-lite/v0f044gc0000ci5g55rc77u58d6e9evg_72465003/predictions.jsonl",
+    "usage": "analysis_results_models/gemini-3.5-flash-lite/v0f044gc0000ci5g55rc77u58d6e9evg_72465003/usage.jsonl"
+  },
+  "caveats": "Model output, not ground truth. Benchmark accuracy of this pipeline (13 videos): attempt F1 ~0.96, made/missed ~89%, shooter identity ~90%; per-person winner detection is unreliable."
+}

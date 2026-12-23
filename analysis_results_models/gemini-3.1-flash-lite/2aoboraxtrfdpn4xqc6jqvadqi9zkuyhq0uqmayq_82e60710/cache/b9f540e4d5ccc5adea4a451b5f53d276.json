@@ -1,0 +1,42 @@
+{
+  "answer": {
+    "is_scoring_attempt": "yes",
+    "last_frame_in_hand_seconds": 13.667,
+    "first_frame_ball_free_seconds": 13.8,
+    "made_missed": "missed",
+    "outcome_seconds": 15.6,
+    "outcome_evidence": "The ball is seen missing the rim entirely (airball) and bouncing on the court floor.",
+    "rim_contact_seconds": null,
+    "backboard_contact_seconds": null,
+    "first_ground_contact_seconds": 15.6,
+    "ground_contact_status": "observed",
+    "confidence": "high",
+    "reasoning": "The player performs a jump shot, releasing the ball at 13.8s. The ball trajectory clearly misses the hoop and backboard, landing on the ground at 15.6s."
+  },
+  "usage": {
+    "input_tokens_total": 29307,
+    "cached_input_tokens": null,
+    "cache_write_tokens": null,
+    "output_tokens_total": 215,
+    "reasoning_tokens": null,
+    "modality_input_tokens": {
+      "IMAGE": 28600,
+      "TEXT": 707
+    },
+    "raw": {
+      "candidates_token_count": 215,
+      "prompt_token_count": 29307,
+      "prompt_tokens_details": [
+        {
+          "modality": "IMAGE",
+          "token_count": 28600
+        },
+        {
+          "modality": "TEXT",
+          "token_count": 707
+        }
+      ],
+      "total_token_count": 29522
+    }
+  }
+}

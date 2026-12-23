@@ -1,0 +1,413 @@
+{
+  "schema_version": "1.0.0",
+  "status": "ok",
+  "analyzed_at": "2026-12-23T10:56:44+00:00",
+  "video": {
+    "video_id": "v0f044gc0000ci5g55rc77u58d6e9evg_72465003",
+    "source_filename": "v0f044gc0000ci5g55rc77u58d6e9evg.MP4",
+    "source_sha256": "7246500374b2854a5ce020ea2058f5f3022085584f3e8057358a4b4251774897",
+    "duration_seconds": 82.5492,
+    "fps": 29.97,
+    "width": 576,
+    "height": 1024,
+    "total_frames": 2474,
+    "path": "/home/hoangtrung/AI_Sport/JD26_AI-Sport/videos/v0f044gc0000ci5g55rc77u58d6e9evg.MP4"
+  },
+  "pipeline": {
+    "provider": "gemini",
+    "model": "gemini-3.1-flash-lite",
+    "prompt": "v1.3+verify-v1+link-v1",
+    "stages": [
+      "detect",
+      "verify",
+      "link"
+    ],
+    "frame_interval_seconds": 0.5,
+    "verify": {
+      "pre_seconds": 0.8,
+      "post_seconds": 3.0,
+      "interval_seconds": 0.15,
+      "max_side": 768
+    }
+  },
+  "sport": "basketball",
+  "summary": "[0-15s] The video shows a basketball shooting drill where a person practices 3-point shots. Each attempt involves picking up a ball from a rack, shooting it toward the hoop, and the next player retrieving balls. [15-30s] Two players in a gym are practicing basketball shooting. One player is repeatedly shooting basketballs toward the hoop while the other player is feeding them from a cart. [30-45s] The video shows a basketball shooting drill involving two players shooting from the free-throw line area. [45-60s] A basketball player in a Warriors jersey is practicing shooting from a rack of basketballs, shooting at a hoop inside a gymnasium. [60-75s] The video shows a basketball shooting drill where an individual, wearing a Golden State Warriors jersey, takes several consecutive shots at a hoop. The video captures multiple distinct shooting attempts between t=60.00s and t=75.00s. [75-83s] A person in a Steph Curry jersey performs a basketball shooting drill. Several attempts are made, and some results are shown via graphics.",
+  "attempts": [
+    {
+      "n": 1,
+      "release_seconds": 2.269,
+      "shooter_id": "LP1",
+      "shooter_label": "Person in a white cap and light-colored t-shirt jumping while shooting",
+      "outcome": "missed",
+      "evidence": "The ball hits the backboard and rim, then falls away without entering the hoop.",
+      "confidence": "high",
+      "first_ground_contact_seconds": 4.004
+    },
+    {
+      "n": 2,
+      "release_seconds": 5.272,
+      "shooter_id": "LP1",
+      "shooter_label": "Person in a white cap and light-colored t-shirt jumping while shooting",
+      "outcome": "missed",
+      "evidence": "The ball hits the backboard and the rim and deflects away from the hoop, showing a missed attempt.",
+      "confidence": "high",
+      "first_ground_contact_seconds": 7.14
+    },
+    {
+      "n": 3,
+      "release_seconds": 8.425,
+      "shooter_id": "LP1",
+      "shooter_label": "Person in a white cap and light-colored t-shirt jumping while shooting",
+      "outcome": "missed",
+      "evidence": "The ball is seen bouncing off the backboard without entering the hoop.",
+      "confidence": "high",
+      "first_ground_contact_seconds": 10.911
+    },
+    {
+      "n": 4,
+      "release_seconds": 11.579,
+      "shooter_id": "LP1",
+      "shooter_label": "Person in a white cap and light-colored t-shirt jumping while shooting",
+      "outcome": "made",
+      "evidence": "The ball passes through the hoop, confirming a made basket.",
+      "confidence": "high",
+      "first_ground_contact_seconds": 13.013
+    },
+    {
+      "n": 5,
+      "release_seconds": 15.282,
+      "shooter_id": "LP1",
+      "shooter_label": "Person in a white cap and light-colored t-shirt jumping while shooting",
+      "outcome": "made",
+      "evidence": "The ball is seen falling into the hoop.",
+      "confidence": "high",
+      "first_ground_contact_seconds": 16.717
+    },
+    {
+      "n": 6,
+      "release_seconds": 16.3,
+      "shooter_id": "LP2",
+      "shooter_label": "Person in a white jersey with number 30 shooting a basketball",
+      "outcome": "missed",
+      "evidence": "The ball misses the rim and rebounds off the backboard without going through the hoop.",
+      "confidence": "high",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 7,
+      "release_seconds": 18.252,
+      "shooter_id": "LP1",
+      "shooter_label": "Person in a white cap and light-colored t-shirt jumping while shooting",
+      "outcome": "uncertain",
+      "evidence": "Ball is in flight at the end of the observed frames.",
+      "confidence": "high",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 8,
+      "release_seconds": 19.236,
+      "shooter_id": "LP1",
+      "shooter_label": "Person in a white cap and light-colored t-shirt jumping while shooting",
+      "outcome": "made",
+      "evidence": "The ball is seen clearly passing through the rim in the frame at 21.588s.",
+      "confidence": "high",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 9,
+      "release_seconds": 21.322,
+      "shooter_id": "LP1",
+      "shooter_label": "Person in a white cap and light-colored t-shirt jumping while shooting",
+      "outcome": "missed",
+      "evidence": "The ball is seen bouncing off the rim, indicating a missed attempt.",
+      "confidence": "high",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 10,
+      "release_seconds": 24.474,
+      "shooter_id": "LP1",
+      "shooter_label": "Person in a white cap and light-colored t-shirt jumping while shooting",
+      "outcome": "made",
+      "evidence": "The ball is seen passing directly through the net.",
+      "confidence": "high",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 11,
+      "release_seconds": 28.328,
+      "shooter_id": "LP1",
+      "shooter_label": "Person in a white cap and light-colored t-shirt jumping while shooting",
+      "outcome": "missed",
+      "evidence": "The ball hits the front of the rim and bounces back out, away from the hoop.",
+      "confidence": "high",
+      "first_ground_contact_seconds": 30.03
+    },
+    {
+      "n": 12,
+      "release_seconds": 30.749,
+      "shooter_id": "LP1",
+      "shooter_label": "Person in a white cap and light-colored t-shirt jumping while shooting",
+      "outcome": "missed",
+      "evidence": "The ball clearly misses the hoop after release.",
+      "confidence": "high",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 13,
+      "release_seconds": 31.765,
+      "shooter_id": "LP1",
+      "shooter_label": "Person in a white cap and light-colored t-shirt jumping while shooting",
+      "outcome": "made",
+      "evidence": "The ball is seen passing through the hoop.",
+      "confidence": "high",
+      "first_ground_contact_seconds": 33.2
+    },
+    {
+      "n": 14,
+      "release_seconds": 34.985,
+      "shooter_id": "LP1",
+      "shooter_label": "Person in a white cap and light-colored t-shirt jumping while shooting",
+      "outcome": "made",
+      "evidence": "The ball is seen passing through the hoop's net.",
+      "confidence": "high",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 15,
+      "release_seconds": 39.54,
+      "shooter_id": "LP1",
+      "shooter_label": "Person in a white cap and light-colored t-shirt jumping while shooting",
+      "outcome": "made",
+      "evidence": "The ball is observed dropping through the net.",
+      "confidence": "high",
+      "first_ground_contact_seconds": 40.807
+    },
+    {
+      "n": 16,
+      "release_seconds": 44.628,
+      "shooter_id": "LP2",
+      "shooter_label": "Person in a white jersey with number 30 shooting a basketball",
+      "outcome": "uncertain",
+      "evidence": "The ball is seen in flight above the hoop but there is no clear view of it entering or missing.",
+      "confidence": "high",
+      "first_ground_contact_seconds": 46.513
+    },
+    {
+      "n": 17,
+      "release_seconds": 47.531,
+      "shooter_id": "LP2",
+      "shooter_label": "Person in a white jersey with number 30 shooting a basketball",
+      "outcome": "missed",
+      "evidence": "The ball trajectory shows it hitting the rim and bouncing away, missing the hoop entirely.",
+      "confidence": "high",
+      "first_ground_contact_seconds": 48.815
+    },
+    {
+      "n": 18,
+      "release_seconds": 48.265,
+      "shooter_id": "LP2",
+      "shooter_label": "Person in a white jersey with number 30 shooting a basketball",
+      "outcome": "missed",
+      "evidence": "The ball reaches the peak and falls short of the rim, continuing its trajectory without entering or contacting the rim or backboard.",
+      "confidence": "high",
+      "first_ground_contact_seconds": 51.218
+    },
+    {
+      "n": 19,
+      "release_seconds": 50.217,
+      "shooter_id": "LP2",
+      "shooter_label": "Person in a white jersey with number 30 shooting a basketball",
+      "outcome": "uncertain",
+      "evidence": "The shot flies towards the basket, but the outcome is not definitively visible.",
+      "confidence": "high",
+      "first_ground_contact_seconds": 50.484
+    },
+    {
+      "n": 20,
+      "release_seconds": 50.617,
+      "shooter_id": "LP2",
+      "shooter_label": "Person in a white jersey with number 30 shooting a basketball",
+      "outcome": "missed",
+      "evidence": "The ball trajectory clearly misses the hoop and travels well past it before the clip ends.",
+      "confidence": "high",
+      "first_ground_contact_seconds": 51.485
+    },
+    {
+      "n": 21,
+      "release_seconds": 52.719,
+      "shooter_id": "LP2",
+      "shooter_label": "Person in a white jersey with number 30 shooting a basketball",
+      "outcome": "made",
+      "evidence": "The ball passes through the hoop.",
+      "confidence": "high",
+      "first_ground_contact_seconds": 54.121
+    },
+    {
+      "n": 22,
+      "release_seconds": 53.471,
+      "shooter_id": "LP2",
+      "shooter_label": "Person in a white jersey with number 30 shooting a basketball",
+      "outcome": "made",
+      "evidence": "The ball is seen passing through the net.",
+      "confidence": "high",
+      "first_ground_contact_seconds": 54.488
+    },
+    {
+      "n": 23,
+      "release_seconds": 55.572,
+      "shooter_id": "LP2",
+      "shooter_label": "Person in a white jersey with number 30 shooting a basketball",
+      "outcome": "made",
+      "evidence": "The ball passes through the hoop and descends.",
+      "confidence": "high",
+      "first_ground_contact_seconds": 55.989
+    },
+    {
+      "n": 24,
+      "release_seconds": 56.74,
+      "shooter_id": "LP2",
+      "shooter_label": "Person in a white jersey with number 30 shooting a basketball",
+      "outcome": "made",
+      "evidence": "The ball is seen passing through the hoop.",
+      "confidence": "high",
+      "first_ground_contact_seconds": 57.491
+    },
+    {
+      "n": 25,
+      "release_seconds": 61.212,
+      "shooter_id": "LP2",
+      "shooter_label": "Person in a white jersey with number 30 shooting a basketball",
+      "outcome": "missed",
+      "evidence": "The ball misses the hoop and drops directly behind it onto the floor, never passing through the net.",
+      "confidence": "high",
+      "first_ground_contact_seconds": 63.697
+    },
+    {
+      "n": 26,
+      "release_seconds": 61.278,
+      "shooter_id": "LP2",
+      "shooter_label": "Person in a white jersey with number 30 shooting a basketball",
+      "outcome": "uncertain",
+      "evidence": "ball is in flight, outcome not clearly shown",
+      "confidence": "high",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 27,
+      "release_seconds": 64.064,
+      "shooter_id": "LP2",
+      "shooter_label": "Person in a white jersey with number 30 shooting a basketball",
+      "outcome": "made",
+      "evidence": "The ball passes through the hoop, confirming a made basket.",
+      "confidence": "high",
+      "first_ground_contact_seconds": 65.499
+    },
+    {
+      "n": 28,
+      "release_seconds": 66.716,
+      "shooter_id": "LP2",
+      "shooter_label": "Person in a white jersey with number 30 shooting a basketball",
+      "outcome": "missed",
+      "evidence": "The ball is seen missing the hoop and trajectory is visible.",
+      "confidence": "high",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 29,
+      "release_seconds": 69.252,
+      "shooter_id": "LP2",
+      "shooter_label": "Person in a white jersey with number 30 shooting a basketball",
+      "outcome": "uncertain",
+      "evidence": "ball is in flight",
+      "confidence": "high",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 30,
+      "release_seconds": 72.222,
+      "shooter_id": "LP2",
+      "shooter_label": "Person in a white jersey with number 30 shooting a basketball",
+      "outcome": "missed",
+      "evidence": "The ball hits the backboard and the rim, clearly bouncing away without entering the net.",
+      "confidence": "high",
+      "first_ground_contact_seconds": 73.64
+    },
+    {
+      "n": 31,
+      "release_seconds": 75.025,
+      "shooter_id": "LP2",
+      "shooter_label": "Person in a white jersey with number 30 shooting a basketball",
+      "outcome": "missed",
+      "evidence": "The ball hits the backboard and rebounds without entering the hoop.",
+      "confidence": "high",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 32,
+      "release_seconds": 75.175,
+      "shooter_id": "LP2",
+      "shooter_label": "Person in a white jersey with number 30 shooting a basketball",
+      "outcome": "missed",
+      "evidence": "The ball is seen trajectory missing the hoop entirely and traveling towards the background wall",
+      "confidence": "high",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 33,
+      "release_seconds": 76.293,
+      "shooter_id": "LP2",
+      "shooter_label": "Person in a white jersey with number 30 shooting a basketball",
+      "outcome": "missed",
+      "evidence": "The ball clearly misses the hoop and travels wide and high over the backboard area, landing far away.",
+      "confidence": "high",
+      "first_ground_contact_seconds": null
+    }
+  ],
+  "outcome_counts": {
+    "missed": 16,
+    "made": 12,
+    "uncertain": 5
+  },
+  "scoreboard": {
+    "LP1": {
+      "label": "Person in a white cap and light-colored t-shirt jumping while shooting",
+      "attempts": 14,
+      "made": 7,
+      "missed": 6,
+      "uncertain": 1
+    },
+    "LP2": {
+      "label": "Person in a white jersey with number 30 shooting a basketball",
+      "attempts": 19,
+      "made": 5,
+      "missed": 10,
+      "uncertain": 4
+    }
+  },
+  "winner": {
+    "people": [
+      "LP1"
+    ],
+    "made": 7
+  },
+  "usage": {
+    "requests": 40,
+    "input_tokens": 1200994,
+    "output_tokens": 20043,
+    "estimated_cost_usd": 0.330313,
+    "latency_seconds": 401.865,
+    "note": "cost = provider-reported tokens x config/pricing.yaml (estimate, not an invoice)"
+  },
+  "warnings": [
+    {
+      "code": "verify_partial",
+      "message": "1/36 attempts could not be verified; their stage-1 values were kept"
+    }
+  ],
+  "logs": {
+    "predictions": "analysis_results_models/gemini-3.1-flash-lite/v0f044gc0000ci5g55rc77u58d6e9evg_72465003/predictions.jsonl",
+    "usage": "analysis_results_models/gemini-3.1-flash-lite/v0f044gc0000ci5g55rc77u58d6e9evg_72465003/usage.jsonl"
+  },
+  "caveats": "Model output, not ground truth. Benchmark accuracy of this pipeline (13 videos): attempt F1 ~0.96, made/missed ~89%, shooter identity ~90%; per-person winner detection is unreliable."
+}

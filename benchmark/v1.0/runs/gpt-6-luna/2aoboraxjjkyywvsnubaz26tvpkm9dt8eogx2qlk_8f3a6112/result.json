@@ -1,0 +1,92 @@
+{
+  "schema_version": "1.0.0",
+  "status": "ok",
+  "analyzed_at": "2026-11-30T04:42:45+00:00",
+  "video": {
+    "video_id": "2aoboraxjjkyywvsnubaz26tvpkm9dt8eogx2qlk_8f3a6112",
+    "source_filename": "2aoboraxjjkyywvsnubaz26tvpkm9dt8eogx2qlk.mp4",
+    "source_sha256": "8f3a61125f04d1e85fc1fd529c3f75abcd09c2b3abbe90f36c80855c3caecc13",
+    "duration_seconds": 16.5667,
+    "fps": 20.0402,
+    "width": 480,
+    "height": 854,
+    "total_frames": 332,
+    "path": "/home/hoangtrung/hdtrungoi/JD26_AI-Sport/videos/Data/2aoboraxjjkyywvsnubaz26tvpkm9dt8eogx2qlk.mp4"
+  },
+  "pipeline": {
+    "provider": "openai",
+    "model": "gpt-6-luna",
+    "prompt": "v1.3+verify-v1+link-v1",
+    "stages": [
+      "detect",
+      "verify",
+      "link"
+    ],
+    "frame_interval_seconds": 0.5,
+    "verify": {
+      "pre_seconds": 0.8,
+      "post_seconds": 3.0,
+      "interval_seconds": 0.15,
+      "max_side": 768
+    }
+  },
+  "sport": "basketball",
+  "summary": "[0-17s] Two players are on an indoor basketball court with a hoop. The black-shirted player shoots once, followed by a shot from the gray-shirted player.",
+  "attempts": [
+    {
+      "n": 1,
+      "release_seconds": 6.113,
+      "shooter_id": "Lperson_1",
+      "shooter_label": "Person in a black sleeveless top, white-and-red shorts, and bright pink shoes.",
+      "outcome": "made",
+      "evidence": "The ball is visible below the rim in the net, then continues downward beneath the hoop.",
+      "confidence": "medium",
+      "first_ground_contact_seconds": 8.433
+    },
+    {
+      "n": 2,
+      "release_seconds": 8.857,
+      "shooter_id": "Lperson_2",
+      "shooter_label": "Person in a dark gray T-shirt, black shorts, and orange shoes.",
+      "outcome": "missed",
+      "evidence": "The ball drops to the left of the hoop and continues away below it, rather than passing through the net.",
+      "confidence": "medium",
+      "first_ground_contact_seconds": 11.178
+    }
+  ],
+  "outcome_counts": {
+    "made": 1,
+    "missed": 1
+  },
+  "scoreboard": {
+    "Lperson_1": {
+      "label": "Person in a black sleeveless top, white-and-red shorts, and bright pink shoes.",
+      "attempts": 1,
+      "made": 1,
+      "missed": 0,
+      "uncertain": 0
+    },
+    "Lperson_2": {
+      "label": "Person in a dark gray T-shirt, black shorts, and orange shoes.",
+      "attempts": 1,
+      "made": 0,
+      "missed": 1,
+      "uncertain": 0
+    }
+  },
+  "winner": null,
+  "usage": {
+    "requests": 4,
+    "input_tokens": 37156,
+    "output_tokens": 5976,
+    "estimated_cost_usd": 0.0067036,
+    "latency_seconds": 22.372,
+    "note": "cost = provider-reported tokens x config/pricing.yaml (estimate, not an invoice)"
+  },
+  "warnings": [],
+  "logs": {
+    "predictions": "/home/hoangtrung/hdtrungoi/JD26_AI-Sport/analysis_results/2aoboraxjjkyywvsnubaz26tvpkm9dt8eogx2qlk_8f3a6112/predictions.jsonl",
+    "usage": "/home/hoangtrung/hdtrungoi/JD26_AI-Sport/analysis_results/2aoboraxjjkyywvsnubaz26tvpkm9dt8eogx2qlk_8f3a6112/usage.jsonl"
+  },
+  "caveats": "Model output, not ground truth. Benchmark accuracy of this pipeline (13 videos): attempt F1 ~0.96, made/missed ~89%, shooter identity ~90%; per-person winner detection is unreliable."
+}

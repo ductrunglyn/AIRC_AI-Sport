@@ -1,0 +1,125 @@
+{
+  "schema_version": "1.0.0",
+  "status": "ok",
+  "analyzed_at": "2026-12-23T10:13:27+00:00",
+  "video": {
+    "video_id": "v24044gl0000d61mb07og65ot1q06t60_d285177b",
+    "source_filename": "v24044gl0000d61mb07og65ot1q06t60.MP4",
+    "source_sha256": "d285177b948b17c2be55bd83f321cb149c7e8674ad888e13b00855035d4b605f",
+    "duration_seconds": 31.6,
+    "fps": 30.0,
+    "width": 576,
+    "height": 1024,
+    "total_frames": 948,
+    "path": "/home/hoangtrung/AI_Sport/JD26_AI-Sport/videos/v24044gl0000d61mb07og65ot1q06t60.MP4"
+  },
+  "pipeline": {
+    "provider": "gemini",
+    "model": "gemini-3.5-flash-lite",
+    "prompt": "v1.3+verify-v1+link-v1",
+    "stages": [
+      "detect",
+      "verify",
+      "link"
+    ],
+    "frame_interval_seconds": 0.5,
+    "verify": {
+      "pre_seconds": 0.8,
+      "post_seconds": 3.0,
+      "interval_seconds": 0.15,
+      "max_side": 768
+    }
+  },
+  "sport": "soccer",
+  "summary": "[0-15s] A soccer challenge video where different players take penalty shots on a goal. [15-32s] A video shows two soccer penalty shootout sequences on an outdoor pitch with a goal and a goalkeeper.",
+  "attempts": [
+    {
+      "n": 1,
+      "release_seconds": 3.767,
+      "shooter_id": "Lperson_0",
+      "shooter_label": "Person wearing black long-sleeved athletic top and dark shorts kicking a soccer ball.",
+      "outcome": "made",
+      "evidence": "The ball passes the goalkeeper into the net as seen in subsequent frames like t=5.000s where the goalkeeper is defeated.",
+      "confidence": "high",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 2,
+      "release_seconds": 8.733,
+      "shooter_id": "Lperson_1",
+      "shooter_label": "Person wearing black shirt and dark shorts with light-colored hair, kicking a soccer ball.",
+      "outcome": "made",
+      "evidence": "The ball passes completely across the goal line into the net as the goalkeeper dives past it.",
+      "confidence": "high",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 3,
+      "release_seconds": 15.434,
+      "shooter_id": "Lperson_2",
+      "shooter_label": "Person wearing a grey jacket and black pants kicking a pink and white soccer ball.",
+      "outcome": "made",
+      "evidence": "The ball is seen crossing the goal line into the back of the net.",
+      "confidence": "high",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 4,
+      "release_seconds": 22.517,
+      "shooter_id": "Lperson_3",
+      "shooter_label": "Person wearing a white jersey with number 7 and black shorts kicking a soccer ball.",
+      "outcome": "made",
+      "evidence": "The ball is seen crossing the goal line and coming to rest inside the net.",
+      "confidence": "high",
+      "first_ground_contact_seconds": 23.933
+    }
+  ],
+  "outcome_counts": {
+    "made": 4
+  },
+  "scoreboard": {
+    "Lperson_0": {
+      "label": "Person wearing black long-sleeved athletic top and dark shorts kicking a soccer ball.",
+      "attempts": 1,
+      "made": 1,
+      "missed": 0,
+      "uncertain": 0
+    },
+    "Lperson_1": {
+      "label": "Person wearing black shirt and dark shorts with light-colored hair, kicking a soccer ball.",
+      "attempts": 1,
+      "made": 1,
+      "missed": 0,
+      "uncertain": 0
+    },
+    "Lperson_2": {
+      "label": "Person wearing a grey jacket and black pants kicking a pink and white soccer ball.",
+      "attempts": 1,
+      "made": 1,
+      "missed": 0,
+      "uncertain": 0
+    },
+    "Lperson_3": {
+      "label": "Person wearing a white jersey with number 7 and black shorts kicking a soccer ball.",
+      "attempts": 1,
+      "made": 1,
+      "missed": 0,
+      "uncertain": 0
+    }
+  },
+  "winner": null,
+  "usage": {
+    "requests": 7,
+    "input_tokens": 190431,
+    "output_tokens": 2667,
+    "estimated_cost_usd": 0.0637968,
+    "latency_seconds": 104.929,
+    "note": "cost = provider-reported tokens x config/pricing.yaml (estimate, not an invoice)"
+  },
+  "warnings": [],
+  "logs": {
+    "predictions": "analysis_results_models/gemini-3.5-flash-lite/v24044gl0000d61mb07og65ot1q06t60_d285177b/predictions.jsonl",
+    "usage": "analysis_results_models/gemini-3.5-flash-lite/v24044gl0000d61mb07og65ot1q06t60_d285177b/usage.jsonl"
+  },
+  "caveats": "Model output, not ground truth. Benchmark accuracy of this pipeline (13 videos): attempt F1 ~0.96, made/missed ~89%, shooter identity ~90%; per-person winner detection is unreliable."
+}

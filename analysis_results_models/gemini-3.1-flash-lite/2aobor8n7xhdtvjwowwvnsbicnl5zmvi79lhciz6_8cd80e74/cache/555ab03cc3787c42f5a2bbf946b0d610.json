@@ -1,0 +1,42 @@
+{
+  "answer": {
+    "is_scoring_attempt": "yes",
+    "last_frame_in_hand_seconds": 4.567,
+    "first_frame_ball_free_seconds": 4.7,
+    "made_missed": "missed",
+    "outcome_seconds": 5.467,
+    "outcome_evidence": "The ball is seen trajectory missing the rim, passing to the right of the hoop at t=5.467s.",
+    "rim_contact_seconds": null,
+    "backboard_contact_seconds": null,
+    "first_ground_contact_seconds": 6.8,
+    "ground_contact_status": "observed",
+    "confidence": "high",
+    "reasoning": "The player P1 performs a clear shooting motion, releasing the ball around 4.7s. The ball misses the basket completely and hits the ground at approximately 6.8s."
+  },
+  "usage": {
+    "input_tokens_total": 29274,
+    "cached_input_tokens": null,
+    "cache_write_tokens": null,
+    "output_tokens_total": 217,
+    "reasoning_tokens": null,
+    "modality_input_tokens": {
+      "TEXT": 674,
+      "IMAGE": 28600
+    },
+    "raw": {
+      "candidates_token_count": 217,
+      "prompt_token_count": 29274,
+      "prompt_tokens_details": [
+        {
+          "modality": "TEXT",
+          "token_count": 674
+        },
+        {
+          "modality": "IMAGE",
+          "token_count": 28600
+        }
+      ],
+      "total_token_count": 29491
+    }
+  }
+}

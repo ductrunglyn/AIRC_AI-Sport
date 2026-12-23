@@ -1,0 +1,42 @@
+{
+  "answer": {
+    "is_scoring_attempt": "yes",
+    "last_frame_in_hand_seconds": 23.633,
+    "first_frame_ball_free_seconds": 23.8,
+    "made_missed": "missed",
+    "outcome_seconds": 25.133,
+    "outcome_evidence": "The ball hits the back of the rim and bounces outward without going in.",
+    "rim_contact_seconds": 24.833,
+    "backboard_contact_seconds": null,
+    "first_ground_contact_seconds": null,
+    "ground_contact_status": "not_in_clip",
+    "confidence": "high",
+    "reasoning": "The 'man in black' performs a shooting motion, releasing the ball at 23.8s. The ball trajectory clearly travels towards the rim, hits the back of it at 24.833s, and bounces out (missed) by 25.133s."
+  },
+  "usage": {
+    "input_tokens_total": 29304,
+    "cached_input_tokens": null,
+    "cache_write_tokens": null,
+    "output_tokens_total": 241,
+    "reasoning_tokens": null,
+    "modality_input_tokens": {
+      "IMAGE": 28600,
+      "TEXT": 704
+    },
+    "raw": {
+      "candidates_token_count": 241,
+      "prompt_token_count": 29304,
+      "prompt_tokens_details": [
+        {
+          "modality": "IMAGE",
+          "token_count": 28600
+        },
+        {
+          "modality": "TEXT",
+          "token_count": 704
+        }
+      ],
+      "total_token_count": 29545
+    }
+  }
+}

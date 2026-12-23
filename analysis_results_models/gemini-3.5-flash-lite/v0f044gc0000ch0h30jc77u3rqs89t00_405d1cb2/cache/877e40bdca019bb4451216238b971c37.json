@@ -1,0 +1,42 @@
+{
+  "answer": {
+    "is_scoring_attempt": "yes",
+    "last_frame_in_hand_seconds": 79.367,
+    "first_frame_ball_free_seconds": 79.5,
+    "made_missed": "made",
+    "outcome_seconds": 81.167,
+    "outcome_evidence": "The ball passes clean through the hoop from above, entering the net at around 81.167s.",
+    "rim_contact_seconds": 81.0,
+    "backboard_contact_seconds": null,
+    "first_ground_contact_seconds": 81.3,
+    "ground_contact_status": "observed",
+    "confidence": "high",
+    "reasoning": "Max Landis shoots a jump shot at around 79.37s, the ball is released by 79.50s, makes contact with the net/rim area around 81.00s and goes through the hoop (made) by 81.17s before hitting the court floor at 81.30s."
+  },
+  "usage": {
+    "input_tokens_total": 29304,
+    "cached_input_tokens": null,
+    "cache_write_tokens": null,
+    "output_tokens_total": 266,
+    "reasoning_tokens": null,
+    "modality_input_tokens": {
+      "TEXT": 704,
+      "IMAGE": 28600
+    },
+    "raw": {
+      "candidates_token_count": 266,
+      "prompt_token_count": 29304,
+      "prompt_tokens_details": [
+        {
+          "modality": "TEXT",
+          "token_count": 704
+        },
+        {
+          "modality": "IMAGE",
+          "token_count": 28600
+        }
+      ],
+      "total_token_count": 29570
+    }
+  }
+}

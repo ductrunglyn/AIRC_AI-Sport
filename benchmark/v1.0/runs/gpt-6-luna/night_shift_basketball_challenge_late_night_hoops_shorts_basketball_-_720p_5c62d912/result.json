@@ -1,0 +1,104 @@
+{
+  "schema_version": "1.0.0",
+  "status": "ok",
+  "analyzed_at": "2026-12-23T11:30:12+00:00",
+  "video": {
+    "video_id": "night_shift_basketball_challenge_late_night_hoops_shorts_basketball_-_720p_5c62d912",
+    "source_filename": "night_shift_basketball_challenge_late_night_hoops_shorts_basketball_-_720p.mp4",
+    "source_sha256": "5c62d9120a8a35f01224ea950040882415ba5201af4cd61cfca9974ccb149883",
+    "duration_seconds": 21.4548,
+    "fps": 29.97,
+    "width": 720,
+    "height": 1280,
+    "total_frames": 643,
+    "path": "/var/www/agonup/ai/videos/Data/night_shift_basketball_challenge_late_night_hoops_shorts_basketball_-_720p.mp4"
+  },
+  "pipeline": {
+    "provider": "openai",
+    "model": "gpt-6-luna",
+    "prompt": "v1.3+verify-v1+link-v1",
+    "stages": [
+      "detect",
+      "verify",
+      "link"
+    ],
+    "frame_interval_seconds": 0.5,
+    "verify": {
+      "pre_seconds": 0.8,
+      "post_seconds": 3.0,
+      "interval_seconds": 0.15,
+      "max_side": 768
+    }
+  },
+  "sport": "basketball",
+  "summary": "[0-15s] A woman takes repeated shots toward a basketball hoop while a man retrieves and passes the ball. Three shots are released before 15 seconds; their outcomes are not all clearly established. [15-21s] A woman takes two shots toward an indoor basketball hoop, with a man returning the ball between attempts. Both balls appear to descend through the hoop.",
+  "attempts": [
+    {
+      "n": 1,
+      "release_seconds": 4.354,
+      "shooter_id": "Lperson_1",
+      "shooter_label": "Person with a long brown ponytail, gray T-shirt, black shorts with white trim, and light pink shoes.",
+      "outcome": "made",
+      "evidence": "The ball is visible below the hoop, consistent with passing through the basket.",
+      "confidence": "medium",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 2,
+      "release_seconds": 9.693,
+      "shooter_id": "Lperson_1",
+      "shooter_label": "Person with a long brown ponytail, gray T-shirt, black shorts with white trim, and light pink shoes.",
+      "outcome": "made",
+      "evidence": "The ball is visible below the rim and net, continuing downward.",
+      "confidence": "medium",
+      "first_ground_contact_seconds": 11.712
+    },
+    {
+      "n": 3,
+      "release_seconds": 14.799,
+      "shooter_id": "Lperson_1",
+      "shooter_label": "Person with a long brown ponytail, gray T-shirt, black shorts with white trim, and light pink shoes.",
+      "outcome": "made",
+      "evidence": "The ball is visible passing through and below the hoop’s net.",
+      "confidence": "low",
+      "first_ground_contact_seconds": 16.817
+    },
+    {
+      "n": 4,
+      "release_seconds": 19.753,
+      "shooter_id": "Lperson_1",
+      "shooter_label": "Person with a long brown ponytail, gray T-shirt, black shorts with white trim, and light pink shoes.",
+      "outcome": "made",
+      "evidence": "The ball is visible below the rim after passing through the net.",
+      "confidence": "medium",
+      "first_ground_contact_seconds": null
+    }
+  ],
+  "outcome_counts": {
+    "made": 4
+  },
+  "scoreboard": {
+    "Lperson_1": {
+      "label": "Person with a long brown ponytail, gray T-shirt, black shorts with white trim, and light pink shoes.",
+      "attempts": 4,
+      "made": 4,
+      "missed": 0,
+      "uncertain": 0
+    }
+  },
+  "winner": null,
+  "usage": {
+    "requests": 7,
+    "input_tokens": 67160,
+    "output_tokens": 10515,
+    "estimated_cost_usd": 0.01095992,
+    "latency_seconds": 63.265,
+    "note": "cost = provider-reported tokens x config/pricing.yaml (estimate, not an invoice)"
+  },
+  "warnings": [],
+  "logs": {
+    "predictions": "/tmp/agonup_bench/luna_drafts/night_shift_basketball_challenge_late_night_hoops_shorts_basketball_-_720p_5c62d912/predictions.jsonl",
+    "usage": "/tmp/agonup_bench/luna_drafts/night_shift_basketball_challenge_late_night_hoops_shorts_basketball_-_720p_5c62d912/usage.jsonl"
+  },
+  "caveats": "Model output, not ground truth. Benchmark accuracy of this pipeline (13 videos): attempt F1 ~0.96, made/missed ~89%, shooter identity ~90%; per-person winner detection is unreliable."
+}

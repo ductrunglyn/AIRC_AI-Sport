@@ -1,0 +1,42 @@
+{
+  "answer": {
+    "is_scoring_attempt": "yes",
+    "last_frame_in_hand_seconds": 34.433,
+    "first_frame_ball_free_seconds": 34.6,
+    "made_missed": "made",
+    "outcome_seconds": 35.2,
+    "outcome_evidence": "The ball passes through the net.",
+    "rim_contact_seconds": 35.033,
+    "backboard_contact_seconds": null,
+    "first_ground_contact_seconds": 35.8,
+    "ground_contact_status": "observed",
+    "confidence": "high",
+    "reasoning": "The individual is shown performing a jump shot. The ball leaves the hand at 34.600s, hits the rim at 35.033s, goes through the net, and is seen bouncing on the ground at 35.800s."
+  },
+  "usage": {
+    "input_tokens_total": 29304,
+    "cached_input_tokens": null,
+    "cache_write_tokens": null,
+    "output_tokens_total": 226,
+    "reasoning_tokens": null,
+    "modality_input_tokens": {
+      "IMAGE": 28600,
+      "TEXT": 704
+    },
+    "raw": {
+      "candidates_token_count": 226,
+      "prompt_token_count": 29304,
+      "prompt_tokens_details": [
+        {
+          "modality": "IMAGE",
+          "token_count": 28600
+        },
+        {
+          "modality": "TEXT",
+          "token_count": 704
+        }
+      ],
+      "total_token_count": 29530
+    }
+  }
+}

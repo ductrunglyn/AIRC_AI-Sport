@@ -1,0 +1,42 @@
+{
+  "answer": {
+    "is_scoring_attempt": "yes",
+    "last_frame_in_hand_seconds": 0.133,
+    "first_frame_ball_free_seconds": 0.3,
+    "made_missed": "made",
+    "outcome_seconds": 2.233,
+    "outcome_evidence": "The ball is seen descending through the rim.",
+    "rim_contact_seconds": 2.233,
+    "backboard_contact_seconds": null,
+    "first_ground_contact_seconds": null,
+    "ground_contact_status": "not_in_clip",
+    "confidence": "high",
+    "reasoning": "The player P1 performs a basketball shot. The ball leaves the hands at 0.3s and passes through the hoop around 2.233s, confirming a made basket."
+  },
+  "usage": {
+    "input_tokens_total": 24834,
+    "cached_input_tokens": null,
+    "cache_write_tokens": null,
+    "output_tokens_total": 180,
+    "reasoning_tokens": null,
+    "modality_input_tokens": {
+      "IMAGE": 24200,
+      "TEXT": 634
+    },
+    "raw": {
+      "candidates_token_count": 180,
+      "prompt_token_count": 24834,
+      "prompt_tokens_details": [
+        {
+          "modality": "IMAGE",
+          "token_count": 24200
+        },
+        {
+          "modality": "TEXT",
+          "token_count": 634
+        }
+      ],
+      "total_token_count": 25014
+    }
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "schema_version": "1.1.0",
+  "video_id": "v24044gl0000d61mb07og65ot1q06t60",
+  "source_filename": "v24044gl0000d61mb07og65ot1q06t60.MP4",
+  "source_sha256": "d285177b948b17c2be55bd83f321cb149c7e8674ad888e13b00855035d4b605f",
+  "duration_seconds": 31.6,
+  "fps": 30.0,
+  "width": 576,
+  "height": 1024,
+  "total_frames": 948,
+  "sport": "soccer",
+  "environment": "outdoor",
+  "context": "shooting_challenge",
+  "annotation_status": "verified",
+  "annotator": "hoanganh",
+  "verified_by": "hoanganh",
+  "verified_at": "2026-10-20T02:54:23+00:00",
+  "notes": "",
+  "shots": [
+    {
+      "shot_id": "S01",
+      "shooter_id": "P1",
+      "shooter_label": "unknown",
+      "attempt_start_seconds": null,
+      "release_seconds": 4.0,
+      "rim_contact_seconds": null,
+      "backboard_contact_seconds": null,
+      "other_contacts": [],
+      "made_missed": "made",
+      "outcome_evidence": "ball seen crossing the goal line into the goal (at 4.67s)",
+      "first_ground_contact_seconds": 5.067,
+      "release_to_ground_seconds": 1.067,
+      "ground_contact_status": "observed",
+      "shooting_zone": "unknown",
+      "body_movement_notes": "",
+      "evidence_timestamps_seconds": [
+        4.667,
+        5.067
+      ],
+      "confidence": "medium",
+      "notes": ""
+    },
+    {
+      "shot_id": "S02",
+      "shooter_id": "P2",
+      "shooter_label": "unknown",
+      "attempt_start_seconds": null,
+      "release_seconds": 8.667,
+      "rim_contact_seconds": null,
+      "backboard_contact_seconds": null,
+      "other_contacts": [],
+      "made_missed": "made",
+      "outcome_evidence": "ball seen crossing the goal line into the goal (at 9.57s)",
+      "first_ground_contact_seconds": 10.067,
+      "release_to_ground_seconds": 1.4,
+      "ground_contact_status": "observed",
+      "shooting_zone": "unknown",
+      "body_movement_notes": "",
+      "evidence_timestamps_seconds": [
+        9.567,
+        10.067
+      ],
+      "confidence": "medium",
+      "notes": ""
+    },
+    {
+      "shot_id": "S03",
+      "shooter_id": "P3",
+      "shooter_label": "unknown",
+      "attempt_start_seconds": null,
+      "release_seconds": 15.467,
+      "rim_contact_seconds": null,
+      "backboard_contact_seconds": null,
+      "other_contacts": [],
+      "made_missed": "made",
+      "outcome_evidence": "ball seen crossing the goal line into the goal (at 16.30s)",
+      "first_ground_contact_seconds": null,
+      "release_to_ground_seconds": null,
+      "ground_contact_status": "not_in_clip",
+      "shooting_zone": "unknown",
+      "body_movement_notes": "",
+      "evidence_timestamps_seconds": [
+        16.3
+      ],
+      "confidence": "medium",
+      "notes": ""
+    },
+    {
+      "shot_id": "S04",
+      "shooter_id": "P4",
+      "shooter_label": "unknown",
+      "attempt_start_seconds": null,
+      "release_seconds": 22.567,
+      "rim_contact_seconds": null,
+      "backboard_contact_seconds": null,
+      "other_contacts": [],
+      "made_missed": "made",
+      "outcome_evidence": "ball seen crossing the goal line into the goal (at 23.50s)",
+      "first_ground_contact_seconds": 23.933,
+      "release_to_ground_seconds": 1.366,
+      "ground_contact_status": "observed",
+      "shooting_zone": "unknown",
+      "body_movement_notes": "",
+      "evidence_timestamps_seconds": [
+        23.5,
+        23.933
+      ],
+      "confidence": "medium",
+      "notes": ""
+    }
+  ]
+}

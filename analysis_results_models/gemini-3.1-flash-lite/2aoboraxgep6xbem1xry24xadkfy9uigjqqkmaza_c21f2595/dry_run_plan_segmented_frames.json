@@ -1,0 +1,57 @@
+{
+  "run_id": "20261223T105719Z-535019",
+  "dry_run": true,
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-lite",
+  "requested_mode": "segmented_frames",
+  "mode": "segmented_frames",
+  "fallback_reason": null,
+  "prompt_version": "v1.3",
+  "sampling": {
+    "strategy": "uniform",
+    "interval_seconds": 0.5,
+    "max_frames": 100000,
+    "max_side": 768,
+    "jpeg_quality": 85,
+    "dedup_threshold": 2.0,
+    "event_scan_interval_seconds": 0.2,
+    "event_window_seconds": 1.5,
+    "event_dense_interval_seconds": 0.25,
+    "event_top_k": 6,
+    "segment_seconds": 15.0,
+    "segment_overlap_seconds": 2.0,
+    "max_frames_per_segment": 64
+  },
+  "pricing_entry": "gemini-3.1-flash-lite@2026-10",
+  "video_count": 1,
+  "total_submitted_frames": 85,
+  "heuristic_total_cost_usd": 0.033501,
+  "uploads": "JPEG frames (base64) in the request body",
+  "videos": [
+    {
+      "video_id": "2aoboraxgep6xbem1xry24xadkfy9uigjqqkmaza_c21f2595",
+      "duration_seconds": 38.0667,
+      "original_total_frames": 1142,
+      "candidate_frames": 77,
+      "unique_extracted_frames": 67,
+      "submitted_frames": 85,
+      "requests": 3,
+      "provider_sampled_frames_estimate": null,
+      "heuristic_input_tokens": 98003,
+      "heuristic_output_tokens": 6000,
+      "heuristic_basis": "gemini-3.x ~1100 tok/image (measured, default media resolution)",
+      "heuristic_cost": {
+        "status": "pre_run_heuristic_estimate",
+        "input_cost_usd": 0.02450075,
+        "output_cost_usd": 0.009,
+        "total_cost_usd": 0.03350075,
+        "pricing_entry_id": "gemini-3.1-flash-lite@2026-10",
+        "notes": [
+          "token counts are a pre-run heuristic, not provider-reported"
+        ]
+      },
+      "has_verified_ground_truth": null
+    }
+  ],
+  "note": "Token and cost figures in this plan are PRE-RUN HEURISTICS, not provider-reported usage."
+}

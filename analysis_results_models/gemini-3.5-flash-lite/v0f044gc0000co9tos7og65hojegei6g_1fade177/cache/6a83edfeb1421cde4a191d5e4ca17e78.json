@@ -1,0 +1,42 @@
+{
+  "answer": {
+    "is_scoring_attempt": "yes",
+    "last_frame_in_hand_seconds": 27.9,
+    "first_frame_ball_free_seconds": 28.033,
+    "made_missed": "made",
+    "outcome_seconds": 28.933,
+    "outcome_evidence": "The ball passes completely through the net from above at t=28.933s.",
+    "rim_contact_seconds": 28.8,
+    "backboard_contact_seconds": null,
+    "first_ground_contact_seconds": null,
+    "ground_contact_status": "not_in_clip",
+    "confidence": "high",
+    "reasoning": "The player in the black tank top shoots the basketball at around t=27.9s - 28.033s. The ball travels toward the hoop and goes cleanly through the net around t=28.933s, resulting in a made basket."
+  },
+  "usage": {
+    "input_tokens_total": 29306,
+    "cached_input_tokens": null,
+    "cache_write_tokens": null,
+    "output_tokens_total": 238,
+    "reasoning_tokens": null,
+    "modality_input_tokens": {
+      "TEXT": 706,
+      "IMAGE": 28600
+    },
+    "raw": {
+      "candidates_token_count": 238,
+      "prompt_token_count": 29306,
+      "prompt_tokens_details": [
+        {
+          "modality": "TEXT",
+          "token_count": 706
+        },
+        {
+          "modality": "IMAGE",
+          "token_count": 28600
+        }
+      ],
+      "total_token_count": 29544
+    }
+  }
+}

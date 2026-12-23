@@ -1,0 +1,42 @@
+{
+  "answer": {
+    "is_scoring_attempt": "yes",
+    "last_frame_in_hand_seconds": 14.067,
+    "first_frame_ball_free_seconds": 14.2,
+    "made_missed": "made",
+    "outcome_seconds": 14.967,
+    "outcome_evidence": "The ball is seen falling through the hoop and net.",
+    "rim_contact_seconds": 14.8,
+    "backboard_contact_seconds": null,
+    "first_ground_contact_seconds": null,
+    "ground_contact_status": "not_in_clip",
+    "confidence": "high",
+    "reasoning": "The basketball player performs a shooting motion, releases the ball, and it successfully passes through the basketball hoop."
+  },
+  "usage": {
+    "input_tokens_total": 29305,
+    "cached_input_tokens": null,
+    "cache_write_tokens": null,
+    "output_tokens_total": 166,
+    "reasoning_tokens": null,
+    "modality_input_tokens": {
+      "TEXT": 705,
+      "IMAGE": 28600
+    },
+    "raw": {
+      "candidates_token_count": 166,
+      "prompt_token_count": 29305,
+      "prompt_tokens_details": [
+        {
+          "modality": "TEXT",
+          "token_count": 705
+        },
+        {
+          "modality": "IMAGE",
+          "token_count": 28600
+        }
+      ],
+      "total_token_count": 29471
+    }
+  }
+}

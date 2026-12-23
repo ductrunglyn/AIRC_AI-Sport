@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "status": "ok",
-  "analyzed_at": "2026-11-30T07:31:55+00:00",
+  "analyzed_at": "2026-12-23T10:13:28+00:00",
   "video": {
     "video_id": "2aoboraxgep6xbem1xry24xadkfy9uigjqqkmaza_c21f2595",
     "source_filename": "2aoboraxgep6xbem1xry24xadkfy9uigjqqkmaza.mp4",
@@ -11,7 +11,7 @@
     "width": 576,
     "height": 1024,
     "total_frames": 1142,
-    "path": "/home/hoangtrung/hdtrungoi/JD26_AI-Sport/videos/Data/2aoboraxgep6xbem1xry24xadkfy9uigjqqkmaza.mp4"
+    "path": "/home/hoangtrung/AI_Sport/JD26_AI-Sport/videos/Data/2aoboraxgep6xbem1xry24xadkfy9uigjqqkmaza.mp4"
   },
   "pipeline": {
     "provider": "gemini",

@@ -1,0 +1,115 @@
+{
+  "prediction_record": {
+    "status": "ok",
+    "prediction": {
+      "video_summary": "[0-8s] Two basketball players are performing shooting drills. They are taking turns shooting at the hoop from the court.",
+      "sport": "basketball",
+      "attempt_count": 1,
+      "shots": [
+        {
+          "event_id": "seg0_00_P1",
+          "shooter_id": "P1",
+          "shooter_label": "left player",
+          "attempt_start_seconds": 2.002,
+          "release_seconds": 2.753,
+          "release_basis": "seen_in_frame",
+          "last_frame_in_hand_seconds": 2.503,
+          "first_frame_ball_free_seconds": 3.003,
+          "rim_contact_seconds": null,
+          "backboard_contact_seconds": null,
+          "made_missed": "uncertain",
+          "outcome_evidence": "The ball's trajectory is toward the hoop, but it goes out of frame before reaching it, and the hoop's net is not clearly seen to move.",
+          "first_ground_contact_seconds": null,
+          "ground_contact_status": "not_in_clip",
+          "shooting_zone": "other",
+          "evidence_timestamps_seconds": [
+            2.002,
+            2.503,
+            3.003
+          ],
+          "confidence": "high",
+          "reasoning": "The player on the left starts his shooting motion at 2.002s and releases the ball at 2.503s. The ball is clearly in flight toward the basket by 3.003s.",
+          "release_seconds_model": 2.503,
+          "release_to_ground_seconds": null,
+          "segment_index": 0
+        }
+      ]
+    },
+    "schema_errors": [],
+    "raw_text": null,
+    "request_id": "U6Qra_vGCYK-vr0Pi4D1wQ0",
+    "request_ids": [
+      "U6Qra_vGCYK-vr0Pi4D1wQ0"
+    ],
+    "merge": {
+      "dropped_outside_core": 0,
+      "dropped_duplicates": 0
+    },
+    "model_version": "gemini-3.1-flash-lite",
+    "finish_reason": "STOP"
+  },
+  "usage_record": {
+    "status": "ok",
+    "model_version": "gemini-3.1-flash-lite",
+    "requests": 1,
+    "requests_completed": 1,
+    "request_ids": [
+      "U6Qra_vGCYK-vr0Pi4D1wQ0"
+    ],
+    "request_id": "U6Qra_vGCYK-vr0Pi4D1wQ0",
+    "latency_seconds": 5.571,
+    "attempts": 1,
+    "retry_count": 0,
+    "attempt_errors": [],
+    "possible_duplicate_charge": false,
+    "usage": {
+      "input_tokens_total": 18764,
+      "cached_input_tokens": null,
+      "cache_write_tokens": null,
+      "output_tokens_total": 332,
+      "reasoning_tokens": null,
+      "modality_input_tokens": {
+        "TEXT": 1164,
+        "IMAGE": 17600
+      },
+      "raw": {
+        "candidates_token_count": 332,
+        "prompt_token_count": 18764,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 1164
+          },
+          {
+            "modality": "IMAGE",
+            "token_count": 17600
+          }
+        ],
+        "total_token_count": 19096
+      }
+    },
+    "usage_source": "provider_reported",
+    "cost": {
+      "status": "estimated_from_provider_usage",
+      "input_cost_usd": 0.004691,
+      "output_cost_usd": 0.000498,
+      "total_cost_usd": 0.005189,
+      "pricing_entry_id": "gemini-3.1-flash-lite@2026-10",
+      "notes": [
+        "estimate = provider-reported tokens x configured price; not an invoice"
+      ]
+    },
+    "segments": [
+      {
+        "index": 0,
+        "core_start": 0.0,
+        "core_end": 7.608,
+        "context_start": 0.0,
+        "context_end": 7.608,
+        "n_frames": 16,
+        "request_id": "U6Qra_vGCYK-vr0Pi4D1wQ0"
+      }
+    ],
+    "missing_usage_fields": []
+  }
+}

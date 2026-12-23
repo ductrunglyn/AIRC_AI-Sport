@@ -1,0 +1,42 @@
+{
+  "answer": {
+    "is_scoring_attempt": "yes",
+    "last_frame_in_hand_seconds": 37.9,
+    "first_frame_ball_free_seconds": 38.067,
+    "made_missed": "made",
+    "outcome_seconds": 39.233,
+    "outcome_evidence": "The ball is seen falling through the hoop from above, and the trajectory suggests a successful shot.",
+    "rim_contact_seconds": 39.1,
+    "backboard_contact_seconds": null,
+    "first_ground_contact_seconds": 40.3,
+    "ground_contact_status": "observed",
+    "confidence": "high",
+    "reasoning": "The player in the black tank top executes a jump shot. The ball is released around 37.900s-38.067s, enters the basket at 39.100s, and visibly exits the net by 39.233s. The ball then drops and hits the ground at 40.300s."
+  },
+  "usage": {
+    "input_tokens_total": 29306,
+    "cached_input_tokens": null,
+    "cache_write_tokens": null,
+    "output_tokens_total": 265,
+    "reasoning_tokens": null,
+    "modality_input_tokens": {
+      "IMAGE": 28600,
+      "TEXT": 706
+    },
+    "raw": {
+      "candidates_token_count": 265,
+      "prompt_token_count": 29306,
+      "prompt_tokens_details": [
+        {
+          "modality": "IMAGE",
+          "token_count": 28600
+        },
+        {
+          "modality": "TEXT",
+          "token_count": 706
+        }
+      ],
+      "total_token_count": 29571
+    }
+  }
+}

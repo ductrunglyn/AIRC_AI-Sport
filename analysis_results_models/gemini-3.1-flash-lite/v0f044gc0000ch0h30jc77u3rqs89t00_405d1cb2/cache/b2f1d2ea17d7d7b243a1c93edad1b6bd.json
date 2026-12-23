@@ -1,0 +1,42 @@
+{
+  "answer": {
+    "is_scoring_attempt": "yes",
+    "last_frame_in_hand_seconds": 45.2,
+    "first_frame_ball_free_seconds": 45.333,
+    "made_missed": "made",
+    "outcome_seconds": 46.833,
+    "outcome_evidence": "The ball is seen passing through the hoop net.",
+    "rim_contact_seconds": 46.7,
+    "backboard_contact_seconds": null,
+    "first_ground_contact_seconds": null,
+    "ground_contact_status": "not_in_clip",
+    "confidence": "high",
+    "reasoning": "Teyvon performs a jump shot from the logo at 45.20s. The ball releases at 45.33s, hits the rim at 46.70s, and passes through the hoop at 46.83s, confirming a made basket."
+  },
+  "usage": {
+    "input_tokens_total": 29304,
+    "cached_input_tokens": null,
+    "cache_write_tokens": null,
+    "output_tokens_total": 232,
+    "reasoning_tokens": null,
+    "modality_input_tokens": {
+      "TEXT": 704,
+      "IMAGE": 28600
+    },
+    "raw": {
+      "candidates_token_count": 232,
+      "prompt_token_count": 29304,
+      "prompt_tokens_details": [
+        {
+          "modality": "TEXT",
+          "token_count": 704
+        },
+        {
+          "modality": "IMAGE",
+          "token_count": 28600
+        }
+      ],
+      "total_token_count": 29536
+    }
+  }
+}

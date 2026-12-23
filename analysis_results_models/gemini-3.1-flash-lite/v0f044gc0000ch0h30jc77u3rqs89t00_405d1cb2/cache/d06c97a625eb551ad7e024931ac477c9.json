@@ -1,0 +1,42 @@
+{
+  "answer": {
+    "is_scoring_attempt": "yes",
+    "last_frame_in_hand_seconds": 63.333,
+    "first_frame_ball_free_seconds": 63.5,
+    "made_missed": "made",
+    "outcome_seconds": 63.667,
+    "outcome_evidence": "The ball is seen passing through the net.",
+    "rim_contact_seconds": 63.5,
+    "backboard_contact_seconds": null,
+    "first_ground_contact_seconds": 64.7,
+    "ground_contact_status": "observed",
+    "confidence": "high",
+    "reasoning": "The 'Player in front' performs a jump shot that leaves their hands at 63.5s and passes through the hoop at 63.667s, clearly indicating a made basket."
+  },
+  "usage": {
+    "input_tokens_total": 29304,
+    "cached_input_tokens": null,
+    "cache_write_tokens": null,
+    "output_tokens_total": 211,
+    "reasoning_tokens": null,
+    "modality_input_tokens": {
+      "TEXT": 704,
+      "IMAGE": 28600
+    },
+    "raw": {
+      "candidates_token_count": 211,
+      "prompt_token_count": 29304,
+      "prompt_tokens_details": [
+        {
+          "modality": "TEXT",
+          "token_count": 704
+        },
+        {
+          "modality": "IMAGE",
+          "token_count": 28600
+        }
+      ],
+      "total_token_count": 29515
+    }
+  }
+}

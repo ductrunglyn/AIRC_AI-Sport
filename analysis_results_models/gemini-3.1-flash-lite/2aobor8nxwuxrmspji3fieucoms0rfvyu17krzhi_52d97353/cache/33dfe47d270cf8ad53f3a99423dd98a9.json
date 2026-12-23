@@ -1,0 +1,82 @@
+{
+  "answer": {
+    "assignments": [
+      {
+        "attempt": 1,
+        "person_id": "person_1",
+        "description": "Male basketball player, athletic build, wearing a light grey tank top and blue shorts with 'NORTH CAROLINA' lettering, short dark hair."
+      },
+      {
+        "attempt": 2,
+        "person_id": "person_1",
+        "description": "Male basketball player, athletic build, wearing a light grey tank top and blue shorts with 'NORTH CAROLINA' lettering, short dark hair."
+      },
+      {
+        "attempt": 3,
+        "person_id": "person_1",
+        "description": "Male basketball player, athletic build, wearing a light grey tank top and blue shorts with 'NORTH CAROLINA' lettering, short dark hair."
+      },
+      {
+        "attempt": 4,
+        "person_id": "person_1",
+        "description": "Male basketball player, athletic build, wearing a light grey tank top and blue shorts with 'NORTH CAROLINA' lettering, short dark hair."
+      },
+      {
+        "attempt": 5,
+        "person_id": "person_1",
+        "description": "Male basketball player, athletic build, wearing a light grey tank top and blue shorts with 'NORTH CAROLINA' lettering, short dark hair."
+      },
+      {
+        "attempt": 6,
+        "person_id": "person_1",
+        "description": "Male basketball player, athletic build, wearing a light grey tank top and blue shorts with 'NORTH CAROLINA' lettering, short dark hair."
+      },
+      {
+        "attempt": 7,
+        "person_id": "person_1",
+        "description": "Male basketball player, athletic build, wearing a light grey tank top and blue shorts with 'NORTH CAROLINA' lettering, short dark hair."
+      },
+      {
+        "attempt": 8,
+        "person_id": "person_1",
+        "description": "Male basketball player, athletic build, wearing a light grey tank top and blue shorts with 'NORTH CAROLINA' lettering, short dark hair."
+      },
+      {
+        "attempt": 9,
+        "person_id": "person_1",
+        "description": "Male basketball player, athletic build, wearing a light grey tank top and blue shorts with 'NORTH CAROLINA' lettering, short dark hair."
+      },
+      {
+        "attempt": 10,
+        "person_id": "person_1",
+        "description": "Male basketball player, athletic build, wearing a light grey tank top and blue shorts with 'NORTH CAROLINA' lettering, short dark hair."
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens_total": 11355,
+    "cached_input_tokens": null,
+    "cache_write_tokens": null,
+    "output_tokens_total": 603,
+    "reasoning_tokens": null,
+    "modality_input_tokens": {
+      "TEXT": 355,
+      "IMAGE": 11000
+    },
+    "raw": {
+      "candidates_token_count": 603,
+      "prompt_token_count": 11355,
+      "prompt_tokens_details": [
+        {
+          "modality": "TEXT",
+          "token_count": 355
+        },
+        {
+          "modality": "IMAGE",
+          "token_count": 11000
+        }
+      ],
+      "total_token_count": 11958
+    }
+  }
+}

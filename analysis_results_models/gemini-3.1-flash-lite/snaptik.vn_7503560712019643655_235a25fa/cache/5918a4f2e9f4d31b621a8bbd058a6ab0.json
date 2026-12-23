@@ -1,0 +1,42 @@
+{
+  "answer": {
+    "is_scoring_attempt": "yes",
+    "last_frame_in_hand_seconds": 3.267,
+    "first_frame_ball_free_seconds": 3.4,
+    "made_missed": "missed",
+    "outcome_seconds": 4.3,
+    "outcome_evidence": "The ball clearly misses the hoop and descends without going through.",
+    "rim_contact_seconds": null,
+    "backboard_contact_seconds": null,
+    "first_ground_contact_seconds": null,
+    "ground_contact_status": "not_in_clip",
+    "confidence": "high",
+    "reasoning": "The player performs a free throw motion. The ball is released around 3.4s, travels toward the basket, but clearly misses to the left of the rim as indicated by the visual trajectory and the 'X' overlay on the screen."
+  },
+  "usage": {
+    "input_tokens_total": 28754,
+    "cached_input_tokens": null,
+    "cache_write_tokens": null,
+    "output_tokens_total": 213,
+    "reasoning_tokens": null,
+    "modality_input_tokens": {
+      "TEXT": 674,
+      "IMAGE": 28080
+    },
+    "raw": {
+      "candidates_token_count": 213,
+      "prompt_token_count": 28754,
+      "prompt_tokens_details": [
+        {
+          "modality": "TEXT",
+          "token_count": 674
+        },
+        {
+          "modality": "IMAGE",
+          "token_count": 28080
+        }
+      ],
+      "total_token_count": 28967
+    }
+  }
+}

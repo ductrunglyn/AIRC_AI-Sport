@@ -1,0 +1,53 @@
+{
+  "schema_version": "1.0.0",
+  "status": "ok",
+  "analyzed_at": "2026-12-23T10:12:12+00:00",
+  "video": {
+    "video_id": "v24044gl0000d4afq9nog65rl2dka06g_35bd8556",
+    "source_filename": "v24044gl0000d4afq9nog65rl2dka06g.MP4",
+    "source_sha256": "35bd85564fd7a3528a0d01c43f0aea20d1fb2d4f1ef719f25dede4aec4ab4451",
+    "duration_seconds": 44.7,
+    "fps": 30.0,
+    "width": 576,
+    "height": 1024,
+    "total_frames": 1341,
+    "path": "/home/hoangtrung/AI_Sport/JD26_AI-Sport/videos/v24044gl0000d4afq9nog65rl2dka06g.MP4"
+  },
+  "pipeline": {
+    "provider": "gemini",
+    "model": "gemini-3.5-flash-lite",
+    "prompt": "v1.3+verify-v1+link-v1",
+    "stages": [
+      "detect",
+      "verify",
+      "link"
+    ],
+    "frame_interval_seconds": 0.5,
+    "verify": {
+      "pre_seconds": 0.8,
+      "post_seconds": 3.0,
+      "interval_seconds": 0.15,
+      "max_side": 768
+    }
+  },
+  "sport": "soccer",
+  "summary": "[0-15s] A young boy in a soccer jersey is juggling a small ball with his feet indoors. [15-30s] A young boy in a soccer jersey juggles a tennis ball indoors with his feet, which is classified as soccer skills/juggling rather than a scoring attempt. [30-45s] A boy juggles/keep-ups a small ball indoors. There are no scoring attempts toward a goal.",
+  "attempts": [],
+  "outcome_counts": {},
+  "scoreboard": {},
+  "winner": null,
+  "usage": {
+    "requests": 3,
+    "input_tokens": null,
+    "output_tokens": null,
+    "estimated_cost_usd": 0.0353381,
+    "latency_seconds": 22.735,
+    "note": "cost = provider-reported tokens x config/pricing.yaml (estimate, not an invoice)"
+  },
+  "warnings": [],
+  "logs": {
+    "predictions": "analysis_results_models/gemini-3.5-flash-lite/v24044gl0000d4afq9nog65rl2dka06g_35bd8556/predictions.jsonl",
+    "usage": "analysis_results_models/gemini-3.5-flash-lite/v24044gl0000d4afq9nog65rl2dka06g_35bd8556/usage.jsonl"
+  },
+  "caveats": "Model output, not ground truth. Benchmark accuracy of this pipeline (13 videos): attempt F1 ~0.96, made/missed ~89%, shooter identity ~90%; per-person winner detection is unreliable."
+}

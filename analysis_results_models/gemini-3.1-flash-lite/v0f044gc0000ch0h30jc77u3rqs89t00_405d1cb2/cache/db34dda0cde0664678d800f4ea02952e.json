@@ -1,0 +1,42 @@
+{
+  "answer": {
+    "is_scoring_attempt": "yes",
+    "last_frame_in_hand_seconds": 9.7,
+    "first_frame_ball_free_seconds": 9.867,
+    "made_missed": "missed",
+    "outcome_seconds": 12.7,
+    "outcome_evidence": "The ball hits the front of the rim and bounces away.",
+    "rim_contact_seconds": 12.567,
+    "backboard_contact_seconds": null,
+    "first_ground_contact_seconds": null,
+    "ground_contact_status": "not_in_clip",
+    "confidence": "high",
+    "reasoning": "The video shows a player performing a free throw. The ball is released at approximately 9.8s and clearly misses the basket at 12.7s after hitting the front of the rim."
+  },
+  "usage": {
+    "input_tokens_total": 29296,
+    "cached_input_tokens": null,
+    "cache_write_tokens": null,
+    "output_tokens_total": 213,
+    "reasoning_tokens": null,
+    "modality_input_tokens": {
+      "IMAGE": 28600,
+      "TEXT": 696
+    },
+    "raw": {
+      "candidates_token_count": 213,
+      "prompt_token_count": 29296,
+      "prompt_tokens_details": [
+        {
+          "modality": "IMAGE",
+          "token_count": 28600
+        },
+        {
+          "modality": "TEXT",
+          "token_count": 696
+        }
+      ],
+      "total_token_count": 29509
+    }
+  }
+}

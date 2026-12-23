@@ -1,0 +1,42 @@
+{
+  "answer": {
+    "is_scoring_attempt": "yes",
+    "last_frame_in_hand_seconds": 8.167,
+    "first_frame_ball_free_seconds": 8.3,
+    "made_missed": "made",
+    "outcome_seconds": 9.367,
+    "outcome_evidence": "The ball passes through the hoop rim.",
+    "rim_contact_seconds": 9.367,
+    "backboard_contact_seconds": null,
+    "first_ground_contact_seconds": null,
+    "ground_contact_status": "not_in_clip",
+    "confidence": "high",
+    "reasoning": "The player executes a jump shot, releasing the ball at 8.167s-8.3s, and the ball goes through the hoop rim at 9.367s."
+  },
+  "usage": {
+    "input_tokens_total": 29288,
+    "cached_input_tokens": null,
+    "cache_write_tokens": null,
+    "output_tokens_total": 181,
+    "reasoning_tokens": null,
+    "modality_input_tokens": {
+      "TEXT": 688,
+      "IMAGE": 28600
+    },
+    "raw": {
+      "candidates_token_count": 181,
+      "prompt_token_count": 29288,
+      "prompt_tokens_details": [
+        {
+          "modality": "TEXT",
+          "token_count": 688
+        },
+        {
+          "modality": "IMAGE",
+          "token_count": 28600
+        }
+      ],
+      "total_token_count": 29469
+    }
+  }
+}

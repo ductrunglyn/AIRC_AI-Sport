@@ -1,0 +1,42 @@
+{
+  "answer": {
+    "is_scoring_attempt": "yes",
+    "last_frame_in_hand_seconds": 1.067,
+    "first_frame_ball_free_seconds": 1.2,
+    "made_missed": "missed",
+    "outcome_seconds": null,
+    "outcome_evidence": "The video shows the ball being thrown towards the hoop, but it does not pass through the hoop, and the screen text '触底过长' suggests the attempt was unsuccessful (too long).",
+    "rim_contact_seconds": null,
+    "backboard_contact_seconds": null,
+    "first_ground_contact_seconds": null,
+    "ground_contact_status": "not_in_clip",
+    "confidence": "high",
+    "reasoning": "The player 'P1' performs a shooting motion, releasing the ball at approximately 1.200s. The trajectory is clearly directed at the basket. The video text explicitly states '触底过长' (touched base, went too long), indicating a missed shot attempt."
+  },
+  "usage": {
+    "input_tokens_total": 29274,
+    "cached_input_tokens": null,
+    "cache_write_tokens": null,
+    "output_tokens_total": 248,
+    "reasoning_tokens": null,
+    "modality_input_tokens": {
+      "TEXT": 674,
+      "IMAGE": 28600
+    },
+    "raw": {
+      "candidates_token_count": 248,
+      "prompt_token_count": 29274,
+      "prompt_tokens_details": [
+        {
+          "modality": "TEXT",
+          "token_count": 674
+        },
+        {
+          "modality": "IMAGE",
+          "token_count": 28600
+        }
+      ],
+      "total_token_count": 29522
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "answer": {
+    "is_scoring_attempt": "yes",
+    "last_frame_in_hand_seconds": 3.633,
+    "first_frame_ball_free_seconds": 3.8,
+    "made_missed": "made",
+    "outcome_seconds": 4.567,
+    "outcome_evidence": "The ball is seen crossing the goal line and entering the goal net.",
+    "rim_contact_seconds": null,
+    "backboard_contact_seconds": null,
+    "first_ground_contact_seconds": 5.467,
+    "ground_contact_status": "observed",
+    "confidence": "high",
+    "reasoning": "The player Keko performs a shooting motion, kicking the ball towards the goal. The ball travels into the goal and hits the back of the net by t=4.567s. The ball then bounces on the ground within the goal area at t=5.467s."
+  },
+  "usage": {
+    "input_tokens_total": 29277,
+    "cached_input_tokens": null,
+    "cache_write_tokens": null,
+    "output_tokens_total": 228,
+    "reasoning_tokens": null,
+    "modality_input_tokens": {
+      "IMAGE": 28600,
+      "TEXT": 677
+    },
+    "raw": {
+      "candidates_token_count": 228,
+      "prompt_token_count": 29277,
+      "prompt_tokens_details": [
+        {
+          "modality": "IMAGE",
+          "token_count": 28600
+        },
+        {
+          "modality": "TEXT",
+          "token_count": 677
+        }
+      ],
+      "total_token_count": 29505
+    }
+  }
+}

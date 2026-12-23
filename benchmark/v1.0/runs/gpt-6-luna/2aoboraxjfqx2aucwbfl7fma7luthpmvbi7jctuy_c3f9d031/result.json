@@ -1,0 +1,102 @@
+{
+  "schema_version": "1.0.0",
+  "status": "ok",
+  "analyzed_at": "2026-11-30T04:42:45+00:00",
+  "video": {
+    "video_id": "2aoboraxjfqx2aucwbfl7fma7luthpmvbi7jctuy_c3f9d031",
+    "source_filename": "2aoboraxjfqx2aucwbfl7fma7luthpmvbi7jctuy.mp4",
+    "source_sha256": "c3f9d031b52fbde14a64d27401d6d92be924e94ba934d794ae4fa13839c3a6ea",
+    "duration_seconds": 28.4,
+    "fps": 30.0,
+    "width": 576,
+    "height": 1024,
+    "total_frames": 852,
+    "path": "/home/hoangtrung/hdtrungoi/JD26_AI-Sport/videos/Data/2aoboraxjfqx2aucwbfl7fma7luthpmvbi7jctuy.mp4"
+  },
+  "pipeline": {
+    "provider": "openai",
+    "model": "gpt-6-luna",
+    "prompt": "v1.3+verify-v1+link-v1",
+    "stages": [
+      "detect",
+      "verify",
+      "link"
+    ],
+    "frame_interval_seconds": 0.5,
+    "verify": {
+      "pre_seconds": 0.8,
+      "post_seconds": 3.0,
+      "interval_seconds": 0.15,
+      "max_side": 768
+    }
+  },
+  "sport": "basketball",
+  "summary": "[0-15s] Two people take basketball shots in a gym. The first shot rebounds away from the basket; the second is seen passing through the hoop. [15-28s] A player in a green shirt gathers the ball while seated courtside and throws it toward a distant hoop. The ball reaches the backboard area and then falls away from the basket; its landing is not shown.",
+  "attempts": [
+    {
+      "n": 1,
+      "release_seconds": 4.434,
+      "shooter_id": "Lperson_1",
+      "shooter_label": "Person in a green long-sleeve top and light gray shorts; mostly cropped at the right edge.",
+      "outcome": "missed",
+      "evidence": "The ball comes off the backboard area and travels to the right of the hoop, then falls away without passing through the net.",
+      "confidence": "medium",
+      "first_ground_contact_seconds": 7.067
+    },
+    {
+      "n": 2,
+      "release_seconds": 12.133,
+      "shooter_id": "Lperson_2",
+      "shooter_label": "Person with short dark hair wearing a white T-shirt.",
+      "outcome": "made",
+      "evidence": "The ball is visible below the rim as it exits the net.",
+      "confidence": "high",
+      "first_ground_contact_seconds": 14.0
+    },
+    {
+      "n": 3,
+      "release_seconds": 20.066,
+      "shooter_id": "Lperson_1",
+      "shooter_label": "Light-haired person in a green long-sleeve top and light gray shorts.",
+      "outcome": "made",
+      "evidence": "The ball is visibly below the hoop after passing through the net.",
+      "confidence": "medium",
+      "first_ground_contact_seconds": null
+    }
+  ],
+  "outcome_counts": {
+    "missed": 1,
+    "made": 2
+  },
+  "scoreboard": {
+    "Lperson_1": {
+      "label": "Person in a green long-sleeve top and light gray shorts; mostly cropped at the right edge.",
+      "attempts": 2,
+      "made": 1,
+      "missed": 1,
+      "uncertain": 0
+    },
+    "Lperson_2": {
+      "label": "Person with short dark hair wearing a white T-shirt.",
+      "attempts": 1,
+      "made": 1,
+      "missed": 0,
+      "uncertain": 0
+    }
+  },
+  "winner": null,
+  "usage": {
+    "requests": 6,
+    "input_tokens": 62873,
+    "output_tokens": 6800,
+    "estimated_cost_usd": 0.0096873,
+    "latency_seconds": 27.599,
+    "note": "cost = provider-reported tokens x config/pricing.yaml (estimate, not an invoice)"
+  },
+  "warnings": [],
+  "logs": {
+    "predictions": "/home/hoangtrung/hdtrungoi/JD26_AI-Sport/analysis_results/2aoboraxjfqx2aucwbfl7fma7luthpmvbi7jctuy_c3f9d031/predictions.jsonl",
+    "usage": "/home/hoangtrung/hdtrungoi/JD26_AI-Sport/analysis_results/2aoboraxjfqx2aucwbfl7fma7luthpmvbi7jctuy_c3f9d031/usage.jsonl"
+  },
+  "caveats": "Model output, not ground truth. Benchmark accuracy of this pipeline (13 videos): attempt F1 ~0.96, made/missed ~89%, shooter identity ~90%; per-person winner detection is unreliable."
+}

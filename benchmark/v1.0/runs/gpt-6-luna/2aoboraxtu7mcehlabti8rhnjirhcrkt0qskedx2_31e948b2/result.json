@@ -1,0 +1,108 @@
+{
+  "schema_version": "1.0.0",
+  "status": "ok",
+  "analyzed_at": "2026-11-30T04:38:04+00:00",
+  "video": {
+    "video_id": "2aoboraxtu7mcehlabti8rhnjirhcrkt0qskedx2_31e948b2",
+    "source_filename": "2aoboraxtu7mcehlabti8rhnjirhcrkt0qskedx2.mp4",
+    "source_sha256": "31e948b2fce30033a9414feeaaae9a31178082e8f86c1203d39d953e47c40178",
+    "duration_seconds": 22.9,
+    "fps": 30.0,
+    "width": 480,
+    "height": 854,
+    "total_frames": 687,
+    "path": "/home/hoangtrung/hdtrungoi/JD26_AI-Sport/videos/Data/2aoboraxtu7mcehlabti8rhnjirhcrkt0qskedx2.mp4"
+  },
+  "pipeline": {
+    "provider": "openai",
+    "model": "gpt-6-luna",
+    "prompt": "v1.3+verify-v1+link-v1",
+    "stages": [
+      "detect",
+      "verify",
+      "link"
+    ],
+    "frame_interval_seconds": 0.5,
+    "verify": {
+      "pre_seconds": 0.8,
+      "post_seconds": 3.0,
+      "interval_seconds": 0.15,
+      "max_side": 768
+    }
+  },
+  "sport": "basketball",
+  "summary": "[0-15s] A player takes a shot in an indoor gym, followed by a shot on an outdoor court. The frames also show other basketball activity, but no additional visible scoring attempts before 15 seconds. [15-23s] A player is on an indoor basketball court, and a ball is visible in flight near the hoop at 18.5 seconds. The later sampled frames show an outro, so the shot's result and landing are not visible.",
+  "attempts": [
+    {
+      "n": 1,
+      "release_seconds": 0.516,
+      "shooter_id": "Lperson_1",
+      "shooter_label": "Athletic person in a gray long-sleeve top, bright blue shorts, white socks, and reddish shoes.",
+      "outcome": "made",
+      "evidence": "The ball descends through the hoop area and is visible directly below the rim and net at 2.533 s.",
+      "confidence": "medium",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 2,
+      "release_seconds": 5.883,
+      "shooter_id": "Lperson_2",
+      "shooter_label": "Dark-skinned person in a gray hooded sweatshirt, dark shorts, white socks, and light-colored shoes.",
+      "outcome": "made",
+      "evidence": "The ball is visible below the rim after descending through the basket.",
+      "confidence": "medium",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 3,
+      "release_seconds": 18.3,
+      "shooter_id": "Lperson_3",
+      "shooter_label": "Distant person wearing a dark graphic T-shirt, patterned shorts, and blue shoes.",
+      "outcome": "made",
+      "evidence": "The ball is seen below the hoop after passing through the net.",
+      "confidence": "low",
+      "first_ground_contact_seconds": null
+    }
+  ],
+  "outcome_counts": {
+    "made": 3
+  },
+  "scoreboard": {
+    "Lperson_1": {
+      "label": "Athletic person in a gray long-sleeve top, bright blue shorts, white socks, and reddish shoes.",
+      "attempts": 1,
+      "made": 1,
+      "missed": 0,
+      "uncertain": 0
+    },
+    "Lperson_2": {
+      "label": "Dark-skinned person in a gray hooded sweatshirt, dark shorts, white socks, and light-colored shoes.",
+      "attempts": 1,
+      "made": 1,
+      "missed": 0,
+      "uncertain": 0
+    },
+    "Lperson_3": {
+      "label": "Distant person wearing a dark graphic T-shirt, patterned shorts, and blue shoes.",
+      "attempts": 1,
+      "made": 1,
+      "missed": 0,
+      "uncertain": 0
+    }
+  },
+  "winner": null,
+  "usage": {
+    "requests": 6,
+    "input_tokens": 45609,
+    "output_tokens": 6338,
+    "estimated_cost_usd": 0.0077299,
+    "latency_seconds": 31.58,
+    "note": "cost = provider-reported tokens x config/pricing.yaml (estimate, not an invoice)"
+  },
+  "warnings": [],
+  "logs": {
+    "predictions": "/home/hoangtrung/hdtrungoi/JD26_AI-Sport/analysis_results/2aoboraxtu7mcehlabti8rhnjirhcrkt0qskedx2_31e948b2/predictions.jsonl",
+    "usage": "/home/hoangtrung/hdtrungoi/JD26_AI-Sport/analysis_results/2aoboraxtu7mcehlabti8rhnjirhcrkt0qskedx2_31e948b2/usage.jsonl"
+  },
+  "caveats": "Model output, not ground truth. Benchmark accuracy of this pipeline (13 videos): attempt F1 ~0.96, made/missed ~89%, shooter identity ~90%; per-person winner detection is unreliable."
+}

@@ -19,6 +19,7 @@ import os
 import re
 import sys
 import time
+from pathlib import Path
 
 import _bootstrap  # noqa: F401
 import cv2
@@ -36,7 +37,6 @@ from bball_bench.logging_setup import setup_logging
 from bball_bench.video.frames import SamplingConfig, extract_frames
 from bball_bench.agonup.brands import CONF_RANK, PROMPT_VERSION, SCHEMA, SYSTEM, merge, norm, task_text  # noqa: F401
 
-OUT = PROJECT_ROOT / "brand_results"
 FRAMES = PROJECT_ROOT / "frames" / "brand"
 SAMPLING = SamplingConfig(strategy="uniform", interval_seconds=1.0, max_frames=100_000, max_side=1024, jpeg_quality=90)
 CHUNK = 24
@@ -61,18 +61,22 @@ def crop(fs, t: float, box, out_path) -> None:
 def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--videos", nargs="*", help="video_ids (default: all)")
+    ap.add_argument("--provider", default="openai")
     ap.add_argument("--model", default="gpt-6-luna")
+    ap.add_argument("--out", type=Path, default=PROJECT_ROOT / "brand_results",
+                    help="result folder; use another one per model (the default holds gpt-6-luna's checked results)")
     ap.add_argument("--dry-run", action="store_true")
     ap.add_argument("--yes", action="store_true", help="send frames without asking")
     args = ap.parse_args()
     setup_logging("WARNING")
+    OUT = args.out.resolve()
 
     manifest = read_json(MANIFEST_PATH)
     videos = [v for v in manifest["videos"] if not v.get("duplicate_of") and (not args.videos or v["video_id"] in args.videos)]
-    settings = replace_settings(BenchmarkSettings.from_env(), provider="openai", model=args.model)
+    settings = replace_settings(BenchmarkSettings.from_env(), provider=args.provider, model=args.model)
     settings = replace_settings(settings, request_timeout_seconds=max(settings.request_timeout_seconds, 300.0),
                                 max_output_tokens=16000)
-    price = find_entry(load_pricing(), "openai", args.model)
+    price = find_entry(load_pricing(), args.provider, args.model)
 
     framesets = {}
     for v in videos:
@@ -84,7 +88,7 @@ def main() -> int:
     n_req = sum((len(fs.frames) + CHUNK - 1) // CHUNK for fs in framesets.values())
     n_fr = sum(len(fs.frames) for fs in framesets.values())
     print(f"{len(videos)} videos, {n_fr} frames at native size, {n_req} requests of <= {CHUNK} frames "
-          f"to openai:{args.model} (detail=high)")
+          f"to {args.provider}:{args.model} (detail=high)")
     if args.dry_run:
         print("DRY RUN - no API requests were made.")
         return 0
@@ -117,7 +121,7 @@ def main() -> int:
                                                max_retries=settings.max_retries)
                 cost = estimate_cost(res.usage, price)
                 rec = {"video_id": vid, "chunk": k // CHUNK, "frames": [f.timestamp_seconds for f in part],
-                       "prompt_version": PROMPT_VERSION, "model": args.model, "image_detail": provider.detail,
+                       "prompt_version": PROMPT_VERSION, "model": args.model, "image_detail": getattr(provider, "detail", None),
                        "prediction": res.parsed, "usage": res.usage.to_json(), "cost_usd": cost.total_cost_usd,
                        "latency_s": round(time.monotonic() - t0, 2), "attempts": stats.attempts, "request_id": res.request_id}
                 write_json_atomic(raw_path, rec)
@@ -155,7 +159,7 @@ def main() -> int:
         wtr.writerows(rows)
     tot = sum(s["usage"]["cost_usd"] for s in summary.values())
     dur = sum(s["duration_seconds"] for s in summary.values())
-    print(f"total ${tot:.4f} for {dur:.0f} s of video; results in {OUT.relative_to(PROJECT_ROOT)}/")
+    print(f"total ${tot:.4f} for {dur:.0f} s of video; results in {OUT}/")
     return 0
 
 

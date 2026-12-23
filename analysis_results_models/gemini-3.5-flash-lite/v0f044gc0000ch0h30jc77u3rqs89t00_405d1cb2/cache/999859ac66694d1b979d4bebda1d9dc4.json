@@ -1,0 +1,42 @@
+{
+  "answer": {
+    "is_scoring_attempt": "yes",
+    "last_frame_in_hand_seconds": 71.167,
+    "first_frame_ball_free_seconds": 71.3,
+    "made_missed": "made",
+    "outcome_seconds": 72.8,
+    "outcome_evidence": "The ball passes clean through the hoop and net.",
+    "rim_contact_seconds": null,
+    "backboard_contact_seconds": null,
+    "first_ground_contact_seconds": null,
+    "ground_contact_status": "not_in_clip",
+    "confidence": "high",
+    "reasoning": "Max shoots the basketball at t=70.75s, releasing it around t=71.3s. The ball arcs towards the basket and cleanly passes through the hoop around t=72.8s, resulting in a made basket."
+  },
+  "usage": {
+    "input_tokens_total": 29302,
+    "cached_input_tokens": null,
+    "cache_write_tokens": null,
+    "output_tokens_total": 216,
+    "reasoning_tokens": null,
+    "modality_input_tokens": {
+      "TEXT": 702,
+      "IMAGE": 28600
+    },
+    "raw": {
+      "candidates_token_count": 216,
+      "prompt_token_count": 29302,
+      "prompt_tokens_details": [
+        {
+          "modality": "TEXT",
+          "token_count": 702
+        },
+        {
+          "modality": "IMAGE",
+          "token_count": 28600
+        }
+      ],
+      "total_token_count": 29518
+    }
+  }
+}

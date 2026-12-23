@@ -1,0 +1,42 @@
+{
+  "answer": {
+    "is_scoring_attempt": "yes",
+    "last_frame_in_hand_seconds": 11.578,
+    "first_frame_ball_free_seconds": 11.712,
+    "made_missed": "missed",
+    "outcome_seconds": 13.046,
+    "outcome_evidence": "The basketball bounces off the front of the rim and falls away.",
+    "rim_contact_seconds": 12.913,
+    "backboard_contact_seconds": null,
+    "first_ground_contact_seconds": null,
+    "ground_contact_status": "not_in_clip",
+    "confidence": "high",
+    "reasoning": "The player in the white shirt and hat shoots the basketball at t=11.712s. The ball travels toward the basket, hits the rim at 12.913s, misses the shot, and drops away without going in."
+  },
+  "usage": {
+    "input_tokens_total": 29307,
+    "cached_input_tokens": null,
+    "cache_write_tokens": null,
+    "output_tokens_total": 231,
+    "reasoning_tokens": null,
+    "modality_input_tokens": {
+      "TEXT": 707,
+      "IMAGE": 28600
+    },
+    "raw": {
+      "candidates_token_count": 231,
+      "prompt_token_count": 29307,
+      "prompt_tokens_details": [
+        {
+          "modality": "TEXT",
+          "token_count": 707
+        },
+        {
+          "modality": "IMAGE",
+          "token_count": 28600
+        }
+      ],
+      "total_token_count": 29538
+    }
+  }
+}

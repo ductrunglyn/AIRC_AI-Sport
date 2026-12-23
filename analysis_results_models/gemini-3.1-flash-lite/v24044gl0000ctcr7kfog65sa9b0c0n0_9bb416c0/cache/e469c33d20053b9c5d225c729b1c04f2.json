@@ -1,0 +1,42 @@
+{
+  "answer": {
+    "assignments": [
+      {
+        "attempt": 1,
+        "person_id": "person_left",
+        "description": "Person on the left wearing a black t-shirt, black shorts, and a white leg sleeve."
+      },
+      {
+        "attempt": 2,
+        "person_id": "person_right",
+        "description": "Person on the right wearing a black t-shirt, black graphic shorts, and black leggings."
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens_total": 2339,
+    "cached_input_tokens": null,
+    "cache_write_tokens": null,
+    "output_tokens_total": 115,
+    "reasoning_tokens": null,
+    "modality_input_tokens": {
+      "TEXT": 139,
+      "IMAGE": 2200
+    },
+    "raw": {
+      "candidates_token_count": 115,
+      "prompt_token_count": 2339,
+      "prompt_tokens_details": [
+        {
+          "modality": "TEXT",
+          "token_count": 139
+        },
+        {
+          "modality": "IMAGE",
+          "token_count": 2200
+        }
+      ],
+      "total_token_count": 2454
+    }
+  }
+}

@@ -1,0 +1,274 @@
+{
+  "schema_version": "1.0.0",
+  "status": "ok",
+  "analyzed_at": "2026-12-23T09:57:14+00:00",
+  "video": {
+    "video_id": "v0f044gc0000ch0h30jc77u3rqs89t00_405d1cb2",
+    "source_filename": "v0f044gc0000ch0h30jc77u3rqs89t00.MP4",
+    "source_sha256": "405d1cb2bec63b16e31fecf971abe1d5c9a132e69eb02d80f7d17fa9d7b5a414",
+    "duration_seconds": 90.1,
+    "fps": 30.0,
+    "width": 576,
+    "height": 1024,
+    "total_frames": 2703,
+    "path": "/home/hoangtrung/AI_Sport/JD26_AI-Sport/videos/v0f044gc0000ch0h30jc77u3rqs89t00.MP4"
+  },
+  "pipeline": {
+    "provider": "gemini",
+    "model": "gemini-3.5-flash-lite",
+    "prompt": "v1.3+verify-v1+link-v1",
+    "stages": [
+      "detect",
+      "verify",
+      "link"
+    ],
+    "frame_interval_seconds": 0.5,
+    "verify": {
+      "pre_seconds": 0.8,
+      "post_seconds": 3.0,
+      "interval_seconds": 0.15,
+      "max_side": 768
+    }
+  },
+  "sport": "basketball",
+  "summary": "[0-15s] Two basketball players engage in a free throw shooting challenge inside an indoor arena. [15-30s] Two players take basketball shots from different locations on the court including free throw, top of the key, and 3-point range. [30-45s] Two players take basketball shots from the 3-point line and logo range in an indoor gym. [45-60s] Players take basketball shots from logo range in a gym during a shooting challenge. [60-75s] Players participating in a basketball shooting challenge/drill inside an indoor arena, taking consecutive jump shots. [75-90s] A basketball player takes a jump shot towards the hoop inside an indoor court, while other players stand nearby.",
+  "attempts": [
+    {
+      "n": 1,
+      "release_seconds": 4.934,
+      "shooter_id": "Lperson_1",
+      "shooter_label": "Black male basketball player wearing a dark blue sleeveless jersey and matching shorts with light blue side panels, whit",
+      "outcome": "made",
+      "evidence": "The ball passes cleanly through the net and hoop at t=6.200s, and a red checkmark graphic appears above the shooter.",
+      "confidence": "high",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 2,
+      "release_seconds": 12.084,
+      "shooter_id": "Lperson_2",
+      "shooter_label": "White male basketball player with short dark hair, wearing a dark blue sleeveless jersey and matching shorts with light ",
+      "outcome": "made",
+      "evidence": "The ball passes cleanly through the net and hoop.",
+      "confidence": "high",
+      "first_ground_contact_seconds": 13.967
+    },
+    {
+      "n": 3,
+      "release_seconds": 15.284,
+      "shooter_id": "Lperson_2",
+      "shooter_label": "White male basketball player with short dark hair, wearing a dark blue sleeveless jersey and matching shorts with light ",
+      "outcome": "made",
+      "evidence": "The ball passes cleanly through the net and hoop at t=16.100s.",
+      "confidence": "high",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 4,
+      "release_seconds": 17.767,
+      "shooter_id": "Lperson_1",
+      "shooter_label": "Black male basketball player wearing a dark blue sleeveless jersey and matching shorts with light blue side panels, whit",
+      "outcome": "made",
+      "evidence": "The ball passes cleanly through the hoop and net at t=19.333s.",
+      "confidence": "high",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 5,
+      "release_seconds": 23.267,
+      "shooter_id": "Lperson_2",
+      "shooter_label": "White male basketball player with short dark hair, wearing a dark blue sleeveless jersey and matching shorts with light ",
+      "outcome": "missed",
+      "evidence": "The ball hits the front of the rim at t=24.0s and bounces away.",
+      "confidence": "high",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 6,
+      "release_seconds": 28.416,
+      "shooter_id": "Lperson_1",
+      "shooter_label": "Black male basketball player wearing a dark blue sleeveless jersey and matching shorts with light blue side panels, whit",
+      "outcome": "made",
+      "evidence": "The ball is seen passing through the hoop net at 29.833 s.",
+      "confidence": "high",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 7,
+      "release_seconds": 32.517,
+      "shooter_id": "Lperson_1",
+      "shooter_label": "Black male basketball player wearing a dark blue sleeveless jersey and matching shorts with light blue side panels, whit",
+      "outcome": "missed",
+      "evidence": "The ball completely misses the rim and backboard entirely, landing on the floor at t=35.000s, and the scoring indicator at the top changes from checkmark to red X at t=34.700s.",
+      "confidence": "high",
+      "first_ground_contact_seconds": 35.0
+    },
+    {
+      "n": 8,
+      "release_seconds": 35.75,
+      "shooter_id": "Lperson_2",
+      "shooter_label": "White male basketball player with short dark hair, wearing a dark blue sleeveless jersey and matching shorts with light ",
+      "outcome": "made",
+      "evidence": "The ball passes cleanly through the net and hoop at t=38.700s.",
+      "confidence": "high",
+      "first_ground_contact_seconds": 40.0
+    },
+    {
+      "n": 9,
+      "release_seconds": 42.517,
+      "shooter_id": "Lperson_1",
+      "shooter_label": "Black male basketball player wearing a dark blue sleeveless jersey and matching shorts with light blue side panels, whit",
+      "outcome": "made",
+      "evidence": "The ball goes through the hoop cleanly at 44.0-44.5 seconds.",
+      "confidence": "high",
+      "first_ground_contact_seconds": 47.0
+    },
+    {
+      "n": 10,
+      "release_seconds": 45.267,
+      "shooter_id": "Lperson_1",
+      "shooter_label": "Black male basketball player wearing a dark blue sleeveless jersey and matching shorts with light blue side panels, whit",
+      "outcome": "made",
+      "evidence": "The ball passes through the net and hoop cleanly at t=46.833 s.",
+      "confidence": "high",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 11,
+      "release_seconds": 48.767,
+      "shooter_id": "Lperson_2",
+      "shooter_label": "White male basketball player with short dark hair, wearing a dark blue sleeveless jersey and matching shorts with light ",
+      "outcome": "made",
+      "evidence": "The ball passes completely through the hoop and net at 51.233 s.",
+      "confidence": "high",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 12,
+      "release_seconds": 52.133,
+      "shooter_id": "Lperson_2",
+      "shooter_label": "White male basketball player with short dark hair, wearing a dark blue sleeveless jersey and matching shorts with light ",
+      "outcome": "made",
+      "evidence": "The ball passes completely through the hoop and net.",
+      "confidence": "high",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 13,
+      "release_seconds": 59.767,
+      "shooter_id": "Lperson_3",
+      "shooter_label": "White male basketball player with short dark hair, wearing a dark blue sleeveless jersey and shorts, white socks, and co",
+      "outcome": "made",
+      "evidence": "The ball passes completely through the net from above at t=61.333s.",
+      "confidence": "high",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 14,
+      "release_seconds": 63.216,
+      "shooter_id": "Lperson_3",
+      "shooter_label": "White male basketball player with short dark hair, wearing a dark blue sleeveless jersey and shorts, white socks, and co",
+      "outcome": "made",
+      "evidence": "The ball passes completely through the net at t=64.667s after going through the hoop.",
+      "confidence": "high",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 15,
+      "release_seconds": 66.183,
+      "shooter_id": "Lperson_3",
+      "shooter_label": "White male basketball player with short dark hair, wearing a dark blue sleeveless jersey and shorts, white socks, and co",
+      "outcome": "made",
+      "evidence": "The ball passes completely through the hoop and net.",
+      "confidence": "high",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 16,
+      "release_seconds": 69.183,
+      "shooter_id": "Lperson_3",
+      "shooter_label": "White male basketball player with short dark hair, wearing a dark blue sleeveless jersey and shorts, white socks, and co",
+      "outcome": "made",
+      "evidence": "The ball passes through the net and the scorecard graphic updates with a checkmark for Max at 70.467 seconds.",
+      "confidence": "high",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 17,
+      "release_seconds": 71.233,
+      "shooter_id": "Lperson_3",
+      "shooter_label": "White male basketball player with short dark hair, wearing a dark blue sleeveless jersey and shorts, white socks, and co",
+      "outcome": "made",
+      "evidence": "The ball passes clean through the hoop and net.",
+      "confidence": "high",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 18,
+      "release_seconds": 73.883,
+      "shooter_id": "Lperson_3",
+      "shooter_label": "White male basketball player with short dark hair, wearing a dark blue sleeveless jersey and shorts, white socks, and co",
+      "outcome": "made",
+      "evidence": "The ball passes completely through the hoop net downwards.",
+      "confidence": "high",
+      "first_ground_contact_seconds": 75.767
+    },
+    {
+      "n": 19,
+      "release_seconds": 79.434,
+      "shooter_id": "Lperson_3",
+      "shooter_label": "White male basketball player with short dark hair, wearing a dark blue sleeveless jersey and shorts, white socks, and co",
+      "outcome": "made",
+      "evidence": "The ball passes clean through the hoop from above, entering the net at around 81.167s.",
+      "confidence": "high",
+      "first_ground_contact_seconds": 81.3
+    }
+  ],
+  "outcome_counts": {
+    "made": 17,
+    "missed": 2
+  },
+  "scoreboard": {
+    "Lperson_1": {
+      "label": "Black male basketball player wearing a dark blue sleeveless jersey and matching shorts with light blue side panels, whit",
+      "attempts": 6,
+      "made": 5,
+      "missed": 1,
+      "uncertain": 0
+    },
+    "Lperson_2": {
+      "label": "White male basketball player with short dark hair, wearing a dark blue sleeveless jersey and matching shorts with light ",
+      "attempts": 6,
+      "made": 5,
+      "missed": 1,
+      "uncertain": 0
+    },
+    "Lperson_3": {
+      "label": "White male basketball player with short dark hair, wearing a dark blue sleeveless jersey and shorts, white socks, and co",
+      "attempts": 7,
+      "made": 7,
+      "missed": 0,
+      "uncertain": 0
+    }
+  },
+  "winner": {
+    "people": [
+      "Lperson_3"
+    ],
+    "made": 7
+  },
+  "usage": {
+    "requests": 26,
+    "input_tokens": 828718,
+    "output_tokens": 12315,
+    "estimated_cost_usd": 0.268017,
+    "latency_seconds": 180.465,
+    "note": "cost = provider-reported tokens x config/pricing.yaml (estimate, not an invoice)"
+  },
+  "warnings": [],
+  "logs": {
+    "predictions": "analysis_results_models/gemini-3.5-flash-lite/v0f044gc0000ch0h30jc77u3rqs89t00_405d1cb2/predictions.jsonl",
+    "usage": "analysis_results_models/gemini-3.5-flash-lite/v0f044gc0000ch0h30jc77u3rqs89t00_405d1cb2/usage.jsonl"
+  },
+  "caveats": "Model output, not ground truth. Benchmark accuracy of this pipeline (13 videos): attempt F1 ~0.96, made/missed ~89%, shooter identity ~90%; per-person winner detection is unreliable."
+}

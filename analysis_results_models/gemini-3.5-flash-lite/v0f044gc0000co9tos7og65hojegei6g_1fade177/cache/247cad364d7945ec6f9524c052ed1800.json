@@ -1,0 +1,62 @@
+{
+  "answer": {
+    "assignments": [
+      {
+        "attempt": 1,
+        "person_id": "person_1",
+        "description": "Young male wearing a black t-shirt and grey sweatpants"
+      },
+      {
+        "attempt": 2,
+        "person_id": "person_2",
+        "description": "Male with long hair tied back wearing a black sleeveless tank top, black shorts, and black leggings underneath"
+      },
+      {
+        "attempt": 3,
+        "person_id": "person_1",
+        "description": "Young male wearing a black t-shirt and grey sweatpants"
+      },
+      {
+        "attempt": 4,
+        "person_id": "person_2",
+        "description": "Male with long hair tied back wearing a black sleeveless tank top, black shorts, and black leggings underneath"
+      },
+      {
+        "attempt": 5,
+        "person_id": "person_2",
+        "description": "Male with long hair tied back wearing a black sleeveless tank top, black shorts, and black leggings underneath"
+      },
+      {
+        "attempt": 6,
+        "person_id": "person_2",
+        "description": "Male with long hair tied back wearing a black sleeveless tank top, black shorts, and black leggings underneath"
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens_total": 6849,
+    "cached_input_tokens": null,
+    "cache_write_tokens": null,
+    "output_tokens_total": 314,
+    "reasoning_tokens": null,
+    "modality_input_tokens": {
+      "IMAGE": 6600,
+      "TEXT": 249
+    },
+    "raw": {
+      "candidates_token_count": 314,
+      "prompt_token_count": 6849,
+      "prompt_tokens_details": [
+        {
+          "modality": "IMAGE",
+          "token_count": 6600
+        },
+        {
+          "modality": "TEXT",
+          "token_count": 249
+        }
+      ],
+      "total_token_count": 7163
+    }
+  }
+}

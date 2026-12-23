@@ -1,0 +1,42 @@
+{
+  "answer": {
+    "is_scoring_attempt": "yes",
+    "last_frame_in_hand_seconds": 11.512,
+    "first_frame_ball_free_seconds": 11.645,
+    "made_missed": "made",
+    "outcome_seconds": 12.112,
+    "outcome_evidence": "The ball passes through the hoop, confirming a made basket.",
+    "rim_contact_seconds": 11.945,
+    "backboard_contact_seconds": null,
+    "first_ground_contact_seconds": 13.013,
+    "ground_contact_status": "observed",
+    "confidence": "high",
+    "reasoning": "The individual in the white shirt and hat performs a clear jump shot. The ball is released around 11.5-11.6s, makes contact with the rim at 11.945s, and successfully drops through the net at 12.112s."
+  },
+  "usage": {
+    "input_tokens_total": 29307,
+    "cached_input_tokens": null,
+    "cache_write_tokens": null,
+    "output_tokens_total": 214,
+    "reasoning_tokens": null,
+    "modality_input_tokens": {
+      "IMAGE": 28600,
+      "TEXT": 707
+    },
+    "raw": {
+      "candidates_token_count": 214,
+      "prompt_token_count": 29307,
+      "prompt_tokens_details": [
+        {
+          "modality": "IMAGE",
+          "token_count": 28600
+        },
+        {
+          "modality": "TEXT",
+          "token_count": 707
+        }
+      ],
+      "total_token_count": 29521
+    }
+  }
+}

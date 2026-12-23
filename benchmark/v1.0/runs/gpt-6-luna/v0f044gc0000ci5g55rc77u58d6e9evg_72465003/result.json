@@ -1,0 +1,317 @@
+{
+  "schema_version": "1.0.0",
+  "status": "ok",
+  "analyzed_at": "2026-11-06T08:36:35+00:00",
+  "video": {
+    "video_id": "v0f044gc0000ci5g55rc77u58d6e9evg_72465003",
+    "source_filename": "v0f044gc0000ci5g55rc77u58d6e9evg.MP4",
+    "source_sha256": "7246500374b2854a5ce020ea2058f5f3022085584f3e8057358a4b4251774897",
+    "duration_seconds": 82.5492,
+    "fps": 29.97,
+    "width": 576,
+    "height": 1024,
+    "total_frames": 2474,
+    "path": "/home/hoangtrung/hdtrungoi/JD26_AI-Sport/videos/v0f044gc0000ci5g55rc77u58d6e9evg.MP4"
+  },
+  "pipeline": {
+    "provider": "openai",
+    "model": "gpt-6-luna",
+    "prompt": "v1.3+verify-v1+link-v1",
+    "stages": [
+      "detect",
+      "verify",
+      "link"
+    ],
+    "frame_interval_seconds": 0.5,
+    "verify": {
+      "pre_seconds": 0.8,
+      "post_seconds": 3.0,
+      "interval_seconds": 0.15,
+      "max_side": 768
+    }
+  },
+  "sport": "basketball",
+  "summary": "[0-15s] A man in a white shirt and cap repeatedly shoots basketballs toward a hoop while another man is near the basket. Four of the foreground shooter’s attempts are released before 15 seconds. [15-30s] A basketball shooting drill is visible, with the foreground player in a white shirt and cap repeatedly shooting toward the hoop. Balls are also handled and collected near the basket. [30-45s] A basketball shooting drill is visible, with a man in a light shirt shooting toward the hoop and another player near the basket. A second shooter in a Curry jersey begins a shot near the end of the sampled frames. [45-60s] A player in a Curry number 30 jersey repeatedly shoots basketballs toward the hoop from a stationary position. Several shots appear to pass through the hoop, and one visibly travels wide to the left. [60-75s] A man in a Curry #30 jersey repeatedly shoots basketballs toward a hoop in a gym while another person moves near the goal. Several balls are visible around the court from the shooting practice. [75-83s] A foreground player in a Curry jersey takes a shot toward the hoop. The ball is seen descending to the right of the hoop, while the later frames show no further visible shot attempt.",
+  "attempts": [
+    {
+      "n": 1,
+      "release_seconds": 2.119,
+      "shooter_id": "Lperson_1",
+      "shooter_label": "Tall, slim person wearing a backward white cap, light gray T-shirt, black shorts, white socks, and light sneakers.",
+      "outcome": "missed",
+      "evidence": "The ball rebounds upward after reaching the backboard/rim area, then is visibly to the right of the hoop as it descends; it does not pass through the net.",
+      "confidence": "medium",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 2,
+      "release_seconds": 5.272,
+      "shooter_id": "Lperson_1",
+      "shooter_label": "Tall, slim person wearing a backward white cap, light gray T-shirt, black shorts, white socks, and light sneakers.",
+      "outcome": "missed",
+      "evidence": "The ball passes down to the left of the rim and is below it without entering the basket.",
+      "confidence": "medium",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 3,
+      "release_seconds": 8.275,
+      "shooter_id": "Lperson_1",
+      "shooter_label": "Tall, slim person wearing a backward white cap, light gray T-shirt, black shorts, white socks, and light sneakers.",
+      "outcome": "made",
+      "evidence": "The ball is visible below the rim at 10.444 s after descending through the hoop.",
+      "confidence": "medium",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 4,
+      "release_seconds": 11.545,
+      "shooter_id": "Lperson_1",
+      "shooter_label": "Tall, slim person wearing a backward white cap, light gray T-shirt, black shorts, white socks, and light sneakers.",
+      "outcome": "missed",
+      "evidence": "The shot hits the left side of the backboard and rebounds away to the left, clearly missing the hoop.",
+      "confidence": "medium",
+      "first_ground_contact_seconds": 13.714
+    },
+    {
+      "n": 5,
+      "release_seconds": 15.131,
+      "shooter_id": "Lperson_1",
+      "shooter_label": "Tall, slim person wearing a backward white cap, light gray T-shirt, black shorts, white socks, and light sneakers.",
+      "outcome": "made",
+      "evidence": "The ball is visible passing below the rim through the net at 16.550 s.",
+      "confidence": "medium",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 6,
+      "release_seconds": 18.118,
+      "shooter_id": "Lperson_1",
+      "shooter_label": "Tall, slim person wearing a backward white cap, light gray T-shirt, black shorts, white socks, and light sneakers.",
+      "outcome": "made",
+      "evidence": "The ball is visibly below the hoop after passing through the net at 20.120 s.",
+      "confidence": "medium",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 7,
+      "release_seconds": 21.255,
+      "shooter_id": "Lperson_1",
+      "shooter_label": "Tall, slim person wearing a backward white cap, light gray T-shirt, black shorts, white socks, and light sneakers.",
+      "outcome": "made",
+      "evidence": "The ball is visible below the hoop after passing through the net.",
+      "confidence": "medium",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 8,
+      "release_seconds": 24.474,
+      "shooter_id": "Lperson_1",
+      "shooter_label": "Tall, slim person wearing a backward white cap, light gray T-shirt, black shorts, white socks, and light sneakers.",
+      "outcome": "made",
+      "evidence": "The ball is visible passing down through the hoop and net at 25.893 s.",
+      "confidence": "medium",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 9,
+      "release_seconds": 28.128,
+      "shooter_id": "Lperson_1",
+      "shooter_label": "Tall, slim person wearing a backward white cap, light gray T-shirt, black shorts, white socks, and light sneakers.",
+      "outcome": "made",
+      "evidence": "The ball is visible below the rim and net, then continues downward beneath the basket.",
+      "confidence": "medium",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 10,
+      "release_seconds": 31.364,
+      "shooter_id": "Lperson_1",
+      "shooter_label": "Tall, slim person wearing a backward white cap, light gray T-shirt, black shorts, white socks, and light sneakers.",
+      "outcome": "made",
+      "evidence": "The ball is visibly passing through the hoop/net at 32.933 s.",
+      "confidence": "medium",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 11,
+      "release_seconds": 34.785,
+      "shooter_id": "Lperson_1",
+      "shooter_label": "Tall, slim person wearing a backward white cap, light gray T-shirt, black shorts, white socks, and light sneakers.",
+      "outcome": "missed",
+      "evidence": "The shot reaches the hoop and then deflects to the right, away from the basket.",
+      "confidence": "high",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 12,
+      "release_seconds": 38.622,
+      "shooter_id": "Lperson_1",
+      "shooter_label": "Tall, slim person wearing a backward white cap, light gray T-shirt, black shorts, white socks, and light sneakers.",
+      "outcome": "made",
+      "evidence": "The ball is visibly below the rim after passing through the hoop.",
+      "confidence": "high",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 13,
+      "release_seconds": 44.778,
+      "shooter_id": "Lperson_2",
+      "shooter_label": "Slim person with dark hair, wearing a white basketball jersey with blue number 30 over a dark shirt, black shorts over b",
+      "outcome": "made",
+      "evidence": "The ball is visible below the hoop after passing through the net at 46.213 s.",
+      "confidence": "low",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 14,
+      "release_seconds": 47.431,
+      "shooter_id": "Lperson_2",
+      "shooter_label": "Slim person with dark hair, wearing a white basketball jersey with blue number 30 over a dark shirt, black shorts over b",
+      "outcome": "made",
+      "evidence": "The shot ball is visible beneath the rim/net at 48.849 and continues downward below the hoop at 49.016, consistent with passing through.",
+      "confidence": "medium",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 15,
+      "release_seconds": 49.95,
+      "shooter_id": "Lperson_2",
+      "shooter_label": "Slim person with dark hair, wearing a white basketball jersey with blue number 30 over a dark shirt, black shorts over b",
+      "outcome": "made",
+      "evidence": "The ball is visibly descending through the hoop and net by 51.385 s.",
+      "confidence": "medium",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 16,
+      "release_seconds": 52.62,
+      "shooter_id": "Lperson_2",
+      "shooter_label": "Slim person with dark hair, wearing a white basketball jersey with blue number 30 over a dark shirt, black shorts over b",
+      "outcome": "made",
+      "evidence": "The shot ball is visible below the rim in the net, then descending beneath the hoop.",
+      "confidence": "medium",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 17,
+      "release_seconds": 55.422,
+      "shooter_id": "Lperson_2",
+      "shooter_label": "Slim person with dark hair, wearing a white basketball jersey with blue number 30 over a dark shirt, black shorts over b",
+      "outcome": "missed",
+      "evidence": "The shot reaches the hoop area and then is visibly deflected to the left of the basket.",
+      "confidence": "medium",
+      "first_ground_contact_seconds": 57.491
+    },
+    {
+      "n": 18,
+      "release_seconds": 58.125,
+      "shooter_id": "Lperson_2",
+      "shooter_label": "Slim person with dark hair, wearing a white basketball jersey with blue number 30 over a dark shirt, black shorts over b",
+      "outcome": "made",
+      "evidence": "The shot ball is visible below the hoop after descending through the basket area.",
+      "confidence": "medium",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 19,
+      "release_seconds": 61.128,
+      "shooter_id": "Lperson_2",
+      "shooter_label": "Slim person with dark hair, wearing a white basketball jersey with blue number 30 over a dark shirt, black shorts over b",
+      "outcome": "made",
+      "evidence": "The ball is visible below the rim in the net, consistent with passing through the hoop.",
+      "confidence": "medium",
+      "first_ground_contact_seconds": 63.13
+    },
+    {
+      "n": 20,
+      "release_seconds": 63.864,
+      "shooter_id": "Lperson_2",
+      "shooter_label": "Slim person with dark hair, wearing a white basketball jersey with blue number 30 over a dark shirt, black shorts over b",
+      "outcome": "made",
+      "evidence": "The ball is visibly below the hoop after passing through the rim.",
+      "confidence": "medium",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 21,
+      "release_seconds": 66.633,
+      "shooter_id": "Lperson_2",
+      "shooter_label": "Slim person with dark hair, wearing a white basketball jersey with blue number 30 over a dark shirt, black shorts over b",
+      "outcome": "made",
+      "evidence": "The shot ball is visible below the rim and net at 68.202, consistent with passing through the hoop.",
+      "confidence": "medium",
+      "first_ground_contact_seconds": 68.502
+    },
+    {
+      "n": 22,
+      "release_seconds": 69.386,
+      "shooter_id": "Lperson_2",
+      "shooter_label": "Slim person with dark hair, wearing a white basketball jersey with blue number 30 over a dark shirt, black shorts over b",
+      "outcome": "made",
+      "evidence": "The ball is seen below the rim in the net, confirming it passed through the hoop.",
+      "confidence": "medium",
+      "first_ground_contact_seconds": 71.505
+    },
+    {
+      "n": 23,
+      "release_seconds": 72.123,
+      "shooter_id": "Lperson_2",
+      "shooter_label": "Slim person with dark hair, wearing a white basketball jersey with blue number 30 over a dark shirt, black shorts over b",
+      "outcome": "missed",
+      "evidence": "The ball rebounds up and left from the hoop area instead of passing through the net.",
+      "confidence": "high",
+      "first_ground_contact_seconds": 74.608
+    },
+    {
+      "n": 24,
+      "release_seconds": 75.025,
+      "shooter_id": "Lperson_2",
+      "shooter_label": "Slim person with dark hair, wearing a white basketball jersey with blue number 30 over a dark shirt, black shorts over b",
+      "outcome": "missed",
+      "evidence": "The shot passes to the right of the hoop without entering it.",
+      "confidence": "medium",
+      "first_ground_contact_seconds": null
+    }
+  ],
+  "outcome_counts": {
+    "missed": 7,
+    "made": 17
+  },
+  "scoreboard": {
+    "Lperson_1": {
+      "label": "Tall, slim person wearing a backward white cap, light gray T-shirt, black shorts, white socks, and light sneakers.",
+      "attempts": 12,
+      "made": 8,
+      "missed": 4,
+      "uncertain": 0
+    },
+    "Lperson_2": {
+      "label": "Slim person with dark hair, wearing a white basketball jersey with blue number 30 over a dark shirt, black shorts over b",
+      "attempts": 12,
+      "made": 9,
+      "missed": 3,
+      "uncertain": 0
+    }
+  },
+  "winner": {
+    "people": [
+      "Lperson_2"
+    ],
+    "made": 9
+  },
+  "usage": {
+    "requests": 31,
+    "input_tokens": 369890,
+    "output_tokens": 53025,
+    "estimated_cost_usd": 0.0635015,
+    "latency_seconds": 239.092,
+    "note": "cost = provider-reported tokens x config/pricing.yaml (estimate, not an invoice)"
+  },
+  "warnings": [],
+  "logs": {
+    "predictions": "/home/hoangtrung/hdtrungoi/JD26_AI-Sport/analysis_results/v0f044gc0000ci5g55rc77u58d6e9evg_72465003/predictions.jsonl",
+    "usage": "/home/hoangtrung/hdtrungoi/JD26_AI-Sport/analysis_results/v0f044gc0000ci5g55rc77u58d6e9evg_72465003/usage.jsonl"
+  },
+  "caveats": "Model output, not ground truth. Benchmark accuracy of this pipeline (13 videos): attempt F1 ~0.96, made/missed ~89%, shooter identity ~90%; per-person winner detection is unreliable."
+}

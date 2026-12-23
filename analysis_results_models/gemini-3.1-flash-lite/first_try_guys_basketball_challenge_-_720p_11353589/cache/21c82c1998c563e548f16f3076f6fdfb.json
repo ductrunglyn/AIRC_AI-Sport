@@ -1,0 +1,77 @@
+{
+  "answer": {
+    "assignments": [
+      {
+        "attempt": 1,
+        "person_id": "person_1",
+        "description": "Young woman with long dark hair, wearing a black crop top and white sweatpants."
+      },
+      {
+        "attempt": 2,
+        "person_id": "person_1",
+        "description": "Young woman with long dark hair, wearing a black crop top and white sweatpants."
+      },
+      {
+        "attempt": 3,
+        "person_id": "person_1",
+        "description": "Young woman with long dark hair, wearing a black crop top and white sweatpants."
+      },
+      {
+        "attempt": 4,
+        "person_id": "person_1",
+        "description": "Young woman with long dark hair, wearing a black crop top and white sweatpants."
+      },
+      {
+        "attempt": 5,
+        "person_id": "person_1",
+        "description": "Young woman with long dark hair, wearing a black crop top and white sweatpants."
+      },
+      {
+        "attempt": 6,
+        "person_id": "person_1",
+        "description": "Young woman with long dark hair, wearing a black crop top and white sweatpants."
+      },
+      {
+        "attempt": 7,
+        "person_id": "person_1",
+        "description": "Young woman with long dark hair, wearing a black crop top and white sweatpants."
+      },
+      {
+        "attempt": 8,
+        "person_id": "person_1",
+        "description": "Young woman with long dark hair, wearing a black crop top and white sweatpants."
+      },
+      {
+        "attempt": 9,
+        "person_id": "person_1",
+        "description": "Young woman with long dark hair, wearing a black crop top and white sweatpants."
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens_total": 10228,
+    "cached_input_tokens": null,
+    "cache_write_tokens": null,
+    "output_tokens_total": 453,
+    "reasoning_tokens": null,
+    "modality_input_tokens": {
+      "TEXT": 328,
+      "IMAGE": 9900
+    },
+    "raw": {
+      "candidates_token_count": 453,
+      "prompt_token_count": 10228,
+      "prompt_tokens_details": [
+        {
+          "modality": "TEXT",
+          "token_count": 328
+        },
+        {
+          "modality": "IMAGE",
+          "token_count": 9900
+        }
+      ],
+      "total_token_count": 10681
+    }
+  }
+}

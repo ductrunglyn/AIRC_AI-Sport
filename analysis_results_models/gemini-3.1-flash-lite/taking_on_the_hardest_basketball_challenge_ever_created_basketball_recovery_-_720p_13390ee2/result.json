@@ -1,0 +1,115 @@
+{
+  "schema_version": "1.0.0",
+  "status": "ok",
+  "analyzed_at": "2026-12-23T11:02:33+00:00",
+  "video": {
+    "video_id": "taking_on_the_hardest_basketball_challenge_ever_created_basketball_recovery_-_720p_13390ee2",
+    "source_filename": "taking_on_the_hardest_basketball_challenge_ever_created_basketball_recovery_-_720p.mp4",
+    "source_sha256": "13390ee20062f524077c4df4cba421d686ab7536dba25f7f2c75ce7799a7fb76",
+    "duration_seconds": 59.6667,
+    "fps": 30.0,
+    "width": 720,
+    "height": 1280,
+    "total_frames": 1790,
+    "path": "/home/hoangtrung/AI_Sport/JD26_AI-Sport/videos/Data/taking_on_the_hardest_basketball_challenge_ever_created_basketball_recovery_-_720p.mp4"
+  },
+  "pipeline": {
+    "provider": "gemini",
+    "model": "gemini-3.1-flash-lite",
+    "prompt": "v1.3+verify-v1+link-v1",
+    "stages": [
+      "detect",
+      "verify",
+      "link"
+    ],
+    "frame_interval_seconds": 0.5,
+    "verify": {
+      "pre_seconds": 0.8,
+      "post_seconds": 3.0,
+      "interval_seconds": 0.15,
+      "max_side": 768
+    }
+  },
+  "sport": "basketball",
+  "summary": "[0-15s] A person demonstrates basketball shooting levels on an outdoor court. One scoring attempt is captured in the latter part of the video. [15-30s] A person performs basketball shooting drills at an outdoor court, successfully making several shots. [30-45s] A man is performing a basketball shooting challenge, taking several shots from various distances at a hoop. [45-60s] A person is participating in a basketball shooting challenge, attempting shots from increasing distances at a public outdoor court.",
+  "attempts": [
+    {
+      "n": 1,
+      "release_seconds": 16.367,
+      "shooter_id": "Lp1",
+      "shooter_label": "Male wearing an olive green hoodie with a black design on the back and dark grey pants",
+      "outcome": "made",
+      "evidence": "The ball is seen passing through the net.",
+      "confidence": "high",
+      "first_ground_contact_seconds": 17.5
+    },
+    {
+      "n": 2,
+      "release_seconds": 26.267,
+      "shooter_id": "Lp1",
+      "shooter_label": "Male wearing an olive green hoodie with a black design on the back and dark grey pants",
+      "outcome": "made",
+      "evidence": "The ball is seen passing through the net.",
+      "confidence": "high",
+      "first_ground_contact_seconds": 27.233
+    },
+    {
+      "n": 3,
+      "release_seconds": 34.517,
+      "shooter_id": "Lp1",
+      "shooter_label": "Male wearing an olive green hoodie with a black design on the back and dark grey pants",
+      "outcome": "made",
+      "evidence": "The ball passes through the net.",
+      "confidence": "high",
+      "first_ground_contact_seconds": 35.8
+    },
+    {
+      "n": 4,
+      "release_seconds": 45.767,
+      "shooter_id": "Lp1",
+      "shooter_label": "Male wearing an olive green hoodie with a black design on the back and dark grey pants",
+      "outcome": "made",
+      "evidence": "The ball passes through the net.",
+      "confidence": "high",
+      "first_ground_contact_seconds": 47.933
+    },
+    {
+      "n": 5,
+      "release_seconds": 57.133,
+      "shooter_id": "Lp1",
+      "shooter_label": "Male wearing an olive green hoodie with a black design on the back and dark grey pants",
+      "outcome": "missed",
+      "evidence": "The ball is shown to hit the rim and bounce away from the hoop, missing the shot.",
+      "confidence": "high",
+      "first_ground_contact_seconds": 59.5
+    }
+  ],
+  "outcome_counts": {
+    "made": 4,
+    "missed": 1
+  },
+  "scoreboard": {
+    "Lp1": {
+      "label": "Male wearing an olive green hoodie with a black design on the back and dark grey pants",
+      "attempts": 5,
+      "made": 4,
+      "missed": 1,
+      "uncertain": 0
+    }
+  },
+  "winner": null,
+  "usage": {
+    "requests": 11,
+    "input_tokens": 342209,
+    "output_tokens": 4431,
+    "estimated_cost_usd": 0.09219875,
+    "latency_seconds": 64.921,
+    "note": "cost = provider-reported tokens x config/pricing.yaml (estimate, not an invoice)"
+  },
+  "warnings": [],
+  "logs": {
+    "predictions": "analysis_results_models/gemini-3.1-flash-lite/taking_on_the_hardest_basketball_challenge_ever_created_basketball_recovery_-_720p_13390ee2/predictions.jsonl",
+    "usage": "analysis_results_models/gemini-3.1-flash-lite/taking_on_the_hardest_basketball_challenge_ever_created_basketball_recovery_-_720p_13390ee2/usage.jsonl"
+  },
+  "caveats": "Model output, not ground truth. Benchmark accuracy of this pipeline (13 videos): attempt F1 ~0.96, made/missed ~89%, shooter identity ~90%; per-person winner detection is unreliable."
+}

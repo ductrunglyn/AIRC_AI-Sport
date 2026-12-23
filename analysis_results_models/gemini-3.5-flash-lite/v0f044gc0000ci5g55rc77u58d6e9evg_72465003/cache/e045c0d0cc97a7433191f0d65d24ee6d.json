@@ -1,0 +1,42 @@
+{
+  "answer": {
+    "is_scoring_attempt": "yes",
+    "last_frame_in_hand_seconds": 8.208,
+    "first_frame_ball_free_seconds": 8.342,
+    "made_missed": "made",
+    "outcome_seconds": 10.744,
+    "outcome_evidence": "The ball passes completely through the hoop and net.",
+    "rim_contact_seconds": 10.611,
+    "backboard_contact_seconds": null,
+    "first_ground_contact_seconds": null,
+    "ground_contact_status": "not_in_clip",
+    "confidence": "high",
+    "reasoning": "The player in the white shirt and hat performs a jump shot at t=8.26s. The ball is released around 8.34s, travels toward the basket, makes contact with the rim around 10.61s, and successfully passes through the net around 10.74s."
+  },
+  "usage": {
+    "input_tokens_total": 29288,
+    "cached_input_tokens": null,
+    "cache_write_tokens": null,
+    "output_tokens_total": 239,
+    "reasoning_tokens": null,
+    "modality_input_tokens": {
+      "TEXT": 688,
+      "IMAGE": 28600
+    },
+    "raw": {
+      "candidates_token_count": 239,
+      "prompt_token_count": 29288,
+      "prompt_tokens_details": [
+        {
+          "modality": "TEXT",
+          "token_count": 688
+        },
+        {
+          "modality": "IMAGE",
+          "token_count": 28600
+        }
+      ],
+      "total_token_count": 29527
+    }
+  }
+}

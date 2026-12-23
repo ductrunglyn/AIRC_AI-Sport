@@ -1,0 +1,82 @@
+{
+  "answer": {
+    "assignments": [
+      {
+        "attempt": 1,
+        "person_id": "person_1",
+        "description": "Person wearing a white t-shirt and black pants, kicking the ball"
+      },
+      {
+        "attempt": 2,
+        "person_id": "person_2",
+        "description": "Person wearing a red full-body kit with braids, kicking the ball"
+      },
+      {
+        "attempt": 3,
+        "person_id": "person_2",
+        "description": "Person wearing a red full-body kit with braids, kicking the ball"
+      },
+      {
+        "attempt": 4,
+        "person_id": "person_1",
+        "description": "Person wearing a white t-shirt and black pants, kicking the ball"
+      },
+      {
+        "attempt": 5,
+        "person_id": "person_2",
+        "description": "Person wearing a red full-body kit with braids, kicking the ball"
+      },
+      {
+        "attempt": 6,
+        "person_id": "person_1",
+        "description": "Person wearing a white t-shirt and black pants, kicking the ball"
+      },
+      {
+        "attempt": 7,
+        "person_id": "person_2",
+        "description": "Person wearing a red full-body kit with braids, kicking the ball"
+      },
+      {
+        "attempt": 8,
+        "person_id": "person_1",
+        "description": "Person wearing a white t-shirt and black pants, kicking the ball"
+      },
+      {
+        "attempt": 9,
+        "person_id": "person_1",
+        "description": "Person wearing a white t-shirt and black pants, kicking the ball"
+      },
+      {
+        "attempt": 10,
+        "person_id": "person_1",
+        "description": "Person wearing a white t-shirt and black pants, kicking the ball"
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens_total": 11361,
+    "cached_input_tokens": null,
+    "cache_write_tokens": null,
+    "output_tokens_total": 483,
+    "reasoning_tokens": null,
+    "modality_input_tokens": {
+      "IMAGE": 11000,
+      "TEXT": 361
+    },
+    "raw": {
+      "candidates_token_count": 483,
+      "prompt_token_count": 11361,
+      "prompt_tokens_details": [
+        {
+          "modality": "IMAGE",
+          "token_count": 11000
+        },
+        {
+          "modality": "TEXT",
+          "token_count": 361
+        }
+      ],
+      "total_token_count": 11844
+    }
+  }
+}

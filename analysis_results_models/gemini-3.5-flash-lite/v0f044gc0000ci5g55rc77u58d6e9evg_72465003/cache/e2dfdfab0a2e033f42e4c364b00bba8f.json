@@ -1,0 +1,137 @@
+{
+  "answer": {
+    "assignments": [
+      {
+        "attempt": 1,
+        "person_id": "person_1",
+        "description": "Person wearing a white t-shirt, black shorts, white cap, and white socks with tan sneakers."
+      },
+      {
+        "attempt": 2,
+        "person_id": "person_1",
+        "description": "Person wearing a white t-shirt, black shorts, white cap, and white socks with tan sneakers."
+      },
+      {
+        "attempt": 3,
+        "person_id": "person_1",
+        "description": "Person wearing a white t-shirt, black shorts, white cap, and white socks with tan sneakers."
+      },
+      {
+        "attempt": 4,
+        "person_id": "person_1",
+        "description": "Person wearing a white t-shirt, black shorts, white cap, and white socks with tan sneakers."
+      },
+      {
+        "attempt": 5,
+        "person_id": "person_1",
+        "description": "Person wearing a white t-shirt, black shorts, white cap, and white socks with tan sneakers."
+      },
+      {
+        "attempt": 6,
+        "person_id": "person_1",
+        "description": "Person wearing a white t-shirt, black shorts, white cap, and white socks with tan sneakers."
+      },
+      {
+        "attempt": 7,
+        "person_id": "person_1",
+        "description": "Person wearing a white t-shirt, black shorts, white cap, and white socks with tan sneakers."
+      },
+      {
+        "attempt": 8,
+        "person_id": "person_1",
+        "description": "Person wearing a white t-shirt, black shorts, white cap, and white socks with tan sneakers."
+      },
+      {
+        "attempt": 9,
+        "person_id": "person_1",
+        "description": "Person wearing a white t-shirt, black shorts, white cap, and white socks with tan sneakers."
+      },
+      {
+        "attempt": 10,
+        "person_id": "person_1",
+        "description": "Person wearing a white t-shirt, black shorts, white cap, and white socks with tan sneakers."
+      },
+      {
+        "attempt": 11,
+        "person_id": "person_1",
+        "description": "Person wearing a white t-shirt, black shorts, white cap, and white socks with tan sneakers."
+      },
+      {
+        "attempt": 12,
+        "person_id": "person_2",
+        "description": "Person wearing a Golden State Curry #30 jersey, black sleeves, black shorts, and light blue sneakers."
+      },
+      {
+        "attempt": 13,
+        "person_id": "person_2",
+        "description": "Person wearing a Golden State Curry #30 jersey, black sleeves, black shorts, and light blue sneakers."
+      },
+      {
+        "attempt": 14,
+        "person_id": "person_2",
+        "description": "Person wearing a Golden State Curry #30 jersey, black sleeves, black shorts, and light blue sneakers."
+      },
+      {
+        "attempt": 15,
+        "person_id": "person_2",
+        "description": "Person wearing a Golden State Curry #30 jersey, black sleeves, black shorts, and light blue sneakers."
+      },
+      {
+        "attempt": 16,
+        "person_id": "person_2",
+        "description": "Person wearing a Golden State Curry #30 jersey, black sleeves, black shorts, and light blue sneakers."
+      },
+      {
+        "attempt": 17,
+        "person_id": "person_2",
+        "description": "Person wearing a Golden State Curry #30 jersey, black sleeves, black shorts, and light blue sneakers."
+      },
+      {
+        "attempt": 18,
+        "person_id": "person_2",
+        "description": "Person wearing a Golden State Curry #30 jersey, black sleeves, black shorts, and light blue sneakers."
+      },
+      {
+        "attempt": 19,
+        "person_id": "person_2",
+        "description": "Person wearing a Golden State Curry #30 jersey, black sleeves, black shorts, and light blue sneakers."
+      },
+      {
+        "attempt": 20,
+        "person_id": "person_2",
+        "description": "Person wearing a Golden State Curry #30 jersey, black sleeves, black shorts, and light blue sneakers."
+      },
+      {
+        "attempt": 21,
+        "person_id": "person_2",
+        "description": "Person wearing a Golden State Curry #30 jersey, black sleeves, black shorts, and light blue sneakers."
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens_total": 23774,
+    "cached_input_tokens": null,
+    "cache_write_tokens": null,
+    "output_tokens_total": 1147,
+    "reasoning_tokens": null,
+    "modality_input_tokens": {
+      "TEXT": 674,
+      "IMAGE": 23100
+    },
+    "raw": {
+      "candidates_token_count": 1147,
+      "prompt_token_count": 23774,
+      "prompt_tokens_details": [
+        {
+          "modality": "TEXT",
+          "token_count": 674
+        },
+        {
+          "modality": "IMAGE",
+          "token_count": 23100
+        }
+      ],
+      "total_token_count": 24921
+    }
+  }
+}

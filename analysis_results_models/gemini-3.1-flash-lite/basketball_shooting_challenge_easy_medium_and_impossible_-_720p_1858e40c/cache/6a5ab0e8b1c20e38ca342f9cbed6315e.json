@@ -1,0 +1,42 @@
+{
+  "answer": {
+    "is_scoring_attempt": "yes",
+    "last_frame_in_hand_seconds": 3.067,
+    "first_frame_ball_free_seconds": 3.2,
+    "made_missed": "made",
+    "outcome_seconds": 4.267,
+    "outcome_evidence": "The ball is seen falling into the hoop at t=4.267s.",
+    "rim_contact_seconds": 4.1,
+    "backboard_contact_seconds": null,
+    "first_ground_contact_seconds": null,
+    "ground_contact_status": "not_in_clip",
+    "confidence": "high",
+    "reasoning": "The player in the white t-shirt and red hat performs a clear shooting motion, releasing the ball at 3.2s. The ball travels to the basket and enters it, resulting in a made shot."
+  },
+  "usage": {
+    "input_tokens_total": 29281,
+    "cached_input_tokens": null,
+    "cache_write_tokens": null,
+    "output_tokens_total": 191,
+    "reasoning_tokens": null,
+    "modality_input_tokens": {
+      "IMAGE": 28600,
+      "TEXT": 681
+    },
+    "raw": {
+      "candidates_token_count": 191,
+      "prompt_token_count": 29281,
+      "prompt_tokens_details": [
+        {
+          "modality": "IMAGE",
+          "token_count": 28600
+        },
+        {
+          "modality": "TEXT",
+          "token_count": 681
+        }
+      ],
+      "total_token_count": 29472
+    }
+  }
+}

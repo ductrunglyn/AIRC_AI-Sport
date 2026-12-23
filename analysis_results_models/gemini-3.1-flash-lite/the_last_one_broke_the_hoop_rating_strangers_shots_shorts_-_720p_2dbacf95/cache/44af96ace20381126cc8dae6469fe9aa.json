@@ -1,0 +1,108 @@
+{
+  "prediction_record": {
+    "status": "ok",
+    "prediction": {
+      "video_summary": "[0-15s] The provided video content does not contain any visual frames for analysis. As there are no frames to evaluate, no scoring attempts can be identified. [15-31s] The video shows a person performing parkour or tricking maneuvers, including front flips and jumps off walls, but no scoring attempts are visible.",
+      "sport": "other",
+      "attempt_count": 0,
+      "shots": []
+    },
+    "schema_errors": [],
+    "raw_text": null,
+    "request_id": null,
+    "request_ids": [
+      "Aqora6mDLs652roPm4KUoAo",
+      "A6ora5fnIpTb9tMPv8aq8As"
+    ],
+    "merge": {
+      "dropped_outside_core": 0,
+      "dropped_duplicates": 0
+    },
+    "model_version": "gemini-3.1-flash-lite",
+    "finish_reason": "STOP"
+  },
+  "usage_record": {
+    "status": "ok",
+    "model_version": "gemini-3.1-flash-lite",
+    "requests": 2,
+    "requests_completed": 2,
+    "request_ids": [
+      "Aqora6mDLs652roPm4KUoAo",
+      "A6ora5fnIpTb9tMPv8aq8As"
+    ],
+    "request_id": null,
+    "latency_seconds": 2.794,
+    "attempts": 2,
+    "retry_count": 0,
+    "attempt_errors": [],
+    "possible_duplicate_charge": false,
+    "usage": {
+      "input_tokens_total": 2014,
+      "cached_input_tokens": null,
+      "cache_write_tokens": null,
+      "output_tokens_total": 116,
+      "reasoning_tokens": null,
+      "modality_input_tokens": {
+        "TEXT": 2014
+      },
+      "raw": {
+        "per_request": [
+          {
+            "candidates_token_count": 63,
+            "prompt_token_count": 1006,
+            "prompt_tokens_details": [
+              {
+                "modality": "TEXT",
+                "token_count": 1006
+              }
+            ],
+            "total_token_count": 1069
+          },
+          {
+            "candidates_token_count": 53,
+            "prompt_token_count": 1008,
+            "prompt_tokens_details": [
+              {
+                "modality": "TEXT",
+                "token_count": 1008
+              }
+            ],
+            "total_token_count": 1061
+          }
+        ]
+      }
+    },
+    "usage_source": "provider_reported",
+    "cost": {
+      "status": "estimated_from_provider_usage",
+      "input_cost_usd": 0.0005035,
+      "output_cost_usd": 0.000174,
+      "total_cost_usd": 0.0006775,
+      "pricing_entry_id": "gemini-3.1-flash-lite@2026-10",
+      "notes": [
+        "sum of 2 per-request estimates; not an invoice"
+      ]
+    },
+    "segments": [
+      {
+        "index": 0,
+        "core_start": 0.0,
+        "core_end": 15.0,
+        "context_start": 0.0,
+        "context_end": 17.0,
+        "n_frames": 0,
+        "request_id": "Aqora6mDLs652roPm4KUoAo"
+      },
+      {
+        "index": 1,
+        "core_start": 15.0,
+        "core_end": 31.233,
+        "context_start": 13.0,
+        "context_end": 31.233,
+        "n_frames": 0,
+        "request_id": "A6ora5fnIpTb9tMPv8aq8As"
+      }
+    ],
+    "missing_usage_fields": []
+  }
+}

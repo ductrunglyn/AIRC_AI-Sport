@@ -1,0 +1,42 @@
+{
+  "answer": {
+    "is_scoring_attempt": "yes",
+    "last_frame_in_hand_seconds": 2.833,
+    "first_frame_ball_free_seconds": 3.0,
+    "made_missed": "made",
+    "outcome_seconds": 3.6,
+    "outcome_evidence": "The ball is seen traveling through the hoop and then descending below the rim.",
+    "rim_contact_seconds": 3.433,
+    "backboard_contact_seconds": null,
+    "first_ground_contact_seconds": 4.8,
+    "ground_contact_status": "observed",
+    "confidence": "high",
+    "reasoning": "The player executes a jump shot, releasing the ball at 3.0s. The ball makes contact with the rim at 3.433s, goes through the hoop, and hits the ground at 4.8s."
+  },
+  "usage": {
+    "input_tokens_total": 29278,
+    "cached_input_tokens": null,
+    "cache_write_tokens": null,
+    "output_tokens_total": 219,
+    "reasoning_tokens": null,
+    "modality_input_tokens": {
+      "IMAGE": 28600,
+      "TEXT": 678
+    },
+    "raw": {
+      "candidates_token_count": 219,
+      "prompt_token_count": 29278,
+      "prompt_tokens_details": [
+        {
+          "modality": "IMAGE",
+          "token_count": 28600
+        },
+        {
+          "modality": "TEXT",
+          "token_count": 678
+        }
+      ],
+      "total_token_count": 29497
+    }
+  }
+}

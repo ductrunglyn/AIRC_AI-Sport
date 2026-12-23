@@ -18,6 +18,7 @@ from bball_bench.annotation.core import (
 )
 from bball_bench.config import ANNOTATIONS_DIR, MANIFEST_PATH, PROJECT_ROOT, RESULTS_DIR
 from bball_bench.jsonio import read_json, write_json_atomic
+from bball_bench.video.frames import decodable_copy
 
 st.set_page_config(page_title="Shot annotation", layout="wide")
 SS = st.session_state
@@ -57,6 +58,15 @@ def _capture(path: str) -> tuple[cv2.VideoCapture, threading.Lock]:
     # The decoder is shared across reruns/sessions and is not thread-safe, so the lock must be cached with it
     # (a module-level lock is re-created on every rerun and protects nothing).
     return cv2.VideoCapture(path), threading.Lock()
+
+
+@st.cache_resource(show_spinner="Preparing the video…")
+def playable(relative_path: str, video_id: str) -> str:
+    """The video file (videos/ or the project root), or an H.264 copy with the same frames when OpenCV cannot decode it
+    (AV1). The copy lives in frames/ and is only for display: labels keep the original's SHA-256."""
+    path = next((p for p in (PROJECT_ROOT / relative_path, PROJECT_ROOT / "videos" / relative_path) if p.exists()),
+                PROJECT_ROOT / relative_path)
+    return str(decodable_copy(path, PROJECT_ROOT / "frames" / "annotate", video_id))
 
 
 def read_frame(path: str, idx: int):
@@ -196,7 +206,7 @@ def step(delta: int) -> None:
 
 
 col_v, col_f = st.columns([3, 2])
-vpath = str(PROJECT_ROOT / video["relative_path"])
+vpath = playable(video["relative_path"], vid)
 
 
 def goto_frame(j: int) -> None:

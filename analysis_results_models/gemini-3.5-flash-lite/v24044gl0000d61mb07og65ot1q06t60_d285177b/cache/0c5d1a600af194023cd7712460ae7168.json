@@ -1,0 +1,52 @@
+{
+  "answer": {
+    "assignments": [
+      {
+        "attempt": 1,
+        "person_id": "person_0",
+        "description": "Person wearing black long-sleeved athletic top and dark shorts kicking a soccer ball."
+      },
+      {
+        "attempt": 2,
+        "person_id": "person_1",
+        "description": "Person wearing black shirt and dark shorts with light-colored hair, kicking a soccer ball."
+      },
+      {
+        "attempt": 3,
+        "person_id": "person_2",
+        "description": "Person wearing a grey jacket and black pants kicking a pink and white soccer ball."
+      },
+      {
+        "attempt": 4,
+        "person_id": "person_3",
+        "description": "Person wearing a white jersey with number 7 and black shorts kicking a soccer ball."
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens_total": 4593,
+    "cached_input_tokens": null,
+    "cache_write_tokens": null,
+    "output_tokens_total": 208,
+    "reasoning_tokens": null,
+    "modality_input_tokens": {
+      "IMAGE": 4400,
+      "TEXT": 193
+    },
+    "raw": {
+      "candidates_token_count": 208,
+      "prompt_token_count": 4593,
+      "prompt_tokens_details": [
+        {
+          "modality": "IMAGE",
+          "token_count": 4400
+        },
+        {
+          "modality": "TEXT",
+          "token_count": 193
+        }
+      ],
+      "total_token_count": 4801
+    }
+  }
+}

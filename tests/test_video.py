@@ -80,3 +80,23 @@ def test_near_duplicate_frames_are_dropped(tmp_path: Path):
     v = make_video(tmp_path / "s.mp4", n_frames=40, static=True)
     fs = extract_frames(v, "s", tmp_path / "o", 10.0, 40, SamplingConfig(interval_seconds=0.5, dedup_threshold=2.0))
     assert fs.candidate_frames == 8 and fs.submitted_frames == 1 and fs.dropped_near_duplicates == 7
+
+
+def test_extract_window_in_parallel_never_sees_half_written_frames(tmp_path: Path):
+    """Two attempts close together share frames; their windows are decoded by different threads."""
+    from concurrent.futures import ThreadPoolExecutor
+
+    import cv2
+
+    from bball_bench.video.frames import extract_window
+
+    video = make_video(tmp_path / "v.mp4", n_frames=60, size=(640, 480))
+
+    def window(k: int) -> int:
+        recs = extract_window(video, "v", tmp_path / "f", 10.0, 60, 0.1 * (k % 4), 4.0, 0.1, 768)
+        assert all(cv2.imread(str(tmp_path / "f" / "v" / r.path)) is not None for r in recs)
+        return len(recs)
+
+    with ThreadPoolExecutor(8) as ex:
+        assert min(ex.map(window, range(16))) >= 37
+    assert not list((tmp_path / "f" / "v").glob("part_*"))

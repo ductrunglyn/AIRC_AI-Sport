@@ -1,0 +1,42 @@
+{
+  "answer": {
+    "is_scoring_attempt": "yes",
+    "last_frame_in_hand_seconds": 4.567,
+    "first_frame_ball_free_seconds": 4.7,
+    "made_missed": "made",
+    "outcome_seconds": 6.067,
+    "outcome_evidence": "the ball is seen passing through the net and hoop",
+    "rim_contact_seconds": 5.9,
+    "backboard_contact_seconds": null,
+    "first_ground_contact_seconds": null,
+    "ground_contact_status": "not_in_clip",
+    "confidence": "high",
+    "reasoning": "The player in the green shirt performs a standard jump shot. The ball is released from their hands around 4.7s and cleanly travels through the hoop at 6.067s, with visible rim contact occurring at 5.9s."
+  },
+  "usage": {
+    "input_tokens_total": 29280,
+    "cached_input_tokens": null,
+    "cache_write_tokens": null,
+    "output_tokens_total": 193,
+    "reasoning_tokens": null,
+    "modality_input_tokens": {
+      "IMAGE": 28600,
+      "TEXT": 680
+    },
+    "raw": {
+      "candidates_token_count": 193,
+      "prompt_token_count": 29280,
+      "prompt_tokens_details": [
+        {
+          "modality": "IMAGE",
+          "token_count": 28600
+        },
+        {
+          "modality": "TEXT",
+          "token_count": 680
+        }
+      ],
+      "total_token_count": 29473
+    }
+  }
+}

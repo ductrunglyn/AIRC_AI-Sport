@@ -1,0 +1,74 @@
+{
+  "schema_version": "1.0.0",
+  "status": "ok",
+  "analyzed_at": "2026-12-23T10:57:30+00:00",
+  "video": {
+    "video_id": "kyrie_irving_crossing_up_the_usa_team_-_720p_b20b3dc0",
+    "source_filename": "kyrie_irving_crossing_up_the_usa_team_-_720p.mp4",
+    "source_sha256": "b20b3dc091fdbc3521ab8189cbffabf2640a7005610b627dbb6ba8c9dd878d3f",
+    "duration_seconds": 17.4508,
+    "fps": 29.97,
+    "width": 720,
+    "height": 1280,
+    "total_frames": 523,
+    "path": "/home/hoangtrung/AI_Sport/JD26_AI-Sport/videos/Data/kyrie_irving_crossing_up_the_usa_team_-_720p.mp4"
+  },
+  "pipeline": {
+    "provider": "gemini",
+    "model": "gemini-3.1-flash-lite",
+    "prompt": "v1.3+verify-v1+link-v1",
+    "stages": [
+      "detect",
+      "verify",
+      "link"
+    ],
+    "frame_interval_seconds": 0.5,
+    "verify": {
+      "pre_seconds": 0.8,
+      "post_seconds": 3.0,
+      "interval_seconds": 0.15,
+      "max_side": 768
+    }
+  },
+  "sport": "basketball",
+  "summary": "[0-17s] The video shows a basketball practice session where a player (labeled P1, wearing jersey 23) dribbles the ball and then takes a shot that goes into the hoop. Following the shot, the player falls to the floor and is helped up by teammates.",
+  "attempts": [
+    {
+      "n": 1,
+      "release_seconds": 12.128,
+      "shooter_id": "P1",
+      "shooter_label": "23",
+      "outcome": "made",
+      "evidence": "The ball is seen clearly passing through the hoop.",
+      "confidence": "high",
+      "first_ground_contact_seconds": null
+    }
+  ],
+  "outcome_counts": {
+    "made": 1
+  },
+  "scoreboard": {
+    "P1": {
+      "label": "23",
+      "attempts": 1,
+      "made": 1,
+      "missed": 0,
+      "uncertain": 0
+    }
+  },
+  "winner": null,
+  "usage": {
+    "requests": 2,
+    "input_tokens": 69175,
+    "output_tokens": 641,
+    "estimated_cost_usd": 0.01825525,
+    "latency_seconds": 32.384,
+    "note": "cost = provider-reported tokens x config/pricing.yaml (estimate, not an invoice)"
+  },
+  "warnings": [],
+  "logs": {
+    "predictions": "analysis_results_models/gemini-3.1-flash-lite/kyrie_irving_crossing_up_the_usa_team_-_720p_b20b3dc0/predictions.jsonl",
+    "usage": "analysis_results_models/gemini-3.1-flash-lite/kyrie_irving_crossing_up_the_usa_team_-_720p_b20b3dc0/usage.jsonl"
+  },
+  "caveats": "Model output, not ground truth. Benchmark accuracy of this pipeline (13 videos): attempt F1 ~0.96, made/missed ~89%, shooter identity ~90%; per-person winner detection is unreliable."
+}

@@ -1,0 +1,227 @@
+{
+  "prediction_record": {
+    "status": "ok",
+    "prediction": {
+      "video_summary": "[0-17s] The video shows a person in a black t-shirt and white shorts participating in a basketball shooting drill. The person takes multiple shots towards a basketball hoop.",
+      "sport": "basketball",
+      "attempt_count": 5,
+      "shots": [
+        {
+          "event_id": "seg0_00_1",
+          "shooter_id": "P1",
+          "shooter_label": "P1",
+          "attempt_start_seconds": 1.497,
+          "release_seconds": 2.245,
+          "release_basis": "seen_in_frame",
+          "last_frame_in_hand_seconds": 1.996,
+          "first_frame_ball_free_seconds": 2.495,
+          "rim_contact_seconds": null,
+          "backboard_contact_seconds": null,
+          "made_missed": "uncertain",
+          "outcome_evidence": "The ball is seen in flight but the landing and result are not clear.",
+          "first_ground_contact_seconds": 2.495,
+          "ground_contact_status": "observed",
+          "shooting_zone": "other",
+          "evidence_timestamps_seconds": [
+            1.497,
+            1.996,
+            2.495
+          ],
+          "confidence": "high",
+          "reasoning": "The player is seen performing a shooting motion, followed by the ball leaving the hand.",
+          "release_seconds_model": 1.996,
+          "release_to_ground_seconds": 0.25,
+          "segment_index": 0
+        },
+        {
+          "event_id": "seg0_01_2",
+          "shooter_id": "P1",
+          "shooter_label": "P1",
+          "attempt_start_seconds": 2.994,
+          "release_seconds": 3.742,
+          "release_basis": "seen_in_frame",
+          "last_frame_in_hand_seconds": 3.493,
+          "first_frame_ball_free_seconds": 3.992,
+          "rim_contact_seconds": null,
+          "backboard_contact_seconds": null,
+          "made_missed": "uncertain",
+          "outcome_evidence": "The outcome is uncertain.",
+          "first_ground_contact_seconds": 3.992,
+          "ground_contact_status": "observed",
+          "shooting_zone": "other",
+          "evidence_timestamps_seconds": [
+            2.994,
+            3.493,
+            3.992
+          ],
+          "confidence": "high",
+          "reasoning": "The player performs another shot, visible in the sequence.",
+          "release_seconds_model": 3.493,
+          "release_to_ground_seconds": 0.25,
+          "segment_index": 0
+        },
+        {
+          "event_id": "seg0_02_3",
+          "shooter_id": "P1",
+          "shooter_label": "P1",
+          "attempt_start_seconds": 4.491,
+          "release_seconds": 5.239,
+          "release_basis": "seen_in_frame",
+          "last_frame_in_hand_seconds": 4.99,
+          "first_frame_ball_free_seconds": 5.489,
+          "rim_contact_seconds": null,
+          "backboard_contact_seconds": null,
+          "made_missed": "uncertain",
+          "outcome_evidence": "The outcome is uncertain.",
+          "first_ground_contact_seconds": 5.489,
+          "ground_contact_status": "observed",
+          "shooting_zone": "other",
+          "evidence_timestamps_seconds": [
+            4.491,
+            4.99,
+            5.489
+          ],
+          "confidence": "high",
+          "reasoning": "The player performs another shot, visible in the sequence.",
+          "release_seconds_model": 4.99,
+          "release_to_ground_seconds": 0.25,
+          "segment_index": 0
+        },
+        {
+          "event_id": "seg0_03_4",
+          "shooter_id": "P1",
+          "shooter_label": "P1",
+          "attempt_start_seconds": 5.988,
+          "release_seconds": 6.736,
+          "release_basis": "seen_in_frame",
+          "last_frame_in_hand_seconds": 6.487,
+          "first_frame_ball_free_seconds": 6.986,
+          "rim_contact_seconds": 7.485,
+          "backboard_contact_seconds": null,
+          "made_missed": "missed",
+          "outcome_evidence": "The ball hits the rim and bounces out.",
+          "first_ground_contact_seconds": 8.483,
+          "ground_contact_status": "observed",
+          "shooting_zone": "other",
+          "evidence_timestamps_seconds": [
+            5.988,
+            6.487,
+            6.986,
+            7.485,
+            7.984
+          ],
+          "confidence": "high",
+          "reasoning": "The ball hits the rim and misses.",
+          "release_seconds_model": 6.487,
+          "release_to_ground_seconds": 1.747,
+          "segment_index": 0
+        },
+        {
+          "event_id": "seg0_04_5",
+          "shooter_id": "P1",
+          "shooter_label": "P1",
+          "attempt_start_seconds": 8.982,
+          "release_seconds": 9.73,
+          "release_basis": "seen_in_frame",
+          "last_frame_in_hand_seconds": 9.481,
+          "first_frame_ball_free_seconds": 9.98,
+          "rim_contact_seconds": 10.479,
+          "backboard_contact_seconds": null,
+          "made_missed": "missed",
+          "outcome_evidence": "The ball hits the rim and misses.",
+          "first_ground_contact_seconds": 10.978,
+          "ground_contact_status": "observed",
+          "shooting_zone": "other",
+          "evidence_timestamps_seconds": [
+            8.982,
+            9.481,
+            9.98,
+            10.479,
+            10.978
+          ],
+          "confidence": "high",
+          "reasoning": "The ball hits the rim and fails to enter.",
+          "release_seconds_model": 9.481,
+          "release_to_ground_seconds": 1.248,
+          "segment_index": 0
+        }
+      ]
+    },
+    "schema_errors": [],
+    "raw_text": null,
+    "request_id": "aKQra7zOJcfk1e8PjNjYuQM",
+    "request_ids": [
+      "aKQra7zOJcfk1e8PjNjYuQM"
+    ],
+    "merge": {
+      "dropped_outside_core": 0,
+      "dropped_duplicates": 0
+    },
+    "model_version": "gemini-3.1-flash-lite",
+    "finish_reason": "STOP"
+  },
+  "usage_record": {
+    "status": "ok",
+    "model_version": "gemini-3.1-flash-lite",
+    "requests": 1,
+    "requests_completed": 1,
+    "request_ids": [
+      "aKQra7zOJcfk1e8PjNjYuQM"
+    ],
+    "request_id": "aKQra7zOJcfk1e8PjNjYuQM",
+    "latency_seconds": 10.805,
+    "attempts": 1,
+    "retry_count": 0,
+    "attempt_errors": [],
+    "possible_duplicate_charge": false,
+    "usage": {
+      "input_tokens_total": 34315,
+      "cached_input_tokens": null,
+      "cache_write_tokens": null,
+      "output_tokens_total": 1486,
+      "reasoning_tokens": null,
+      "modality_input_tokens": {
+        "TEXT": 1315,
+        "IMAGE": 33000
+      },
+      "raw": {
+        "candidates_token_count": 1486,
+        "prompt_token_count": 34315,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 1315
+          },
+          {
+            "modality": "IMAGE",
+            "token_count": 33000
+          }
+        ],
+        "total_token_count": 35801
+      }
+    },
+    "usage_source": "provider_reported",
+    "cost": {
+      "status": "estimated_from_provider_usage",
+      "input_cost_usd": 0.00857875,
+      "output_cost_usd": 0.002229,
+      "total_cost_usd": 0.01080775,
+      "pricing_entry_id": "gemini-3.1-flash-lite@2026-10",
+      "notes": [
+        "estimate = provider-reported tokens x configured price; not an invoice"
+      ]
+    },
+    "segments": [
+      {
+        "index": 0,
+        "core_start": 0.0,
+        "core_end": 16.567,
+        "context_start": 0.0,
+        "context_end": 16.567,
+        "n_frames": 30,
+        "request_id": "aKQra7zOJcfk1e8PjNjYuQM"
+      }
+    ],
+    "missing_usage_fields": []
+  }
+}

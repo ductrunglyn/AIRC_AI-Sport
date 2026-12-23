@@ -1,0 +1,42 @@
+{
+  "answer": {
+    "is_scoring_attempt": "yes",
+    "last_frame_in_hand_seconds": 7.2,
+    "first_frame_ball_free_seconds": 7.367,
+    "made_missed": "missed",
+    "outcome_seconds": 7.967,
+    "outcome_evidence": "The ball is seen bouncing off the rim and then travelling downwards towards the ground after the attempt.",
+    "rim_contact_seconds": 7.8,
+    "backboard_contact_seconds": null,
+    "first_ground_contact_seconds": 9.9,
+    "ground_contact_status": "observed",
+    "confidence": "high",
+    "reasoning": "The individual is seen setting up and performing a shot at the hoop starting at t=7.2s. The ball leaves the hands at t=7.367s, hits the rim at t=7.8s, misses the shot, and is observed on the ground at t=9.9s."
+  },
+  "usage": {
+    "input_tokens_total": 29276,
+    "cached_input_tokens": null,
+    "cache_write_tokens": null,
+    "output_tokens_total": 241,
+    "reasoning_tokens": null,
+    "modality_input_tokens": {
+      "IMAGE": 28600,
+      "TEXT": 676
+    },
+    "raw": {
+      "candidates_token_count": 241,
+      "prompt_token_count": 29276,
+      "prompt_tokens_details": [
+        {
+          "modality": "IMAGE",
+          "token_count": 28600
+        },
+        {
+          "modality": "TEXT",
+          "token_count": 676
+        }
+      ],
+      "total_token_count": 29517
+    }
+  }
+}

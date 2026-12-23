@@ -1,0 +1,42 @@
+{
+  "answer": {
+    "is_scoring_attempt": "yes",
+    "last_frame_in_hand_seconds": 12.0,
+    "first_frame_ball_free_seconds": 12.167,
+    "made_missed": "made",
+    "outcome_seconds": 13.5,
+    "outcome_evidence": "The ball passes cleanly through the net and hoop.",
+    "rim_contact_seconds": null,
+    "backboard_contact_seconds": null,
+    "first_ground_contact_seconds": 13.967,
+    "ground_contact_status": "observed",
+    "confidence": "high",
+    "reasoning": "The player Miguel Maria performs a free throw basketball shot. The ball leaves his hands at 12.167 seconds, travels towards the hoop, passes cleanly through the net without touching the rim or backboard at around 13.5 seconds, and hits the ground at 13.967 seconds."
+  },
+  "usage": {
+    "input_tokens_total": 29303,
+    "cached_input_tokens": null,
+    "cache_write_tokens": null,
+    "output_tokens_total": 232,
+    "reasoning_tokens": null,
+    "modality_input_tokens": {
+      "TEXT": 703,
+      "IMAGE": 28600
+    },
+    "raw": {
+      "candidates_token_count": 232,
+      "prompt_token_count": 29303,
+      "prompt_tokens_details": [
+        {
+          "modality": "TEXT",
+          "token_count": 703
+        },
+        {
+          "modality": "IMAGE",
+          "token_count": 28600
+        }
+      ],
+      "total_token_count": 29535
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "answer": {
+    "is_scoring_attempt": "yes",
+    "last_frame_in_hand_seconds": 45.7,
+    "first_frame_ball_free_seconds": 45.833,
+    "made_missed": "made",
+    "outcome_seconds": 46.9,
+    "outcome_evidence": "The ball passes through the net.",
+    "rim_contact_seconds": 46.733,
+    "backboard_contact_seconds": null,
+    "first_ground_contact_seconds": 47.933,
+    "ground_contact_status": "observed",
+    "confidence": "high",
+    "reasoning": "The player is seen performing a jump shot. The ball is released from the hand at 45.7s and clearly free at 45.833s. The ball makes contact with the rim at 46.733s and falls through the net, indicating a made shot."
+  },
+  "usage": {
+    "input_tokens_total": 29303,
+    "cached_input_tokens": null,
+    "cache_write_tokens": null,
+    "output_tokens_total": 232,
+    "reasoning_tokens": null,
+    "modality_input_tokens": {
+      "IMAGE": 28600,
+      "TEXT": 703
+    },
+    "raw": {
+      "candidates_token_count": 232,
+      "prompt_token_count": 29303,
+      "prompt_tokens_details": [
+        {
+          "modality": "IMAGE",
+          "token_count": 28600
+        },
+        {
+          "modality": "TEXT",
+          "token_count": 703
+        }
+      ],
+      "total_token_count": 29535
+    }
+  }
+}

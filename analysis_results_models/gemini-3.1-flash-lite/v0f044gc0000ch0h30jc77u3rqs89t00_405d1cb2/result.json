@@ -1,0 +1,437 @@
+{
+  "schema_version": "1.0.0",
+  "status": "ok",
+  "analyzed_at": "2026-12-23T10:49:44+00:00",
+  "video": {
+    "video_id": "v0f044gc0000ch0h30jc77u3rqs89t00_405d1cb2",
+    "source_filename": "v0f044gc0000ch0h30jc77u3rqs89t00.MP4",
+    "source_sha256": "405d1cb2bec63b16e31fecf971abe1d5c9a132e69eb02d80f7d17fa9d7b5a414",
+    "duration_seconds": 90.1,
+    "fps": 30.0,
+    "width": 576,
+    "height": 1024,
+    "total_frames": 2703,
+    "path": "/home/hoangtrung/AI_Sport/JD26_AI-Sport/videos/v0f044gc0000ch0h30jc77u3rqs89t00.MP4"
+  },
+  "pipeline": {
+    "provider": "gemini",
+    "model": "gemini-3.1-flash-lite",
+    "prompt": "v1.3+verify-v1+link-v1",
+    "stages": [
+      "detect",
+      "verify",
+      "link"
+    ],
+    "frame_interval_seconds": 0.5,
+    "verify": {
+      "pre_seconds": 0.8,
+      "post_seconds": 3.0,
+      "interval_seconds": 0.15,
+      "max_side": 768
+    }
+  },
+  "sport": "basketball",
+  "summary": "[0-15s] Two basketball players are having a shooting challenge, taking turns shooting free throws at the hoop. [15-30s] The video shows two basketball players performing a shooting drill, taking consecutive shots from the free-throw line, top of the key, and three-point line. [30-45s] The video shows a basketball shooting drill where two players take turns shooting from different positions on the court. [45-60s] Players are taking basketball shots from the logo range in a gym. The clips show several attempts. [60-75s] The video shows a basketball shooting challenge where two players, P1 and P2, take turns shooting from beyond the arc. The camera focuses on the players from behind while they shoot at the basket. [75-90s] A basketball shooting drill is shown with multiple players attempting shots.",
+  "attempts": [
+    {
+      "n": 1,
+      "release_seconds": 5.034,
+      "shooter_id": "LP1",
+      "shooter_label": "A tall, athletic, dark-skinned male with a short haircut, wearing a dark blue jersey with 'BORDISPORT' and matching shor",
+      "outcome": "made",
+      "evidence": "The ball passes through the net.",
+      "confidence": "high",
+      "first_ground_contact_seconds": 6.9
+    },
+    {
+      "n": 2,
+      "release_seconds": 8.784,
+      "shooter_id": "LP1",
+      "shooter_label": "A tall, athletic, dark-skinned male with a short haircut, wearing a dark blue jersey with 'BORDISPORT' and matching shor",
+      "outcome": "made",
+      "evidence": "the ball passes through the net",
+      "confidence": "high",
+      "first_ground_contact_seconds": 10.367
+    },
+    {
+      "n": 3,
+      "release_seconds": 9.784,
+      "shooter_id": "LP1",
+      "shooter_label": "A tall, athletic, dark-skinned male with a short haircut, wearing a dark blue jersey with 'BORDISPORT' and matching shor",
+      "outcome": "missed",
+      "evidence": "The ball hits the front of the rim and bounces away.",
+      "confidence": "high",
+      "first_ground_contact_seconds": 10.5
+    },
+    {
+      "n": 4,
+      "release_seconds": 11.784,
+      "shooter_id": "LP2",
+      "shooter_label": "A tall, athletic, light-skinned male with a short, dark haircut, wearing a dark blue jersey with 'BORDISPORT' and matchi",
+      "outcome": "made",
+      "evidence": "the ball clearly passes through the hoop, momentarily obscured by the net as it falls",
+      "confidence": "high",
+      "first_ground_contact_seconds": 13.967
+    },
+    {
+      "n": 5,
+      "release_seconds": 15.384,
+      "shooter_id": "LP2",
+      "shooter_label": "A tall, athletic, light-skinned male with a short, dark haircut, wearing a dark blue jersey with 'BORDISPORT' and matchi",
+      "outcome": "made",
+      "evidence": "The ball is seen passing through the net after the release from the shooter, with the net clearly moving as it descends.",
+      "confidence": "high",
+      "first_ground_contact_seconds": 16.5
+    },
+    {
+      "n": 6,
+      "release_seconds": 20.367,
+      "shooter_id": "LP1",
+      "shooter_label": "A tall, athletic, dark-skinned male with a short haircut, wearing a dark blue jersey with 'BORDISPORT' and matching shor",
+      "outcome": "made",
+      "evidence": "The ball is seen going through the hoop.",
+      "confidence": "high",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 7,
+      "release_seconds": 21.75,
+      "shooter_id": "LP1",
+      "shooter_label": "A tall, athletic, dark-skinned male with a short haircut, wearing a dark blue jersey with 'BORDISPORT' and matching shor",
+      "outcome": "missed",
+      "evidence": "The ball hits the backboard and rebounds without entering the hoop.",
+      "confidence": "high",
+      "first_ground_contact_seconds": 24.7
+    },
+    {
+      "n": 8,
+      "release_seconds": 22.767,
+      "shooter_id": "LP2",
+      "shooter_label": "A tall, athletic, light-skinned male with a short, dark haircut, wearing a dark blue jersey with 'BORDISPORT' and matchi",
+      "outcome": "made",
+      "evidence": "The ball passes through the hoop, dropping into the net.",
+      "confidence": "high",
+      "first_ground_contact_seconds": 25.1
+    },
+    {
+      "n": 9,
+      "release_seconds": 23.75,
+      "shooter_id": "LP2",
+      "shooter_label": "A tall, athletic, light-skinned male with a short, dark haircut, wearing a dark blue jersey with 'BORDISPORT' and matchi",
+      "outcome": "made",
+      "evidence": "the ball passes through the hoop and net",
+      "confidence": "high",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 10,
+      "release_seconds": 25.566,
+      "shooter_id": "LP2",
+      "shooter_label": "A tall, athletic, light-skinned male with a short, dark haircut, wearing a dark blue jersey with 'BORDISPORT' and matchi",
+      "outcome": "made",
+      "evidence": "The ball is seen passing through the hoop net.",
+      "confidence": "high",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 11,
+      "release_seconds": 28.416,
+      "shooter_id": "LP1",
+      "shooter_label": "A tall, athletic, dark-skinned male with a short haircut, wearing a dark blue jersey with 'BORDISPORT' and matching shor",
+      "outcome": "made",
+      "evidence": "The ball is seen going through the hoop.",
+      "confidence": "high",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 12,
+      "release_seconds": 30.25,
+      "shooter_id": "LP2",
+      "shooter_label": "A tall, athletic, light-skinned male with a short, dark haircut, wearing a dark blue jersey with 'BORDISPORT' and matchi",
+      "outcome": "made",
+      "evidence": "The ball is seen descending into the net at t=33.200s.",
+      "confidence": "high",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 13,
+      "release_seconds": 32.767,
+      "shooter_id": "LP1",
+      "shooter_label": "A tall, athletic, dark-skinned male with a short haircut, wearing a dark blue jersey with 'BORDISPORT' and matching shor",
+      "outcome": "made",
+      "evidence": "The ball is seen passing through the net.",
+      "confidence": "high",
+      "first_ground_contact_seconds": 35.1
+    },
+    {
+      "n": 14,
+      "release_seconds": 34.25,
+      "shooter_id": "LP1",
+      "shooter_label": "A tall, athletic, dark-skinned male with a short haircut, wearing a dark blue jersey with 'BORDISPORT' and matching shor",
+      "outcome": "missed",
+      "evidence": "The ball misses the hoop and drops to the ground in the background.",
+      "confidence": "high",
+      "first_ground_contact_seconds": 37.2
+    },
+    {
+      "n": 15,
+      "release_seconds": 35.617,
+      "shooter_id": "LP2",
+      "shooter_label": "A tall, athletic, light-skinned male with a short, dark haircut, wearing a dark blue jersey with 'BORDISPORT' and matchi",
+      "outcome": "made",
+      "evidence": "The ball is seen descending into the hoop.",
+      "confidence": "high",
+      "first_ground_contact_seconds": 37.2
+    },
+    {
+      "n": 16,
+      "release_seconds": 38.267,
+      "shooter_id": "LP2",
+      "shooter_label": "A tall, athletic, light-skinned male with a short, dark haircut, wearing a dark blue jersey with 'BORDISPORT' and matchi",
+      "outcome": "made",
+      "evidence": "The ball passes directly through the rim and net.",
+      "confidence": "high",
+      "first_ground_contact_seconds": 40.133
+    },
+    {
+      "n": 17,
+      "release_seconds": 42.617,
+      "shooter_id": "LP1",
+      "shooter_label": "A tall, athletic, dark-skinned male with a short haircut, wearing a dark blue jersey with 'BORDISPORT' and matching shor",
+      "outcome": "missed",
+      "evidence": "The ball reaches the peak and misses the hoop, clearly failing to go in.",
+      "confidence": "high",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 18,
+      "release_seconds": 45.267,
+      "shooter_id": "LP1",
+      "shooter_label": "A tall, athletic, dark-skinned male with a short haircut, wearing a dark blue jersey with 'BORDISPORT' and matching shor",
+      "outcome": "made",
+      "evidence": "The ball is seen passing through the hoop net.",
+      "confidence": "high",
+      "first_ground_contact_seconds": 47.0
+    },
+    {
+      "n": 19,
+      "release_seconds": 47.25,
+      "shooter_id": "LP1",
+      "shooter_label": "A tall, athletic, dark-skinned male with a short haircut, wearing a dark blue jersey with 'BORDISPORT' and matching shor",
+      "outcome": "made",
+      "evidence": "The ball is seen passing through the net after arching towards the hoop.",
+      "confidence": "high",
+      "first_ground_contact_seconds": 49.0
+    },
+    {
+      "n": 20,
+      "release_seconds": 48.767,
+      "shooter_id": "LP2",
+      "shooter_label": "A tall, athletic, light-skinned male with a short, dark haircut, wearing a dark blue jersey with 'BORDISPORT' and matchi",
+      "outcome": "missed",
+      "evidence": "The ball hits the back of the rim and bounces off, clearly not passing through the hoop.",
+      "confidence": "high",
+      "first_ground_contact_seconds": 50.5
+    },
+    {
+      "n": 21,
+      "release_seconds": 50.25,
+      "shooter_id": "LP2",
+      "shooter_label": "A tall, athletic, light-skinned male with a short, dark haircut, wearing a dark blue jersey with 'BORDISPORT' and matchi",
+      "outcome": "missed",
+      "evidence": "The ball is shown flying in the air and clearly missing the hoop, landing far to the side of the basket area.",
+      "confidence": "high",
+      "first_ground_contact_seconds": 52.0
+    },
+    {
+      "n": 22,
+      "release_seconds": 52.367,
+      "shooter_id": "LP2",
+      "shooter_label": "A tall, athletic, light-skinned male with a short, dark haircut, wearing a dark blue jersey with 'BORDISPORT' and matchi",
+      "outcome": "missed",
+      "evidence": "The ball misses the rim and hits the backboard then continues away from the hoop, clearly failing to go in.",
+      "confidence": "high",
+      "first_ground_contact_seconds": 54.4
+    },
+    {
+      "n": 23,
+      "release_seconds": 52.534,
+      "shooter_id": "LP2",
+      "shooter_label": "A tall, athletic, light-skinned male with a short, dark haircut, wearing a dark blue jersey with 'BORDISPORT' and matchi",
+      "outcome": "missed",
+      "evidence": "The ball misses the hoop, hits the backboard and bounces away.",
+      "confidence": "high",
+      "first_ground_contact_seconds": 55.0
+    },
+    {
+      "n": 24,
+      "release_seconds": 58.25,
+      "shooter_id": "LP2",
+      "shooter_label": "A tall, athletic, light-skinned male with a short, dark haircut, wearing a dark blue jersey with 'BORDISPORT' and matchi",
+      "outcome": "made",
+      "evidence": "The ball is clearly seen passing through the net.",
+      "confidence": "high",
+      "first_ground_contact_seconds": 60.0
+    },
+    {
+      "n": 25,
+      "release_seconds": 60.133,
+      "shooter_id": "LP2",
+      "shooter_label": "A tall, athletic, light-skinned male with a short, dark haircut, wearing a dark blue jersey with 'BORDISPORT' and matchi",
+      "outcome": "made",
+      "evidence": "The ball is seen passing through the net hoop.",
+      "confidence": "high",
+      "first_ground_contact_seconds": 61.4
+    },
+    {
+      "n": 26,
+      "release_seconds": 62.5,
+      "shooter_id": "LP2",
+      "shooter_label": "A tall, athletic, light-skinned male with a short, dark haircut, wearing a dark blue jersey with 'BORDISPORT' and matchi",
+      "outcome": "made",
+      "evidence": "The ball passes through the hoop.",
+      "confidence": "high",
+      "first_ground_contact_seconds": 64.7
+    },
+    {
+      "n": 27,
+      "release_seconds": 63.416,
+      "shooter_id": "LP2",
+      "shooter_label": "A tall, athletic, light-skinned male with a short, dark haircut, wearing a dark blue jersey with 'BORDISPORT' and matchi",
+      "outcome": "made",
+      "evidence": "The ball is seen passing through the net.",
+      "confidence": "high",
+      "first_ground_contact_seconds": 64.7
+    },
+    {
+      "n": 28,
+      "release_seconds": 66.0,
+      "shooter_id": "LP2",
+      "shooter_label": "A tall, athletic, light-skinned male with a short, dark haircut, wearing a dark blue jersey with 'BORDISPORT' and matchi",
+      "outcome": "made",
+      "evidence": "The ball passes through the net.",
+      "confidence": "high",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 29,
+      "release_seconds": 68.834,
+      "shooter_id": "LP2",
+      "shooter_label": "A tall, athletic, light-skinned male with a short, dark haircut, wearing a dark blue jersey with 'BORDISPORT' and matchi",
+      "outcome": "made",
+      "evidence": "The ball passes through the net.",
+      "confidence": "high",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 30,
+      "release_seconds": 71.434,
+      "shooter_id": "LP2",
+      "shooter_label": "A tall, athletic, light-skinned male with a short, dark haircut, wearing a dark blue jersey with 'BORDISPORT' and matchi",
+      "outcome": "missed",
+      "evidence": "The ball hits the front of the rim and bounces away.",
+      "confidence": "high",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 31,
+      "release_seconds": 71.434,
+      "shooter_id": "LP2",
+      "shooter_label": "A tall, athletic, light-skinned male with a short, dark haircut, wearing a dark blue jersey with 'BORDISPORT' and matchi",
+      "outcome": "made",
+      "evidence": "The ball is seen passing through the net.",
+      "confidence": "high",
+      "first_ground_contact_seconds": 73.167
+    },
+    {
+      "n": 32,
+      "release_seconds": 76.633,
+      "shooter_id": "LP2",
+      "shooter_label": "A tall, athletic, light-skinned male with a short, dark haircut, wearing a dark blue jersey with 'BORDISPORT' and matchi",
+      "outcome": "missed",
+      "evidence": "The ball trajectories towards the hoop but bounces off the front of the rim and fails to enter.",
+      "confidence": "high",
+      "first_ground_contact_seconds": 77.767
+    },
+    {
+      "n": 33,
+      "release_seconds": 76.683,
+      "shooter_id": "LP2",
+      "shooter_label": "A tall, athletic, light-skinned male with a short, dark haircut, wearing a dark blue jersey with 'BORDISPORT' and matchi",
+      "outcome": "missed",
+      "evidence": "The ball hits the front of the rim and bounces away from the hoop, clearly missing the scoring attempt.",
+      "confidence": "high",
+      "first_ground_contact_seconds": 78.7
+    },
+    {
+      "n": 34,
+      "release_seconds": 78.25,
+      "shooter_id": "LP2",
+      "shooter_label": "A tall, athletic, light-skinned male with a short, dark haircut, wearing a dark blue jersey with 'BORDISPORT' and matchi",
+      "outcome": "made",
+      "evidence": "The ball is seen falling through the hoop after it enters the net at 80.767s.",
+      "confidence": "high",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 35,
+      "release_seconds": 79.633,
+      "shooter_id": "LP2",
+      "shooter_label": "A tall, athletic, light-skinned male with a short, dark haircut, wearing a dark blue jersey with 'BORDISPORT' and matchi",
+      "outcome": "made",
+      "evidence": "The ball is seen entering the net at 81.367s.",
+      "confidence": "high",
+      "first_ground_contact_seconds": null
+    },
+    {
+      "n": 36,
+      "release_seconds": 80.183,
+      "shooter_id": "LP2",
+      "shooter_label": "A tall, athletic, light-skinned male with a short, dark haircut, wearing a dark blue jersey with 'BORDISPORT' and matchi",
+      "outcome": "made",
+      "evidence": "The ball is clearly seen entering the hoop and passing through the net between t=81.000s and t=81.300s.",
+      "confidence": "high",
+      "first_ground_contact_seconds": null
+    }
+  ],
+  "outcome_counts": {
+    "made": 25,
+    "missed": 11
+  },
+  "scoreboard": {
+    "LP1": {
+      "label": "A tall, athletic, dark-skinned male with a short haircut, wearing a dark blue jersey with 'BORDISPORT' and matching shor",
+      "attempts": 11,
+      "made": 7,
+      "missed": 4,
+      "uncertain": 0
+    },
+    "LP2": {
+      "label": "A tall, athletic, light-skinned male with a short, dark haircut, wearing a dark blue jersey with 'BORDISPORT' and matchi",
+      "attempts": 25,
+      "made": 18,
+      "missed": 7,
+      "uncertain": 0
+    }
+  },
+  "winner": {
+    "people": [
+      "LP2"
+    ],
+    "made": 18
+  },
+  "usage": {
+    "requests": 44,
+    "input_tokens": 1375337,
+    "output_tokens": 22351,
+    "estimated_cost_usd": 0.36791637,
+    "latency_seconds": 80.977,
+    "note": "cost = provider-reported tokens x config/pricing.yaml (estimate, not an invoice)"
+  },
+  "warnings": [],
+  "logs": {
+    "predictions": "analysis_results_models/gemini-3.1-flash-lite/v0f044gc0000ch0h30jc77u3rqs89t00_405d1cb2/predictions.jsonl",
+    "usage": "analysis_results_models/gemini-3.1-flash-lite/v0f044gc0000ch0h30jc77u3rqs89t00_405d1cb2/usage.jsonl"
+  },
+  "caveats": "Model output, not ground truth. Benchmark accuracy of this pipeline (13 videos): attempt F1 ~0.96, made/missed ~89%, shooter identity ~90%; per-person winner detection is unreliable."
+}

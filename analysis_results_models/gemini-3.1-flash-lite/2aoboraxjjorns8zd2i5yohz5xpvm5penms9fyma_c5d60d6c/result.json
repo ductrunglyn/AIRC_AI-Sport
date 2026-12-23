@@ -1,0 +1,115 @@
+{
+  "schema_version": "1.0.0",
+  "status": "ok",
+  "analyzed_at": "2026-12-23T10:57:29+00:00",
+  "video": {
+    "video_id": "2aoboraxjjorns8zd2i5yohz5xpvm5penms9fyma_c5d60d6c",
+    "source_filename": "2aoboraxjjorns8zd2i5yohz5xpvm5penms9fyma.mp4",
+    "source_sha256": "c5d60d6cca30fe77f9a9b1d680146b853e614c6ed69cde52af08e4e7582f6aeb",
+    "duration_seconds": 18.1,
+    "fps": 30.0,
+    "width": 576,
+    "height": 1024,
+    "total_frames": 543,
+    "path": "/home/hoangtrung/AI_Sport/JD26_AI-Sport/videos/Data/2aoboraxjjorns8zd2i5yohz5xpvm5penms9fyma.mp4"
+  },
+  "pipeline": {
+    "provider": "gemini",
+    "model": "gemini-3.1-flash-lite",
+    "prompt": "v1.3+verify-v1+link-v1",
+    "stages": [
+      "detect",
+      "verify",
+      "link"
+    ],
+    "frame_interval_seconds": 0.5,
+    "verify": {
+      "pre_seconds": 0.8,
+      "post_seconds": 3.0,
+      "interval_seconds": 0.15,
+      "max_side": 768
+    }
+  },
+  "sport": "basketball",
+  "summary": "[0-18s] A basketball shooting challenge involving multiple shots at a hoop performed by a single shooter.",
+  "attempts": [
+    {
+      "n": 1,
+      "release_seconds": 0.216,
+      "shooter_id": "Lshooter_1",
+      "shooter_label": "Person wearing a black and camouflage hoodie, pink shorts, and a black baseball cap",
+      "outcome": "made",
+      "evidence": "The ball is seen descending through the rim.",
+      "confidence": "high",
+      "first_ground_contact_seconds": 2.0
+    },
+    {
+      "n": 2,
+      "release_seconds": 3.216,
+      "shooter_id": "Lshooter_1",
+      "shooter_label": "Person wearing a black and camouflage hoodie, pink shorts, and a black baseball cap",
+      "outcome": "made",
+      "evidence": "The ball passes through the net in the frame at 4.500s.",
+      "confidence": "high",
+      "first_ground_contact_seconds": 4.5
+    },
+    {
+      "n": 3,
+      "release_seconds": 5.25,
+      "shooter_id": "Lshooter_1",
+      "shooter_label": "Person wearing a black and camouflage hoodie, pink shorts, and a black baseball cap",
+      "outcome": "made",
+      "evidence": "The ball is seen passing through the hoop at t=7.900s.",
+      "confidence": "high",
+      "first_ground_contact_seconds": 8.2
+    },
+    {
+      "n": 4,
+      "release_seconds": 6.684,
+      "shooter_id": "Lshooter_1",
+      "shooter_label": "Person wearing a black and camouflage hoodie, pink shorts, and a black baseball cap",
+      "outcome": "missed",
+      "evidence": "The ball is seen trajectory-wise passing the hoop without going through it, then it is visible on the court below after the attempt.",
+      "confidence": "high",
+      "first_ground_contact_seconds": 8.567
+    },
+    {
+      "n": 5,
+      "release_seconds": 10.934,
+      "shooter_id": "Lshooter_1",
+      "shooter_label": "Person wearing a black and camouflage hoodie, pink shorts, and a black baseball cap",
+      "outcome": "made",
+      "evidence": "The ball is seen passing through the hoop net.",
+      "confidence": "medium",
+      "first_ground_contact_seconds": 12.967
+    }
+  ],
+  "outcome_counts": {
+    "made": 4,
+    "missed": 1
+  },
+  "scoreboard": {
+    "Lshooter_1": {
+      "label": "Person wearing a black and camouflage hoodie, pink shorts, and a black baseball cap",
+      "attempts": 5,
+      "made": 4,
+      "missed": 1,
+      "uncertain": 0
+    }
+  },
+  "winner": null,
+  "usage": {
+    "requests": 7,
+    "input_tokens": 185326,
+    "output_tokens": 2646,
+    "estimated_cost_usd": 0.0503005,
+    "latency_seconds": 17.438,
+    "note": "cost = provider-reported tokens x config/pricing.yaml (estimate, not an invoice)"
+  },
+  "warnings": [],
+  "logs": {
+    "predictions": "analysis_results_models/gemini-3.1-flash-lite/2aoboraxjjorns8zd2i5yohz5xpvm5penms9fyma_c5d60d6c/predictions.jsonl",
+    "usage": "analysis_results_models/gemini-3.1-flash-lite/2aoboraxjjorns8zd2i5yohz5xpvm5penms9fyma_c5d60d6c/usage.jsonl"
+  },
+  "caveats": "Model output, not ground truth. Benchmark accuracy of this pipeline (13 videos): attempt F1 ~0.96, made/missed ~89%, shooter identity ~90%; per-person winner detection is unreliable."
+}

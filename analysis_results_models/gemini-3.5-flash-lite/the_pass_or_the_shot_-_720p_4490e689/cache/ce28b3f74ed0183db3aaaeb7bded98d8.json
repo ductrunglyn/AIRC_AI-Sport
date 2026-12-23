@@ -1,0 +1,42 @@
+{
+  "answer": {
+    "assignments": [
+      {
+        "attempt": 1,
+        "person_id": "person_1",
+        "description": "Person in a white tank top and patterned dark shorts shooting the basketball"
+      },
+      {
+        "attempt": 2,
+        "person_id": "person_2",
+        "description": "Person with curly hair wearing a maroon t-shirt and dark shorts"
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens_total": 2341,
+    "cached_input_tokens": null,
+    "cache_write_tokens": null,
+    "output_tokens_total": 104,
+    "reasoning_tokens": null,
+    "modality_input_tokens": {
+      "IMAGE": 2200,
+      "TEXT": 141
+    },
+    "raw": {
+      "candidates_token_count": 104,
+      "prompt_token_count": 2341,
+      "prompt_tokens_details": [
+        {
+          "modality": "IMAGE",
+          "token_count": 2200
+        },
+        {
+          "modality": "TEXT",
+          "token_count": 141
+        }
+      ],
+      "total_token_count": 2445
+    }
+  }
+}

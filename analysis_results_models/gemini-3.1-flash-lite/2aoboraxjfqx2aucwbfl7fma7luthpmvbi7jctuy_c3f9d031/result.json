@@ -1,0 +1,94 @@
+{
+  "schema_version": "1.0.0",
+  "status": "ok",
+  "analyzed_at": "2026-12-23T10:57:19+00:00",
+  "video": {
+    "video_id": "2aoboraxjfqx2aucwbfl7fma7luthpmvbi7jctuy_c3f9d031",
+    "source_filename": "2aoboraxjfqx2aucwbfl7fma7luthpmvbi7jctuy.mp4",
+    "source_sha256": "c3f9d031b52fbde14a64d27401d6d92be924e94ba934d794ae4fa13839c3a6ea",
+    "duration_seconds": 28.4,
+    "fps": 30.0,
+    "width": 576,
+    "height": 1024,
+    "total_frames": 852,
+    "path": "/home/hoangtrung/AI_Sport/JD26_AI-Sport/videos/Data/2aoboraxjfqx2aucwbfl7fma7luthpmvbi7jctuy.mp4"
+  },
+  "pipeline": {
+    "provider": "gemini",
+    "model": "gemini-3.1-flash-lite",
+    "prompt": "v1.3+verify-v1+link-v1",
+    "stages": [
+      "detect",
+      "verify",
+      "link"
+    ],
+    "frame_interval_seconds": 0.5,
+    "verify": {
+      "pre_seconds": 0.8,
+      "post_seconds": 3.0,
+      "interval_seconds": 0.15,
+      "max_side": 768
+    }
+  },
+  "sport": "basketball",
+  "summary": "[0-15s] Two individuals are seen practicing basketball shots in an indoor arena. [15-28s] The video shows a basketball player taking three distinct shots toward the hoop. Each shot is a separate attempt.",
+  "attempts": [
+    {
+      "n": 1,
+      "release_seconds": 4.633,
+      "shooter_id": "Lp1",
+      "shooter_label": "Person wearing a white t-shirt, athletic build.",
+      "outcome": "made",
+      "evidence": "the ball is seen passing through the net and hoop",
+      "confidence": "high",
+      "first_ground_contact_seconds": 7.0
+    },
+    {
+      "n": 2,
+      "release_seconds": 12.133,
+      "shooter_id": "Lp1",
+      "shooter_label": "Person wearing a white t-shirt, short brown hair, athletic build.",
+      "outcome": "made",
+      "evidence": "The ball is seen entering the net.",
+      "confidence": "high",
+      "first_ground_contact_seconds": 14.167
+    },
+    {
+      "n": 3,
+      "release_seconds": 20.2,
+      "shooter_id": "Lp1",
+      "shooter_label": "Person wearing a white t-shirt, light-colored shorts, seen from behind/side.",
+      "outcome": "made",
+      "evidence": "The ball is seen passing through the hoop.",
+      "confidence": "high",
+      "first_ground_contact_seconds": 22.0
+    }
+  ],
+  "outcome_counts": {
+    "made": 3
+  },
+  "scoreboard": {
+    "Lp1": {
+      "label": "Person wearing a white t-shirt, athletic build.",
+      "attempts": 3,
+      "made": 3,
+      "missed": 0,
+      "uncertain": 0
+    }
+  },
+  "winner": null,
+  "usage": {
+    "requests": 7,
+    "input_tokens": 190428,
+    "output_tokens": 2457,
+    "estimated_cost_usd": 0.0512925,
+    "latency_seconds": 22.026,
+    "note": "cost = provider-reported tokens x config/pricing.yaml (estimate, not an invoice)"
+  },
+  "warnings": [],
+  "logs": {
+    "predictions": "analysis_results_models/gemini-3.1-flash-lite/2aoboraxjfqx2aucwbfl7fma7luthpmvbi7jctuy_c3f9d031/predictions.jsonl",
+    "usage": "analysis_results_models/gemini-3.1-flash-lite/2aoboraxjfqx2aucwbfl7fma7luthpmvbi7jctuy_c3f9d031/usage.jsonl"
+  },
+  "caveats": "Model output, not ground truth. Benchmark accuracy of this pipeline (13 videos): attempt F1 ~0.96, made/missed ~89%, shooter identity ~90%; per-person winner detection is unreliable."
+}

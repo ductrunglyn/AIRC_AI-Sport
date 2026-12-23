@@ -1,0 +1,42 @@
+{
+  "answer": {
+    "is_scoring_attempt": "yes",
+    "last_frame_in_hand_seconds": 25.5,
+    "first_frame_ball_free_seconds": 25.633,
+    "made_missed": "made",
+    "outcome_seconds": 26.833,
+    "outcome_evidence": "the ball is seen falling through the net",
+    "rim_contact_seconds": 26.533,
+    "backboard_contact_seconds": null,
+    "first_ground_contact_seconds": 27.433,
+    "ground_contact_status": "observed",
+    "confidence": "high",
+    "reasoning": "The player P1 performs a jump shot which is clearly shown in the frames. The ball leaves the hands at 25.633s, contacts the rim at 26.533s, and goes through the hoop by 26.833s."
+  },
+  "usage": {
+    "input_tokens_total": 29303,
+    "cached_input_tokens": null,
+    "cache_write_tokens": null,
+    "output_tokens_total": 206,
+    "reasoning_tokens": null,
+    "modality_input_tokens": {
+      "TEXT": 703,
+      "IMAGE": 28600
+    },
+    "raw": {
+      "candidates_token_count": 206,
+      "prompt_token_count": 29303,
+      "prompt_tokens_details": [
+        {
+          "modality": "TEXT",
+          "token_count": 703
+        },
+        {
+          "modality": "IMAGE",
+          "token_count": 28600
+        }
+      ],
+      "total_token_count": 29509
+    }
+  }
+}

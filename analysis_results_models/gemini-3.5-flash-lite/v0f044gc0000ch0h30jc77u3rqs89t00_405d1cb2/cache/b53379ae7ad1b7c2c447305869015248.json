@@ -1,0 +1,42 @@
+{
+  "answer": {
+    "is_scoring_attempt": "yes",
+    "last_frame_in_hand_seconds": 63.133,
+    "first_frame_ball_free_seconds": 63.3,
+    "made_missed": "made",
+    "outcome_seconds": 64.667,
+    "outcome_evidence": "The ball passes completely through the net at t=64.667s after going through the hoop.",
+    "rim_contact_seconds": 64.5,
+    "backboard_contact_seconds": null,
+    "first_ground_contact_seconds": null,
+    "ground_contact_status": "not_in_clip",
+    "confidence": "high",
+    "reasoning": "The player Max shoots the basketball at approximately 63s. The ball leaves his hands cleanly by t=63.300s, travels toward the hoop, makes contact with the rim around t=64.500s, and drops through the net at t=64.667s, scoring a made basket."
+  },
+  "usage": {
+    "input_tokens_total": 29302,
+    "cached_input_tokens": null,
+    "cache_write_tokens": null,
+    "output_tokens_total": 255,
+    "reasoning_tokens": null,
+    "modality_input_tokens": {
+      "IMAGE": 28600,
+      "TEXT": 702
+    },
+    "raw": {
+      "candidates_token_count": 255,
+      "prompt_token_count": 29302,
+      "prompt_tokens_details": [
+        {
+          "modality": "IMAGE",
+          "token_count": 28600
+        },
+        {
+          "modality": "TEXT",
+          "token_count": 702
+        }
+      ],
+      "total_token_count": 29557
+    }
+  }
+}

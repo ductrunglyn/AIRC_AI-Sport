@@ -1,0 +1,57 @@
+{
+  "answer": {
+    "assignments": [
+      {
+        "attempt": 1,
+        "person_id": "person_1",
+        "description": "Young person with long brown hair in a ponytail, wearing a grey t-shirt and black shorts, shooting a basketball."
+      },
+      {
+        "attempt": 2,
+        "person_id": "person_1",
+        "description": "Young person with long brown hair in a ponytail, wearing a grey t-shirt and black shorts, shooting a basketball."
+      },
+      {
+        "attempt": 3,
+        "person_id": "person_1",
+        "description": "Young person with long brown hair in a ponytail, wearing a grey t-shirt and black shorts, shooting a basketball."
+      },
+      {
+        "attempt": 4,
+        "person_id": "person_1",
+        "description": "Young person with long brown hair in a ponytail, wearing a grey t-shirt and black shorts, shooting a basketball."
+      },
+      {
+        "attempt": 5,
+        "person_id": "person_1",
+        "description": "Young person with long brown hair in a ponytail, wearing a grey t-shirt and black shorts, shooting a basketball."
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens_total": 5722,
+    "cached_input_tokens": null,
+    "cache_write_tokens": null,
+    "output_tokens_total": 292,
+    "reasoning_tokens": null,
+    "modality_input_tokens": {
+      "IMAGE": 5500,
+      "TEXT": 222
+    },
+    "raw": {
+      "candidates_token_count": 292,
+      "prompt_token_count": 5722,
+      "prompt_tokens_details": [
+        {
+          "modality": "IMAGE",
+          "token_count": 5500
+        },
+        {
+          "modality": "TEXT",
+          "token_count": 222
+        }
+      ],
+      "total_token_count": 6014
+    }
+  }
+}

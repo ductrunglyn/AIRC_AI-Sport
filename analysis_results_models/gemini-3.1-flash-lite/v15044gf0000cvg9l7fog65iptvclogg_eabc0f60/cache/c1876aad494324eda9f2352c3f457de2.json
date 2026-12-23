@@ -1,0 +1,42 @@
+{
+  "answer": {
+    "is_scoring_attempt": "yes",
+    "last_frame_in_hand_seconds": 43.7,
+    "first_frame_ball_free_seconds": 43.833,
+    "made_missed": "missed",
+    "outcome_seconds": 44.133,
+    "outcome_evidence": "The ball is seen bouncing off the floor, far from the hoop, showing it's a missed shot.",
+    "rim_contact_seconds": null,
+    "backboard_contact_seconds": null,
+    "first_ground_contact_seconds": 44.133,
+    "ground_contact_status": "observed",
+    "confidence": "high",
+    "reasoning": "The individual in the grey shirt releases the ball towards the hoop, but it falls short and hits the ground far before reaching the basket area."
+  },
+  "usage": {
+    "input_tokens_total": 29307,
+    "cached_input_tokens": null,
+    "cache_write_tokens": null,
+    "output_tokens_total": 183,
+    "reasoning_tokens": null,
+    "modality_input_tokens": {
+      "TEXT": 707,
+      "IMAGE": 28600
+    },
+    "raw": {
+      "candidates_token_count": 183,
+      "prompt_token_count": 29307,
+      "prompt_tokens_details": [
+        {
+          "modality": "TEXT",
+          "token_count": 707
+        },
+        {
+          "modality": "IMAGE",
+          "token_count": 28600
+        }
+      ],
+      "total_token_count": 29490
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "answer": {
+    "is_scoring_attempt": "yes",
+    "last_frame_in_hand_seconds": 2.2,
+    "first_frame_ball_free_seconds": 2.333,
+    "made_missed": "made",
+    "outcome_seconds": 5.2,
+    "outcome_evidence": "The ball passes through the net and hoop around t=5.200s.",
+    "rim_contact_seconds": null,
+    "backboard_contact_seconds": 5.067,
+    "first_ground_contact_seconds": null,
+    "ground_contact_status": "not_in_clip",
+    "confidence": "high",
+    "reasoning": "The player in the white tank top shoots the basketball at t=2.200s, releasing it by t=2.333s. The ball travels toward the backboard (contact at t=5.067s) and goes through the hoop by t=5.200s."
+  },
+  "usage": {
+    "input_tokens_total": 29277,
+    "cached_input_tokens": null,
+    "cache_write_tokens": null,
+    "output_tokens_total": 240,
+    "reasoning_tokens": null,
+    "modality_input_tokens": {
+      "IMAGE": 28600,
+      "TEXT": 677
+    },
+    "raw": {
+      "candidates_token_count": 240,
+      "prompt_token_count": 29277,
+      "prompt_tokens_details": [
+        {
+          "modality": "IMAGE",
+          "token_count": 28600
+        },
+        {
+          "modality": "TEXT",
+          "token_count": 677
+        }
+      ],
+      "total_token_count": 29517
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "answer": {
+    "is_scoring_attempt": "yes",
+    "last_frame_in_hand_seconds": 8.667,
+    "first_frame_ball_free_seconds": 8.8,
+    "made_missed": "made",
+    "outcome_seconds": 9.867,
+    "outcome_evidence": "The ball passes completely across the goal line into the net as the goalkeeper dives past it.",
+    "rim_contact_seconds": null,
+    "backboard_contact_seconds": null,
+    "first_ground_contact_seconds": null,
+    "ground_contact_status": "not_in_clip",
+    "confidence": "high",
+    "reasoning": "Luis Garcia takes a penalty kick toward the goal at around t=8.67s, and the ball travels directly into the back of the net by t=9.87s, resulting in a made goal."
+  },
+  "usage": {
+    "input_tokens_total": 29287,
+    "cached_input_tokens": null,
+    "cache_write_tokens": null,
+    "output_tokens_total": 216,
+    "reasoning_tokens": null,
+    "modality_input_tokens": {
+      "IMAGE": 28600,
+      "TEXT": 687
+    },
+    "raw": {
+      "candidates_token_count": 216,
+      "prompt_token_count": 29287,
+      "prompt_tokens_details": [
+        {
+          "modality": "IMAGE",
+          "token_count": 28600
+        },
+        {
+          "modality": "TEXT",
+          "token_count": 687
+        }
+      ],
+      "total_token_count": 29503
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "answer": {
+    "is_scoring_attempt": "yes",
+    "last_frame_in_hand_seconds": 32.7,
+    "first_frame_ball_free_seconds": 32.833,
+    "made_missed": "made",
+    "outcome_seconds": 34.333,
+    "outcome_evidence": "The ball is seen passing through the net.",
+    "rim_contact_seconds": 34.2,
+    "backboard_contact_seconds": null,
+    "first_ground_contact_seconds": 35.1,
+    "ground_contact_status": "observed",
+    "confidence": "high",
+    "reasoning": "The basketball player Teyvon performs a jumping motion and releases the ball at 32.833s. The ball travels towards the hoop, makes contact with the rim at 34.2s, passes through the net, and touches the ground at 35.1s."
+  },
+  "usage": {
+    "input_tokens_total": 29304,
+    "cached_input_tokens": null,
+    "cache_write_tokens": null,
+    "output_tokens_total": 230,
+    "reasoning_tokens": null,
+    "modality_input_tokens": {
+      "IMAGE": 28600,
+      "TEXT": 704
+    },
+    "raw": {
+      "candidates_token_count": 230,
+      "prompt_token_count": 29304,
+      "prompt_tokens_details": [
+        {
+          "modality": "IMAGE",
+          "token_count": 28600
+        },
+        {
+          "modality": "TEXT",
+          "token_count": 704
+        }
+      ],
+      "total_token_count": 29534
+    }
+  }
+}
