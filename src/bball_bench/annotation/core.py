@@ -18,6 +18,7 @@ SCHEMA_VERSION = "1.1.0"
 SPORTS = ("basketball", "soccer", "other", "unknown")
 BASKETBALL_ONLY_FIELDS = ("rim_contact_seconds", "backboard_contact_seconds")
 TIME_TOLERANCE = 0.002          # seconds; tolerance for derived-duration and in-range checks
+PRELABEL_MARK = "(pre-label)"   # in `annotator`: an assistant filled the draft from the frames; a person must check and sign it
 TIMESTAMP_FIELDS = (
     "attempt_start_seconds", "release_seconds", "rim_contact_seconds",
     "backboard_contact_seconds", "first_ground_contact_seconds",
@@ -26,6 +27,10 @@ TIMESTAMP_FIELDS = (
 
 def load_schema(path: Path = SCHEMA_PATH) -> dict[str, Any]:
     return read_json(path)
+
+
+def is_prelabelled(ann: dict[str, Any]) -> bool:
+    return PRELABEL_MARK in (ann.get("annotator") or "")
 
 
 def new_template(video: dict[str, Any]) -> dict[str, Any]:
@@ -217,6 +222,8 @@ def validate_annotation(ann: dict[str, Any], schema: dict[str, Any] | None = Non
     if ann["annotation_status"] == "verified":
         if not ann["verified_by"] or not ann["verified_at"]:
             res.errors.append("verified annotations require verified_by and verified_at (use scripts/verify_annotation.py)")
+        if PRELABEL_MARK in (ann["verified_by"] or ""):
+            res.errors.append("a pre-labelled draft must be verified by a person (verified_by is the pre-labeller)")
         if not ann["annotator"].strip():
             res.errors.append("verified annotations require an annotator")
         if ann["sport"] == "unknown":

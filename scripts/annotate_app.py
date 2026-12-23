@@ -14,7 +14,7 @@ import cv2
 import streamlit as st
 
 from bball_bench.annotation.core import (
-    TIMESTAMP_FIELDS, load_schema, mark_verified, new_shot, release_to_ground, validate_annotation,
+    TIMESTAMP_FIELDS, is_prelabelled, load_schema, mark_verified, new_shot, release_to_ground, validate_annotation,
 )
 from bball_bench.config import ANNOTATIONS_DIR, MANIFEST_PATH, PROJECT_ROOT, RESULTS_DIR
 from bball_bench.jsonio import read_json, write_json_atomic
@@ -253,6 +253,9 @@ with col_v:
 
 # ---------------------------------------------------------------- annotation form
 with col_f:
+    if is_prelabelled(ann) and ann["annotation_status"] != "verified":
+        st.info("**Pre-filled draft.** Watch the whole video, check every shot with the two 👁 buttons and look for missed "
+                "attempts; correct and save what is wrong, then sign it below.\n\n" + ann["notes"])
     with st.expander("Video-level", expanded=not ann["annotator"] or ann.get("sport", "unknown") == "unknown"):
         ann["sport"] = st.radio("Sport (required before verifying)", SPORT, SPORT.index(ann.get("sport", "unknown")),
                                 horizontal=True, key=f"sport:{vid}:{gen}",
@@ -260,7 +263,7 @@ with col_f:
                                      "Juggling, passing and tricks are not attempts; such a video is verified with 0 shots.")
         ann["annotator"] = st.text_input("Annotator", ann["annotator"] or SS.get("last_annotator", ""),
                                          key=f"annotator:{vid}:{gen}")
-        if ann["annotator"]:
+        if ann["annotator"] and not is_prelabelled(ann):
             SS["last_annotator"] = ann["annotator"]
         ann["environment"] = st.radio("Environment", ENV, ENV.index(ann["environment"]), horizontal=True,
                                       key=f"env:{vid}:{gen}")
@@ -302,6 +305,14 @@ with col_f:
             SS.pop(f"sel:{vid}", None)
 
         c2.button("🗑 Delete", on_click=delete_shot, args=(sid,), width="stretch")
+
+        # jump to the two frames that decide the label; the result is the last evidence that is not the ground contact
+        rel_t = shot["release_seconds"]
+        out_t = max((t for t in shot["evidence_timestamps_seconds"]
+                     if t > (rel_t or 0.0) and t != shot["first_ground_contact_seconds"]), default=None)
+        for col, name, t in zip(st.columns(2), ("release", "result"), (rel_t, out_t)):
+            col.button(f"👁 Show {name}" + (f" ({t:.3f}s)" if t is not None else ""), key=f"show_{name}", disabled=t is None,
+                       on_click=goto_frame, args=(round((t or 0.0) * fps),), width="stretch")
 
         def wk(field: str) -> str:
             return f"w:{vid}:{gen}:{sid}:{field}"
@@ -445,7 +456,11 @@ with v2:
         write_json_atomic(ann_path(vid), ann)
         st.rerun()
     st.markdown("**Verify** (only after you reviewed every shot in the full video):")
-    reviewer = st.text_input("Reviewer name", ann["annotator"], key=f"reviewer:{vid}:{gen}")
+    # a pre-filled draft is signed by the person who checked it: the name is typed once, then kept for the next drafts
+    reviewer = st.text_input("Reviewer name", SS.get("last_reviewer", "") if is_prelabelled(ann) else ann["annotator"],
+                             key=f"reviewer:{vid}:{gen}")
+    if is_prelabelled(ann) and reviewer.strip():
+        SS["last_reviewer"] = reviewer
     ok_box = st.checkbox("I personally reviewed all shots in this video against the footage", key=f"okbox:{vid}:{gen}")
     if st.button("✅ Mark verified", disabled=changed or not ok_box or not reviewer.strip() or bool(res.errors)
                  or ann["annotation_status"] == "verified"):

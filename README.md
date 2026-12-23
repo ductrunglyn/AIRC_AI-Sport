@@ -12,8 +12,10 @@ The repository has three parts:
 | AgonUp AI service | The four AI modules of the AgonUp backoffice, a queue worker on its `ai_analyses` table, skill scores, challenge rules and a real-time demo page | `src/bball_bench/agonup/` |
 | Juggling counter | Counts juggling touches with a pretrained detector on the local GPU (no API) | `src/bball_bench/juggling/` |
 
-Ground truth and model output are kept strictly apart: no model output is ever written into a label file, and
-predictions are scored only against labels marked `verified`.
+Ground truth and model output are kept strictly apart: no output of a compared model is ever written into a label file,
+and predictions are scored only against labels that a person has marked `verified`. An assistant that is not one of the
+compared models may fill in a draft from the frames; its `annotator` field then ends in `(pre-label)`, and
+`annotate_app.py` asks for the name of the person who checked it before the label counts.
 
 ## Results
 
@@ -54,7 +56,7 @@ gpt-5-mini, compared in November on 9 videos, has been withdrawn by OpenAI.
 | Set | Videos | Labels |
 |---|---|---|
 | Original | 13 TikTok clips, 727 s: 7 basketball, 2 football shooting, 4 football juggling/skill | Shot labels, all verified. Fixed split: 9 tuning / 4 holdout (`config/split.yaml`) |
-| Client (AgonUp `Data/`) | 20 basketball clips, 8–60 s | 15 verified, 5 empty drafts. Labelled by the team in `sport-project`, commit de09ff3 |
+| Client (AgonUp `Data/`) | 20 basketball clips, 8–60 s | 15 verified, labelled by the team in `sport-project`, commit de09ff3. 5 drafts (21 attempts) filled in by Claude from the frames, waiting for a person to check them; do not score a Claude model on these 5 |
 | AgonUp module labels | 24 videos (9 original + 15 client) | `ground_truth/agonup_modules/labels_draft.json`: setting and people from the verified shot labels; context and activity are drafts awaiting review |
 | Juggling touches | 4 original juggling clips | Not labelled yet (`scripts/juggle_label_server.py`) |
 
@@ -98,7 +100,7 @@ python scripts/eval_analyze.py --dry-run            # plan and cost estimate, no
 python scripts/eval_analyze.py --yes --videos <video_id>   # try one video first
 python scripts/eval_analyze.py --yes                # all verified videos (cached videos cost nothing)
 
-python scripts/build_benchmark.py --version 1.0 --check     # videos and labels are still those of v1.0
+python scripts/build_benchmark.py --version 1.0 --check     # what changed since v1.0 (the 5 drafts, filled in after it)
 python scripts/build_benchmark.py --version 1.1 --realtime benchmark/v1.0/runs/realtime_aws_2026-12-23.json   # after new labels
 python scripts/benchmark_intervals.py --version 1.0 --realtime benchmark/v1.0/runs/realtime_aws_2026-12-23.json   # 95 % intervals
 python scripts/realtime_start_options.py benchmark/v1.0/runs/realtime_aws_2026-12-23*.json --only Data   # playback after a fixed delay
