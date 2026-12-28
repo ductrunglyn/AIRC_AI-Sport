@@ -328,7 +328,7 @@ def build(data: Data, figs: dict[str, list[dict]]) -> list[dict]:
 
     story: list[dict] = [
         P(TITLE, "title"),
-        P(f"Thử nghiệm trên {n} video của dự án JD26_AI-Sport · 27/10/2026", "subtitle"),
+        P(f"Thử nghiệm trên {n} video của dự án AIRC_AI-Sport · 27/10/2026", "subtitle"),
         P("Tóm tắt", "h1"),
         callout([
             f"gpt-6-luna nhận ra được thương hiệu nổi tiếng trong cả {n} video: <b>{ok}/{ok + bad} phát hiện kiểm được là "
@@ -357,7 +357,7 @@ def build(data: Data, figs: dict[str, list[dict]]) -> list[dict]:
         *bullets([
             "<b>Model:</b> gpt-6-luna (OpenAI), model đứng đầu báo cáo mentor trên 13 video (F1 phát hiện cú dứt điểm "
             "0,96, vào/trượt 89 %). Không thử model khác.",
-            f"<b>Dữ liệu:</b> {n} video của dự án JD26_AI-Sport, tổng {duration:.0f} s, khung dọc 576×1024.",
+            f"<b>Dữ liệu:</b> {n} video của dự án AIRC_AI-Sport, tổng {duration:.0f} s, khung dọc 576×1024.",
             "<b>Tham chiếu:</b> chưa có ground truth thương hiệu do người kiểm chứng. Mục Brand recognition trong file "
             "mô tả AI video analysis.docx được dùng làm tham chiếu ban đầu.",
         ]),

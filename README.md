@@ -1,4 +1,4 @@
-# JD26 AI-Sport
+# AIRC AI-Sport
 
 Analysis of short sports-challenge videos with hosted multimodal LLMs (OpenAI gpt-6-luna by default; Gemini and
 Claude supported). No model is trained: frames are sent to the provider's API, and every result is measured against
@@ -85,7 +85,7 @@ file. All videos are for research use only; do not publish them. Never commit `.
 ## Installation
 
 ```bash
-git clone https://github.com/ductrunglyn/JD26_AI-Sport.git && cd JD26_AI-Sport
+git clone https://github.com/ductrunglyn/AIRC_AI-Sport.git && cd AIRC_AI-Sport
 conda create -n sport python=3.11 -y && conda activate sport      # Python >= 3.10
 pip install -e ".[all,agonup]"            # add ",juggling" for the juggling counter (pulls in torch)
 ```
@@ -212,7 +212,7 @@ Labels are made by a person (press Space at each touch); model output is never u
 ## Repository structure
 
 ```text
-JD26_AI-Sport/
+AIRC_AI-Sport/
 ├── src/bball_bench/
 │   ├── analyze.py, llm/, evaluation/, video/, annotation/, reporting/   shot pipeline and benchmark
 │   ├── agonup/        modules, analyzer, worker, performance (scores, rules), realtime, demo_server, evalset

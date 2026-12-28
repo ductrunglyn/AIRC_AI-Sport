@@ -69,7 +69,7 @@ def dataset(version: str) -> dict:
                "label_status": ann[vid]["annotation_status"], "label_shots": len(ann[vid]["shots"]),
                "verified_by": ann[vid].get("verified_by"), "label_sha256": sha256_file(ANNOTATIONS_DIR / f"{vid}.json")}
               for vid, v in sorted(man.items())]
-    return {"benchmark": "JD26 Sport/Brand", "version": version, "split_file": "config/split_v2.yaml", "videos": videos}
+    return {"benchmark": "AIRC Sport/Brand", "version": version, "split_file": "config/split_v2.yaml", "videos": videos}
 
 
 def shot_records(root: Path, man: dict, stage: str) -> tuple[dict, dict]:
