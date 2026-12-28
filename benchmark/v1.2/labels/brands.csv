@@ -1,0 +1,160 @@
+video_id,brand,key,same_as,verdict,note,proposed_by,verified_by,verified_on,models,categories
+v09044g40000c5m6nbrc77ud9rlcedv0,Etam,etam,,correct,,Claude,trung,2026-12-28,gpt-6-luna,venue_signage
+v09044g40000c5m6nbrc77ud9rlcedv0,Kenzo,kenzo,,correct,,Claude,trung,2026-12-28,gemini-3.1-flash-lite gemini-3.5-flash-lite gpt-6-luna,apparel
+v09044g40000c5m6nbrc77ud9rlcedv0,Kipsta,kipsta,,correct,,Claude,trung,2026-12-28,gemini-3.1-flash-lite gemini-3.5-flash-lite gpt-6-luna,equipment
+v09044g40000c5m6nbrc77ud9rlcedv0,Los Angeles Lakers,losangeleslakers,,correct,,Claude,trung,2026-12-28,gemini-3.5-flash-lite gpt-6-luna,club_or_team
+v09044g40000c5m6nbrc77ud9rlcedv0,Minelli,minelli,,correct,,Claude,trung,2026-12-28,gpt-6-luna,venue_signage
+v09044g40000c5m6nbrc77ud9rlcedv0,Nike,nike,,correct,"gemini-3.5-flash-lite nhận diện sai, gpt-6-luna là đúng",Claude,trung,2026-12-28,gemini-3.1-flash-lite gemini-3.5-flash-lite gpt-6-luna,apparel footwear
+v09044g40000c5m6nbrc77ud9rlcedv0,Spalding,spalding,,correct,,Claude,trung,2026-12-28,gemini-3.1-flash-lite gemini-3.5-flash-lite gpt-6-luna,ball
+v09044g40000c5m6nbrc77ud9rlcedv0,The North Face,thenorthface,,correct,,Claude,trung,2026-12-28,gemini-3.1-flash-lite gemini-3.5-flash-lite gpt-6-luna,apparel
+v09044g40000c5m6nbrc77ud9rlcedv0,Zara,zara,,correct,,Claude,trung,2026-12-28,gemini-3.1-flash-lite gemini-3.5-flash-lite gpt-6-luna,venue_signage
+v09044g40000cq65denog65jhcgk22sg,Cap City Basketball,capcitybasketball,,correct,,Claude,trung,2026-12-28,gemini-3.5-flash-lite gpt-6-luna,club_or_team
+v09044g40000cq65denog65jhcgk22sg,NUTRL,nutrl,,correct,,Claude,trung,2026-12-28,gemini-3.1-flash-lite gemini-3.5-flash-lite gpt-6-luna,venue_signage
+v09044g40000cq65denog65jhcgk22sg,Pepsi,pepsi,,correct,,Claude,trung,2026-12-28,gemini-3.1-flash-lite gemini-3.5-flash-lite gpt-6-luna,venue_signage
+v09044g40000cq65denog65jhcgk22sg,Skechers,skechers,,wrong,"banner reads 'Skyhawks', not Skechers",Claude,trung,2026-12-28,gpt-6-luna,venue_signage
+v09044g40000cq65denog65jhcgk22sg,Skyhawks,skyhawks,,correct,,Claude,trung,2026-12-28,gemini-3.1-flash-lite gemini-3.5-flash-lite,venue_signage
+v0f044gc0000ch0h30jc77u3rqs89t00,Adidas,adidas,,correct,,Claude,trung,2026-12-28,gpt-6-luna,footwear
+v0f044gc0000ch0h30jc77u3rqs89t00,Bordisport,bordisport,,correct,,Claude,trung,2026-12-28,gemini-3.1-flash-lite gemini-3.5-flash-lite gpt-6-luna,apparel equipment kit_sponsor venue_signage
+v0f044gc0000ch0h30jc77u3rqs89t00,BOXPT,boxpt,,correct,,Claude,trung,2026-12-28,gemini-3.1-flash-lite gemini-3.5-flash-lite gpt-6-luna,venue_signage
+v0f044gc0000ch0h30jc77u3rqs89t00,Derichebourg,derichebourg,,correct,,Claude,trung,2026-12-28,gpt-6-luna,venue_signage
+v0f044gc0000ch0h30jc77u3rqs89t00,Earth,earth,earthcontainers,correct,,Claude,trung,2026-12-28,gpt-6-luna,venue_signage
+v0f044gc0000ch0h30jc77u3rqs89t00,Earth Containers,earthcontainers,,correct,,Claude,trung,2026-12-28,gpt-6-luna,venue_signage
+v0f044gc0000ch0h30jc77u3rqs89t00,FC Porto,fcporto,,correct,,Claude,trung,2026-12-28,gemini-3.1-flash-lite gemini-3.5-flash-lite gpt-6-luna,club_or_team equipment venue_signage
+v0f044gc0000ch0h30jc77u3rqs89t00,FIBA,fiba,,correct,Chữ FIBA nằm ngược trên bóng,Claude,trung,2026-12-28,gemini-3.1-flash-lite,ball
+v0f044gc0000ch0h30jc77u3rqs89t00,Fidelidade,fidelidade,,correct,,Claude,trung,2026-12-28,gpt-6-luna,venue_signage
+v0f044gc0000ch0h30jc77u3rqs89t00,FPB,fpb,,correct,Logo FPB trên bóng,Claude,trung,2026-12-28,gemini-3.1-flash-lite,ball
+v0f044gc0000ch0h30jc77u3rqs89t00,New Balance,newbalance,,wrong,"red swoosh visible: Nike, not New Balance",Claude,trung,2026-12-28,gpt-6-luna,footwear
+v0f044gc0000ch0h30jc77u3rqs89t00,Nike,nike,,unverifiable,Chỉ có đường cong ở đế giày,Claude,trung,2026-12-28,gpt-6-luna,footwear
+v0f044gc0000ch0h30jc77u3rqs89t00,Spalding,spalding,,wrong,"ball shows 'Wil...' and FIBA: Wilson, not Spalding",Claude,trung,2026-12-28,gpt-6-luna,ball
+v0f044gc0000ch0h30jc77u3rqs89t00,Wilson,wilson,,correct,,Claude,trung,2026-12-28,gemini-3.1-flash-lite gemini-3.5-flash-lite gpt-6-luna,ball
+v0f044gc0000ci5g55rc77u58d6e9evg,Adidas,adidas,,correct,,Claude,trung,2026-12-28,gpt-6-luna,footwear
+v0f044gc0000ci5g55rc77u58d6e9evg,Golden State Warriors,goldenstatewarriors,,correct,,Claude,trung,2026-12-28,gemini-3.1-flash-lite gpt-6-luna,club_or_team
+v0f044gc0000ci5g55rc77u58d6e9evg,Molten,molten,,correct,,Claude,trung,2026-12-28,gemini-3.1-flash-lite gemini-3.5-flash-lite gpt-6-luna,ball
+v0f044gc0000ci5g55rc77u58d6e9evg,Nike,nike,,correct,,Claude,trung,2026-12-28,gemini-3.1-flash-lite gemini-3.5-flash-lite gpt-6-luna,apparel footwear
+v0f044gc0000ci5g55rc77u58d6e9evg,Puma,puma,,correct,Hình mèo trên tất,Claude,trung,2026-12-28,gemini-3.1-flash-lite,apparel
+v0f044gc0000cidhbcbc77u2orus7psg,Adidas,adidas,,correct,,Claude,trung,2026-12-28,gemini-3.1-flash-lite gpt-6-luna,apparel
+v0f044gc0000cidhbcbc77u2orus7psg,Emirates,emirates,,correct,,Claude,trung,2026-12-28,gpt-6-luna,kit_sponsor
+v0f044gc0000cidhbcbc77u2orus7psg,Fly Emirates,flyemirates,emirates,correct,Cùng thương hiệu Emirates,Claude,trung,2026-12-28,gemini-3.5-flash-lite,kit_sponsor
+v0f044gc0000cidhbcbc77u2orus7psg,Liverpool,liverpool,liverpoolfc,correct,Cùng đội Liverpool FC,Claude,trung,2026-12-28,gemini-3.5-flash-lite,club_or_team
+v0f044gc0000cidhbcbc77u2orus7psg,Liverpool FC,liverpoolfc,,correct,,Claude,trung,2026-12-28,gemini-3.1-flash-lite gemini-3.5-flash-lite gpt-6-luna,club_or_team
+v0f044gc0000cidhbcbc77u2orus7psg,New Balance,newbalance,,correct,,Claude,trung,2026-12-28,gemini-3.1-flash-lite gemini-3.5-flash-lite gpt-6-luna,footwear
+v0f044gc0000cidhbcbc77u2orus7psg,Nike,nike,,correct,,Claude,trung,2026-12-28,gemini-3.1-flash-lite gemini-3.5-flash-lite gpt-6-luna,apparel footwear
+v0f044gc0000cidhbcbc77u2orus7psg,Real Madrid,realmadrid,,correct,,Claude,trung,2026-12-28,gemini-3.1-flash-lite gemini-3.5-flash-lite,club_or_team
+v0f044gc0000cidhbcbc77u2orus7psg,Standard Chartered,standardchartered,,correct,,Claude,trung,2026-12-28,gemini-3.5-flash-lite gpt-6-luna,kit_sponsor
+v0f044gc0000co9tos7og65hojegei6g,Converse,converse,,unverifiable,Chữ trên miếng dán không đọc được,Claude,trung,2026-12-28,gpt-6-luna,venue_signage
+v0f044gc0000co9tos7og65hojegei6g,Jordan,jordan,,correct,,Claude,trung,2026-12-28,gemini-3.1-flash-lite gemini-3.5-flash-lite gpt-6-luna,apparel
+v0f044gc0000co9tos7og65hojegei6g,Nike,nike,,correct,,Claude,trung,2026-12-28,gemini-3.1-flash-lite gemini-3.5-flash-lite gpt-6-luna,apparel footwear
+v0f044gc0000cs6inh7og65j0vm10l40,AC Milan,acmilan,,correct,,Claude,trung,2026-12-28,gemini-3.1-flash-lite gemini-3.5-flash-lite gpt-6-luna,club_or_team venue_signage
+v0f044gc0000cs6inh7og65j0vm10l40,Adidas,adidas,,correct,,Claude,trung,2026-12-28,gpt-6-luna,apparel
+v0f044gc0000cs6inh7og65j0vm10l40,Banco BPM,bancobpm,,correct,,Claude,trung,2026-12-28,gemini-3.5-flash-lite gpt-6-luna,venue_signage
+v0f044gc0000cs6inh7og65j0vm10l40,BMW,bmw,,correct,,Claude,trung,2026-12-28,gemini-3.1-flash-lite gemini-3.5-flash-lite gpt-6-luna,venue_signage
+v0f044gc0000cs6inh7og65j0vm10l40,bwin,bwin,,correct,,Claude,trung,2026-12-28,gpt-6-luna,kit_sponsor
+v0f044gc0000cs6inh7og65j0vm10l40,Clivet,clivet,,correct,,Claude,trung,2026-12-28,gemini-3.5-flash-lite gpt-6-luna,venue_signage
+v0f044gc0000cs6inh7og65j0vm10l40,Corpay,corpay,,correct,,Claude,trung,2026-12-28,gemini-3.5-flash-lite gpt-6-luna,venue_signage
+v0f044gc0000cs6inh7og65j0vm10l40,eFootball,efootball,,correct,,Claude,trung,2026-12-28,gemini-3.1-flash-lite gpt-6-luna,kit_sponsor venue_signage
+v0f044gc0000cs6inh7og65j0vm10l40,Emirates,emirates,,correct,,Claude,trung,2026-12-28,gemini-3.1-flash-lite gemini-3.5-flash-lite gpt-6-luna,kit_sponsor venue_signage
+v0f044gc0000cs6inh7og65j0vm10l40,Erreà,errea,,correct,"Chữ ERREA trên bóng, nằm ngược",Claude,trung,2026-12-28,gemini-3.1-flash-lite gemini-3.5-flash-lite,ball
+v0f044gc0000cs6inh7og65j0vm10l40,Konami,konami,,correct,,Claude,trung,2026-12-28,gemini-3.1-flash-lite gemini-3.5-flash-lite gpt-6-luna,kit_sponsor venue_signage
+v0f044gc0000cs6inh7og65j0vm10l40,Kumho Tire,kumhotire,,correct,,Claude,trung,2026-12-28,gemini-3.1-flash-lite gemini-3.5-flash-lite gpt-6-luna,venue_signage
+v0f044gc0000cs6inh7og65j0vm10l40,Kumho Tyre,kumhotyre,kumhotire,correct,Biển ghi KUMHO TIRE,Claude,trung,2026-12-28,gemini-3.5-flash-lite,venue_signage
+v0f044gc0000cs6inh7og65j0vm10l40,MSC,msc,,correct,Rõ ở giây 62,Claude,trung,2026-12-28,gpt-6-luna,venue_signage
+v0f044gc0000cs6inh7og65j0vm10l40,MSC Cruises,msccruises,msc,correct,Cùng thương hiệu MSC,Claude,trung,2026-12-28,gemini-3.5-flash-lite,venue_signage
+v0f044gc0000cs6inh7og65j0vm10l40,New Balance,newbalance,,correct,,Claude,trung,2026-12-28,gemini-3.1-flash-lite gemini-3.5-flash-lite,footwear
+v0f044gc0000cs6inh7og65j0vm10l40,Nike,nike,,wrong,Giày New Balance,Claude,trung,2026-12-28,gpt-6-luna,footwear
+v0f044gc0000cs6inh7og65j0vm10l40,Opel,opel,,correct,,Claude,trung,2026-12-28,gpt-6-luna,kit_sponsor
+v0f044gc0000cs6inh7og65j0vm10l40,Puma,puma,,correct,,Claude,trung,2026-12-28,gemini-3.1-flash-lite gemini-3.5-flash-lite gpt-6-luna,apparel venue_signage
+v0f044gc0000cs6inh7og65j0vm10l40,SNAI,snai,,correct,,Claude,trung,2026-12-28,gemini-3.5-flash-lite gpt-6-luna,venue_signage
+v0f044gc0000cs6inh7og65j0vm10l40,Socios.com,socioscom,,correct,,Claude,trung,2026-12-28,gemini-3.1-flash-lite gemini-3.5-flash-lite gpt-6-luna,venue_signage
+v15044gf0000cvg9l7fog65iptvclogg,Adidas,adidas,,correct,"Ba vạch trên bóng, hơi mờ",Claude,trung,2026-12-28,gemini-3.1-flash-lite gemini-3.5-flash-lite,ball
+v15044gf0000cvg9l7fog65iptvclogg,Gared,gared,,correct,,Claude,trung,2026-12-28,gemini-3.1-flash-lite gemini-3.5-flash-lite gpt-6-luna,equipment
+v15044gf0000cvg9l7fog65iptvclogg,New Balance,newbalance,,wrong,Giày Nike (đã kiểm tháng 10),Claude,trung,2026-12-28,gemini-3.5-flash-lite,footwear
+v15044gf0000cvg9l7fog65iptvclogg,Nike,nike,,correct,,Claude,trung,2026-12-28,gpt-6-luna,footwear
+v15044gf0000cvg9l7fog65iptvclogg,OBL,obl,,correct,,Claude,trung,2026-12-28,gpt-6-luna,venue_signage
+v24044gl0000ctcr7kfog65sa9b0c0n0,Nike,nike,,correct,,Claude,trung,2026-12-28,gemini-3.1-flash-lite gemini-3.5-flash-lite gpt-6-luna,apparel footwear
+v24044gl0000d44ar8vog65ie7v4hucg,Adidas,adidas,,correct,,Claude,trung,2026-12-28,gpt-6-luna,footwear
+v24044gl0000d44ar8vog65ie7v4hucg,Betsson,betsson,,correct,,Claude,trung,2026-12-28,gemini-3.1-flash-lite gemini-3.5-flash-lite gpt-6-luna,apparel kit_sponsor venue_signage
+v24044gl0000d44ar8vog65ie7v4hucg,Errea,errea,,correct,Logo ở gấu quần,Claude,trung,2026-12-28,gemini-3.1-flash-lite,apparel
+v24044gl0000d44ar8vog65ie7v4hucg,Kappa,kappa,,wrong,"Logo Erreà, không phải Kappa",Claude,trung,2026-12-28,gpt-6-luna,apparel
+v24044gl0000d44ar8vog65ie7v4hucg,Nike,nike,,wrong,"red boot with three white stripes: Adidas, not Nike",Claude,trung,2026-12-28,gpt-6-luna,footwear
+v24044gl0000d44ar8vog65ie7v4hucg,Tarmak,tarmak,,correct,,Claude,trung,2026-12-28,gemini-3.1-flash-lite gpt-6-luna,ball
+v24044gl0000d4afq9nog65rl2dka06g,Adidas,adidas,,correct,,Claude,trung,2026-12-28,gemini-3.1-flash-lite gemini-3.5-flash-lite gpt-6-luna,apparel footwear
+v24044gl0000d4afq9nog65rl2dka06g,AS Roma,asroma,,correct,,Claude,trung,2026-12-28,gemini-3.1-flash-lite gemini-3.5-flash-lite gpt-6-luna,club_or_team
+v24044gl0000d4afq9nog65rl2dka06g,Toyota,toyota,,correct,,Claude,trung,2026-12-28,gemini-3.1-flash-lite gemini-3.5-flash-lite gpt-6-luna,kit_sponsor
+v24044gl0000d61mb07og65ot1q06t60,Adidas,adidas,,correct,,Claude,trung,2026-12-28,gemini-3.1-flash-lite gemini-3.5-flash-lite gpt-6-luna,apparel
+v24044gl0000d61mb07og65ot1q06t60,Emirates,emirates,,correct,,Claude,trung,2026-12-28,gemini-3.1-flash-lite gpt-6-luna,kit_sponsor
+v24044gl0000d61mb07og65ot1q06t60,Fly Emirates,flyemirates,emirates,correct,Cùng thương hiệu Emirates,Claude,trung,2026-12-28,gemini-3.5-flash-lite,kit_sponsor
+v24044gl0000d61mb07og65ot1q06t60,Nike,nike,,unverifiable,"Chỉ thấy lưng áo, không thấy logo",Claude,trung,2026-12-28,gemini-3.1-flash-lite,apparel
+v24044gl0000d61mb07og65ot1q06t60,Puma,puma,,correct,Hình mèo trên ngực áo,Claude,trung,2026-12-28,gemini-3.1-flash-lite,apparel
+v24044gl0000d61mb07og65ot1q06t60,Real Madrid,realmadrid,,correct,,Claude,trung,2026-12-28,gemini-3.1-flash-lite gemini-3.5-flash-lite gpt-6-luna,club_or_team
+v26044gc0000d9urcu7og65oufpig7h0,Adidas,adidas,,correct,,Claude,trung,2026-12-28,gpt-6-luna,apparel
+v26044gc0000d9urcu7og65oufpig7h0,Macron,macron,,unverifiable,Không thấy ngực áo,Claude,trung,2026-12-28,gemini-3.1-flash-lite,apparel
+v26044gc0000d9urcu7og65oufpig7h0,Nike,nike,,wrong,"red boot with three white stripes: Adidas, not Nike",Claude,trung,2026-12-28,gpt-6-luna,footwear
+v26044gc0000d9urcu7og65oufpig7h0,Puma,puma,,wrong,Áo ba vạch: Adidas,Claude,trung,2026-12-28,gemini-3.1-flash-lite,apparel
+2aobor8n7xhdtvjwowwvnsbicnl5zmvi79lhciz6,Nike,nike,,correct,,Claude,trung,2026-12-28,gemini-3.1-flash-lite gemini-3.5-flash-lite gpt-6-luna,footwear
+2aobor8nxwrsrur35acftf9sfozp3tgkbaqq9vkw,Nike,nike,,correct,Swoosh lớn trên áo ba lỗ,Claude,trung,2026-12-28,gemini-3.1-flash-lite gpt-6-luna,apparel
+2aobor8nxwuxrmspji3fieucoms0rfvyu17krzhi,Dewu,dewu,,correct,Chữ 得物,Claude,trung,2026-12-28,gpt-6-luna,venue_signage
+2aobor8nxwuxrmspji3fieucoms0rfvyu17krzhi,North Carolina Tar Heels,northcarolinatarheels,,correct,Chữ NORTH CAROLINA trên quần,Claude,trung,2026-12-28,gpt-6-luna,club_or_team
+2aobor8nxwuxrmspji3fieucoms0rfvyu17krzhi,UNDERDOG,underdog,,correct,Chữ UNDERDOG cạnh logo Dewu,Claude,trung,2026-12-28,gpt-6-luna,venue_signage
+2aoboraxgep6xbem1xry24xadkfy9uigjqqkmaza,City One,cityone,,correct,,Claude,trung,2026-12-28,gpt-6-luna,venue_signage
+2aoboraxgep6xbem1xry24xadkfy9uigjqqkmaza,D City One,dcityone,cityone,correct,Cùng thương hiệu City One,Claude,trung,2026-12-28,gpt-6-luna,venue_signage
+2aoboraxgep6xbem1xry24xadkfy9uigjqqkmaza,FBU,fbu,,correct,,Claude,trung,2026-12-28,gemini-3.5-flash-lite gpt-6-luna,equipment venue_signage
+2aoboraxgep6xbem1xry24xadkfy9uigjqqkmaza,GYMAX,gymax,,correct,"Tường ghi GYMMAX, mô hình đọc thiếu một chữ M",Claude,trung,2026-12-28,gpt-6-luna,venue_signage
+2aoboraxgep6xbem1xry24xadkfy9uigjqqkmaza,Iowa Hawkeyes,iowahawkeyes,,correct,Chữ IOWA,Claude,trung,2026-12-28,gpt-6-luna,club_or_team
+2aoboraxgep6xbem1xry24xadkfy9uigjqqkmaza,Nike,nike,,correct,,Claude,trung,2026-12-28,gemini-3.1-flash-lite gemini-3.5-flash-lite gpt-6-luna,apparel footwear
+2aoboraxgep6xbem1xry24xadkfy9uigjqqkmaza,Santander,santander,,correct,,Claude,trung,2026-12-28,gpt-6-luna,kit_sponsor
+2aoboraxgep6xbem1xry24xadkfy9uigjqqkmaza,Self Made Basketball,selfmadebasketball,,wrong,Áo ghi SELF MADE FREEDOM,Claude,trung,2026-12-28,gpt-6-luna,apparel
+2aoboraxgep6xbem1xry24xadkfy9uigjqqkmaza,Spalding,spalding,,correct,,Claude,trung,2026-12-28,gemini-3.1-flash-lite gemini-3.5-flash-lite gpt-6-luna,equipment venue_signage
+2aoboraxgep6xbem1xry24xadkfy9uigjqqkmaza,Sport System,sportsystem,,correct,,Claude,trung,2026-12-28,gemini-3.1-flash-lite gemini-3.5-flash-lite gpt-6-luna,equipment venue_signage
+2aoboraxjfqx2aucwbfl7fma7luthpmvbi7jctuy,Eddie and Ann Payne Arena,eddieandannpaynearena,,correct,Tên nhà thi đấu,Claude,trung,2026-12-28,gpt-6-luna,venue_signage
+2aoboraxjfqx2aucwbfl7fma7luthpmvbi7jctuy,High Point University,highpointuniversity,,correct,,Claude,trung,2026-12-28,gpt-6-luna,club_or_team
+2aoboraxjfqx2aucwbfl7fma7luthpmvbi7jctuy,Longwood University,longwooduniversity,,correct,,Claude,trung,2026-12-28,gpt-6-luna,club_or_team
+2aoboraxjfqx2aucwbfl7fma7luthpmvbi7jctuy,Nike,nike,,correct,,Claude,trung,2026-12-28,gemini-3.1-flash-lite gemini-3.5-flash-lite gpt-6-luna,apparel footwear
+2aoboraxjfqx2aucwbfl7fma7luthpmvbi7jctuy,Presbyterian College,presbyteriancollege,,correct,,Claude,trung,2026-12-28,gpt-6-luna,club_or_team
+2aoboraxjfqx2aucwbfl7fma7luthpmvbi7jctuy,Radford University,radforduniversity,,correct,,Claude,trung,2026-12-28,gpt-6-luna,club_or_team
+2aoboraxjfqx2aucwbfl7fma7luthpmvbi7jctuy,UNC Asheville,uncasheville,,correct,,Claude,trung,2026-12-28,gpt-6-luna,club_or_team
+2aoboraxjfqx2aucwbfl7fma7luthpmvbi7jctuy,USC Upstate,uscupstate,,correct,,Claude,trung,2026-12-28,gpt-6-luna,club_or_team venue_signage
+2aoboraxjfqx2aucwbfl7fma7luthpmvbi7jctuy,Wilson,wilson,,unverifiable,Chữ trên bóng bị khuất,Claude,trung,2026-12-28,gpt-6-luna,ball
+2aoboraxjfqx2aucwbfl7fma7luthpmvbi7jctuy,Winthrop University,winthropuniversity,,correct,,Claude,trung,2026-12-28,gpt-6-luna,club_or_team
+2aoboraxjgp0xlnfqql9phjwowli10nckxesk8mm,AR-3,ar3,,correct,Tên đội trên áo,Claude,trung,2026-12-28,gpt-6-luna,club_or_team
+2aoboraxjgp0xlnfqql9phjwowli10nckxesk8mm,Loyalty,loyalty,,wrong,"Một từ in ở vị trí tên cầu thủ, không phải thương hiệu",Claude,trung,2026-12-28,gpt-6-luna,club_or_team
+2aoboraxjgp0xlnfqql9phjwowli10nckxesk8mm,Nike,nike,,correct,,Claude,trung,2026-12-28,gemini-3.1-flash-lite,footwear
+2aoboraxjjkyywvsnubaz26tvpkm9dt8eogx2qlk,Nike,nike,,correct,"Swoosh trên quần ở giây 1, trên giày ở giây 0",Claude,trung,2026-12-28,gpt-6-luna,footwear
+2aoboraxjjkyywvsnubaz26tvpkm9dt8eogx2qlk,Schelde Sports,scheldesports,,correct,,Claude,trung,2026-12-28,gpt-6-luna,equipment
+2aoboraxtrfdpn4xqc6jqvadqi9zkuyhq0uqmayq,Bibigo,bibigo,,correct,,Claude,trung,2026-12-28,gemini-3.5-flash-lite,kit_sponsor
+2aoboraxtrfdpn4xqc6jqvadqi9zkuyhq0uqmayq,Denver Nuggets,denvernuggets,,correct,,Claude,trung,2026-12-28,gemini-3.1-flash-lite gpt-6-luna,club_or_team
+2aoboraxtrfdpn4xqc6jqvadqi9zkuyhq0uqmayq,Golden State Warriors,goldenstatewarriors,,correct,,Claude,trung,2026-12-28,gemini-3.1-flash-lite gemini-3.5-flash-lite gpt-6-luna,club_or_team
+2aoboraxtrfdpn4xqc6jqvadqi9zkuyhq0uqmayq,Jordan,jordan,,correct,,Claude,trung,2026-12-28,gemini-3.5-flash-lite gpt-6-luna,apparel
+2aoboraxtrfdpn4xqc6jqvadqi9zkuyhq0uqmayq,LA Clippers,laclippers,,correct,Rõ ở giây 22,Claude,trung,2026-12-28,gpt-6-luna,club_or_team
+2aoboraxtrfdpn4xqc6jqvadqi9zkuyhq0uqmayq,Los Angeles Clippers,losangelesclippers,laclippers,correct,Cùng đội LA Clippers,Claude,trung,2026-12-28,gemini-3.1-flash-lite,club_or_team
+2aoboraxtrfdpn4xqc6jqvadqi9zkuyhq0uqmayq,Los Angeles Lakers,losangeleslakers,,correct,,Claude,trung,2026-12-28,gemini-3.1-flash-lite gpt-6-luna,club_or_team
+2aoboraxtrfdpn4xqc6jqvadqi9zkuyhq0uqmayq,Milwaukee Bucks,milwaukeebucks,,correct,,Claude,trung,2026-12-28,gemini-3.1-flash-lite gpt-6-luna,club_or_team
+2aoboraxtrfdpn4xqc6jqvadqi9zkuyhq0uqmayq,NBA,nba,,correct,Chữ NBA trong tiêu đề video,Claude,trung,2026-12-28,gpt-6-luna,onscreen_graphic
+2aoboraxtrfdpn4xqc6jqvadqi9zkuyhq0uqmayq,Nike,nike,,correct,,Claude,trung,2026-12-28,gemini-3.1-flash-lite gemini-3.5-flash-lite gpt-6-luna,apparel footwear
+2aoboraxtrfdpn4xqc6jqvadqi9zkuyhq0uqmayq,Under Armour,underarmour,,correct,Logo trên quần bó,Claude,trung,2026-12-28,gpt-6-luna,apparel
+2aoboraxtrfdpn4xqc6jqvadqi9zkuyhq0uqmayq,Western Union,westernunion,,correct,,Claude,trung,2026-12-28,gemini-3.1-flash-lite gemini-3.5-flash-lite gpt-6-luna,kit_sponsor
+2aoboraxtrfdpn4xqc6jqvr10ckce2zl6nafqqmm,Blair Candy,blaircandy,,correct,,Claude,trung,2026-12-28,gpt-6-luna,venue_signage
+2aoboraxtrfdpn4xqc6jqvr10ckce2zl6nafqqmm,D. Donnelly,ddonnelly,,wrong,Biển ghi DONGELL CHIROPRACTIC,Claude,trung,2026-12-28,gpt-6-luna,venue_signage
+2aoboraxtriftfvu8t17i7i31fhvy957pwajnfvy,Nike,nike,,correct,,Claude,trung,2026-12-28,gemini-3.1-flash-lite gpt-6-luna,apparel footwear
+2aoboraxtu7mcehlabti8rhnjirhcrkt0qskedx2,Biscuitville,biscuitville,,correct,,Claude,trung,2026-12-28,gemini-3.1-flash-lite gemini-3.5-flash-lite gpt-6-luna,venue_signage
+2aoboraxtu7mcehlabti8rhnjirhcrkt0qskedx2,Full Dental,fulldental,,correct,"Biển ghi FULLE DENTAL, mô hình đọc thiếu một chữ E",Claude,trung,2026-12-28,gpt-6-luna,venue_signage
+2aoboraxtu7mcehlabti8rhnjirhcrkt0qskedx2,Furman,furman,,wrong,Sân ghi ELON và CAA,Claude,trung,2026-12-28,gpt-6-luna,club_or_team
+2aoboraxtu7mcehlabti8rhnjirhcrkt0qskedx2,Under Armour,underarmour,,correct,,Claude,trung,2026-12-28,gemini-3.1-flash-lite gemini-3.5-flash-lite,equipment venue_signage
+basketball_shooting_challenge_easy_medium_and_impossible_-_720p,Wilson,wilson,,correct,"Chữ Wilson trên bóng, hơi mờ",Claude,trung,2026-12-28,gemini-3.1-flash-lite gemini-3.5-flash-lite,ball
+first_try_guys_basketball_challenge_-_720p,Nike,nike,,correct,Swoosh dập nổi trên bóng,Claude,trung,2026-12-28,gemini-3.1-flash-lite gemini-3.5-flash-lite,ball
+kyrie_irving_crossing_up_the_usa_team_-_720p,Molten,molten,,unverifiable,"Bóng nhoè, không thấy logo",Claude,trung,2026-12-28,gemini-3.1-flash-lite,ball
+kyrie_irving_crossing_up_the_usa_team_-_720p,Nike,nike,,correct,,Claude,trung,2026-12-28,gemini-3.1-flash-lite gemini-3.5-flash-lite gpt-6-luna,apparel footwear venue_signage
+kyrie_irving_crossing_up_the_usa_team_-_720p,USA Basketball,usabasketball,,correct,Chữ USA trên áo,Claude,trung,2026-12-28,gemini-3.1-flash-lite gemini-3.5-flash-lite gpt-6-luna,club_or_team
+night_shift_basketball_challenge_late_night_hoops_shorts_basketball_-_720p,Nike,nike,,correct,"Khẩu hiệu JUST DO IT của Nike, bị tóc che một phần",Claude,trung,2026-12-28,gemini-3.1-flash-lite gemini-3.5-flash-lite,apparel
+taking_on_the_hardest_basketball_challenge_ever_created_basketball_recovery_-_720p,Adidas,adidas,,correct,,Claude,trung,2026-12-28,gemini-3.1-flash-lite gemini-3.5-flash-lite gpt-6-luna,footwear
+taking_on_the_hardest_basketball_challenge_ever_created_basketball_recovery_-_720p,NBA,nba,,correct,Chữ NBA do người làm video chèn,Claude,trung,2026-12-28,gpt-6-luna,onscreen_graphic
+taking_on_the_hardest_basketball_challenge_ever_created_basketball_recovery_-_720p,Spalding,spalding,,wrong,"Bóng ghi tên khác, không phải SPALDING",Claude,trung,2026-12-28,gemini-3.1-flash-lite gemini-3.5-flash-lite gpt-6-luna,ball
+taking_on_the_hardest_basketball_challenge_ever_created_basketball_recovery_-_720p,Wilson,wilson,,wrong,"Cùng quả bóng trên, không phải Wilson",Claude,trung,2026-12-28,gpt-6-luna,ball
+the_pass_or_the_shot_-_720p,Nike,nike,,unverifiable,Giày nhoè,Claude,trung,2026-12-28,gemini-3.1-flash-lite gpt-6-luna,footwear
+the_last_one_broke_the_hoop_rating_strangers_shots_shorts_-_720p,Adidas,adidas,,correct,"Logo nhỏ trên áo nỉ, hơi mờ",Claude,trung,2026-12-28,gpt-6-luna,apparel
+the_last_one_broke_the_hoop_rating_strangers_shots_shorts_-_720p,Eastpak,eastpak,,correct,Miếng vá sau ba lô,Claude,trung,2026-12-28,gemini-3.1-flash-lite gpt-6-luna,equipment
+the_last_one_broke_the_hoop_rating_strangers_shots_shorts_-_720p,Etam,etam,,wrong,Biển ghi ÉRAM,Claude,trung,2026-12-28,gpt-6-luna,venue_signage
+the_last_one_broke_the_hoop_rating_strangers_shots_shorts_-_720p,LNB,lnb,,correct,,Claude,trung,2026-12-28,gpt-6-luna,venue_signage
+the_last_one_broke_the_hoop_rating_strangers_shots_shorts_-_720p,NBA,nba,,wrong,"Bóng ghi All Star Game, không có chữ NBA",Claude,trung,2026-12-28,gpt-6-luna,ball
+the_last_one_broke_the_hoop_rating_strangers_shots_shorts_-_720p,Nike,nike,,correct,,Claude,trung,2026-12-28,gemini-3.1-flash-lite gemini-3.5-flash-lite gpt-6-luna,footwear
+the_last_one_broke_the_hoop_rating_strangers_shots_shorts_-_720p,Spalding,spalding,,correct,,Claude,trung,2026-12-28,gemini-3.1-flash-lite gemini-3.5-flash-lite gpt-6-luna,ball
+snaptik.vn_7503560712019643655,Nike,nike,,unverifiable,Có vạch trên giày nhưng không rõ hình,Claude,trung,2026-12-28,gemini-3.1-flash-lite gpt-6-luna,apparel footwear

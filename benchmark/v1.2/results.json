@@ -1,0 +1,360 @@
+{
+  "version": "1.2",
+  "built": "2026-12-28",
+  "tolerance_seconds": 1.0,
+  "videos": 33,
+  "videos_scored": 33,
+  "label_shots": 161,
+  "labels_prefilled": [
+    "first_try_guys_basketball_challenge_-_720p",
+    "night_shift_basketball_challenge_late_night_hoops_shorts_basketball_-_720p",
+    "taking_on_the_hardest_basketball_challenge_ever_created_basketball_recovery_-_720p",
+    "the_last_one_broke_the_hoop_rating_strangers_shots_shorts_-_720p",
+    "the_pass_or_the_shot_-_720p"
+  ],
+  "waiting_for_labels": [],
+  "configs": {
+    "gpt-6-luna": {
+      "name": "gpt-6-luna, 3 stages (default)",
+      "videos_run": 33,
+      "scores": {
+        "all": {
+          "videos": 33,
+          "label_shots": 161,
+          "tp_fp_fn": [
+            151,
+            10,
+            10
+          ],
+          "precision": 0.9379,
+          "recall": 0.9379,
+          "f1": 0.9379,
+          "made_missed": 0.9,
+          "shooter": 0.9139,
+          "release_error_s": 0.0646
+        },
+        "tuning": {
+          "videos": 11,
+          "label_shots": 72,
+          "tp_fp_fn": [
+            70,
+            4,
+            2
+          ],
+          "precision": 0.9459,
+          "recall": 0.9722,
+          "f1": 0.9589,
+          "made_missed": 0.9,
+          "shooter": 0.9714,
+          "release_error_s": 0.0474
+        },
+        "test": {
+          "videos": 22,
+          "label_shots": 89,
+          "tp_fp_fn": [
+            81,
+            6,
+            8
+          ],
+          "precision": 0.931,
+          "recall": 0.9101,
+          "f1": 0.9205,
+          "made_missed": 0.9,
+          "shooter": 0.8642,
+          "release_error_s": 0.0796
+        }
+      },
+      "input_tokens": 3205618,
+      "output_tokens": 384179,
+      "cost_usd": 0.5096,
+      "cost_per_video_usd": 0.0154,
+      "latency_median_s": 58.5,
+      "latency_p95_s": 281.8,
+      "latency_videos": 33,
+      "videos_failed": 0,
+      "failed_runs_repeated": 0
+    },
+    "gpt-6-luna-1stage": {
+      "name": "gpt-6-luna, detection only",
+      "videos_run": 33,
+      "scores": {
+        "all": {
+          "videos": 33,
+          "label_shots": 161,
+          "tp_fp_fn": [
+            152,
+            18,
+            9
+          ],
+          "precision": 0.8941,
+          "recall": 0.9441,
+          "f1": 0.9184,
+          "made_missed": 0.596,
+          "shooter": 0.7566,
+          "release_error_s": 0.1569
+        },
+        "tuning": {
+          "videos": 11,
+          "label_shots": 72,
+          "tp_fp_fn": [
+            70,
+            8,
+            2
+          ],
+          "precision": 0.8974,
+          "recall": 0.9722,
+          "f1": 0.9333,
+          "made_missed": 0.6429,
+          "shooter": 0.6,
+          "release_error_s": 0.1215
+        },
+        "test": {
+          "videos": 22,
+          "label_shots": 89,
+          "tp_fp_fn": [
+            82,
+            10,
+            7
+          ],
+          "precision": 0.8913,
+          "recall": 0.9213,
+          "f1": 0.9061,
+          "made_missed": 0.5556,
+          "shooter": 0.8902,
+          "release_error_s": 0.1871
+        }
+      },
+      "input_tokens": 1227505,
+      "output_tokens": 188368,
+      "cost_usd": 0.2169,
+      "cost_per_video_usd": 0.0066,
+      "latency_median_s": 40.2,
+      "latency_p95_s": 199.3,
+      "latency_videos": 33,
+      "videos_failed": 0,
+      "failed_runs_repeated": 0
+    },
+    "gemini-3.5-flash-lite": {
+      "name": "gemini-3.5-flash-lite, 3 stages",
+      "videos_run": 33,
+      "scores": {
+        "all": {
+          "videos": 33,
+          "label_shots": 161,
+          "tp_fp_fn": [
+            125,
+            16,
+            36
+          ],
+          "precision": 0.8865,
+          "recall": 0.7764,
+          "f1": 0.8278,
+          "made_missed": 0.6613,
+          "shooter": 0.888,
+          "release_error_s": 0.1272
+        },
+        "tuning": {
+          "videos": 11,
+          "label_shots": 72,
+          "tp_fp_fn": [
+            57,
+            4,
+            15
+          ],
+          "precision": 0.9344,
+          "recall": 0.7917,
+          "f1": 0.8571,
+          "made_missed": 0.6842,
+          "shooter": 0.9649,
+          "release_error_s": 0.1138
+        },
+        "test": {
+          "videos": 22,
+          "label_shots": 89,
+          "tp_fp_fn": [
+            68,
+            12,
+            21
+          ],
+          "precision": 0.85,
+          "recall": 0.764,
+          "f1": 0.8047,
+          "made_missed": 0.6418,
+          "shooter": 0.8235,
+          "release_error_s": 0.1384
+        }
+      },
+      "input_tokens": 7681167,
+      "output_tokens": 100300,
+      "cost_usd": 2.5323,
+      "cost_per_video_usd": 0.0767,
+      "latency_median_s": 18.4,
+      "latency_p95_s": 55.5,
+      "latency_videos": 15,
+      "videos_failed": 0,
+      "failed_runs_repeated": 13
+    },
+    "gemini-3.1-flash-lite": {
+      "name": "gemini-3.1-flash-lite, 3 stages",
+      "videos_run": 33,
+      "scores": {
+        "all": {
+          "videos": 33,
+          "label_shots": 161,
+          "tp_fp_fn": [
+            146,
+            76,
+            15
+          ],
+          "precision": 0.6577,
+          "recall": 0.9068,
+          "f1": 0.7624,
+          "made_missed": 0.5931,
+          "shooter": 0.8425,
+          "release_error_s": 0.1593
+        },
+        "tuning": {
+          "videos": 11,
+          "label_shots": 72,
+          "tp_fp_fn": [
+            66,
+            38,
+            6
+          ],
+          "precision": 0.6346,
+          "recall": 0.9167,
+          "f1": 0.75,
+          "made_missed": 0.6061,
+          "shooter": 0.8788,
+          "release_error_s": 0.1224
+        },
+        "test": {
+          "videos": 22,
+          "label_shots": 89,
+          "tp_fp_fn": [
+            80,
+            38,
+            9
+          ],
+          "precision": 0.678,
+          "recall": 0.8989,
+          "f1": 0.7729,
+          "made_missed": 0.5823,
+          "shooter": 0.8125,
+          "release_error_s": 0.1897
+        }
+      },
+      "input_tokens": 10330785,
+      "output_tokens": 147370,
+      "cost_usd": 2.7943,
+      "cost_per_video_usd": 0.0847,
+      "latency_median_s": 39.4,
+      "latency_p95_s": 316.1,
+      "latency_videos": 21,
+      "videos_failed": 0,
+      "failed_runs_repeated": 22
+    },
+    "gpt-6-luna-realtime": {
+      "name": "gpt-6-luna, real-time path on AWS (deployed)",
+      "videos_run": 33,
+      "scores": {
+        "all": {
+          "videos": 33,
+          "label_shots": 161,
+          "tp_fp_fn": [
+            156,
+            6,
+            5
+          ],
+          "precision": 0.963,
+          "recall": 0.9689,
+          "f1": 0.9659,
+          "made_missed": 0.9226,
+          "shooter": 0.9103,
+          "release_error_s": 0.0585
+        },
+        "tuning": {
+          "videos": 11,
+          "label_shots": 72,
+          "tp_fp_fn": [
+            71,
+            2,
+            1
+          ],
+          "precision": 0.9726,
+          "recall": 0.9861,
+          "f1": 0.9793,
+          "made_missed": 0.9296,
+          "shooter": 0.8873,
+          "release_error_s": 0.039
+        },
+        "test": {
+          "videos": 22,
+          "label_shots": 89,
+          "tp_fp_fn": [
+            85,
+            4,
+            4
+          ],
+          "precision": 0.9551,
+          "recall": 0.9551,
+          "f1": 0.9551,
+          "made_missed": 0.9167,
+          "shooter": 0.9294,
+          "release_error_s": 0.0748
+        }
+      },
+      "input_tokens": null,
+      "output_tokens": null,
+      "cost_usd": 0.5476,
+      "cost_per_video_usd": 0.0166,
+      "latency_median_s": 37.2,
+      "latency_p95_s": 79.8,
+      "latency_videos": 33,
+      "videos_failed": 0,
+      "failed_runs_repeated": 0
+    }
+  },
+  "brands": {
+    "gpt-6-luna": {
+      "videos": 33,
+      "reference_brands": 126,
+      "found": 110,
+      "wrong": 15,
+      "precision": 0.88,
+      "recall": 0.873,
+      "f1": 0.8765,
+      "not_judged": 5,
+      "input_tokens": 852032,
+      "output_tokens": 142826,
+      "cost_usd": 0.1566
+    },
+    "gemini-3.5-flash-lite": {
+      "videos": 33,
+      "reference_brands": 126,
+      "found": 70,
+      "wrong": 2,
+      "precision": 0.9722,
+      "recall": 0.5556,
+      "f1": 0.7071,
+      "not_judged": 0,
+      "input_tokens": 1324049,
+      "output_tokens": 41018,
+      "cost_usd": 0.4987
+    },
+    "gemini-3.1-flash-lite": {
+      "videos": 33,
+      "reference_brands": 126,
+      "found": 75,
+      "wrong": 2,
+      "precision": 0.974,
+      "recall": 0.5952,
+      "f1": 0.7389,
+      "not_judged": 5,
+      "input_tokens": 1324049,
+      "output_tokens": 46862,
+      "cost_usd": 0.4013
+    }
+  },
+  "not_complete": {}
+}

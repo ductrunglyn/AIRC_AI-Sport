@@ -1,0 +1,324 @@
+{
+ "2aoboraxjgp0xlnfqql9phjwowli10nckxesk8mm": {
+  "duration_s": 7.6076,
+  "latency_s": 42.337,
+  "error_codes": [],
+  "failed": null
+ },
+ "v24044gl0000ctcr7kfog65sa9b0c0n0": {
+  "duration_s": 15.1,
+  "latency_s": 13.903,
+  "error_codes": [],
+  "failed": null
+ },
+ "kyrie_irving_crossing_up_the_usa_team_-_720p": {
+  "duration_s": 17.4508,
+  "latency_s": 17.311,
+  "error_codes": [],
+  "failed": null
+ },
+ "v26044gc0000d9urcu7og65oufpig7h0": {
+  "duration_s": 21.6667,
+  "latency_s": 10.051,
+  "error_codes": [],
+  "failed": null
+ },
+ "2aoboraxtrfdpn4xqc6jqvr10ckce2zl6nafqqmm": {
+  "duration_s": 23.0333,
+  "latency_s": 29.583,
+  "error_codes": [
+   "429"
+  ],
+  "failed": null
+ },
+ "the_last_one_broke_the_hoop_rating_strangers_shots_shorts_-_720p": {
+  "duration_s": 31.2333,
+  "latency_s": 71.47,
+  "error_codes": [
+   "429",
+   "429",
+   "429"
+  ],
+  "failed": null
+ },
+ "first_try_guys_basketball_challenge_-_720p": {
+  "duration_s": 36.5667,
+  "latency_s": 54.195,
+  "error_codes": [
+   "429",
+   "429",
+   "429",
+   "429",
+   "429",
+   "429",
+   "429",
+   "429"
+  ],
+  "failed": null
+ },
+ "v24044gl0000d4afq9nog65rl2dka06g": {
+  "duration_s": 44.7,
+  "latency_s": 26.356,
+  "error_codes": [],
+  "failed": null
+ },
+ "v0f044gc0000cs6inh7og65j0vm10l40": {
+  "duration_s": 68.0667,
+  "latency_s": 63.008,
+  "error_codes": [],
+  "failed": null
+ },
+ "v0f044gc0000cidhbcbc77u2orus7psg": {
+  "duration_s": 83.2333,
+  "latency_s": 82.048,
+  "error_codes": [
+   "429",
+   "429",
+   "429",
+   "429",
+   "429",
+   "429"
+  ],
+  "failed": null
+ },
+ "basketball_shooting_challenge_easy_medium_and_impossible_-_720p": {
+  "duration_s": 9.3,
+  "latency_s": 308.563,
+  "error_codes": [],
+  "failed": null
+ },
+ "2aoboraxtriftfvu8t17i7i31fhvy957pwajnfvy": {
+  "duration_s": 15.3667,
+  "latency_s": 56.339,
+  "error_codes": [],
+  "failed": null
+ },
+ "2aoboraxjjorns8zd2i5yohz5xpvm5penms9fyma": {
+  "duration_s": 18.1,
+  "latency_s": 24.303,
+  "error_codes": [],
+  "failed": null
+ },
+ "2aobor8nxwrsrur35acftf9sfozp3tgkbaqq9vkw": {
+  "duration_s": 21.9333,
+  "latency_s": 25.363,
+  "error_codes": [],
+  "failed": null
+ },
+ "2aobor8nxwuxrmspji3fieucoms0rfvyu17krzhi": {
+  "duration_s": 24.6,
+  "latency_s": 512.918,
+  "error_codes": [
+   "503",
+   "503"
+  ],
+  "failed": null
+ },
+ "2aoboraxjfqx2aucwbfl7fma7luthpmvbi7jctuy": {
+  "duration_s": 28.4,
+  "latency_s": 39.421,
+  "error_codes": [],
+  "failed": null
+ },
+ "v24044gl0000d61mb07og65ot1q06t60": {
+  "duration_s": 31.6,
+  "latency_s": 203.391,
+  "error_codes": [],
+  "failed": null
+ },
+ "v09044g40000c5m6nbrc77ud9rlcedv0": {
+  "duration_s": 37.4333,
+  "latency_s": 72.648,
+  "error_codes": [
+   "503",
+   "429"
+  ],
+  "failed": null
+ },
+ "v15044gf0000cvg9l7fog65iptvclogg": {
+  "duration_s": 48.3,
+  "latency_s": 80.659,
+  "error_codes": [
+   "429",
+   "429"
+  ],
+  "failed": null
+ },
+ "v24044gl0000d44ar8vog65ie7v4hucg": {
+  "duration_s": 78.6,
+  "latency_s": 78.592,
+  "error_codes": [],
+  "failed": null
+ },
+ "v0f044gc0000ch0h30jc77u3rqs89t00": {
+  "duration_s": 90.1,
+  "latency_s": 210.317,
+  "error_codes": [
+   "429",
+   "429",
+   "429",
+   "429",
+   "429",
+   "429",
+   "429",
+   "429",
+   "429",
+   "429",
+   "429",
+   "429",
+   "429",
+   "429",
+   "429",
+   "429",
+   "429",
+   "429",
+   "429",
+   "429",
+   "429",
+   "429",
+   "429",
+   "429",
+   "429",
+   "429",
+   "429",
+   "429",
+   "429",
+   "429",
+   "429",
+   "429"
+  ],
+  "failed": null
+ },
+ "2aoboraxjjkyywvsnubaz26tvpkm9dt8eogx2qlk": {
+  "duration_s": 16.5667,
+  "latency_s": 26.599,
+  "error_codes": [],
+  "failed": null
+ },
+ "night_shift_basketball_challenge_late_night_hoops_shorts_basketball_-_720p": {
+  "duration_s": 21.4548,
+  "latency_s": 58.491,
+  "error_codes": [
+   "503"
+  ],
+  "failed": null
+ },
+ "2aoboraxtu7mcehlabti8rhnjirhcrkt0qskedx2": {
+  "duration_s": 22.9,
+  "latency_s": 22.688,
+  "error_codes": [],
+  "failed": null
+ },
+ "2aobor8n7xhdtvjwowwvnsbicnl5zmvi79lhciz6": {
+  "duration_s": 25.8667,
+  "latency_s": 316.141,
+  "error_codes": [],
+  "failed": null
+ },
+ "2aoboraxtrfdpn4xqc6jqvadqi9zkuyhq0uqmayq": {
+  "duration_s": 28.8,
+  "latency_s": 61.935,
+  "error_codes": [],
+  "failed": null
+ },
+ "v09044g40000cq65denog65jhcgk22sg": {
+  "duration_s": 32.2,
+  "latency_s": 22.982,
+  "error_codes": [],
+  "failed": null
+ },
+ "2aoboraxgep6xbem1xry24xadkfy9uigjqqkmaza": {
+  "duration_s": 38.0667,
+  "latency_s": 33.035,
+  "error_codes": [],
+  "failed": null
+ },
+ "taking_on_the_hardest_basketball_challenge_ever_created_basketball_recovery_-_720p": {
+  "duration_s": 59.6667,
+  "latency_s": 40.994,
+  "error_codes": [
+   "429"
+  ],
+  "failed": null
+ },
+ "v0f044gc0000ci5g55rc77u58d6e9evg": {
+  "duration_s": 82.5492,
+  "latency_s": 372.879,
+  "error_codes": [
+   "429",
+   "429",
+   "429",
+   "429",
+   "429",
+   "429",
+   "429",
+   "429",
+   "429",
+   "429",
+   "429",
+   "429",
+   "429",
+   "429",
+   "429",
+   "429",
+   "429",
+   "429",
+   "429",
+   "429",
+   "429",
+   "429",
+   "429",
+   "429",
+   "429",
+   "429",
+   "429",
+   "429",
+   "429",
+   "429",
+   "429",
+   "429",
+   "429",
+   "429",
+   "429",
+   "429",
+   "429",
+   "429",
+   "429",
+   "429",
+   "429",
+   "429",
+   "429",
+   "429",
+   "429",
+   "429",
+   "429",
+   "429",
+   "429",
+   "429"
+  ],
+  "failed": null
+ },
+ "v0f044gc0000co9tos7og65hojegei6g": {
+  "duration_s": 93.7333,
+  "latency_s": 127.271,
+  "error_codes": [
+   "503",
+   "503",
+   "429",
+   "429"
+  ],
+  "failed": null
+ },
+ "the_pass_or_the_shot_-_720p": {
+  "duration_s": 27.9333,
+  "latency_s": null,
+  "error_codes": [],
+  "failed": "no answer in 300 s"
+ },
+ "snaptik.vn_7503560712019643655": {
+  "duration_s": 14.2667,
+  "latency_s": null,
+  "error_codes": [],
+  "failed": "429, free-tier limit"
+ }
+}

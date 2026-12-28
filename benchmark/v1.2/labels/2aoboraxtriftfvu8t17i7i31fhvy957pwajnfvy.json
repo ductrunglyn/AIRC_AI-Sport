@@ -1,0 +1,68 @@
+{
+  "schema_version": "1.1.0",
+  "video_id": "2aoboraxtriftfvu8t17i7i31fhvy957pwajnfvy",
+  "source_filename": "2aOboRAXtRIfTfvu8T17i7i31FhVy957PWAJNfVY.mp4",
+  "source_sha256": "89f1d0bc5b4e5743c0ff57a27a770257ad7372e630c67f62bac6f54b5250e44a",
+  "duration_seconds": 15.3667,
+  "fps": 30.0,
+  "width": 576,
+  "height": 1024,
+  "total_frames": 461,
+  "sport": "basketball",
+  "environment": "outdoor",
+  "context": "shooting_challenge",
+  "annotation_status": "verified",
+  "annotator": "hoanganh",
+  "verified_by": "hoanganh",
+  "verified_at": "2026-11-05T16:18:11+00:00",
+  "notes": "",
+  "shots": [
+    {
+      "shot_id": "S01",
+      "shooter_id": "P1",
+      "shooter_label": "unknown",
+      "attempt_start_seconds": null,
+      "release_seconds": 4.8,
+      "rim_contact_seconds": null,
+      "backboard_contact_seconds": null,
+      "other_contacts": [],
+      "made_missed": "made",
+      "outcome_evidence": "ball seen passing through the hoop (at 5.83s)",
+      "first_ground_contact_seconds": 6.7,
+      "release_to_ground_seconds": 1.9,
+      "ground_contact_status": "observed",
+      "shooting_zone": "unknown",
+      "body_movement_notes": "",
+      "evidence_timestamps_seconds": [
+        5.833,
+        6.7
+      ],
+      "confidence": "medium",
+      "notes": ""
+    },
+    {
+      "shot_id": "S02",
+      "shooter_id": "P2",
+      "shooter_label": "unknown",
+      "attempt_start_seconds": null,
+      "release_seconds": 6.867,
+      "rim_contact_seconds": null,
+      "backboard_contact_seconds": null,
+      "other_contacts": [],
+      "made_missed": "made",
+      "outcome_evidence": "ball seen passing through the hoop (at 8.03s)",
+      "first_ground_contact_seconds": 9.067,
+      "release_to_ground_seconds": 2.2,
+      "ground_contact_status": "observed",
+      "shooting_zone": "unknown",
+      "body_movement_notes": "",
+      "evidence_timestamps_seconds": [
+        6.867,
+        8.033,
+        9.067
+      ],
+      "confidence": "medium",
+      "notes": ""
+    }
+  ]
+}

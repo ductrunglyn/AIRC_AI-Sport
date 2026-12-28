@@ -15,7 +15,8 @@ import random
 from pathlib import Path
 
 import _bootstrap  # noqa: F401
-from build_benchmark import SHOT_CONFIGS, TOLERANCE, quantile, realtime_records, shot_records
+import brand_reference
+from build_benchmark import SHOT_CONFIGS, TOLERANCE, brand_sets, quantile, realtime_records, shot_records
 
 from bball_bench.annotation.core import load_verified
 from bball_bench.config import MANIFEST_PATH, PROJECT_ROOT
@@ -51,6 +52,27 @@ def bootstrap(per_video: dict[str, dict[str, tuple]], source: dict[str, str], dr
     return out
 
 
+def brand_lines(ds: dict, published: dict, draws: int) -> list[str]:
+    """The same bootstrap for the brands: F1 of every model and its difference to the default."""
+    reference = brand_reference.read_reference(PROJECT_ROOT / "ground_truth" / "brands.csv")
+    right, wrong, got = brand_sets(reference, brand_reference.load_models())
+    # (right, wrong, missed) per video; the two last numbers are for made/missed, which brands do not have
+    per_video = {m: {v: (len(r := {k for k in g & right if k[0] == v}), sum(k[0] == v for k in g & wrong),
+                         sum(k[0] == v for k in right) - len(r), 0, 0) for v in ds} for m, g in got.items()}
+    f1 = {m: totals(list(rows.values()))[0] for m, rows in per_video.items()}
+    for m in f1:
+        if abs(f1[m] - published[m]["f1"]) > 5e-4:
+            raise SystemExit(f"brands, {m}: {f1[m]:.4f} here, {published[m]['f1']} in results.json")
+    drawn = bootstrap(per_video, {v: ds[v]["source"] for v in ds}, draws)
+    lines = ["", "## Brands", "", "| Model | F1 (95 % interval) | F1 minus default |", "|---|---|---|"]
+    for m in per_video:
+        lo, hi = interval([x[0] for x in drawn[m]])
+        dl, dh = interval([x[0] - y[0] for x, y in zip(drawn[m], drawn[BASE])])
+        diff = "–" if m == BASE else f"{f1[m] - f1[BASE]:+.3f} ({dl:+.3f} to {dh:+.3f}), {'clear' if dl > 0 or dh < 0 else 'not clear'}"
+        lines.append(f"| {m} | {f1[m]:.3f} ({lo:.3f}–{hi:.3f}) | {diff} |")
+    return lines
+
+
 def interval(values: list[float]) -> tuple[float, float]:
     return quantile(values, .025), quantile(values, .975)
 
@@ -72,7 +94,8 @@ def main() -> None:
                  for k in (v["video_id"], Path(v["relative_path"]).stem, Path(v["source_filename"]).stem)}
         configs["realtime"] = ("gpt-6-luna, real-time path on AWS (deployed)", realtime_records(a.realtime, by_sha, files)[0])
     per_video = {c: {v: counts(verified[v], preds[v]) for v in verified} for c, (_, preds) in configs.items()}
-    published = read_json(out / "results.json")["configs"]
+    results = read_json(out / "results.json")
+    published = results["configs"]
     for c, rows in per_video.items():           # the videos one by one must add up to the published score
         want = published["gpt-6-luna-realtime" if c == "realtime" else c]["scores"]["all"]
         f1, right = totals(list(rows.values()))
@@ -100,6 +123,8 @@ def main() -> None:
                 row += (f" {now - base[i]:+.3f} ({lo:+.3f} to {hi:+.3f}), {clear} |" if i == 0
                         else f" {100 * (now - base[i]):+.0f} points ({100 * lo:+.0f} to {100 * hi:+.0f}), {clear} |")
         lines.append(row)
+    if "f1" in next(iter(results["brands"].values())):     # since v1.2
+        lines += brand_lines(ds, results["brands"], a.draws)
     (out / "intervals.md").write_text("\n".join(lines) + "\n")
     print("\n".join(lines[8:]))
 

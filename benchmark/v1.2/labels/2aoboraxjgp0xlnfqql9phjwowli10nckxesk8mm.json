@@ -1,0 +1,67 @@
+{
+  "schema_version": "1.1.0",
+  "video_id": "2aoboraxjgp0xlnfqql9phjwowli10nckxesk8mm",
+  "source_filename": "2aOboRAXjgP0XlnFqQL9phJWowli10nCKxeSk8mm.mp4",
+  "source_sha256": "439993e45865a3f5719d6303e07c9f59ee62a34109e9280243ff8d56d45553d7",
+  "duration_seconds": 7.6076,
+  "fps": 29.97,
+  "width": 576,
+  "height": 1024,
+  "total_frames": 228,
+  "sport": "basketball",
+  "environment": "indoor",
+  "context": "shooting_challenge",
+  "annotation_status": "verified",
+  "annotator": "hoanganh",
+  "verified_by": "hoanganh",
+  "verified_at": "2026-11-05T15:54:44+00:00",
+  "notes": "",
+  "shots": [
+    {
+      "shot_id": "S01",
+      "shooter_id": "P1",
+      "shooter_label": "unknown",
+      "attempt_start_seconds": null,
+      "release_seconds": 2.603,
+      "rim_contact_seconds": null,
+      "backboard_contact_seconds": null,
+      "other_contacts": [],
+      "made_missed": "made",
+      "outcome_evidence": "ball seen passing through the hoop (at 4.00s)",
+      "first_ground_contact_seconds": 4.605,
+      "release_to_ground_seconds": 2.002,
+      "ground_contact_status": "observed",
+      "shooting_zone": "unknown",
+      "body_movement_notes": "",
+      "evidence_timestamps_seconds": [
+        4.004,
+        4.605
+      ],
+      "confidence": "medium",
+      "notes": ""
+    },
+    {
+      "shot_id": "S02",
+      "shooter_id": "P2",
+      "shooter_label": "unknown",
+      "attempt_start_seconds": null,
+      "release_seconds": 3.003,
+      "rim_contact_seconds": null,
+      "backboard_contact_seconds": null,
+      "other_contacts": [],
+      "made_missed": "made",
+      "outcome_evidence": "ball seen passing through the hoop (at 4.34s)",
+      "first_ground_contact_seconds": 4.872,
+      "release_to_ground_seconds": 1.869,
+      "ground_contact_status": "observed",
+      "shooting_zone": "unknown",
+      "body_movement_notes": "",
+      "evidence_timestamps_seconds": [
+        4.338,
+        4.872
+      ],
+      "confidence": "medium",
+      "notes": ""
+    }
+  ]
+}

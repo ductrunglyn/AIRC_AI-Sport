@@ -34,7 +34,7 @@ from bball_bench.llm.retry import call_with_retries
 from bball_bench.llm.runner import replace_settings
 from bball_bench.llm.types import FrameInput
 from bball_bench.logging_setup import setup_logging
-from bball_bench.video.frames import SamplingConfig, extract_frames
+from bball_bench.video.frames import SamplingConfig, decodable_copy, extract_frames
 from bball_bench.agonup.brands import CONF_RANK, PROMPT_VERSION, SCHEMA, SYSTEM, merge, norm, task_text  # noqa: F401
 
 FRAMES = PROJECT_ROOT / "frames" / "brand"
@@ -80,7 +80,9 @@ def main() -> int:
 
     framesets = {}
     for v in videos:
-        fs = extract_frames(PROJECT_ROOT / v["relative_path"], v["video_id"], FRAMES, v["fps"], v["total_frames"], SAMPLING)
+        # AV1 with some OpenCV builds cannot be decoded: its frames come from an H.264 copy.
+        src = decodable_copy(PROJECT_ROOT / v["relative_path"], PROJECT_ROOT / "frames" / "_decodable", v["source_sha256"][:16])
+        fs = extract_frames(src, v["video_id"], FRAMES, v["fps"], v["total_frames"], SAMPLING)
         if not fs.frames:
             print(f"{v['video_id']}: no frames extracted (missing or unreadable video?)")
             return 2

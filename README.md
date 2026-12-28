@@ -36,8 +36,8 @@ baseline. The prompt was tuned on the original videos; the client videos were no
 partly hand-picked samples, so the figures are indicative only. Results of the AgonUp service (modules, per-player
 scores, rules, real-time latency) are in [docs/agonup/DICH_VU_AI.md](docs/agonup/DICH_VU_AI.md) (Vietnamese).
 
-**Benchmark v1.1 (24/12/2026)**, every configuration on the same 33 labelled videos, 161 attempts; the test videos (22, 89
-attempts) share no account, venue or series with the tuning ones ([benchmark/v1.1](benchmark/v1.1/README.md)):
+**Benchmark v1.2 (28/12/2026)**, every configuration on the same 33 labelled videos, 161 attempts; the test videos (22, 89
+attempts) share no account, venue or series with the tuning ones ([benchmark/v1.2](benchmark/v1.2/README.md)):
 
 | Configuration | F1 (95 % interval) | F1, test videos | Made/missed | Cost per video |
 |---|---|---|---|---|
@@ -47,8 +47,12 @@ attempts) share no account, venue or series with the tuning ones ([benchmark/v1.
 | gemini-3.1-flash-lite, 3 stages | 0.762 (0.721–0.807) | 0.773 | 59 % | $0.085 |
 
 Both Gemini models are clearly behind the default on both measures (95 % intervals of the paired differences in
-[intervals.md](benchmark/v1.1/intervals.md)). [Version 1.0](benchmark/v1.0/README.md) of 23/12 scored 28 of these videos and holds the
-runs that both versions use.
+[intervals.md](benchmark/v1.2/intervals.md)). [Version 1.0](benchmark/v1.0/README.md) of 23/12 scored 28 of these videos and holds the
+shot runs that all versions use; [version 1.1](benchmark/v1.1/README.md) of 24/12 has the same shot scores as 1.2.
+
+Brands on the same 33 videos, against 126 brands signed by a person: gpt-6-luna F1 0.876 (precision 0.880, recall 0.873),
+gemini-3.1-flash-lite 0.739, gemini-3.5-flash-lite 0.707. The Gemini models are more precise (0.97) but find under 60 % of the
+brands. Recall is against what the three models found together.
 
 gpt-5-mini, compared in November on 9 videos, has been withdrawn by OpenAI.
 
@@ -102,9 +106,9 @@ python scripts/eval_analyze.py --dry-run            # plan and cost estimate, no
 python scripts/eval_analyze.py --yes --videos <video_id>   # try one video first
 python scripts/eval_analyze.py --yes                # all verified videos (cached videos cost nothing)
 
-python scripts/build_benchmark.py --version 1.1 --check     # do the videos and labels still match v1.1?
-python scripts/build_benchmark.py --version 1.1 --realtime benchmark/v1.0/runs/realtime_aws_2026-12-23.json   # build it from finished runs
-python scripts/benchmark_intervals.py --version 1.1 --realtime benchmark/v1.0/runs/realtime_aws_2026-12-23.json   # 95 % intervals
+python scripts/build_benchmark.py --version 1.2 --check     # do the videos and labels still match v1.2?
+python scripts/build_benchmark.py --version 1.2 --realtime benchmark/v1.0/runs/realtime_aws_2026-12-23.json   # build it from finished runs
+python scripts/benchmark_intervals.py --version 1.2 --realtime benchmark/v1.0/runs/realtime_aws_2026-12-23.json   # 95 % intervals
 python scripts/realtime_start_options.py benchmark/v1.0/runs/realtime_aws_2026-12-23*.json --only Data   # playback after a fixed delay
 python scripts/realtime_repeats.py benchmark/v1.0/runs/realtime_aws_2026-12-23*.json   # the same videos measured three times
 

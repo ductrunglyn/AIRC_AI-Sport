@@ -23,9 +23,9 @@ from datetime import date
 from pathlib import Path
 
 import _bootstrap  # noqa: F401
+import brand_reference
 import yaml
 
-from bball_bench.agonup.brands import norm
 from bball_bench.annotation.core import is_prelabelled, load_annotations, load_verified
 from bball_bench.config import ANNOTATIONS_DIR, MANIFEST_PATH, PROJECT_ROOT
 from bball_bench.evaluation.metrics import evaluate
@@ -34,15 +34,14 @@ from bball_bench.jsonio import read_json, read_jsonl, sha256_file, write_json_at
 SPLIT = PROJECT_ROOT / "config" / "split_v2.yaml"
 TOLERANCE = 1.0
 # id, name in the tables, result folder, which stage's answer is scored
+TIMES_31 = PROJECT_ROOT / "benchmark/v1.2/runs/gemini-3.1-flash-lite_times_2026-12-27.json"
+
 SHOT_CONFIGS = [
     ("gpt-6-luna", "gpt-6-luna, 3 stages (default)", "analysis_results", "final"),
     ("gpt-6-luna-1stage", "gpt-6-luna, detection only", "analysis_results", "detect"),
     ("gemini-3.5-flash-lite", "gemini-3.5-flash-lite, 3 stages", "analysis_results_models/gemini-3.5-flash-lite", "final"),
     ("gemini-3.1-flash-lite", "gemini-3.1-flash-lite, 3 stages", "analysis_results_models/gemini-3.1-flash-lite", "final"),
 ]
-BRAND_CONFIGS = [("gpt-6-luna", "brand_results"),
-                 ("gemini-3.5-flash-lite", "brand_results_models/gemini-3.5-flash-lite"),
-                 ("gemini-3.1-flash-lite", "brand_results_models/gemini-3.1-flash-lite")]
 
 
 def pct(x: float | None, digits: int = 0) -> str:
@@ -110,8 +109,8 @@ def shot_records(root: Path, man: dict, stage: str) -> tuple[dict, dict]:
 def clean_times(cid: str) -> list[float] | None:
     """Seconds per video for a configuration run on the free tier, only from runs that did not wait for its limits;
     [] = there are none, None = the configuration has no such limits."""
-    if cid == "gemini-3.1-flash-lite":
-        return []                               # every run was in December, at the limit
+    if cid == "gemini-3.1-flash-lite":          # its scored runs were at the limit: a separate run, one video at a time
+        return [r["latency_s"] for r in read_json(TIMES_31).values() if not r["failed"] and "429" not in r["error_codes"]]
     if cid != "gemini-3.5-flash-lite":
         return None
     out = []                                    # its November runs, before the limits were reached
@@ -146,34 +145,36 @@ def score(verified: dict, preds: dict, ids: set[str]) -> dict:
             "release_error_s": o["timing"]["release_mae_seconds"]["value"]}
 
 
-def brand_scores() -> dict:
-    """Brands per model against a reference list per video: brands a person confirmed in the November check, which only
-    looked at what gpt-6-luna had found. It favours that model, and a brand outside it is "not checked", not wrong."""
-    ref: dict[str, set[str]] = {}
-    wrong: dict[str, set[str]] = {}
-    for r in csv.DictReader(open(PROJECT_ROOT / "brand_results" / "verification.csv", encoding="utf8")):
-        if r["category"] == "platform_overlay":
-            continue
-        if r["verdict"] in ("correct", "wrong"):      # "unverifiable" ones count as not checked
-            (ref if r["verdict"] == "correct" else wrong).setdefault(r["video_id"], set()).add(norm(r["brand"]))
+def brand_sets(reference: dict[tuple[str, str], dict], models: dict[str, dict]) -> tuple[set, set, dict[str, set]]:
+    """(video, brand) pairs signed as right, signed as wrong, and reported by each model."""
+    signed = {k: r for k, r in reference.items() if r["verified_by"]}
+    # Two names of one brand ("Fly Emirates", "Emirates") count once; the name a row points to carries the verdict.
+    name = {k: (k[0], r["same_as"] or k[1]) for k, r in reference.items()}
+    right = {name[k] for k, r in signed.items() if r["verdict"] == "correct"}
+    wrong = {name[k] for k, r in signed.items() if r["verdict"] == "wrong"} - right
+    got = {model: {name.get(k, k) for vid, v in videos.items() for k in ((vid, brand_reference.key(b["brand"])) for b in v["brands"]
+                                                                         if brand_reference.counted(b))}
+           for model, videos in models.items()}
+    return right, wrong, got
+
+
+def brand_scores(reference: dict[tuple[str, str], dict] | None = None, models: dict[str, dict] | None = None) -> dict:
+    """Brands per model against ground_truth/brands.csv: one row per video and brand that any of the models reported, judged by
+    a person. Recall is against the brands the models found together: one that all of them missed is not in the list. A brand
+    nobody could make out on the pictures is left out; the ones not signed yet are counted apart."""
+    reference = brand_reference.read_reference() if reference is None else reference
+    models = brand_reference.load_models() if models is None else models
+    right, wrong, reported = brand_sets(reference, models)
     out = {}
-    for name, folder in BRAND_CONFIGS:
-        f = PROJECT_ROOT / folder / "brands_per_video.json"
-        if not f.exists():
-            continue
-        d = read_json(f)["videos"]
-        hit = extra = known_wrong = 0
-        for vid in ref:
-            got = {norm(b["brand"]) for b in d[vid]["brands"] if b["category"] != "platform_overlay" and b["confidence"] != "low"}
-            hit += len(got & ref[vid])
-            known_wrong += len(got & wrong.get(vid, set()) - ref[vid])
-            extra += len(got - ref[vid] - wrong.get(vid, set()))
-        u = [d[v]["usage"] for v in d]
-        out[name] = {"videos": len(d), "reference_brands": sum(map(len, ref.values())), "found": hit,
-                     "recall_vs_reference": round(hit / sum(map(len, ref.values())), 4), "known_wrong": known_wrong,
-                     "not_checked": extra, "input_tokens": sum(x["input_tokens"] for x in u),
-                     "output_tokens": sum(x["output_tokens"] for x in u), "cost_usd": round(sum(x["cost_usd"] for x in u), 4),
-                     "latency_median_s": statistics.median(x["latency_s"] for x in u)}
+    for model, videos in models.items():
+        got = reported[model]
+        tp, fp = len(got & right), len(got & wrong)
+        use = [v["usage"] for v in videos.values()]
+        out[model] = {"videos": len(videos), "reference_brands": len(right), "found": tp, "wrong": fp,
+                      "precision": round(tp / (tp + fp), 4) if tp + fp else None, "recall": round(tp / len(right), 4) if right else None,
+                      "f1": round(2 * tp / (tp + fp + len(right)), 4) if tp + fp + len(right) else None,
+                      "not_judged": len(got - right - wrong), "input_tokens": sum(u["input_tokens"] for u in use),
+                      "output_tokens": sum(u["output_tokens"] for u in use), "cost_usd": round(sum(u["cost_usd"] for u in use), 4)}
     return out
 
 
@@ -195,6 +196,11 @@ def main() -> int:
         print("dataset matches" if not diff and len(old) == len(ds["videos"]) else f"changed since v{args.version}: {diff}")
         return bool(diff)
 
+    ref = brand_reference.read_reference()
+    unsigned = sum(not r["verified_by"] for r in ref.values())
+    if unsigned:
+        raise SystemExit(f"{unsigned} brands of ground_truth/brands.csv are not signed by a person yet: "
+                         "python scripts/brand_reference.py page")
     manifest = read_json(MANIFEST_PATH)
     verified, _ = load_verified(manifest=manifest)
     ids = {v["video_id"] for v in ds["videos"]}
@@ -234,6 +240,7 @@ def main() -> int:
     (out / "labels").mkdir(exist_ok=True)
     for v in ds["videos"]:                       # the labels themselves, frozen with this version
         shutil.copyfile(ANNOTATIONS_DIR / f"{v['video_id']}.json", out / "labels" / f"{v['video_id']}.json")
+    shutil.copyfile(brand_reference.REFERENCE, out / "labels" / "brands.csv")
     write_json_atomic(out / "results.json", res)
 
     def shot_table(which: str) -> str:
@@ -250,10 +257,12 @@ def main() -> int:
         cost.append([c["name"], c["videos_run"], "–" if c["input_tokens"] is None else f"{c['input_tokens']:,} / {c['output_tokens']:,}",
                      f"${c['cost_per_video_usd']:.4f}", "not measured" if not c["latency_videos"] else f"{c['latency_median_s']:.0f} / {c['latency_p95_s']:.0f} s"
                      + ("" if c["latency_videos"] == c["videos_run"] else f" ({c['latency_videos']} videos)"), c["failed_runs_repeated"]])
-    brand = [["Model", "Found / reference", "Known wrong", "Not checked", "Tokens in / out", "Cost, 13 videos"]]
+    brand = [["Model", "P / R / F1", "Right / wrong / not clear", "Tokens in / out", "Cost per video"]]
     for k, b in res["brands"].items():
-        brand.append([k, f"{b['found']}/{b['reference_brands']} ({pct(b['recall_vs_reference'])})", b["known_wrong"], b["not_checked"],
-                      f"{b['input_tokens']:,} / {b['output_tokens']:,}", f"${b['cost_usd']:.3f}"])
+        brand.append([k, f"{b['precision']:.3f} / {b['recall']:.3f} / **{b['f1']:.3f}**", f"{b['found']} / {b['wrong']} / {b['not_judged']}",
+                      f"{b['input_tokens']:,} / {b['output_tokens']:,}", f"${b['cost_usd'] / b['videos']:.4f}"])
+    n_brands, n_models = next(iter(res["brands"].values()))["reference_brands"], len(res["brands"])
+    n_proposed = sum(r["proposed_by"] == "Claude" for r in ref.values())
     wait = "".join(f"\n- `{v}`" for v in res["waiting_for_labels"])
     labelled = (f"**{len(verified)}** have labels verified by a person ({res['label_shots']} attempts):\n  accuracy is measured on these."
                 if wait else f"All have labels verified by a person ({res['label_shots']} attempts).")
@@ -286,17 +295,23 @@ labels by SHA-256, source, split) is in `dataset.json`, a copy of the labels in 
 
 {table(cost)}
 
-Time is the model time of one video processed on its own (segments one after another), except the real-time row: wall time on the
-partner's server. The Gemini key is on the free tier, whose limits make requests wait: only times of runs without such waits are given
-(with their number of videos), and nearly all its failed runs are refusals for exceeding the limit (the others: three timeouts and one unavailable service). Every video got a result from every
+Time is the model time of one video processed on its own (segments one after another), without the last, short step that links the
+shooters (median 4 s in the gemini-3.1 timing run); in the real-time row it is wall time on the partner's server. The Gemini key is on
+the free tier, whose limits make requests wait: only times of runs without such waits are given (with their number of videos). Those of
+gemini-3.1 come from a separate run on 27 December, one video at a time (`{TIMES_31.relative_to(PROJECT_ROOT)}`). It keeps the waits for a
+slow or overloaded Gemini service, two of the 33 videos got no result in it, and the runs at the limit were mostly the longer videos, so
+its median is on shorter ones. In the scored runs nearly all failed Gemini runs are refusals for exceeding the limit (the others: three
+timeouts and one unavailable service), and every video got a result from every
 configuration. Prices: `config/pricing.yaml`; the free tier was not billed, the cost is what the same tokens cost at the paid price.
 
-## Brands (13 original videos)
+## Brands ({len(ids)} videos, {n_brands} brands)
 
 {table(brand)}
 
-The reference lists the brands a person confirmed among those gpt-6-luna reported in November, so it favours gpt-6-luna: read the other
-rows as agreement with that list. "Not checked" brands are neither right nor wrong until a person looks at them.
+Reference: `ground_truth/brands.csv` (a copy is in `labels/`), {len(ref)} rows: every brand that any of the {n_models} models reported in a video, without platform
+watermarks and low-confidence guesses, judged from the pictures. {n_proposed} verdicts were first proposed by Claude, which is not one of the
+compared models, then checked and signed by a person. Recall is against what the {n_models} models found
+together: a brand all of them missed is not counted. "Not clear" brands cannot be made out on the pictures and are left out of P, R and F1.
 """, encoding="utf8")
     print((out / "README.md").read_text())
     if skipped:

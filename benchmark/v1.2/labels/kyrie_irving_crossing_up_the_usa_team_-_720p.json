@@ -1,0 +1,65 @@
+{
+  "schema_version": "1.1.0",
+  "video_id": "kyrie_irving_crossing_up_the_usa_team_-_720p",
+  "source_filename": "Kyrie Irving Crossing Up The USA Team - 720p.mp4",
+  "source_sha256": "b20b3dc091fdbc3521ab8189cbffabf2640a7005610b627dbb6ba8c9dd878d3f",
+  "duration_seconds": 17.4508,
+  "fps": 29.97,
+  "width": 720,
+  "height": 1280,
+  "total_frames": 523,
+  "sport": "basketball",
+  "environment": "indoor",
+  "context": "match",
+  "annotation_status": "verified",
+  "annotator": "hoanganh",
+  "verified_by": "hoanganh",
+  "verified_at": "2026-11-05T16:41:50+00:00",
+  "notes": "",
+  "shots": [
+    {
+      "shot_id": "S01",
+      "shooter_id": "P1",
+      "shooter_label": "unknown",
+      "attempt_start_seconds": null,
+      "release_seconds": 8.141,
+      "rim_contact_seconds": null,
+      "backboard_contact_seconds": null,
+      "other_contacts": [],
+      "made_missed": "made",
+      "outcome_evidence": "ball seen passing through the hoop (at 8.18s)",
+      "first_ground_contact_seconds": null,
+      "release_to_ground_seconds": null,
+      "ground_contact_status": "not_in_clip",
+      "shooting_zone": "unknown",
+      "body_movement_notes": "",
+      "evidence_timestamps_seconds": [
+        8.175
+      ],
+      "confidence": "medium",
+      "notes": ""
+    },
+    {
+      "shot_id": "S02",
+      "shooter_id": "P1",
+      "shooter_label": "unknown",
+      "attempt_start_seconds": null,
+      "release_seconds": 12.012,
+      "rim_contact_seconds": null,
+      "backboard_contact_seconds": null,
+      "other_contacts": [],
+      "made_missed": "made",
+      "outcome_evidence": "ball seen passing through the hoop (at 13.08s)",
+      "first_ground_contact_seconds": null,
+      "release_to_ground_seconds": null,
+      "ground_contact_status": "not_in_clip",
+      "shooting_zone": "unknown",
+      "body_movement_notes": "",
+      "evidence_timestamps_seconds": [
+        13.08
+      ],
+      "confidence": "medium",
+      "notes": ""
+    }
+  ]
+}

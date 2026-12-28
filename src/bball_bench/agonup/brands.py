@@ -1,7 +1,7 @@
 """Brand-recognition prompt (brand-v1), shared by scripts/brand_probe.py and the AgonUp service.
 
-Unchanged from the benchmarked probe: on 13 videos, 75 of 80 reported brands were checked correct by a person
-(brand_results/verification.csv). Changing any text here needs a new PROMPT_VERSION.
+Unchanged from the benchmarked probe: on 13 videos, 75 of 80 reported brands were right when Claude
+checked their pictures (brand_results/verification.csv; no person has checked them). Changing any text here needs a new PROMPT_VERSION.
 """
 
 from __future__ import annotations

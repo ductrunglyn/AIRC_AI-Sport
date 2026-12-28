@@ -181,7 +181,7 @@ Nhãn số người lấy từ số người ném. Ở các video có người n
 **Cần đọc kỹ trước khi dùng các con số này:**
 - Mình soạn nhãn `context`/`activity` khi xem khung hình, trước khi xem kết quả model. Riêng ctcr7k thì mình đã thấy kết quả model trước khi soạn.
 - Các video đều thuộc loại dễ (sân bóng, đường phố), nên 24/24 không có nghĩa model không bao giờ sai.
-- **"92,5 %" ở 9 video cũ không phải độ phủ thật.** Danh sách đối chiếu là các thương hiệu mà chính prompt brand-v1 đã tìm ra hôm 27/10 rồi được người kiểm là đúng. Nó không phải danh sách đầy đủ do người gán.
+- **"92,5 %" ở 9 video cũ không phải độ phủ thật.** Danh sách đối chiếu là các thương hiệu mà chính prompt brand-v1 đã tìm ra hôm 27/10 rồi được Claude kiểm là đúng (chưa có người xem lại). Nó không phải danh sách đầy đủ do người gán.
 - **9 thương hiệu chưa kiểm ở video cũ:**
   - cq65de: Boston Celtics, Skyhawks
   - ch0h30: Earth Centers (có thể chính là "Earth Containers"), Nike

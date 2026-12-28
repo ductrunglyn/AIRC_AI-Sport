@@ -1,0 +1,131 @@
+{
+  "schema_version": "1.1.0",
+  "video_id": "2aoboraxgep6xbem1xry24xadkfy9uigjqqkmaza",
+  "source_filename": "2aOboRAXgEp6xBEm1XRY24XadkFy9UiGjqQkmazA.mp4",
+  "source_sha256": "c21f259529d39691d36d4bbac11a0190cbccc351355173451df5aa67201c0e3c",
+  "duration_seconds": 38.0667,
+  "fps": 30.0,
+  "width": 576,
+  "height": 1024,
+  "total_frames": 1142,
+  "sport": "basketball",
+  "environment": "indoor",
+  "context": "shooting_challenge",
+  "annotation_status": "verified",
+  "annotator": "hoanganh",
+  "verified_by": "hoanganh",
+  "verified_at": "2026-11-05T15:42:11+00:00",
+  "notes": "",
+  "shots": [
+    {
+      "shot_id": "S01",
+      "shooter_id": "P1",
+      "shooter_label": "unknown",
+      "attempt_start_seconds": null,
+      "release_seconds": 7.667,
+      "rim_contact_seconds": null,
+      "backboard_contact_seconds": null,
+      "other_contacts": [],
+      "made_missed": "missed",
+      "outcome_evidence": "ball seen bouncing off rim/backboard and not going in (at 8.87s)",
+      "first_ground_contact_seconds": null,
+      "release_to_ground_seconds": null,
+      "ground_contact_status": "not_in_clip",
+      "shooting_zone": "unknown",
+      "body_movement_notes": "",
+      "evidence_timestamps_seconds": [
+        8.867
+      ],
+      "confidence": "medium",
+      "notes": ""
+    },
+    {
+      "shot_id": "S02",
+      "shooter_id": "P2",
+      "shooter_label": "unknown",
+      "attempt_start_seconds": null,
+      "release_seconds": 13.133,
+      "rim_contact_seconds": null,
+      "backboard_contact_seconds": null,
+      "other_contacts": [],
+      "made_missed": "missed",
+      "outcome_evidence": "ball seen bouncing off rim/backboard and not going in (at 14.50s)",
+      "first_ground_contact_seconds": null,
+      "release_to_ground_seconds": null,
+      "ground_contact_status": "not_in_clip",
+      "shooting_zone": "unknown",
+      "body_movement_notes": "",
+      "evidence_timestamps_seconds": [
+        14.5
+      ],
+      "confidence": "medium",
+      "notes": ""
+    },
+    {
+      "shot_id": "S03",
+      "shooter_id": "P3",
+      "shooter_label": "unknown",
+      "attempt_start_seconds": null,
+      "release_seconds": 18.9,
+      "rim_contact_seconds": null,
+      "backboard_contact_seconds": null,
+      "other_contacts": [],
+      "made_missed": "missed",
+      "outcome_evidence": "ball seen bouncing off rim/backboard and not going in (at 20.27s)",
+      "first_ground_contact_seconds": null,
+      "release_to_ground_seconds": null,
+      "ground_contact_status": "not_in_clip",
+      "shooting_zone": "unknown",
+      "body_movement_notes": "",
+      "evidence_timestamps_seconds": [
+        20.267
+      ],
+      "confidence": "medium",
+      "notes": ""
+    },
+    {
+      "shot_id": "S04",
+      "shooter_id": "P4",
+      "shooter_label": "unknown",
+      "attempt_start_seconds": null,
+      "release_seconds": 24.9,
+      "rim_contact_seconds": null,
+      "backboard_contact_seconds": null,
+      "other_contacts": [],
+      "made_missed": "missed",
+      "outcome_evidence": "ball seen bouncing off rim/backboard and not going in (at 26.13s)",
+      "first_ground_contact_seconds": null,
+      "release_to_ground_seconds": null,
+      "ground_contact_status": "not_in_clip",
+      "shooting_zone": "unknown",
+      "body_movement_notes": "",
+      "evidence_timestamps_seconds": [
+        26.133
+      ],
+      "confidence": "medium",
+      "notes": ""
+    },
+    {
+      "shot_id": "S05",
+      "shooter_id": "P5",
+      "shooter_label": "unknown",
+      "attempt_start_seconds": null,
+      "release_seconds": 30.267,
+      "rim_contact_seconds": null,
+      "backboard_contact_seconds": null,
+      "other_contacts": [],
+      "made_missed": "made",
+      "outcome_evidence": "ball seen passing through the hoop (at 32.40s)",
+      "first_ground_contact_seconds": null,
+      "release_to_ground_seconds": null,
+      "ground_contact_status": "not_in_clip",
+      "shooting_zone": "unknown",
+      "body_movement_notes": "",
+      "evidence_timestamps_seconds": [
+        32.4
+      ],
+      "confidence": "medium",
+      "notes": ""
+    }
+  ]
+}

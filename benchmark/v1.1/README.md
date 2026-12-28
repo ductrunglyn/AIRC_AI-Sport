@@ -64,5 +64,6 @@ configuration. Prices: `config/pricing.yaml`; the free tier was not billed, the 
 | gemini-3.5-flash-lite | 42/63 (67 %) | 0 | 11 | 792,832 / 30,588 | $0.314 |
 | gemini-3.1-flash-lite | 39/63 (62 %) | 0 | 14 | 792,832 / 34,642 | $0.250 |
 
-The reference lists the brands a person confirmed among those gpt-6-luna reported in November, so it favours gpt-6-luna: read the other
-rows as agreement with that list. "Not checked" brands are neither right nor wrong until a person looks at them.
+The reference lists the brands that Claude confirmed from the pictures in October, among those gpt-6-luna reported. No person has checked it
+(corrected on 2026-12-27: this page used to say that a person had). It also favours gpt-6-luna: read the other rows as agreement with that
+list. "Not checked" brands are neither right nor wrong.

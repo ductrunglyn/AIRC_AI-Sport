@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import json
 import sys
 from pathlib import Path
 
@@ -10,7 +11,7 @@ import yaml
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 
-from build_benchmark import quantile, shot_records  # noqa: E402
+from build_benchmark import TIMES_31, clean_times, quantile, shot_records  # noqa: E402
 
 from bball_bench.jsonio import append_jsonl, write_json_atomic  # noqa: E402
 
@@ -46,3 +47,11 @@ def test_a_run_that_was_sent_no_picture_is_not_a_result(tmp_path: Path):
     preds, use = shot_records(tmp_path, {"a" * 64: "video_a", "b" * 64: "video_b"}, "final")
 
     assert set(preds) == set(use) == {"video_a"}                   # video_b is missing, so its configuration is refused
+
+
+def test_gemini_31_times_leave_out_waits_for_our_own_limit_but_keep_a_slow_service():
+    runs = json.loads(TIMES_31.read_text())
+    assert len(runs) == 33 and sum(bool(r["failed"]) for r in runs.values()) == 2
+    times = clean_times("gemini-3.1-flash-lite")
+    assert len(times) == 21 and max(times) > 500        # the slowest waited for an overloaded service (503), not for a limit (429)
+    assert clean_times("gpt-6-luna") is None            # no such limits: all its runs count
